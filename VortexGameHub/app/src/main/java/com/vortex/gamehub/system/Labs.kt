@@ -102,6 +102,38 @@ object Display {
         return "Resolution restored"
     }
 
+    fun setSize(w: Int, h: Int) = Shell.run("wm size ${w}x$h")
+    fun setDensity(d: Int) = Shell.run("wm density $d")
+
+    /** Puts size and density back exactly as they were in [prev]. */
+    fun restore(prev: Info) {
+        if (prev.w == prev.physW && prev.h == prev.physH) Shell.run("wm size reset") else setSize(prev.w, prev.h)
+        if (prev.density == prev.physDensity) Shell.run("wm density reset") else setDensity(prev.density)
+    }
+
+    // ---- navigation mode (AOSP overlays; Samsung also uses its own gesture flag) ----
+    const val NAV_PREFIX = "com.android.internal.systemui.navbar."
+    val NAV_MODES = listOf("threebutton" to "3-Button", "twobutton" to "2-Button", "gestural" to "Gestural")
+
+    /** Available modes → enabled. */
+    fun navModes(): Map<String, Boolean> {
+        val out = Shell.run("cmd overlay list android").out + "\n" + Shell.run("cmd overlay list").out
+        val res = linkedMapOf<String, Boolean>()
+        Regex("\\[([ x])\\]\\s+" + Regex.escape(NAV_PREFIX) + "(\\w+)").findAll(out).forEach { m ->
+            val key = m.groupValues[2]
+            if (NAV_MODES.any { it.first == key }) res[key] = (res[key] ?: false) || m.groupValues[1] == "x"
+        }
+        return res
+    }
+
+    fun setNav(mode: String): String {
+        val r = Shell.run("cmd overlay enable-exclusive --category $NAV_PREFIX$mode")
+        if (Build.MANUFACTURER.equals("samsung", ignoreCase = true)) {
+            Shell.run("settings put global navigation_bar_gesture_while_hidden ${if (mode == "gestural") 1 else 0}")
+        }
+        return if (r.ok) "Navigation: $mode" else "Failed: ${r.text}"
+    }
+
     fun showTaps(): Boolean = Shell.get("settings get system show_touches") == "1"
     fun setShowTaps(on: Boolean) = Shell.run("settings put system show_touches ${if (on) 1 else 0}")
     fun pointerLocation(): Boolean = Shell.get("settings get system pointer_location") == "1"

@@ -15,6 +15,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -218,19 +220,42 @@ private fun DisplaySection(state: AppState, adv: Boolean) {
     var info by remember { mutableStateOf<Display.Info?>(null) }
     var taps by remember { mutableStateOf(false) }
     var pointer by remember { mutableStateOf(false) }
-    var pendingRevert by remember { mutableStateOf(false) }
+    var nav by remember { mutableStateOf<Map<String, Boolean>>(emptyMap()) }
+    var wText by remember { mutableStateOf("") }
+    var hText by remember { mutableStateOf("") }
+    var dpText by remember { mutableStateOf("") }
+    var dpiText by remember { mutableStateOf("") }
+    var revertTo by remember { mutableStateOf<Display.Info?>(null) }
     var countdown by remember { mutableIntStateOf(15) }
 
     suspend fun refresh() {
         withContext(Dispatchers.IO) {
-            info = Display.info()
+            val i = Display.info()
+            info = i
             taps = Display.showTaps()
             pointer = Display.pointerLocation()
+            nav = Display.navModes()
+            if (i != null) {
+                wText = i.w.toString(); hText = i.h.toString()
+                dpiText = i.density.toString(); dpText = i.dp.toString()
+            }
         }
     }
     LaunchedEffect(adv) { if (adv) refresh() }
 
-    SectionTitle("Touch", Modifier.padding(top = 16.dp))
+    /** Runs a display change, then asks to keep it (auto-reverts to the previous values after 15 s). */
+    fun change(block: () -> String) {
+        val before = info ?: return
+        state.scope.launch {
+            val msg = withContext(Dispatchers.IO) { block() }
+            refresh()
+            state.toast(msg)
+            countdown = 15
+            revertTo = before
+        }
+    }
+
+    SectionTitle("Touch & navigation", Modifier.padding(top = 16.dp))
     VCard(Modifier.fillMaxWidth()) {
         ToggleRow("Show taps", "Draws a dot where you touch – handy for recording gameplay", taps, adv) { on ->
             taps = on; state.scope.launch(Dispatchers.IO) { Display.setShowTaps(on) }
@@ -238,6 +263,17 @@ private fun DisplaySection(state: AppState, adv: Boolean) {
         ToggleRow("Show coordinates", "Pointer location overlay with X/Y and touch traces", pointer, adv) { on ->
             pointer = on; state.scope.launch(Dispatchers.IO) { Display.setPointerLocation(on) }
         }
+        Text("Navigation mode", modifier = Modifier.padding(top = 8.dp, bottom = 6.dp))
+        val available = Display.NAV_MODES.filter { nav.isEmpty() || it.first in nav }
+        val current = nav.entries.firstOrNull { it.value }?.key ?: ""
+        ChipRow(available, current, adv) { mode ->
+            state.scope.launch {
+                val msg = withContext(Dispatchers.IO) { Display.setNav(mode) }
+                refresh(); state.toast(msg)
+            }
+        }
+        Text("Gestures give games the full screen and avoid accidental button taps.",
+            color = VColors.Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 4.dp))
     }
 
     SectionTitle("Display tuning", Modifier.padding(top = 16.dp))
@@ -245,46 +281,121 @@ private fun DisplaySection(state: AppState, adv: Boolean) {
         val i = info
         Text(
             if (i == null) (if (adv) "Reading display…" else "Needs Shizuku")
-            else "${i.w}x${i.h} · ${i.density} dpi · ${i.dp}dp  (native ${i.physW}x${i.physH})",
+            else "${i.w}x${i.h} · ${i.density} dpi · ${i.dp}dp  (native ${i.physW}x${i.physH} · ${i.physDensity} dpi)",
             fontWeight = FontWeight.SemiBold, color = VColors.Cyan
         )
         Text(
-            "Renders the whole system at fewer pixels: more FPS and less heat in games, slightly softer image. " +
-                    "Layout size stays the same. You get 15 seconds to confirm, otherwise it reverts.",
+            "Quick scale renders the whole system at fewer pixels: more FPS and less heat, slightly softer image. " +
+                    "Every change asks you to confirm within 15 s, otherwise it reverts.",
             color = VColors.Muted, fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp)
         )
         ChipRow(listOf(100 to "Native", 90 to "90%", 80 to "80%", 75 to "75%", 67 to "67%"), i?.scalePct ?: 100, adv && i != null) { pct ->
-            state.scope.launch {
-                val msg = withContext(Dispatchers.IO) { Display.applyScale(pct) }
-                refresh()
-                state.toast(msg)
-                if (pct < 100) { countdown = 15; pendingRevert = true }
+            change { Display.applyScale(pct) }
+        }
+
+        // Custom resolution
+        Text("Resolution", fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(top = 14.dp))
+        if (i != null) {
+            val w = wText.toIntOrNull() ?: 0; val h = hText.toIntOrNull() ?: 0
+            Text(
+                "Ratio %.2f · W-scale %.2f · H-scale %.2f".format(
+                    if (w > 0) h.toFloat() / w else 0f,
+                    if (i.physW > 0) w.toFloat() / i.physW else 0f,
+                    if (i.physH > 0) h.toFloat() / i.physH else 0f
+                ), color = VColors.Muted, fontSize = 11.sp
+            )
+        }
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            NumberField(wText, "Width", Modifier.weight(1f)) { wText = it }
+            Text("×", color = VColors.Muted)
+            NumberField(hText, "Height", Modifier.weight(1f)) { hText = it }
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 6.dp)) {
+            Button(
+                enabled = adv && i != null,
+                onClick = {
+                    val w = wText.toIntOrNull(); val h = hText.toIntOrNull()
+                    if (w == null || h == null || w < 480 || h < 480 || i == null || w > i.physW * 2 || h > i.physH * 2) {
+                        state.toast("Enter a size between 480 and ${(i?.physW ?: 0) * 2}")
+                    } else change { Display.setSize(w, h); "Resolution ${w}x$h" }
+                },
+                modifier = Modifier.weight(1f),
+                colors = ButtonDefaults.buttonColors(containerColor = VColors.Violet)
+            ) { Text("Apply") }
+            OutlinedButton(enabled = adv, onClick = {
+                state.scope.launch { withContext(Dispatchers.IO) { Shell.run("wm size reset") }; refresh() }
+            }, modifier = Modifier.weight(1f)) { Text("Reset") }
+        }
+
+        // Smallest width / density
+        Text("Smallest width", fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(top = 14.dp))
+        Text("Bigger dp = smaller icons and more content on screen. Edit either box.",
+            color = VColors.Muted, fontSize = 11.sp)
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            NumberField(dpText, "dp", Modifier.weight(1f)) { v ->
+                dpText = v
+                val d = v.toIntOrNull(); val w = info?.w
+                if (d != null && d > 0 && w != null) dpiText = (w * 160 / d).toString()
+            }
+            Text("=", color = VColors.Muted)
+            NumberField(dpiText, "dpi", Modifier.weight(1f)) { v ->
+                dpiText = v
+                val d = v.toIntOrNull(); val w = info?.w
+                if (d != null && d > 0 && w != null) dpText = (w * 160 / d).toString()
             }
         }
-        Spacer(Modifier.height(8.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 6.dp)) {
+            Button(
+                enabled = adv && i != null,
+                onClick = {
+                    val d = dpiText.toIntOrNull()
+                    if (d == null || i == null || d < i.physDensity / 2 || d > i.physDensity * 2) {
+                        state.toast("Enter a density between ${(i?.physDensity ?: 0) / 2} and ${(i?.physDensity ?: 0) * 2}")
+                    } else change { Display.setDensity(d); "Density $d dpi" }
+                },
+                modifier = Modifier.weight(1f),
+                colors = ButtonDefaults.buttonColors(containerColor = VColors.Violet)
+            ) { Text("Apply") }
+            OutlinedButton(enabled = adv, onClick = {
+                state.scope.launch { withContext(Dispatchers.IO) { Shell.run("wm density reset") }; refresh() }
+            }, modifier = Modifier.weight(1f)) { Text("Reset") }
+        }
+        Spacer(Modifier.height(10.dp))
         OutlinedButton(enabled = adv, onClick = {
             state.scope.launch { withContext(Dispatchers.IO) { Display.reset() }; refresh() }
-        }) { Text("Reset to native") }
+        }, modifier = Modifier.fillMaxWidth()) { Text("Reset everything to native") }
     }
 
-    if (pendingRevert) {
-        LaunchedEffect(Unit) {
+    revertTo?.let { prev ->
+        LaunchedEffect(prev) {
             while (countdown > 0) { delay(1000); countdown-- }
-            withContext(Dispatchers.IO) { Display.reset() }
+            withContext(Dispatchers.IO) { Display.restore(prev) }
             refresh()
-            pendingRevert = false
+            revertTo = null
         }
         AlertDialog(
             onDismissRequest = {},
-            title = { Text("Keep this resolution?") },
+            title = { Text("Keep these display settings?") },
             text = { Text("Reverting in $countdown s") },
-            confirmButton = { TextButton(onClick = { pendingRevert = false }) { Text("Keep") } },
+            confirmButton = { TextButton(onClick = { revertTo = null }) { Text("Keep") } },
             dismissButton = {
                 TextButton(onClick = {
-                    pendingRevert = false
-                    state.scope.launch { withContext(Dispatchers.IO) { Display.reset() }; refresh() }
+                    revertTo = null
+                    state.scope.launch { withContext(Dispatchers.IO) { Display.restore(prev) }; refresh() }
                 }) { Text("Revert") }
             }
         )
     }
+}
+
+@Composable
+private fun NumberField(value: String, label: String, modifier: Modifier, onChange: (String) -> Unit) {
+    OutlinedTextField(
+        value = value,
+        onValueChange = { v -> onChange(v.filter { it.isDigit() }.take(5)) },
+        label = { Text(label) },
+        singleLine = true,
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+        modifier = modifier
+    )
 }
