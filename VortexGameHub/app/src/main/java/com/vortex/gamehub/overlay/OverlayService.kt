@@ -26,7 +26,9 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import com.vortex.gamehub.MainActivity
 import com.vortex.gamehub.R
+import android.net.wifi.WifiManager
 import com.vortex.gamehub.system.DeviceStats
+import com.vortex.gamehub.system.Net
 import com.vortex.gamehub.system.GameSession
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -44,6 +46,7 @@ class OverlayService : Service() {
     private var root: View? = null
     private var statsView: TextView? = null
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    private var wifiLocks: List<WifiManager.WifiLock> = emptyList()
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -51,7 +54,24 @@ class OverlayService : Service() {
         super.onCreate()
         startAsForeground()
         wm = getSystemService(WINDOW_SERVICE) as WindowManager
+        holdLowLatencyWifi()
         if (Settings.canDrawOverlays(this)) addOverlay() else stopSelf()
+    }
+
+    /** Stops Wi-Fi power-save while gaming – the main cause of random ping spikes. */
+    private fun holdLowLatencyWifi() {
+        try {
+            val wifi = applicationContext.getSystemService(WIFI_SERVICE) as WifiManager
+            val locks = mutableListOf<WifiManager.WifiLock>()
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                locks += wifi.createWifiLock(WifiManager.WIFI_MODE_FULL_LOW_LATENCY, "vortex:lowlatency")
+            }
+            @Suppress("DEPRECATION")
+            locks += wifi.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "vortex:highperf")
+            locks.forEach { it.setReferenceCounted(false); it.acquire() }
+            wifiLocks = locks
+        } catch (_: Exception) {
+        }
     }
 
     private fun startAsForeground() {
@@ -148,7 +168,8 @@ class OverlayService : Service() {
             var ping = -1
             while (isActive) {
                 val s = withContext(Dispatchers.IO) {
-                    if (tick % 5 == 0) ping = collector.ping()
+                    // A ping every 2 s doubles as a keep-alive so the radio never dozes off.
+                    if (tick % 2 == 0) ping = DeviceStats.ping(Net.pingTarget(this@OverlayService), 3).ms
                     collector.snapshot(withFps = true)
                 }
                 tick++
@@ -157,7 +178,7 @@ class OverlayService : Service() {
                 if (!s.cpuTempC.isNaN()) parts += "CPU ${s.cpuTempC.toInt()}°"
                 if (!s.batteryTempC.isNaN()) parts += "BAT ${s.batteryTempC.toInt()}°"
                 if (s.batteryPct >= 0) parts += "${s.batteryPct}%${if (s.charging) "⚡" else ""}"
-                parts += "RAM ${"%.1f".format(s.ramUsedMb / 1024f)}/${"%.0f".format(s.ramTotalMb / 1024f)}G"
+                parts += "RAM ${s.ramPct}%"
                 if (ping >= 0) parts += "${ping}ms"
                 statsView?.text = parts.joinToString(" · ")
                 delay(1000)
@@ -167,6 +188,7 @@ class OverlayService : Service() {
 
     override fun onDestroy() {
         scope.cancel()
+        wifiLocks.forEach { runCatching { if (it.isHeld) it.release() } }
         root?.let { runCatching { wm.removeView(it) } }
         root = null
         super.onDestroy()

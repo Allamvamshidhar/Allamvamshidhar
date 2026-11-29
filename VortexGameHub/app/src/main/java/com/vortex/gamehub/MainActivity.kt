@@ -10,6 +10,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AdminPanelSettings
+import androidx.compose.material.icons.filled.Science
 import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material.icons.filled.SportsEsports
 import androidx.compose.material.icons.filled.Tune
@@ -31,12 +32,14 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import com.vortex.gamehub.data.AppEntry
 import com.vortex.gamehub.data.GameRepository
 import com.vortex.gamehub.system.Shell
 import com.vortex.gamehub.ui.DashboardScreen
+import com.vortex.gamehub.ui.LabsScreen
 import com.vortex.gamehub.ui.LibraryScreen
 import com.vortex.gamehub.ui.SetupScreen
 import com.vortex.gamehub.ui.TuningScreen
@@ -126,7 +129,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private enum class Tab(val label: String) { Library("Games"), Dashboard("Boost"), Tuning("Graphics"), Setup("Setup") }
+private enum class Tab(val label: String) { Library("Games"), Dashboard("Boost"), Tuning("Graphics"), Labs("Labs"), Setup("Setup") }
 
 @Composable
 private fun VortexApp(state: AppState) {
@@ -146,11 +149,12 @@ private fun VortexApp(state: AppState) {
                                     Tab.Library -> Icons.Filled.SportsEsports
                                     Tab.Dashboard -> Icons.Filled.Speed
                                     Tab.Tuning -> Icons.Filled.Tune
+                                    Tab.Labs -> Icons.Filled.Science
                                     Tab.Setup -> Icons.Filled.AdminPanelSettings
                                 }, contentDescription = t.label
                             )
                         },
-                        label = { Text(t.label) },
+                        label = { Text(t.label, fontSize = 11.sp, maxLines = 1) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = VColors.Cyan,
                             selectedTextColor = VColors.Cyan,
@@ -168,6 +172,7 @@ private fun VortexApp(state: AppState) {
             Tab.Library -> LibraryScreen(state, m)
             Tab.Dashboard -> DashboardScreen(state, m)
             Tab.Tuning -> TuningScreen(state, m)
+            Tab.Labs -> LabsScreen(state, m)
             Tab.Setup -> SetupScreen(state, m)
         }
     }

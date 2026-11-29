@@ -142,7 +142,8 @@ object Tweaks {
         }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             if (p.downscale != 100 || p.fpsCap != 0) {
-                val mode = if (p.gameMode == "battery") "battery" else "performance"
+                // `cmd game set --mode` takes a number: 1 standard, 2 performance, 3 battery
+                val mode = if (p.gameMode == "battery") 3 else 2
                 val args = buildString {
                     append("cmd game set --mode $mode")
                     if (p.downscale != 100) append(" --downscale ${p.downscale / 100f}")
