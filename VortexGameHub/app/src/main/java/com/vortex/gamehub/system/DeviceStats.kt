@@ -238,13 +238,29 @@ class FpsMeter {
         return (newFrames * 1000L / dt).toInt().coerceIn(0, 240)
     }
 
+    /**
+     * Layer names for [pkg] that can hold frames. Android 15/16 prints
+     * `RequestedLayerState{<name>#<id> parentId=… }`, older versions print the bare name.
+     */
+    fun candidates(pkg: String): List<String> {
+        val nameRx = Regex("^(.*?#\\d+)(?=[ }]|$)")
+        val names = Shell.run("dumpsys SurfaceFlinger --list").out.lines().mapNotNull { raw ->
+            val l = raw.trim()
+            val name = if (l.startsWith("RequestedLayerState{")) {
+                nameRx.find(l.removePrefix("RequestedLayerState{"))?.groupValues?.get(1)
+            } else l
+            name?.takeIf {
+                it.contains(pkg) && !it.contains("InputSink") && !it.contains("Background") &&
+                        !it.contains("Bounds") && !it.startsWith("ActivityRecord{")
+            }
+        }
+        val sv = names.filter { it.contains("SurfaceView") }
+        return (sv.filter { it.contains("BLAST") } + sv + names.filter { it.contains("BLAST") } + names).distinct().take(6)
+    }
+
     /** Candidate layer that is actually receiving frames right now. */
     private fun pickLayer(pkg: String): String? {
-        val all = Shell.run("dumpsys SurfaceFlinger --list").out.lines()
-            .map { it.trim() }
-            .filter { it.contains(pkg) && !it.contains("Background") && !it.contains("Bounds") }
-        val sv = all.filter { it.contains("SurfaceView") }
-        val cands = (sv.filter { it.contains("BLAST") } + sv + all.filter { it.contains("BLAST") } + all).distinct().take(6)
+        val cands = candidates(pkg)
         if (cands.isEmpty()) return null
         val first = cands.associateWith { frames(it).maxOrNull() ?: 0L }
         Thread.sleep(120)
@@ -267,8 +283,12 @@ class FpsMeter {
         return col(1).ifEmpty { col(0) }
     }
 
+    private var flipBlocked = false
+
     private fun flipFps(): Int {
+        if (flipBlocked) return -1
         val out = Shell.run("service call SurfaceFlinger 1013").out
+        if (out.contains("not permitted", ignoreCase = true)) { flipBlocked = true; return -1 }
         val count = flipRx.find(out)?.groupValues?.get(1)?.toLongOrNull(16) ?: return -1
         val now = SystemClock.elapsedRealtime()
         val fps = if (lastCount >= 0 && now > lastTime) {

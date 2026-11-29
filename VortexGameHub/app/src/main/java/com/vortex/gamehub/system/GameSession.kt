@@ -57,6 +57,12 @@ object GameSession {
             } else log += "Refresh rate skipped – Shizuku not ready"
         }
 
+        if (Shell.ready() && Shell.get("settings get global low_power") == "1") {
+            e.putBoolean("prev_low_power", true)
+            Shell.run("cmd power set-mode 0")
+            log += "Battery saver paused for the session"
+        }
+
         e.commit()
         log += Tweaks.applyGraphics(pkg, p)
 
@@ -89,6 +95,7 @@ object GameSession {
             restoreSetting("peak_refresh_rate", sp.getString("prev_peak", ""))
             restoreSetting("min_refresh_rate", sp.getString("prev_min", ""))
         }
+        if (sp.getBoolean("prev_low_power", false) && Shell.ready()) Shell.run("cmd power set-mode 1")
         sp.edit().clear().commit()
         ctx.stopService(Intent(ctx, OverlayService::class.java))
     }
@@ -141,8 +148,10 @@ object Tweaks {
         }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             if (p.downscale != 100 || p.fpsCap != 0) {
-                // `cmd game set --mode` takes a number: 1 standard, 2 performance, 3 battery
-                val mode = if (p.gameMode == "battery") 3 else 2
+                // Android 14+ stores interventions in the "custom" game mode, which then has to be active.
+                val hasCustom = Shell.run("cmd game list-modes $pkg").out.contains("custom")
+                // `--mode` takes a number: 1 standard, 2 performance, 3 battery, 4 custom
+                val mode = when { hasCustom -> 4; p.gameMode == "battery" -> 3; else -> 2 }
                 val args = buildString {
                     append("cmd game set --mode $mode")
                     if (p.downscale != 100) append(" --downscale ${p.downscale / 100f}")
@@ -152,6 +161,10 @@ object Tweaks {
                 val r = Shell.run(args)
                 log += "Resolution ${p.downscale}% / FPS cap ${if (p.fpsCap == 0) "off" else p.fpsCap}: " +
                         (r.text.ifBlank { if (r.ok) "ok" else "failed" })
+                if (hasCustom) {
+                    val m = Shell.run("cmd game mode custom $pkg")
+                    log += "Custom game mode activated: " + (m.text.ifBlank { if (m.ok) "ok" else "failed" })
+                }
             } else {
                 Shell.run("cmd game reset $pkg")
             }

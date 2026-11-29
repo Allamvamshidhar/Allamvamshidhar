@@ -181,10 +181,11 @@ object Diagnostics {
         val top = Shell.run("dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity'").out
         appendLine("Top: " + top.lines().firstOrNull()?.trim().orEmpty().take(160))
         if (pkg != null) {
-            val layers = Shell.run("dumpsys SurfaceFlinger --list").out.lines().filter { it.contains(pkg) }
-            appendLine("Layers for $pkg (${layers.size}):")
-            layers.take(8).forEach { appendLine("  " + it.trim().take(160)) }
             val m = FpsMeter()
+            val cands = m.candidates(pkg)
+            appendLine("Frame layers for $pkg (${cands.size}):")
+            cands.forEach { appendLine("  " + it.take(160)) }
+            if (!top.contains(pkg)) appendLine("  (game was not on screen – open it within the 10 s)")
             repeat(4) {
                 appendLine("FPS sample: ${m.sample(pkg)}  layer=${m.lastLayer()?.take(80)}")
                 Thread.sleep(800)

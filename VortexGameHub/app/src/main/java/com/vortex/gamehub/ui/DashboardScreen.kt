@@ -37,6 +37,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.vortex.gamehub.AppState
 import com.vortex.gamehub.overlay.OverlayService
 import com.vortex.gamehub.system.DeviceStats
@@ -74,7 +77,10 @@ fun DashboardScreen(state: AppState, modifier: Modifier) {
     var active by remember { mutableStateOf(GameSession.activePackage(ctx)) }
     var privilege by remember { mutableStateOf("") }
 
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    // Poll only while Vortex is on screen, so nothing runs in the background while you play.
     LaunchedEffect(Unit) {
+        lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
         var tick = 0
         while (true) {
             snap = withContext(Dispatchers.IO) {
@@ -85,6 +91,7 @@ fun DashboardScreen(state: AppState, modifier: Modifier) {
             active = GameSession.activePackage(ctx)
             tick++
             delay(1000)
+        }
         }
     }
 
