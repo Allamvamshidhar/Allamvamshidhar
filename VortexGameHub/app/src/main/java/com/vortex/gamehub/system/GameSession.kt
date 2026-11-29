@@ -1,0 +1,192 @@
+package com.vortex.gamehub.system
+
+import android.app.ActivityManager
+import android.app.NotificationManager
+import android.content.Context
+import android.content.Intent
+import android.os.Build
+import android.provider.Settings
+import androidx.core.content.ContextCompat
+import com.vortex.gamehub.data.GameProfile
+import com.vortex.gamehub.overlay.OverlayService
+
+/**
+ * Starts / ends a boosted game session. Everything changed at start is saved
+ * to preferences and put back when the session ends (even after a restart).
+ */
+object GameSession {
+
+    private fun prefs(ctx: Context) = ctx.getSharedPreferences("session", Context.MODE_PRIVATE)
+
+    fun activePackage(ctx: Context): String? = prefs(ctx).getString("pkg", null)
+
+    /** Blocking. Returns a human readable log of what was applied. */
+    fun start(ctx: Context, pkg: String, p: GameProfile): List<String> {
+        if (activePackage(ctx) != null) end(ctx)
+        val log = mutableListOf<String>()
+        val e = prefs(ctx).edit().putString("pkg", pkg)
+
+        if (p.killBackground) log += killBackground(ctx, pkg)
+
+        if (p.dnd) {
+            val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+            if (nm.isNotificationPolicyAccessGranted) {
+                e.putInt("prev_filter", nm.currentInterruptionFilter)
+                nm.setInterruptionFilter(NotificationManager.INTERRUPTION_FILTER_PRIORITY)
+                log += "Do Not Disturb on"
+            } else log += "DND skipped – grant DND access in Setup"
+        }
+
+        if (p.brightnessLock) {
+            if (Settings.System.canWrite(ctx)) {
+                val cr = ctx.contentResolver
+                e.putInt("prev_bmode", Settings.System.getInt(cr, Settings.System.SCREEN_BRIGHTNESS_MODE, 1))
+                e.putInt("prev_b", Settings.System.getInt(cr, Settings.System.SCREEN_BRIGHTNESS, 128))
+                Settings.System.putInt(cr, Settings.System.SCREEN_BRIGHTNESS_MODE, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
+                Settings.System.putInt(cr, Settings.System.SCREEN_BRIGHTNESS, p.brightness.coerceIn(1, 255))
+                log += "Brightness locked at ${p.brightness * 100 / 255}%"
+            } else log += "Brightness lock skipped – allow 'Modify system settings' in Setup"
+        }
+
+        if (p.refreshRate > 0) {
+            if (Shell.ready()) {
+                e.putString("prev_peak", Shell.get("settings get system peak_refresh_rate") ?: "")
+                e.putString("prev_min", Shell.get("settings get system min_refresh_rate") ?: "")
+                Shell.run("settings put system peak_refresh_rate ${p.refreshRate}.0")
+                Shell.run("settings put system min_refresh_rate ${p.refreshRate}.0")
+                log += "Refresh rate forced to ${p.refreshRate} Hz"
+            } else log += "Refresh rate skipped – Shizuku not ready"
+        }
+
+        e.commit()
+        log += Tweaks.applyGraphics(pkg, p)
+
+        if (p.overlay && Settings.canDrawOverlays(ctx)) {
+            ContextCompat.startForegroundService(ctx, Intent(ctx, OverlayService::class.java))
+            log += "Performance overlay started"
+        }
+
+        ctx.packageManager.getLaunchIntentForPackage(pkg)?.let {
+            it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            ctx.startActivity(it)
+        }
+        return log
+    }
+
+    fun end(ctx: Context) {
+        val sp = prefs(ctx)
+        if (sp.getString("pkg", null) == null) return
+
+        if (sp.contains("prev_filter")) {
+            val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+            if (nm.isNotificationPolicyAccessGranted) nm.setInterruptionFilter(sp.getInt("prev_filter", NotificationManager.INTERRUPTION_FILTER_ALL))
+        }
+        if (sp.contains("prev_b") && Settings.System.canWrite(ctx)) {
+            val cr = ctx.contentResolver
+            Settings.System.putInt(cr, Settings.System.SCREEN_BRIGHTNESS, sp.getInt("prev_b", 128))
+            Settings.System.putInt(cr, Settings.System.SCREEN_BRIGHTNESS_MODE, sp.getInt("prev_bmode", 1))
+        }
+        if (sp.contains("prev_peak") && Shell.ready()) {
+            restoreSetting("peak_refresh_rate", sp.getString("prev_peak", ""))
+            restoreSetting("min_refresh_rate", sp.getString("prev_min", ""))
+        }
+        sp.edit().clear().commit()
+        ctx.stopService(Intent(ctx, OverlayService::class.java))
+    }
+
+    private fun restoreSetting(key: String, value: String?) {
+        if (value.isNullOrBlank()) Shell.run("settings delete system $key")
+        else Shell.run("settings put system $key $value")
+    }
+
+    /** Frees memory before playing. Shizuku kills every cached process; without it we do what Android allows. */
+    fun killBackground(ctx: Context, keep: String? = null): String {
+        if (Shell.ready()) {
+            Shell.run("am kill-all")
+            return "Background apps cleared"
+        }
+        val am = ctx.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
+        val pm = ctx.packageManager
+        var n = 0
+        @Suppress("DEPRECATION")
+        pm.getInstalledApplications(0).forEach { ai ->
+            if (ai.packageName != ctx.packageName && ai.packageName != keep &&
+                (ai.flags and android.content.pm.ApplicationInfo.FLAG_SYSTEM) == 0
+            ) {
+                am.killBackgroundProcesses(ai.packageName); n++
+            }
+        }
+        return "Asked $n apps to close (limited without Shizuku)"
+    }
+}
+
+/** Per-game graphics tweaks. All of these need Shizuku. */
+object Tweaks {
+
+    fun angleSystemDriver(): String? = Shell.get("getprop ro.gfx.angle.supported")
+        ?: Shell.get("getprop persist.graphics.egl")
+
+    fun applyGraphics(pkg: String, p: GameProfile): List<String> {
+        if (!Shell.ready()) {
+            return if (p.driver != "default" || p.gameMode != "none" || p.downscale != 100 || p.fpsCap != 0)
+                listOf("Graphics tweaks skipped – Shizuku not ready") else emptyList()
+        }
+        val log = mutableListOf<String>()
+        log += setDriver(pkg, p.driver)
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            if (p.gameMode != "none") {
+                val r = Shell.run("cmd game mode ${p.gameMode} $pkg")
+                log += "Game mode ${p.gameMode}: " + (r.text.ifBlank { if (r.ok) "ok" else "failed" })
+            }
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            if (p.downscale != 100 || p.fpsCap != 0) {
+                val mode = if (p.gameMode == "battery") "battery" else "performance"
+                val args = buildString {
+                    append("cmd game set --mode $mode")
+                    if (p.downscale != 100) append(" --downscale ${p.downscale / 100f}")
+                    if (p.fpsCap != 0) append(" --fps ${p.fpsCap}")
+                    append(" $pkg")
+                }
+                val r = Shell.run(args)
+                log += "Resolution ${p.downscale}% / FPS cap ${if (p.fpsCap == 0) "off" else p.fpsCap}: " +
+                        (r.text.ifBlank { if (r.ok) "ok" else "failed" })
+            } else {
+                Shell.run("cmd game reset $pkg")
+            }
+        }
+        return log
+    }
+
+    /** Per-app OpenGL driver via Android's ANGLE settings: "angle", "native" or "default". */
+    fun setDriver(pkg: String, value: String): String {
+        val p = Shell.get("settings get global angle_gl_driver_selection_pkgs")
+            ?.split(",")?.filter { it.isNotBlank() }?.toMutableList() ?: mutableListOf()
+        val v = Shell.get("settings get global angle_gl_driver_selection_values")
+            ?.split(",")?.filter { it.isNotBlank() }?.toMutableList() ?: mutableListOf()
+        // Keep lists aligned
+        while (v.size < p.size) v.add("default")
+        while (v.size > p.size) v.removeAt(v.lastIndex)
+
+        val i = p.indexOf(pkg)
+        if (i >= 0) { p.removeAt(i); v.removeAt(i) }
+        if (value != "default") { p.add(pkg); v.add(value) }
+
+        if (p.isEmpty()) {
+            Shell.run("settings delete global angle_gl_driver_selection_pkgs")
+            Shell.run("settings delete global angle_gl_driver_selection_values")
+        } else {
+            Shell.run("settings put global angle_gl_driver_selection_pkgs ${p.joinToString(",")}")
+            Shell.run("settings put global angle_gl_driver_selection_values ${v.joinToString(",")}")
+        }
+        return "Graphics driver: $value"
+    }
+
+    fun currentDriver(pkg: String): String {
+        val p = Shell.get("settings get global angle_gl_driver_selection_pkgs")?.split(",") ?: return "default"
+        val v = Shell.get("settings get global angle_gl_driver_selection_values")?.split(",") ?: return "default"
+        val i = p.indexOf(pkg)
+        return if (i >= 0 && i < v.size) v[i] else "default"
+    }
+}
