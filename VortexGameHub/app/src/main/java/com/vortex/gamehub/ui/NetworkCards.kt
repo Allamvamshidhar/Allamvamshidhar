@@ -84,14 +84,23 @@ fun LatencyCard(state: AppState) {
         } else {
             val threshold = NetLog.spikeThreshold(samples)
             Spacer(Modifier.height(8.dp))
-            Sparkline(samples.takeLast(300).map { it.ms }, threshold, VColors.Cyan, Modifier.fillMaxWidth().height(70.dp))
+            // Whole session, squeezed into ≤240 points; each point keeps the worst ping of its slice so no spike is hidden.
+            val values = samples.map { it.ms }
+            val bucket = (values.size + 239) / 240
+            val chart = if (bucket <= 1) values else values.chunked(bucket).map { c ->
+                c.filter { it >= 0 }.maxOrNull() ?: -1
+            }
+            Sparkline(chart, threshold, VColors.Cyan, Modifier.fillMaxWidth().height(70.dp))
+            val minutes = ((samples.last().t - samples.first().t) / 60000).coerceAtLeast(1)
+            Text("Whole session · $minutes min", color = VColors.Muted, fontSize = 10.sp)
             Spacer(Modifier.height(8.dp))
             Text(
                 "Avg ${summary.avg} ms · median ${summary.median} · max ${summary.max} · loss ${summary.lossPct}%",
                 fontSize = 12.sp, color = pingColor(summary.median)
             )
             Text(
-                "${summary.spikes} spikes (> $threshold ms) · ${summary.switches} network switches · ${summary.networks}",
+                "${summary.spikes} spikes (> $threshold ms, ${summary.spikes * 100 / summary.count.coerceAtLeast(1)}% of the time) · " +
+                        "${summary.switches} network switches · ${summary.networks}",
                 fontSize = 12.sp, color = if (summary.spikes > 0) VColors.Warn else VColors.Muted
             )
             if (summary.spikes > 0) {
@@ -101,7 +110,11 @@ fun LatencyCard(state: AppState) {
                             "Most spikes happened right when the network switched (e.g. 5G↔4G or Wi-Fi↔mobile). " +
                                     "Turn on the game's Network Boost or stay on one network."
                         summary.lossPct > 3 -> "Packet loss suggests a weak signal – move closer to the router or tower."
-                        else -> "Spikes without network switches usually come from congestion on the network itself."
+                        summary.spikes * 100 / summary.count.coerceAtLeast(1) < 3 ->
+                            "Short, rare spikes – normal Wi-Fi/mobile congestion. On Wi-Fi, the 5 GHz band and the game's " +
+                                    "Speed Mode help; otherwise the connection is healthy."
+                        else -> "Frequent spikes without network switches usually mean a congested network – " +
+                                "try 5 GHz Wi-Fi, fewer devices on the router, or the game's Network Boost."
                     },
                     color = VColors.Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 4.dp)
                 )

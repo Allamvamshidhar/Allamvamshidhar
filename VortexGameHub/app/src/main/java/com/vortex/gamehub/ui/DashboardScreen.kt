@@ -153,9 +153,12 @@ fun DashboardScreen(state: AppState, modifier: Modifier) {
         }
         Spacer(Modifier.height(12.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            StatTile("GPU temp", tempText(snap.gpuTempC),
-                if (snap.gpuTempC.isNaN()) "Not reported" else heatLabel(snap.gpuTempC),
-                Modifier.weight(1f), color = heatColor(snap.gpuTempC))
+            // Many phones (e.g. Samsung Exynos) don't report GPU temperature – show skin temperature instead.
+            val useGpu = !snap.gpuTempC.isNaN()
+            val t2 = if (useGpu) snap.gpuTempC else snap.skinTempC
+            StatTile(if (useGpu) "GPU temp" else "Skin temp", tempText(t2),
+                if (t2.isNaN()) "Not reported" else heatLabel(t2),
+                Modifier.weight(1f), color = heatColor(t2))
             StatTile("Battery temp", tempText(snap.batteryTempC), heatLabel(snap.batteryTempC),
                 Modifier.weight(1f), color = heatColor(snap.batteryTempC))
         }
