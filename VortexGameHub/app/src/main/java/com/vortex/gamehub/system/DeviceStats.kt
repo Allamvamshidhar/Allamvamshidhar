@@ -224,8 +224,10 @@ class FpsMeter {
             layers = candidates(pkg).take(4)
             layersAt = now
         }
-        lastLatencyFps = latencyFps(now)
+        // Timestats (SurfaceFlinger's own average) is the reliable source on Android 16;
+        // per-frame latency is only used when timestats is unavailable.
         lastStatsFps = statsFps(pkg, now)
+        lastLatencyFps = if (lastStatsFps >= 0) -1 else latencyFps(now)
         return maxOf(lastLatencyFps, lastStatsFps)
     }
 

@@ -141,34 +141,35 @@ object Tweaks {
         val log = mutableListOf<String>()
         log += setDriver(pkg, p.driver)
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            if (p.gameMode != "none") {
-                val r = Shell.run("cmd game mode ${p.gameMode} $pkg")
-                log += "Game mode ${p.gameMode}: " + (r.text.ifBlank { if (r.ok) "ok" else "failed" })
+        // Start from a clean slate so old interventions (e.g. an earlier 60 FPS cap) don't linger.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) Shell.run("cmd game reset $pkg")
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && p.gameMode != "none") {
+            val r = Shell.run("cmd game mode ${p.gameMode} $pkg")
+            log += "Game mode ${p.gameMode}: " + (r.text.ifBlank { if (r.ok) "ok" else "failed" })
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && (p.downscale != 100 || p.fpsCap != 0)) {
+            // Android 14+ stores interventions in the "custom" game mode, which then has to be active.
+            val hasCustom = Shell.run("cmd game list-modes $pkg").out.contains("custom")
+            // `--mode` takes a number: 1 standard, 2 performance, 3 battery, 4 custom
+            val mode = when { hasCustom -> 4; p.gameMode == "battery" -> 3; else -> 2 }
+            val args = buildString {
+                append("cmd game set --mode $mode")
+                if (p.downscale != 100) append(" --downscale ${p.downscale / 100f}")
+                if (p.fpsCap != 0) append(" --fps ${p.fpsCap}")
+                append(" $pkg")
+            }
+            val r = Shell.run(args)
+            log += "Resolution ${p.downscale}% / FPS cap ${if (p.fpsCap == 0) "off" else p.fpsCap}: " +
+                    (r.text.ifBlank { if (r.ok) "ok" else "failed" })
+            if (hasCustom) {
+                val m = Shell.run("cmd game mode custom $pkg")
+                log += "Custom game mode activated: " + (m.text.ifBlank { if (m.ok) "ok" else "failed" })
             }
         }
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            if (p.downscale != 100 || p.fpsCap != 0) {
-                // Android 14+ stores interventions in the "custom" game mode, which then has to be active.
-                val hasCustom = Shell.run("cmd game list-modes $pkg").out.contains("custom")
-                // `--mode` takes a number: 1 standard, 2 performance, 3 battery, 4 custom
-                val mode = when { hasCustom -> 4; p.gameMode == "battery" -> 3; else -> 2 }
-                val args = buildString {
-                    append("cmd game set --mode $mode")
-                    if (p.downscale != 100) append(" --downscale ${p.downscale / 100f}")
-                    if (p.fpsCap != 0) append(" --fps ${p.fpsCap}")
-                    append(" $pkg")
-                }
-                val r = Shell.run(args)
-                log += "Resolution ${p.downscale}% / FPS cap ${if (p.fpsCap == 0) "off" else p.fpsCap}: " +
-                        (r.text.ifBlank { if (r.ok) "ok" else "failed" })
-                if (hasCustom) {
-                    val m = Shell.run("cmd game mode custom $pkg")
-                    log += "Custom game mode activated: " + (m.text.ifBlank { if (m.ok) "ok" else "failed" })
-                }
-            } else {
-                Shell.run("cmd game reset $pkg")
-            }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            log += "Now: " + Shell.run("cmd game list-modes $pkg").text.substringAfter(pkg).trim()
+            Shell.get("cmd game list-configs $pkg")?.let { log += "Config: " + it.substringAfter(pkg).trim() }
         }
         return log
     }

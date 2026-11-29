@@ -197,6 +197,7 @@ object Diagnostics {
             }
             m.stop()
             appendLine("game modes: " + Shell.run("cmd game list-modes $pkg").text.take(160))
+            appendLine("game config: " + Shell.run("cmd game list-configs $pkg").text.take(200))
         }
         appendLine("flip: " + Shell.run("service call SurfaceFlinger 1013").text.take(120))
         val th = Shell.run("dumpsys thermalservice").out
