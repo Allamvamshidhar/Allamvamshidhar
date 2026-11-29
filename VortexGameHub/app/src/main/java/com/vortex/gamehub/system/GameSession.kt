@@ -6,7 +6,6 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.provider.Settings
-import androidx.core.content.ContextCompat
 import com.vortex.gamehub.data.GameProfile
 import com.vortex.gamehub.overlay.OverlayService
 
@@ -61,10 +60,10 @@ object GameSession {
         e.commit()
         log += Tweaks.applyGraphics(pkg, p)
 
-        if (p.overlay && Settings.canDrawOverlays(ctx)) {
-            ContextCompat.startForegroundService(ctx, Intent(ctx, OverlayService::class.java))
-            log += "Performance overlay started"
-        }
+        // The session service always runs (low-latency Wi-Fi + restore on end); the stats pill is optional.
+        val show = p.overlay && Settings.canDrawOverlays(ctx)
+        OverlayService.start(ctx, show)
+        log += if (show) "Low-latency Wi-Fi on · stats overlay shown" else "Low-latency Wi-Fi on"
 
         ctx.packageManager.getLaunchIntentForPackage(pkg)?.let {
             it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)

@@ -19,7 +19,7 @@ data class AppEntry(
 data class GameProfile(
     val dnd: Boolean = true,
     val killBackground: Boolean = true,
-    val overlay: Boolean = true,
+    val overlay: Boolean = false,
     val brightnessLock: Boolean = false,
     val brightness: Int = 200,            // 0..255
     val refreshRate: Int = 0,             // 0 = system default            (Shizuku)
@@ -42,7 +42,7 @@ data class GameProfile(
                 GameProfile(
                     dnd = o.optBoolean("dnd", true),
                     killBackground = o.optBoolean("kill", true),
-                    overlay = o.optBoolean("overlay", true),
+                    overlay = o.optBoolean("overlay", false),
                     brightnessLock = o.optBoolean("bl", false),
                     brightness = o.optInt("b", 200),
                     refreshRate = o.optInt("hz", 0),

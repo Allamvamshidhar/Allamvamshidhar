@@ -20,6 +20,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -28,9 +35,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vortex.gamehub.AppState
 import com.vortex.gamehub.BuildConfig
+import com.vortex.gamehub.system.Diagnostics
+import com.vortex.gamehub.system.GameSession
 import com.vortex.gamehub.system.Perms
 import com.vortex.gamehub.system.Shell
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -118,6 +128,8 @@ fun SetupScreen(state: AppState, modifier: Modifier) {
                 .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, ctx.packageName))
         }
 
+        DiagnosticsCard(state)
+
         SectionTitle("About", Modifier.padding(top = 12.dp))
         Text(
             "Vortex never changes anything permanently: everything a session changes is restored when you end it " +
@@ -125,6 +137,47 @@ fun SetupScreen(state: AppState, modifier: Modifier) {
             color = VColors.Muted, fontSize = 12.sp
         )
         Spacer(Modifier.height(24.dp))
+    }
+}
+
+@Composable
+private fun DiagnosticsCard(state: AppState) {
+    val ctx = LocalContext.current
+    var output by remember { mutableStateOf(ctx.getSharedPreferences("diag", 0).getString("last", "").orEmpty()) }
+    var running by remember { mutableStateOf(false) }
+    val clipboard = LocalClipboardManager.current
+    SectionTitle("Diagnostics", Modifier.padding(top = 12.dp))
+    VCard(Modifier.fillMaxWidth()) {
+        Text(
+            "Tap Run, then open your game within 10 seconds and play for a few seconds. Come back here and " +
+                    "screenshot or copy the result – it shows what your phone reports for FPS, temperatures and refresh rate.",
+            color = VColors.Muted, fontSize = 12.sp
+        )
+        Spacer(Modifier.height(8.dp))
+        Row(horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp)) {
+            Button(
+                enabled = !running,
+                onClick = {
+                    running = true
+                    output = "Waiting 10 s – switch to your game now…"
+                    state.scope.launch {
+                        delay(10_000)
+                        val pkg = GameSession.activePackage(ctx) ?: state.library.firstOrNull()?.pkg
+                        output = withContext(Dispatchers.IO) { Diagnostics.run(ctx, pkg) }
+                        ctx.getSharedPreferences("diag", 0).edit().putString("last", output).apply()
+                        running = false
+                    }
+                },
+                colors = ButtonDefaults.buttonColors(containerColor = VColors.Violet)
+            ) { Text(if (running) "Running…" else "Run (10 s delay)") }
+            OutlinedButton(enabled = output.isNotBlank(), onClick = {
+                clipboard.setText(AnnotatedString(output)); state.toast("Copied")
+            }) { Text("Copy") }
+        }
+        if (output.isNotBlank()) {
+            Spacer(Modifier.height(8.dp))
+            Text(output, fontFamily = FontFamily.Monospace, fontSize = 10.sp, color = VColors.Cyan)
+        }
     }
 }
 

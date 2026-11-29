@@ -101,6 +101,32 @@ fun TuningScreen(state: AppState, modifier: Modifier) {
         if (state.library.isEmpty()) Text("Add games in the Games tab first.", color = VColors.Muted)
 
         selected?.let { game ->
+            Spacer(Modifier.height(12.dp))
+            VCard(Modifier.fillMaxWidth()) {
+                Text("Smooth preset", fontWeight = FontWeight.Bold)
+                Text(
+                    "Best for smoothness on most phones: system graphics driver, Performance mode, 90% resolution, " +
+                            "no FPS cap, 120 Hz screen and background apps cleared at launch. Overlay off (it costs a little performance).",
+                    color = VColors.Muted, fontSize = 12.sp
+                )
+                Spacer(Modifier.height(8.dp))
+                Button(
+                    enabled = adv,
+                    onClick = {
+                        val p = profile.copy(
+                            driver = "default", gameMode = "performance", downscale = 90, fpsCap = 0,
+                            refreshRate = 120, killBackground = true, overlay = false
+                        )
+                        update(p)
+                        state.scope.launch {
+                            log = withContext(Dispatchers.IO) { Tweaks.applyGraphics(game.pkg, p) }.joinToString("\n")
+                            state.toast("Smooth preset applied – restart ${game.label}")
+                        }
+                    },
+                    colors = ButtonDefaults.buttonColors(containerColor = VColors.Cyan)
+                ) { Text("Apply smooth preset", color = VColors.Bg, fontWeight = FontWeight.Bold) }
+            }
+
             SectionTitle("Graphics driver (ANGLE)", Modifier.padding(top = 12.dp))
             Text(
                 "ANGLE runs the game's OpenGL ES on top of Vulkan. It can fix glitches or improve smoothness in some games, " +
@@ -111,6 +137,10 @@ fun TuningScreen(state: AppState, modifier: Modifier) {
             Spacer(Modifier.height(6.dp))
             ChipRow(listOf("default" to "System default", "angle" to "ANGLE (Vulkan)", "native" to "Native GL"),
                 profile.driver, adv) { update(profile.copy(driver = it)) }
+            if (profile.driver == "angle") Text(
+                "⚠ ANGLE often lowers FPS on Samsung Xclipse / Mali GPUs. Use it only if the game has visual glitches.",
+                color = VColors.Warn, fontSize = 11.sp, modifier = Modifier.padding(top = 4.dp)
+            )
 
             SectionTitle("Game mode", Modifier.padding(top = 12.dp))
             val gmOk = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
@@ -131,6 +161,10 @@ fun TuningScreen(state: AppState, modifier: Modifier) {
             SectionTitle("FPS cap", Modifier.padding(top = 12.dp))
             ChipRow(listOf(0 to "Off", 30 to "30", 45 to "45", 60 to "60", 90 to "90", 120 to "120"),
                 profile.fpsCap, adv && setOk) { update(profile.copy(fpsCap = it)) }
+            if (profile.fpsCap in 1..60) Text(
+                "⚠ A cap of ${profile.fpsCap} limits smoothness if the game supports 90/120 FPS. Caps are for saving battery and heat.",
+                color = VColors.Warn, fontSize = 11.sp, modifier = Modifier.padding(top = 4.dp)
+            )
             if (!setOk) Text("Resolution and FPS cap require Android 13+", color = VColors.Muted, fontSize = 11.sp)
 
             Spacer(Modifier.height(16.dp))

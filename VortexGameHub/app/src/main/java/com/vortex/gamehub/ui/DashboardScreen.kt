@@ -1,6 +1,5 @@
 package com.vortex.gamehub.ui
 
-import android.content.Intent
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -38,7 +37,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.core.content.ContextCompat
 import com.vortex.gamehub.AppState
 import com.vortex.gamehub.overlay.OverlayService
 import com.vortex.gamehub.system.DeviceStats
@@ -197,8 +195,8 @@ fun DashboardScreen(state: AppState, modifier: Modifier) {
             OutlinedButton(
                 onClick = {
                     if (Perms.overlay(ctx)) {
-                        ContextCompat.startForegroundService(ctx, Intent(ctx, OverlayService::class.java))
-                        state.toast("Overlay on – tap ✕ on it to close")
+                        OverlayService.start(ctx, true)
+                        state.toast("Stats on – tap to expand, drag to move, ✕ to hide")
                     } else state.toast("Allow 'Display over other apps' in Setup")
                 },
                 modifier = Modifier.weight(1f)

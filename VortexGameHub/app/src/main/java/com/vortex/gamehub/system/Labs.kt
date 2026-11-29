@@ -139,3 +139,44 @@ object StopAll {
         return log
     }
 }
+
+/** Raw readings for troubleshooting on a specific phone. Blocking. */
+object Diagnostics {
+    fun run(ctx: Context, pkg: String?): String = buildString {
+        appendLine(SystemInfo.device())
+        appendLine("Shizuku: ${Shell.state()} · ${SystemInfo.privilege()}")
+        if (!Shell.ready()) return@buildString
+        val top = Shell.run("dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity'").out
+        appendLine("Top: " + top.lines().firstOrNull()?.trim().orEmpty().take(160))
+        if (pkg != null) {
+            val layers = Shell.run("dumpsys SurfaceFlinger --list").out.lines().filter { it.contains(pkg) }
+            appendLine("Layers for $pkg (${layers.size}):")
+            layers.take(8).forEach { appendLine("  " + it.trim().take(160)) }
+            val m = FpsMeter()
+            repeat(4) {
+                appendLine("FPS sample: ${m.sample(pkg)}  layer=${m.lastLayer()?.take(80)}")
+                Thread.sleep(800)
+            }
+            m.lastLayer()?.let { l ->
+                val q = "'" + l.replace("'", "'\\''") + "'"
+                appendLine("latency head:")
+                Shell.run("dumpsys SurfaceFlinger --latency $q | head -4").out.lines().forEach { appendLine("  $it") }
+            }
+            appendLine("game modes: " + Shell.run("cmd game list-modes $pkg").text.take(160))
+        }
+        appendLine("flip: " + Shell.run("service call SurfaceFlinger 1013").text.take(120))
+        val th = Shell.run("dumpsys thermalservice").out
+        val temps = Regex("mValue=(-?[\\d.]+),\\s*mType=(-?\\d+),\\s*mName=([^,]+)")
+            .findAll(th.substringAfter("Current temperatures from HAL", th)).take(10)
+            .joinToString { "${it.groupValues[3]}=${it.groupValues[1]}(t${it.groupValues[2]})" }
+        appendLine("thermal: $temps")
+        appendLine("cpu0 freq: " + (Shell.get("cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq") ?: "n/a"))
+        appendLine(
+            "refresh: peak=${Shell.get("settings get system peak_refresh_rate")} " +
+                    "min=${Shell.get("settings get system min_refresh_rate")} " +
+                    "samsung=${Shell.get("settings get secure refresh_rate_mode")}"
+        )
+        appendLine("angle: " + Shell.get("settings get global angle_gl_driver_selection_pkgs") +
+                " = " + Shell.get("settings get global angle_gl_driver_selection_values"))
+    }
+}

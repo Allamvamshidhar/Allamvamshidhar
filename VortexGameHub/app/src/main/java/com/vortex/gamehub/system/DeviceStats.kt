@@ -47,7 +47,7 @@ class DeviceStats(private val ctx: Context) {
 
     private data class Temps(val cpu: Float = Float.NaN, val gpu: Float = Float.NaN, val skin: Float = Float.NaN)
 
-    fun snapshot(withFps: Boolean = true): Snapshot {
+    fun snapshot(withFps: Boolean = true, full: Boolean = true): Snapshot {
         val battery = ctx.registerReceiver(null, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
         val level = battery?.getIntExtra(BatteryManager.EXTRA_LEVEL, -1) ?: -1
         val scale = battery?.getIntExtra(BatteryManager.EXTRA_SCALE, 100) ?: 100
@@ -58,9 +58,9 @@ class DeviceStats(private val ctx: Context) {
         val mi = ActivityManager.MemoryInfo().also { am.getMemoryInfo(it) }
 
         val now = SystemClock.elapsedRealtime()
-        if (now - tempsAt > 3000) { temps = readTemps(); tempsAt = now }
-        val (cur, max) = cpuFreq()
-        val (stPct, stGb) = storage()
+        if (now - tempsAt > 6000) { temps = readTemps(); tempsAt = now }
+        val (cur, max) = if (full) cpuFreq() else Float.NaN to Float.NaN
+        val (stPct, stGb) = if (full) storage() else -1 to 0
 
         return Snapshot(
             batteryPct = if (level >= 0) level * 100 / scale else -1,
@@ -81,15 +81,16 @@ class DeviceStats(private val ctx: Context) {
 
     /** Package of the app on screen (game in a session first, else top activity via Shizuku). */
     fun foregroundPackage(): String? {
+        GameSession.activePackage(ctx)?.let { return it } // no extra dumpsys during a game session
         val now = SystemClock.elapsedRealtime()
-        if (now - topAt > 3000) {
+        if (now - topAt > 5000) {
             topAt = now
             topPkg = if (Shell.ready()) {
                 val out = Shell.run("dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity'").out
                 Regex("u\\d+ ([\\w.]+)/").find(out)?.groupValues?.get(1)
             } else null
         }
-        return topPkg ?: GameSession.activePackage(ctx)
+        return topPkg
     }
 
     // ---------------- temperatures ----------------
@@ -196,13 +197,16 @@ class DeviceStats(private val ctx: Context) {
 }
 
 /**
- * FPS of the app on screen. Primary: frame-present timestamps of the app's own
- * SurfaceFlinger layer (`dumpsys SurfaceFlinger --latency`). Fallback: the global
- * page-flip counter. Needs Shizuku; returns -1 when unavailable.
+ * FPS of the app on screen. Counts frames that SurfaceFlinger presented for the app's
+ * layer since the previous sample (`dumpsys SurfaceFlinger --latency`), so it does not
+ * depend on comparing clocks. Fallback: the global page-flip counter. Needs Shizuku.
  */
 class FpsMeter {
     private var layerPkg: String? = null
     private var layer: String? = null
+    private var lastTs = 0L            // newest frame timestamp seen on `layer`
+    private var lastAt = 0L            // when we sampled it
+    private var idleSamples = 0
     private var lastCount = -1L
     private var lastTime = 0L
     private val flipRx = Regex("Parcel\\(\\s*([0-9a-fA-F]+)")
@@ -214,43 +218,53 @@ class FpsMeter {
     }
 
     private fun layerFps(pkg: String): Int? {
-        if (pkg != layerPkg) { layerPkg = pkg; layer = null }
-        layer?.let { l -> fpsFrom(frames(l))?.let { return it } }
-        // (Re)discover the layer: try candidates until one reports frame timestamps.
-        for (c in candidates(pkg)) {
-            val fps = fpsFrom(frames(c))
-            if (fps != null) { layer = c; return fps }
+        if (pkg != layerPkg || layer == null || idleSamples >= 3) {
+            layerPkg = pkg
+            layer = pickLayer(pkg) ?: return null
+            lastTs = frames(layer!!).maxOrNull() ?: 0L
+            lastAt = SystemClock.elapsedRealtime()
+            idleSamples = 0
+            return null // need two samples
         }
-        layer = null
-        return null
+        val ts = frames(layer!!)
+        if (ts.isEmpty()) { idleSamples = 3; return null }
+        val now = SystemClock.elapsedRealtime()
+        val newFrames = ts.count { it > lastTs }
+        val dt = (now - lastAt).coerceAtLeast(1)
+        lastTs = maxOf(lastTs, ts.max())
+        lastAt = now
+        if (newFrames == 0) idleSamples++ else idleSamples = 0
+        // The buffer only keeps ~127 frames, so cap the window it can represent.
+        return (newFrames * 1000L / dt).toInt().coerceIn(0, 240)
     }
 
-    private fun candidates(pkg: String): List<String> {
+    /** Candidate layer that is actually receiving frames right now. */
+    private fun pickLayer(pkg: String): String? {
         val all = Shell.run("dumpsys SurfaceFlinger --list").out.lines()
             .map { it.trim() }
             .filter { it.contains(pkg) && !it.contains("Background") && !it.contains("Bounds") }
         val sv = all.filter { it.contains("SurfaceView") }
-        return (sv.filter { it.contains("BLAST") } + sv + all.filter { it.contains("BLAST") } + all).distinct().take(6)
+        val cands = (sv.filter { it.contains("BLAST") } + sv + all.filter { it.contains("BLAST") } + all).distinct().take(6)
+        if (cands.isEmpty()) return null
+        val first = cands.associateWith { frames(it).maxOrNull() ?: 0L }
+        Thread.sleep(120)
+        val best = cands.maxByOrNull { c ->
+            val f = frames(c)
+            val before = first[c] ?: 0L
+            f.count { it > before } * 10 + if (f.isNotEmpty()) 1 else 0
+        }
+        return best?.takeIf { frames(it).isNotEmpty() }
     }
 
-    private fun frames(layer: String): List<Long> {
+    fun lastLayer(): String? = layer
+
+    fun frames(layer: String): List<Long> {
         val quoted = "'" + layer.replace("'", "'\\''") + "'"
         val rows = Shell.run("dumpsys SurfaceFlinger --latency $quoted").out.lines().drop(1)
             .map { it.trim().split(Regex("\\s+")) }
             .filter { it.size >= 3 }
         fun col(i: Int) = rows.mapNotNull { r -> r[i].toLongOrNull()?.takeIf { it > 0 && it != Long.MAX_VALUE } }
         return col(1).ifEmpty { col(0) }
-    }
-
-    /** null = layer has no data (wrong layer); 0 = layer exists but nothing new was drawn. */
-    private fun fpsFrom(ts: List<Long>): Int? {
-        if (ts.isEmpty()) return null
-        val now = System.nanoTime()
-        val recent = ts.filter { it > now - 1_000_000_000L && it <= now + 50_000_000L }.sorted()
-        if (recent.size < 2) return 0
-        val span = recent.last() - recent.first()
-        if (span <= 0) return 0
-        return ((recent.size - 1) * 1e9 / span).roundToInt().coerceIn(0, 240)
     }
 
     private fun flipFps(): Int {
