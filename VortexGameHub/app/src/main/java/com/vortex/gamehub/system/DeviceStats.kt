@@ -168,6 +168,50 @@ class DeviceStats(private val ctx: Context) {
         -1 to 0
     }
 
+    // ---------------- CPU / GPU usage (Session Monitor) ----------------
+
+    private var prevIdle = -1L
+    private var prevTotal = -1L
+
+    /** Whole-device CPU load in % since the previous call (/proc/stat via Shizuku). -1 if unavailable. */
+    fun cpuUsage(): Int {
+        val line = runCatching { File("/proc/stat").bufferedReader().use { it.readLine() } }.getOrNull()
+            ?: (if (Shell.ready()) Shell.get("head -1 /proc/stat") else null) ?: return -1
+        val v = line.trim().split(Regex("\\s+")).drop(1).mapNotNull { it.toLongOrNull() }
+        if (v.size < 4) return -1
+        val idle = v[3] + (v.getOrNull(4) ?: 0L)
+        val total = v.sum()
+        val res = if (prevTotal in 0 until total) {
+            val dt = total - prevTotal
+            val di = idle - prevIdle
+            ((dt - di) * 100 / dt).toInt().coerceIn(0, 100)
+        } else -1
+        prevIdle = idle; prevTotal = total
+        return res
+    }
+
+    private var gpuPath: String? = null
+    private var gpuMissing = false
+
+    /** GPU load in % from the vendor driver (Samsung/Mali/Qualcomm paths). -1 if this phone doesn't expose it. */
+    fun gpuUsage(): Int {
+        if (gpuMissing || !Shell.ready()) return -1
+        val paths = gpuPath?.let { listOf(it) } ?: listOf(
+            "/sys/kernel/gpu/gpu_busy",
+            "/sys/class/kgsl/kgsl-3d0/gpu_busy_percentage",
+            "/sys/class/misc/mali0/device/utilization",
+            "/sys/devices/platform/gpu/utilization",
+        )
+        for (p in paths) {
+            val out = Shell.get("cat $p 2>/dev/null") ?: continue
+            val n = Regex("(\\d+)").find(out)?.groupValues?.get(1)?.toIntOrNull() ?: continue
+            gpuPath = p
+            return n.coerceIn(0, 100)
+        }
+        if (gpuPath == null) gpuMissing = true
+        return -1
+    }
+
     // ---------------- network ----------------
 
     companion object {

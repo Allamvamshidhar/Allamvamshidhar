@@ -32,7 +32,16 @@ import com.vortex.gamehub.MainActivity
 import com.vortex.gamehub.R
 import com.vortex.gamehub.system.DeviceStats
 import com.vortex.gamehub.system.GameSession
+import com.vortex.gamehub.system.Metric
+import com.vortex.gamehub.system.Monitor
 import com.vortex.gamehub.system.Net
+import com.vortex.gamehub.system.NetLog
+import com.vortex.gamehub.system.NetProbe
+import com.vortex.gamehub.system.NetSample
+import android.os.SystemClock
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -67,6 +76,7 @@ class OverlayService : Service() {
     private var statsView: TextView? = null
     private var full = false
     private var pollJob: Job? = null
+    private var netJob: Job? = null
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private var wifiLocks: List<WifiManager.WifiLock> = emptyList()
 
@@ -77,6 +87,7 @@ class OverlayService : Service() {
         wm = getSystemService(WINDOW_SERVICE) as WindowManager
         startAsForeground(false)
         holdLowLatencyWifi()
+        startNetLoop()
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -213,38 +224,63 @@ class OverlayService : Service() {
         if (GameSession.activePackage(this) == null) stopSelf() else startAsForeground(false)
     }
 
+    /**
+     * Latency log + Latency Tuner: one tiny UDP probe every 1 s (tuner on) or 2 s, for the whole
+     * session, on Wi-Fi and mobile data. Keeps the radio awake and records spikes with network type.
+     */
+    private fun startNetLoop() {
+        NetLog.clear()
+        netJob = scope.launch {
+            while (isActive) {
+                val t0 = SystemClock.elapsedRealtime()
+                val sample = withContext(Dispatchers.IO) {
+                    val (net, level) = NetProbe.network(this@OverlayService)
+                    val ms = if (net == "Offline") -1 else NetProbe.ping(Net.pingTarget(this@OverlayService))
+                    NetSample(System.currentTimeMillis(), ms, net, level)
+                }
+                NetLog.add(sample)
+                val interval = if (Monitor.tuner(this@OverlayService)) 1000L else 2000L
+                delay((interval - (SystemClock.elapsedRealtime() - t0)).coerceAtLeast(200))
+            }
+        }
+    }
+
     @SuppressLint("SetTextI18n")
     private fun startPolling() {
         val collector = DeviceStats(this)
+        val clock = SimpleDateFormat("HH:mm", Locale.getDefault())
         pollJob?.cancel()
         pollJob = scope.launch {
-            var tick = 0
-            var ping = -1
             while (isActive) {
-                val s = withContext(Dispatchers.IO) {
-                    if (full && tick % 3 == 0) ping = DeviceStats.ping(Net.pingTarget(this@OverlayService), 2).ms
-                    collector.snapshot(withFps = true, full = false)
+                val metrics = Monitor.metrics(this@OverlayService)
+                val ramAvail = Monitor.ramAvailable(this@OverlayService)
+                val parts = withContext(Dispatchers.IO) {
+                    val s = collector.snapshot(withFps = Metric.FPS in metrics, full = false)
+                    val net = NetLog.latest()
+                    metrics.mapNotNull { m ->
+                        when (m) {
+                            Metric.FPS -> if (s.fps >= 0) "${s.fps} FPS" else "-- FPS"
+                            Metric.CPU_USAGE -> collector.cpuUsage().takeIf { it >= 0 }?.let { "CPU $it%" }
+                            Metric.CPU_TEMP -> s.cpuTempC.takeIf { !it.isNaN() }?.let { "${it.toInt()}°" }
+                            Metric.GPU -> collector.gpuUsage().takeIf { it >= 0 }?.let { "GPU $it%" }
+                            Metric.RAM -> if (ramAvail) "RAM %.1fG free".format((s.ramTotalMb - s.ramUsedMb) / 1024f) else "RAM ${s.ramPct}%"
+                            Metric.BATTERY -> s.batteryPct.takeIf { it >= 0 }?.let { "$it%${if (s.charging) "⚡" else ""}" }
+                            Metric.BAT_TEMP -> s.batteryTempC.takeIf { !it.isNaN() }?.let { "BAT ${it.toInt()}°" }
+                            Metric.PING -> net?.let { if (it.ms >= 0) "${it.ms}ms" else "loss" }
+                            Metric.NETWORK -> net?.let { n -> n.net + if (n.level >= 0) " " + "▂▄▆█".take(n.level.coerceIn(1, 4)) else "" }
+                            Metric.CLOCK -> clock.format(Date())
+                        }
+                    }
                 }
-                tick++
-                val fps = if (s.fps >= 0) "${s.fps} FPS" else "-- FPS"
-                val cpu = if (!s.cpuTempC.isNaN()) "${s.cpuTempC.toInt()}°" else ""
-                statsView?.text = if (!full) {
-                    listOf(fps, cpu).filter { it.isNotBlank() }.joinToString(" · ")
-                } else {
-                    val parts = mutableListOf(fps)
-                    if (cpu.isNotBlank()) parts += "CPU $cpu"
-                    if (!s.batteryTempC.isNaN()) parts += "BAT ${s.batteryTempC.toInt()}°"
-                    if (s.batteryPct >= 0) parts += "${s.batteryPct}%${if (s.charging) "⚡" else ""}"
-                    parts += "RAM ${s.ramPct}%"
-                    if (ping >= 0) parts += "${ping}ms"
-                    parts.joinToString(" · ")
-                }
+                val shown = if (full) parts else parts.take(3)
+                statsView?.text = shown.ifEmpty { listOf("Vortex") }.joinToString(" · ")
                 delay(2000)
             }
         }
     }
 
     override fun onDestroy() {
+        NetLog.save(this)
         scope.cancel()
         root?.let { runCatching { wm.removeView(it) } }
         root = null

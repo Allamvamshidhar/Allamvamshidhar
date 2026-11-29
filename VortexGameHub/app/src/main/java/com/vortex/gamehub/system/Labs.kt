@@ -196,6 +196,11 @@ object Diagnostics {
                 Thread.sleep(1000)
             }
             m.stop()
+            val render = Shell.run(
+                "dumpsys SurfaceFlinger | grep -A14 'SurfaceView.*$pkg' | grep -iE 'buffer|bufferSize|activeBuffer|crop|size=' | head -6"
+            ).out
+            appendLine("render buffers (90% ≈ 972x2106 on 1080x2340):")
+            render.lines().filter { it.isNotBlank() }.forEach { appendLine("  " + it.trim().take(140)) }
             appendLine("game modes: " + Shell.run("cmd game list-modes $pkg").text.take(160))
             appendLine("game config: " + Shell.run("cmd game list-configs $pkg").text.take(200))
         }

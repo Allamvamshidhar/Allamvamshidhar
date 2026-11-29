@@ -64,6 +64,7 @@ object Perms {
             "appops set $p GET_USAGE_STATS allow",
             "appops set $p WRITE_SETTINGS allow",
             "cmd notification allow_dnd $p",
+            "pm grant $p android.permission.READ_PHONE_STATE",
         ) + if (Build.VERSION.SDK_INT >= 33) listOf("pm grant $p android.permission.POST_NOTIFICATIONS") else emptyList()
         val failed = cmds.filterNot { Shell.run(it).ok }
         return if (failed.isEmpty()) "All permissions granted" else "Some failed: ${failed.joinToString()}"

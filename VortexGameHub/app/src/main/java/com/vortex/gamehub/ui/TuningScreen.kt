@@ -58,7 +58,10 @@ fun TuningScreen(state: AppState, modifier: Modifier) {
 
     fun update(p: GameProfile) {
         profile = p
-        selected?.let { state.repo.saveProfile(it.pkg, p) }
+        selected?.let {
+            state.repo.saveProfile(it.pkg, p)
+            state.repo.setMode(it.pkg, com.vortex.gamehub.data.GameMode.CUSTOM) // hand-tuned → Custom mode in Game Space
+        }
     }
 
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {

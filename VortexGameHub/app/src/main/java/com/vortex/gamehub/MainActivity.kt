@@ -64,15 +64,18 @@ class AppState(ctx: Context, val scope: CoroutineScope, val snackbar: SnackbarHo
     fun reload() {
         scope.launch {
             val (all, time) = withContext(Dispatchers.IO) { repo.launchableApps() to repo.weeklyPlayTime() }
+            recency = withContext(Dispatchers.IO) { repo.lastUsed() }
             apps = all
-            library = repo.library(all)
+            library = repo.library(all, recency)
             playTime = time
             loading = false
         }
     }
 
+    private var recency: Map<String, Long> = emptyMap()
+
     fun refreshLibrary() {
-        library = repo.library(apps)
+        library = repo.library(apps, recency)
     }
 
     fun refreshPerms() {
@@ -99,9 +102,12 @@ class MainActivity : ComponentActivity() {
         Shizuku.addBinderDeadListener(deadListener)
         Shizuku.addRequestPermissionResultListener(permListener)
 
-        if (Build.VERSION.SDK_INT >= 33) {
-            requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
-        }
+        // Notifications (session controls) + phone state (5G/4G type in the latency log).
+        val wanted = listOfNotNull(
+            if (Build.VERSION.SDK_INT >= 33) Manifest.permission.POST_NOTIFICATIONS else null,
+            Manifest.permission.READ_PHONE_STATE,
+        ).filter { checkSelfPermission(it) != android.content.pm.PackageManager.PERMISSION_GRANTED }
+        if (wanted.isNotEmpty()) requestPermissions(wanted.toTypedArray(), 1)
 
         setContent {
             VortexTheme {
@@ -115,7 +121,7 @@ class MainActivity : ComponentActivity() {
                     state.refreshPerms()
                     state.reload()
                 }
-                VortexApp(state)
+                VortexApp(state, intent?.getStringExtra("tab"))
             }
         }
     }
@@ -132,8 +138,8 @@ class MainActivity : ComponentActivity() {
 private enum class Tab(val label: String) { Library("Games"), Dashboard("Boost"), Tuning("Graphics"), Labs("Labs"), Setup("Setup") }
 
 @Composable
-private fun VortexApp(state: AppState) {
-    var tab by rememberSaveable { mutableStateOf(Tab.Library) }
+private fun VortexApp(state: AppState, startTab: String?) {
+    var tab by rememberSaveable { mutableStateOf(Tab.entries.firstOrNull { it.name == startTab } ?: Tab.Library) }
     Scaffold(
         containerColor = VColors.Bg,
         snackbarHost = { SnackbarHost(state.snackbar) },

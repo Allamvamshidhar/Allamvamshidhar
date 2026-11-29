@@ -56,7 +56,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 /** 0–100 "is the phone ready to game" score with the reasons that cost points. */
-private fun readiness(s: Snapshot, ping: PingResult): Pair<Int, List<String>> {
+fun readiness(s: Snapshot, ping: PingResult): Pair<Int, List<String>> {
     var score = 100f
     val tips = mutableListOf<String>()
     if (!s.cpuTempC.isNaN() && s.cpuTempC > 42) { score -= (s.cpuTempC - 42) * 3; tips += "CPU is warm – let it cool or lower resolution" }
@@ -174,6 +174,12 @@ fun DashboardScreen(state: AppState, modifier: Modifier) {
             Modifier.fillMaxWidth(), color = pingColor(ping.ms)
         )
 
+        Spacer(Modifier.height(12.dp))
+        LatencyCard(state)
+
+        SectionTitle("Session monitor", Modifier.padding(top = 12.dp))
+        MonitorCard(state)
+
         SectionTitle("Resources", Modifier.padding(top = 12.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             StatTile("Battery", if (snap.batteryPct >= 0) "${snap.batteryPct}%" else "--",
@@ -199,15 +205,6 @@ fun DashboardScreen(state: AppState, modifier: Modifier) {
                 },
                 modifier = Modifier.weight(1f)
             ) { Text("Clear RAM") }
-            OutlinedButton(
-                onClick = {
-                    if (Perms.overlay(ctx)) {
-                        OverlayService.start(ctx, true)
-                        state.toast("Stats on – tap to expand, drag to move, ✕ to hide")
-                    } else state.toast("Allow 'Display over other apps' in Setup")
-                },
-                modifier = Modifier.weight(1f)
-            ) { Text("Show overlay") }
         }
 
         Spacer(Modifier.height(20.dp))

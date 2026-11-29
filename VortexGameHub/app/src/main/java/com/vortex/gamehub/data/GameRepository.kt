@@ -58,6 +58,21 @@ data class GameProfile(
     }
 }
 
+/** Launch modes shown in Game Space. CUSTOM keeps whatever the user set by hand. */
+enum class GameMode(val title: String, val subtitle: String) {
+    BALANCED("Balanced", "Native resolution · system defaults"),
+    PERFORMANCE("Performance", "90% resolution · 120 Hz · no FPS cap"),
+    BATTERY("Battery", "80% resolution · 60 Hz · 60 FPS cap"),
+    CUSTOM("Custom", "Your own Graphics-tab settings");
+
+    fun applyTo(p: GameProfile): GameProfile = when (this) {
+        BALANCED -> p.copy(driver = "default", gameMode = "standard", downscale = 100, fpsCap = 0, refreshRate = 0, killBackground = true)
+        PERFORMANCE -> p.copy(driver = "default", gameMode = "performance", downscale = 90, fpsCap = 0, refreshRate = 120, killBackground = true)
+        BATTERY -> p.copy(driver = "default", gameMode = "battery", downscale = 80, fpsCap = 60, refreshRate = 60, killBackground = true)
+        CUSTOM -> p
+    }
+}
+
 class GameRepository(private val ctx: Context) {
 
     private val prefs: SharedPreferences = ctx.getSharedPreferences("vortex", Context.MODE_PRIVATE)
@@ -89,11 +104,33 @@ class GameRepository(private val ctx: Context) {
     private fun added(): Set<String> = prefs.getStringSet("added", emptySet()) ?: emptySet()
     private fun removed(): Set<String> = prefs.getStringSet("removed", emptySet()) ?: emptySet()
 
-    /** Auto-detected games + manually added apps − manually removed ones. */
-    fun library(all: List<AppEntry>): List<AppEntry> {
+    /** Auto-detected games + manually added apps − manually removed ones, most recently played first. */
+    fun library(all: List<AppEntry>, recency: Map<String, Long> = emptyMap()): List<AppEntry> {
         val add = added()
         val rem = removed()
         return all.filter { (it.isGame || it.pkg in add) && it.pkg !in rem }
+            .sortedWith(compareByDescending<AppEntry> { maxOf(recency[it.pkg] ?: 0L, lastLaunched(it.pkg)) }
+                .thenBy { it.label.lowercase() })
+    }
+
+    fun markLaunched(pkg: String) = prefs.edit().putLong("launched_$pkg", System.currentTimeMillis()).apply()
+    private fun lastLaunched(pkg: String) = prefs.getLong("launched_$pkg", 0L)
+
+    /** Last time each app was in the foreground (last 30 days). Empty without usage access. */
+    fun lastUsed(): Map<String, Long> = try {
+        val usm = ctx.getSystemService(Context.USAGE_STATS_SERVICE) as UsageStatsManager
+        val end = System.currentTimeMillis()
+        usm.queryAndAggregateUsageStats(end - 30L * 24 * 60 * 60 * 1000, end).mapValues { it.value.lastTimeUsed }
+    } catch (_: Exception) {
+        emptyMap()
+    }
+
+    fun mode(pkg: String): GameMode = runCatching { GameMode.valueOf(prefs.getString("mode_$pkg", "")!!) }.getOrDefault(GameMode.CUSTOM)
+
+    /** Selecting a mode rewrites the game's profile (graphics part) so every screen stays in sync. */
+    fun setMode(pkg: String, mode: GameMode) {
+        prefs.edit().putString("mode_$pkg", mode.name).apply()
+        if (mode != GameMode.CUSTOM) saveProfile(pkg, mode.applyTo(profile(pkg)))
     }
 
     fun setInLibrary(entry: AppEntry, inLibrary: Boolean) {

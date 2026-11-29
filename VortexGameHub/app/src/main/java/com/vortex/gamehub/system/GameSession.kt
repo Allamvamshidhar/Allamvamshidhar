@@ -19,10 +19,23 @@ object GameSession {
 
     fun activePackage(ctx: Context): String? = prefs(ctx).getString("pkg", null)
 
+    private fun markLaunched(ctx: Context, pkg: String) =
+        ctx.getSharedPreferences("vortex", Context.MODE_PRIVATE).edit().putLong("launched_$pkg", System.currentTimeMillis()).apply()
+
+    /** Opens the game without any boost. */
+    fun launchDirect(ctx: Context, pkg: String) {
+        markLaunched(ctx, pkg)
+        ctx.packageManager.getLaunchIntentForPackage(pkg)?.let {
+            it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            ctx.startActivity(it)
+        }
+    }
+
     /** Blocking. Returns a human readable log of what was applied. */
     fun start(ctx: Context, pkg: String, p: GameProfile): List<String> {
         if (activePackage(ctx) != null) end(ctx)
         val log = mutableListOf<String>()
+        markLaunched(ctx, pkg)
         val e = prefs(ctx).edit().putString("pkg", pkg)
 
         if (p.killBackground) log += killBackground(ctx, pkg)
@@ -144,13 +157,21 @@ object Tweaks {
         // Start from a clean slate so old interventions (e.g. an earlier 60 FPS cap) don't linger.
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) Shell.run("cmd game reset $pkg")
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && p.gameMode != "none") {
-            val r = Shell.run("cmd game mode ${p.gameMode} $pkg")
-            log += "Game mode ${p.gameMode}: " + (r.text.ifBlank { if (r.ok) "ok" else "failed" })
+        val available = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S)
+            Shell.run("cmd game list-modes $pkg").out.substringAfter("available game modes:", "").lowercase() else ""
+        val hasCustom = available.contains("custom")
+        val wantsInterventions = p.downscale != 100 || p.fpsCap != 0
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && p.gameMode != "none" && !(wantsInterventions && hasCustom)) {
+            if (available.contains(p.gameMode)) {
+                val r = Shell.run("cmd game mode ${p.gameMode} $pkg")
+                log += "Game mode ${p.gameMode}: " + (r.text.ifBlank { if (r.ok) "ok" else "failed" })
+            } else {
+                log += "Game mode ${p.gameMode} isn't offered by this game – kept current mode"
+            }
         }
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && (p.downscale != 100 || p.fpsCap != 0)) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && wantsInterventions) {
             // Android 14+ stores interventions in the "custom" game mode, which then has to be active.
-            val hasCustom = Shell.run("cmd game list-modes $pkg").out.contains("custom")
             // `--mode` takes a number: 1 standard, 2 performance, 3 battery, 4 custom
             val mode = when { hasCustom -> 4; p.gameMode == "battery" -> 3; else -> 2 }
             val args = buildString {

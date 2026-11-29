@@ -58,6 +58,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -130,7 +131,7 @@ fun LibraryScreen(state: AppState, modifier: Modifier) {
                 Modifier
                     .clip(RoundedCornerShape(16.dp))
                     .combinedClickable(
-                        onClick = { launchGame(state, ctx, entry) },
+                        onClick = { com.vortex.gamehub.GameSpaceActivity.open(ctx, entry.pkg) },
                         onLongClick = { editing = entry }
                     )
                     .padding(vertical = 8.dp),
@@ -145,7 +146,7 @@ fun LibraryScreen(state: AppState, modifier: Modifier) {
         }
         item(span = { GridItemSpan(maxLineSpan) }) {
             Text(
-                "Tap to play with boost · long-press for the game's profile",
+                "Tap to open Game Space · long-press for the game's profile · recently played first",
                 color = VColors.Muted, fontSize = 11.sp,
                 modifier = Modifier.padding(vertical = 16.dp)
             )
@@ -160,7 +161,7 @@ fun LibraryScreen(state: AppState, modifier: Modifier) {
 private fun Header(state: AppState, onAdd: () -> Unit) {
     Row(Modifier.fillMaxWidth().padding(top = 20.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
-            Text("VORTEX", fontSize = 28.sp, fontWeight = FontWeight.Black, letterSpacing = 4.sp)
+            Text("VORTEX", style = TextStyle(brush = VColors.Accent, fontSize = 30.sp, fontWeight = FontWeight.Black, letterSpacing = 5.sp))
             Text("${state.library.size} games", color = VColors.Muted, fontSize = 13.sp)
         }
         ShizukuBadge(state.shizuku)
