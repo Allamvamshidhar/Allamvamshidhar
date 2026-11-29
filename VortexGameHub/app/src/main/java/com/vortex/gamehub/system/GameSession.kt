@@ -96,6 +96,7 @@ object GameSession {
             restoreSetting("min_refresh_rate", sp.getString("prev_min", ""))
         }
         if (sp.getBoolean("prev_low_power", false) && Shell.ready()) Shell.run("cmd power set-mode 1")
+        if (Shell.ready()) Shell.run("dumpsys SurfaceFlinger --timestats -disable")
         sp.edit().clear().commit()
         ctx.stopService(Intent(ctx, OverlayService::class.java))
     }

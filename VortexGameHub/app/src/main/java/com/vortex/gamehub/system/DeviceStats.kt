@@ -197,45 +197,79 @@ class DeviceStats(private val ctx: Context) {
 }
 
 /**
- * FPS of the app on screen. Counts frames that SurfaceFlinger presented for the app's
- * layer since the previous sample (`dumpsys SurfaceFlinger --latency`), so it does not
- * depend on comparing clocks. Fallback: the global page-flip counter. Needs Shizuku.
+ * FPS of the app on screen, from two SurfaceFlinger sources (needs Shizuku):
+ *  1. frame-present timestamps of every frame layer of the app (`--latency`), taking the busiest layer;
+ *  2. SurfaceFlinger's own per-layer average FPS (`--timestats`).
+ * Returns the higher of the two, or -1 when neither is available.
  */
 class FpsMeter {
-    private var layerPkg: String? = null
-    private var layer: String? = null
-    private var lastTs = 0L            // newest frame timestamp seen on `layer`
-    private var lastAt = 0L            // when we sampled it
-    private var idleSamples = 0
-    private var lastCount = -1L
-    private var lastTime = 0L
-    private val flipRx = Regex("Parcel\\(\\s*([0-9a-fA-F]+)")
+    private var pkg: String? = null
+    private var layers: List<String> = emptyList()
+    private var layersAt = 0L
+    private val lastTs = HashMap<String, Long>()
+    private var lastAt = 0L
+    private var statsEnabled = false
+    private var statsAt = 0L
+
+    var lastLatencyFps = -1; private set
+    var lastStatsFps = -1; private set
+    var lastLayer: String? = null; private set
 
     fun sample(pkg: String?): Int {
-        if (!Shell.ready()) return -1
-        if (pkg != null) layerFps(pkg)?.let { return it }
-        return flipFps()
+        if (!Shell.ready() || pkg == null) return -1
+        val now = SystemClock.elapsedRealtime()
+        if (pkg != this.pkg || now - layersAt > 5000 || layers.isEmpty()) {
+            if (pkg != this.pkg) { lastTs.clear(); lastAt = 0L }
+            this.pkg = pkg
+            layers = candidates(pkg).take(4)
+            layersAt = now
+        }
+        lastLatencyFps = latencyFps(now)
+        lastStatsFps = statsFps(pkg, now)
+        return maxOf(lastLatencyFps, lastStatsFps)
     }
 
-    private fun layerFps(pkg: String): Int? {
-        if (pkg != layerPkg || layer == null || idleSamples >= 3) {
-            layerPkg = pkg
-            layer = pickLayer(pkg) ?: return null
-            lastTs = frames(layer!!).maxOrNull() ?: 0L
-            lastAt = SystemClock.elapsedRealtime()
-            idleSamples = 0
-            return null // need two samples
+    private fun latencyFps(now: Long): Int {
+        if (layers.isEmpty()) return -1
+        val dt = now - lastAt
+        var best = -1
+        for (l in layers) {
+            val ts = frames(l)
+            if (ts.isEmpty()) continue
+            val newest = ts.max()
+            val prev = lastTs[l]
+            lastTs[l] = maxOf(prev ?: 0L, newest)
+            if (prev == null || lastAt == 0L || dt <= 0) continue
+            val fps = (ts.count { it > prev } * 1000L / dt).toInt().coerceIn(0, 240)
+            if (fps > best) { best = fps; lastLayer = l }
         }
-        val ts = frames(layer!!)
-        if (ts.isEmpty()) { idleSamples = 3; return null }
-        val now = SystemClock.elapsedRealtime()
-        val newFrames = ts.count { it > lastTs }
-        val dt = (now - lastAt).coerceAtLeast(1)
-        lastTs = maxOf(lastTs, ts.max())
         lastAt = now
-        if (newFrames == 0) idleSamples++ else idleSamples = 0
-        // The buffer only keeps ~127 frames, so cap the window it can represent.
-        return (newFrames * 1000L / dt).toInt().coerceIn(0, 240)
+        return best
+    }
+
+    /** Average FPS since the previous call, computed by SurfaceFlinger itself. */
+    private fun statsFps(pkg: String, now: Long): Int {
+        if (!statsEnabled) {
+            Shell.run("dumpsys SurfaceFlinger --timestats -enable -clear")
+            statsEnabled = true; statsAt = now
+            return -1
+        }
+        if (now - statsAt < 500) return lastStatsFps
+        statsAt = now
+        val out = Shell.run("dumpsys SurfaceFlinger --timestats -dump -clear").out
+        var best = -1
+        for (section in out.split("layerName = ").drop(1)) {
+            val name = section.lineSequence().firstOrNull().orEmpty()
+            if (!name.contains(pkg)) continue
+            val avg = Regex("averageFPS = ([\\d.]+)").find(section)?.groupValues?.get(1)?.toFloatOrNull() ?: continue
+            best = maxOf(best, avg.roundToInt().coerceIn(0, 240))
+        }
+        return best
+    }
+
+    fun stop() {
+        if (statsEnabled && Shell.ready()) Shell.run("dumpsys SurfaceFlinger --timestats -disable")
+        statsEnabled = false
     }
 
     /**
@@ -258,22 +292,6 @@ class FpsMeter {
         return (sv.filter { it.contains("BLAST") } + sv + names.filter { it.contains("BLAST") } + names).distinct().take(6)
     }
 
-    /** Candidate layer that is actually receiving frames right now. */
-    private fun pickLayer(pkg: String): String? {
-        val cands = candidates(pkg)
-        if (cands.isEmpty()) return null
-        val first = cands.associateWith { frames(it).maxOrNull() ?: 0L }
-        Thread.sleep(120)
-        val best = cands.maxByOrNull { c ->
-            val f = frames(c)
-            val before = first[c] ?: 0L
-            f.count { it > before } * 10 + if (f.isNotEmpty()) 1 else 0
-        }
-        return best?.takeIf { frames(it).isNotEmpty() }
-    }
-
-    fun lastLayer(): String? = layer
-
     fun frames(layer: String): List<Long> {
         val quoted = "'" + layer.replace("'", "'\\''") + "'"
         val rows = Shell.run("dumpsys SurfaceFlinger --latency $quoted").out.lines().drop(1)
@@ -281,21 +299,5 @@ class FpsMeter {
             .filter { it.size >= 3 }
         fun col(i: Int) = rows.mapNotNull { r -> r[i].toLongOrNull()?.takeIf { it > 0 && it != Long.MAX_VALUE } }
         return col(1).ifEmpty { col(0) }
-    }
-
-    private var flipBlocked = false
-
-    private fun flipFps(): Int {
-        if (flipBlocked) return -1
-        val out = Shell.run("service call SurfaceFlinger 1013").out
-        if (out.contains("not permitted", ignoreCase = true)) { flipBlocked = true; return -1 }
-        val count = flipRx.find(out)?.groupValues?.get(1)?.toLongOrNull(16) ?: return -1
-        val now = SystemClock.elapsedRealtime()
-        val fps = if (lastCount >= 0 && now > lastTime) {
-            ((count - lastCount) * 1000 / (now - lastTime)).toInt().coerceIn(0, 240)
-        } else -1
-        lastCount = count
-        lastTime = now
-        return fps
     }
 }

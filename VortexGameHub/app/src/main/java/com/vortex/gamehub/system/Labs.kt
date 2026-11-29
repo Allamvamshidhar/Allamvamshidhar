@@ -184,17 +184,18 @@ object Diagnostics {
             val m = FpsMeter()
             val cands = m.candidates(pkg)
             appendLine("Frame layers for $pkg (${cands.size}):")
-            cands.forEach { appendLine("  " + it.take(160)) }
+            cands.forEach { c ->
+                val f = m.frames(c)
+                appendLine("  [${f.size} frames, newest ${f.maxOrNull() ?: 0}] " + c.take(110))
+            }
+            appendLine("now(nanoTime)=${System.nanoTime()}")
             if (!top.contains(pkg)) appendLine("  (game was not on screen – open it within the 10 s)")
-            repeat(4) {
-                appendLine("FPS sample: ${m.sample(pkg)}  layer=${m.lastLayer()?.take(80)}")
-                Thread.sleep(800)
+            repeat(5) {
+                val fps = m.sample(pkg)
+                appendLine("FPS $fps  (latency ${m.lastLatencyFps}, timestats ${m.lastStatsFps})  layer=${m.lastLayer?.take(60)}")
+                Thread.sleep(1000)
             }
-            m.lastLayer()?.let { l ->
-                val q = "'" + l.replace("'", "'\\''") + "'"
-                appendLine("latency head:")
-                Shell.run("dumpsys SurfaceFlinger --latency $q | head -4").out.lines().forEach { appendLine("  $it") }
-            }
+            m.stop()
             appendLine("game modes: " + Shell.run("cmd game list-modes $pkg").text.take(160))
         }
         appendLine("flip: " + Shell.run("service call SurfaceFlinger 1013").text.take(120))
