@@ -1,3 +1,4 @@
+import java.util.Properties
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -9,6 +10,13 @@ plugins {
 // CI sets GITHUB_RUN_NUMBER so every build gets a higher versionCode and installs over the last one.
 val buildNumber = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
 
+// The version lives in app/version.properties. Official releases (CI sets RELEASE_BUILD=true) use it
+// as-is, e.g. "1.0.0"; every other build gets a "-build.N" suffix so test builds are easy to tell apart.
+val baseVersion = Properties()
+    .apply { file("version.properties").inputStream().use { load(it) } }
+    .getProperty("versionName")
+val appVersion = if (System.getenv("RELEASE_BUILD") == "true") baseVersion else "$baseVersion-build.$buildNumber"
+
 android {
     namespace = "com.ccadvisor.app"
     compileSdk = 36
@@ -18,7 +26,7 @@ android {
         minSdk = 29
         targetSdk = 36
         versionCode = buildNumber
-        versionName = "0.1.$buildNumber"
+        versionName = appVersion
     }
 
     // A fixed debug key is committed so every CI build has the same signature

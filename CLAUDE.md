@@ -219,24 +219,35 @@ Not yet received: game Options and Load Game screens; Domestic and Youth tabs in
 
 ## 11. Project log
 
+### Status
+- **Phase 1: released as v1.0.0** and approved by the user. This includes the multi-select share feature: Select all / Clear, Share (ACTION_SEND_MULTIPLE), Share as ZIP, count and size summary, Delete selected, and multi-image share-in.
+- **Phase 2 is ON HOLD. Do not start it until the user explicitly says so.**
+
 ### Build and release
 - Gradle 8.14.3 wrapper, AGP 8.13.2, Kotlin 2.2.21, Compose BOM 2025.06.01, compileSdk/targetSdk 36, minSdk 29, Java 17 bytecode.
-- `.github/workflows/android.yml` runs on every push: `assembleDebug testDebugUnitTest`, uploads the APK as an artifact, and publishes a pre-release `v0.1.<run_number>` with the APK attached.
+- The version lives in `app/version.properties` (`versionName=1.0.0`).
+- `.github/workflows/android.yml` runs on every push: `assembleDebug testDebugUnitTest`, then uploads the APK as an artifact.
+  - **Official release:** if `docs/releases/v<version>.md` exists and GitHub has no release `v<version>` yet, CI sets `RELEASE_BUILD=true` (versionName exactly `<version>`) and publishes release `v<version>`, using that file as the notes and attaching `cc-contract-advisor-<version>.apk`.
+  - **Test build:** otherwise it publishes pre-release `build-<run>`, with versionName `<version>-build.<run>`.
+  - To cut the next release, bump `app/version.properties` and add `docs/releases/v<new>.md`.
+- The first test build was published as pre-release `v0.1.1` (versionName 0.1.1, versionCode 1). It predates this scheme.
 - `app/debug.keystore` (password `android`) is committed on purpose so every CI build has the same signature and installs as an update. It is a debug key only; never use it for a Play Store release.
-- versionCode = `GITHUB_RUN_NUMBER`.
+- versionCode = `GITHUB_RUN_NUMBER`, so it always increases and every build installs as an update.
 - The app declares **no INTERNET permission** (verified on the built APK with `aapt2 dump permissions`). Keep it that way for the core flow. When ML Kit is added in Phase 2, re-check the merged manifest and remove any INTERNET it pulls in with `tools:node="remove"`.
 
 ### Code layout
-- `core/` — pure Kotlin, no Android imports, unit-tested (`CaptureName`, `FrameCheck`, `Retention`).
+- `core/` — pure Kotlin, no Android imports, unit-tested (`CaptureName`, `FrameCheck`, `Retention`, `ShareNaming`).
 - `capture/` — `ScreenCapturer` (one MediaProjection session), `CaptureStore` (files/captures, 7-day retention), `CaptureConsentActivity` (transparent consent prompt).
 - `overlay/` — `OverlayService` (foreground service: `specialUse` while only the bubble shows, plus `mediaProjection` once consent is given), `OverlayState`.
-- `ui/` — Compose: onboarding/home, captures grid, zoomable viewer with Share/Delete, share-sheet import.
+- `ui/` — Compose: onboarding/home (`App.kt`), captures gallery with select mode (`CapturesScreen.kt`), zoomable viewer with Share/Delete, share-sheet import (`MainActivity`), and `ShareUtil` (multi-share and ZIP built in `cache/share/`; only the latest ZIP is kept).
 
 ### Phase 1 decisions
 - The virtual display has **no surface while idle**. A capture attaches the ImageReader, hides the bubble, waits 250 ms, grabs the latest frame, and detaches. Nothing streams between captures.
 - Android 14+ allows one virtual display per consent, so rotation is handled with `VirtualDisplay.resize`, not by recreating the display.
 - Black frames (≥97% dark pixels) are saved but flagged `_dark`, and the user is pointed to the share-sheet fallback.
 - Overlay views are plain Android Views (not Compose) for robustness inside a Service.
+- Capture filenames carry a millisecond timestamp. `CaptureStore.uniqueFile` steps it forward on a collision, so bulk imports never overwrite each other.
+- Incoming shares read `EXTRA_STREAM`, falling back to `ClipData` for apps that only fill that.
 
 ### Open questions for the user
 - What does the small green digit on some role icons mean? (store as `greenBadge`)

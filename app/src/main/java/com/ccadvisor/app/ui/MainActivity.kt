@@ -37,10 +37,12 @@ class MainActivity : ComponentActivity() {
         if (intent == null) return
         if (intent.getBooleanExtra(EXTRA_OPEN_CAPTURES, false)) screen.value = Screen.Captures
         val uris: List<Uri> = when (intent.action) {
-            Intent.ACTION_SEND -> listOfNotNull(IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java))
-            Intent.ACTION_SEND_MULTIPLE -> IntentCompat.getParcelableArrayListExtra(intent, Intent.EXTRA_STREAM, Uri::class.java).orEmpty()
+            Intent.ACTION_SEND ->
+                listOfNotNull(IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)).ifEmpty { clipUris(intent) }
+            Intent.ACTION_SEND_MULTIPLE ->
+                IntentCompat.getParcelableArrayListExtra(intent, Intent.EXTRA_STREAM, Uri::class.java).orEmpty().ifEmpty { clipUris(intent) }
             else -> emptyList()
-        }
+        }.distinct()
         if (uris.isEmpty()) return
         // Consume the share so a rotation doesn't import it twice.
         intent.action = Intent.ACTION_MAIN
@@ -54,6 +56,12 @@ class MainActivity : ComponentActivity() {
             ).show()
             screen.value = if (saved.size == 1) Screen.Viewer(saved.first()) else Screen.Captures
         }
+    }
+
+    /** Some apps only put the shared images in ClipData, not EXTRA_STREAM. */
+    private fun clipUris(intent: Intent): List<Uri> {
+        val clip = intent.clipData ?: return emptyList()
+        return (0 until clip.itemCount).mapNotNull { clip.getItemAt(it).uri }
     }
 
     companion object {

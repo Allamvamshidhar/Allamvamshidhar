@@ -1,5 +1,11 @@
 name: Build APK
 
+# Every push builds and unit-tests the app.
+# - If docs/releases/v<version>.md exists and that GitHub Release doesn't yet, it publishes the
+#   official release (e.g. v1.0.0) using that file as the release notes.
+# - Otherwise it publishes a test pre-release named build-<run number>.
+# <version> comes from app/version.properties.
+
 on:
   push:
   workflow_dispatch:
@@ -20,16 +26,35 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      - name: Decide release or test build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(grep '^versionName=' app/version.properties | cut -d= -f2 | tr -d '[:space:]')
+          NOTES="docs/releases/v${VERSION}.md"
+          if [ -f "$NOTES" ] && ! gh release view "v${VERSION}" >/dev/null 2>&1; then
+            echo "RELEASE_BUILD=true" >> "$GITHUB_ENV"
+            echo "TAG=v${VERSION}" >> "$GITHUB_ENV"
+            echo "APK_NAME=cc-contract-advisor-${VERSION}.apk" >> "$GITHUB_ENV"
+            echo "NOTES=${NOTES}" >> "$GITHUB_ENV"
+            echo "Official release v${VERSION}"
+          else
+            echo "RELEASE_BUILD=false" >> "$GITHUB_ENV"
+            echo "TAG=build-${{ github.run_number }}" >> "$GITHUB_ENV"
+            echo "APK_NAME=cc-contract-advisor-${VERSION}-build.${{ github.run_number }}.apk" >> "$GITHUB_ENV"
+            echo "Test build ${VERSION}-build.${{ github.run_number }}"
+          fi
+
       - name: Build and unit-test
         run: ./gradlew assembleDebug testDebugUnitTest --console=plain
 
       - name: Name the APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk "cc-contract-advisor-v0.1.${{ github.run_number }}.apk"
+        run: cp app/build/outputs/apk/debug/app-debug.apk "$APK_NAME"
 
       - uses: actions/upload-artifact@v4
         with:
-          name: cc-contract-advisor-v0.1.${{ github.run_number }}
-          path: cc-contract-advisor-v0.1.${{ github.run_number }}.apk
+          name: ${{ env.APK_NAME }}
+          path: ${{ env.APK_NAME }}
 
       - name: Upload test reports
         if: failure()
@@ -39,13 +64,23 @@ jobs:
           path: app/build/reports/tests/
 
       # A GitHub Release gives a plain download link that works in the phone's browser.
-      - name: Publish pre-release
+      - name: Publish official release
+        if: env.RELEASE_BUILD == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "v0.1.${{ github.run_number }}" \
-            "cc-contract-advisor-v0.1.${{ github.run_number }}.apk" \
+          gh release create "$TAG" "$APK_NAME" \
+            --target "${{ github.sha }}" \
+            --title "CC Advisor ${TAG#v}" \
+            --notes-file "$NOTES"
+
+      - name: Publish test pre-release
+        if: env.RELEASE_BUILD != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" "$APK_NAME" \
             --target "${{ github.sha }}" \
             --prerelease \
-            --title "CC Advisor v0.1.${{ github.run_number }} (${{ github.ref_name }})" \
-            --notes "Debug build from branch \`${{ github.ref_name }}\`, commit ${{ github.sha }}. Download the .apk below on your phone and open it to install. See docs/INSTALL.md."
+            --title "Test build ${APK_NAME%.apk} (${{ github.ref_name }})" \
+            --notes "Test build from branch \`${{ github.ref_name }}\`, commit ${{ github.sha }}. Not an official release."

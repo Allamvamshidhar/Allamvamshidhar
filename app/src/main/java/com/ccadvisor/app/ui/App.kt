@@ -130,7 +130,7 @@ private fun HomeScreen(onOpenCaptures: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Text(
-                "Phase 1 · v${BuildConfig.VERSION_NAME} · works offline (no internet permission)",
+                "v${BuildConfig.VERSION_NAME} · works offline (no internet permission)",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -237,76 +237,11 @@ private fun StepCard(number: Int?, title: String, done: Boolean, body: String, a
     }
 }
 
-// ------------------------------------------------------------------------------------ Captures
-
-private val LABEL_TIME: DateTimeFormatter = DateTimeFormatter.ofPattern("d MMM HH:mm:ss")
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-private fun CapturesScreen(onBack: () -> Unit, onOpen: (File) -> Unit) {
-    val context = LocalContext.current
-    val version by CaptureStore.version.collectAsState()
-    val files = remember(version) { CaptureStore.list(context) }
-    Scaffold(topBar = {
-        TopAppBar(
-            title = { Text("Captures (${files.size})") },
-            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") } },
-        )
-    }) { pad ->
-        if (files.isEmpty()) {
-            Box(Modifier.padding(pad).fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
-                Text("No captures yet. Start the bubble, open the game and tap the bubble.")
-            }
-        } else {
-            LazyVerticalGrid(
-                columns = GridCells.Adaptive(220.dp),
-                modifier = Modifier.padding(pad).fillMaxSize(),
-                contentPadding = androidx.compose.foundation.layout.PaddingValues(12.dp),
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                items(files, key = { it.name }) { f -> CaptureTile(f) { onOpen(f) } }
-            }
-        }
-    }
-}
-
-@Composable
-private fun CaptureTile(file: File, onClick: () -> Unit) {
-    val meta = remember(file) { CaptureName.parse(file.name) }
-    val thumb by produceState<Bitmap?>(null, file) { value = withContext(Dispatchers.IO) { decodeSampled(file, 480) } }
-    Card(Modifier.clickable(onClick = onClick)) {
-        Box(Modifier.fillMaxWidth().aspectRatio(2.17f).background(Color.Black), contentAlignment = Alignment.Center) {
-            thumb?.let { Image(it.asImageBitmap(), null, contentScale = ContentScale.Fit, modifier = Modifier.fillMaxSize()) }
-        }
-        Row(Modifier.padding(horizontal = 10.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(meta?.time?.format(LABEL_TIME) ?: file.name, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
-            Text(
-                when {
-                    meta?.dark == true -> "black!"
-                    meta?.source == CaptureSource.SHARE -> "shared"
-                    else -> "bubble"
-                },
-                style = MaterialTheme.typography.labelSmall,
-                color = if (meta?.dark == true) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-    }
-}
-
-private fun decodeSampled(file: File, targetWidth: Int): Bitmap? {
-    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-    BitmapFactory.decodeFile(file.path, bounds)
-    var sample = 1
-    while (bounds.outWidth / (sample * 2) >= targetWidth) sample *= 2
-    return BitmapFactory.decodeFile(file.path, BitmapFactory.Options().apply { inSampleSize = sample })
-}
-
 // ------------------------------------------------------------------------------------ Viewer
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun ViewerScreen(file: File, onBack: () -> Unit) {
+internal fun ViewerScreen(file: File, onBack: () -> Unit) {
     val context = LocalContext.current
     val bmp by produceState<Bitmap?>(null, file) { value = withContext(Dispatchers.IO) { BitmapFactory.decodeFile(file.path) } }
     var scale by remember { mutableFloatStateOf(1f) }
@@ -328,7 +263,7 @@ private fun ViewerScreen(file: File, onBack: () -> Unit) {
             },
             navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") } },
             actions = {
-                TextButton(onClick = { shareFile(context, file) }) { Text("Share") }
+                TextButton(onClick = { ShareUtil.shareImages(context, listOf(file)) }) { Text("Share") }
                 TextButton(onClick = {
                     if (confirmDelete == 1) {
                         CaptureStore.delete(file); onBack()
@@ -358,13 +293,4 @@ private fun ViewerScreen(file: File, onBack: () -> Unit) {
             }
         }
     }
-}
-
-private fun shareFile(context: Context, file: File) {
-    val uri = FileProvider.getUriForFile(context, "${context.packageName}.files", file)
-    val send = Intent(Intent.ACTION_SEND)
-        .setType(if (file.extension == "png") "image/png" else "image/*")
-        .putExtra(Intent.EXTRA_STREAM, uri)
-        .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-    context.startActivity(Intent.createChooser(send, "Share capture"))
 }

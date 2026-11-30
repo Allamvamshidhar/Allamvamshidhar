@@ -42,8 +42,8 @@ object CaptureStore {
 
     /** Saves losslessly (PNG) so the text recogniser gets the sharpest possible input. */
     fun saveBitmap(context: Context, bitmap: Bitmap, source: CaptureSource): File {
-        val name = CaptureName(LocalDateTime.now(), source, isMostlyBlack(bitmap), "png")
-        val file = File(dir(context), name.fileName())
+        val dark = isMostlyBlack(bitmap)
+        val file = uniqueFile(context) { CaptureName(it, source, dark, "png") }
         file.outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
         _version.value++
         return file
@@ -53,8 +53,7 @@ object CaptureStore {
     fun importUri(context: Context, uri: Uri): File? {
         val mime = context.contentResolver.getType(uri) ?: "image/png"
         val ext = MimeTypeMap.getSingleton().getExtensionFromMimeType(mime)?.lowercase()?.takeIf { it.matches(Regex("[a-z0-9]+")) } ?: "png"
-        val name = CaptureName(LocalDateTime.now(), CaptureSource.SHARE, dark = false, extension = ext)
-        val file = File(dir(context), name.fileName())
+        val file = uniqueFile(context) { CaptureName(it, CaptureSource.SHARE, dark = false, extension = ext) }
         return runCatching {
             context.contentResolver.openInputStream(uri)!!.use { input -> file.outputStream().use { input.copyTo(it) } }
             _version.value++
@@ -65,9 +64,26 @@ object CaptureStore {
         }
     }
 
-    fun delete(file: File) {
-        file.delete()
+    fun delete(file: File) = deleteAll(listOf(file))
+
+    /** Deletes several captures and returns how many were removed. */
+    fun deleteAll(files: List<File>): Int {
+        val removed = files.count { it.delete() }
         _version.value++
+        return removed
+    }
+
+    /**
+     * Filenames carry a millisecond timestamp. Importing many shared images can land in the same
+     * millisecond, so step the timestamp forward until the name is free.
+     */
+    private fun uniqueFile(context: Context, name: (LocalDateTime) -> CaptureName): File {
+        var t = LocalDateTime.now()
+        while (true) {
+            val f = File(dir(context), name(t).fileName())
+            if (!f.exists()) return f
+            t = t.plusNanos(1_000_000)
+        }
     }
 
     /** Deletes captures older than [Retention.KEEP_DAYS] days. */
