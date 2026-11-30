@@ -1,0 +1,51 @@
+name: Build APK
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build and unit-test
+        run: ./gradlew assembleDebug testDebugUnitTest --console=plain
+
+      - name: Name the APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk "cc-contract-advisor-v0.1.${{ github.run_number }}.apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cc-contract-advisor-v0.1.${{ github.run_number }}
+          path: cc-contract-advisor-v0.1.${{ github.run_number }}.apk
+
+      - name: Upload test reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: app/build/reports/tests/
+
+      # A GitHub Release gives a plain download link that works in the phone's browser.
+      - name: Publish pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v0.1.${{ github.run_number }}" \
+            "cc-contract-advisor-v0.1.${{ github.run_number }}.apk" \
+            --target "${{ github.sha }}" \
+            --prerelease \
+            --title "CC Advisor v0.1.${{ github.run_number }} (${{ github.ref_name }})" \
+            --notes "Debug build from branch \`${{ github.ref_name }}\`, commit ${{ github.sha }}. Download the .apk below on your phone and open it to install. See docs/INSTALL.md."

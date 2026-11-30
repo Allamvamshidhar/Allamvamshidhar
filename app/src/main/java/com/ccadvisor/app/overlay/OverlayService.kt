@@ -1,0 +1,458 @@
+package com.ccadvisor.app.overlay
+
+import android.animation.ValueAnimator
+import android.annotation.SuppressLint
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.app.Service
+import android.content.Context
+import android.content.Intent
+import android.content.pm.ServiceInfo
+import android.graphics.Color
+import android.graphics.PixelFormat
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
+import android.media.projection.MediaProjectionManager
+import android.os.Build
+import android.os.IBinder
+import android.provider.Settings
+import android.util.Log
+import android.util.TypedValue
+import android.view.Gravity
+import android.view.MotionEvent
+import android.view.View
+import android.view.ViewConfiguration
+import android.view.WindowManager
+import android.view.animation.DecelerateInterpolator
+import android.widget.LinearLayout
+import android.widget.TextView
+import android.widget.Toast
+import androidx.core.app.NotificationCompat
+import androidx.core.app.ServiceCompat
+import androidx.core.content.IntentCompat
+import com.ccadvisor.app.R
+import com.ccadvisor.app.capture.CaptureConsentActivity
+import com.ccadvisor.app.capture.CaptureStore
+import com.ccadvisor.app.capture.ScreenCapturer
+import com.ccadvisor.app.core.CaptureSource
+import com.ccadvisor.app.ui.MainActivity
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlin.math.abs
+
+/**
+ * Foreground service that owns the floating bubble and the screen-capture session.
+ *
+ * Phase 1 behaviour:
+ *  - Tap the bubble: capture the screen (asks for capture consent the first time per session).
+ *  - Long-press: small menu.
+ *  - Drag: move; on release it snaps to the nearest side edge.
+ * The service never touches the game: it only draws its own windows and reads pixels.
+ */
+class OverlayService : Service() {
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    private lateinit var wm: WindowManager
+
+    private var bubble: TextView? = null
+    private lateinit var bubbleParams: WindowManager.LayoutParams
+    private var menu: View? = null
+
+    private var capturer: ScreenCapturer? = null
+    private var captureAfterGrant = false
+    private var capturing = false
+
+    override fun onBind(intent: Intent?): IBinder? = null
+
+    override fun onCreate() {
+        super.onCreate()
+        wm = getSystemService(WindowManager::class.java)
+        createChannel()
+        CaptureStore.cleanup(this)
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        when (intent?.action) {
+            ACTION_STOP -> {
+                stopEverything()
+                return START_NOT_STICKY
+            }
+            ACTION_PROJECTION_GRANTED -> {
+                startInForeground(withProjection = true)
+                showBubble()
+                onProjectionGranted(intent)
+            }
+            ACTION_PROJECTION_DENIED -> {
+                startInForeground(withProjection = capturer != null)
+                showBubble()
+                captureAfterGrant = false
+                toast("Screen capture not allowed. Tap the bubble to try again.")
+            }
+            ACTION_END_SESSION -> {
+                startInForeground(withProjection = false)
+                endCaptureSession()
+            }
+            else -> {
+                startInForeground(withProjection = capturer != null)
+                if (!Settings.canDrawOverlays(this)) {
+                    toast("Allow \"Display over other apps\" for CC Advisor first.")
+                    stopEverything()
+                    return START_NOT_STICKY
+                }
+                showBubble()
+            }
+        }
+        return START_NOT_STICKY
+    }
+
+    override fun onDestroy() {
+        removeMenu()
+        bubble?.let { runCatching { wm.removeView(it) } }
+        bubble = null
+        capturer?.stop()
+        capturer = null
+        OverlayState._bubbleRunning.value = false
+        OverlayState._captureSessionActive.value = false
+        scope.cancel()
+        super.onDestroy()
+    }
+
+    // ---------------------------------------------------------------- foreground + notification
+
+    private fun startInForeground(withProjection: Boolean) {
+        var type = 0
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) type = type or ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE
+        if (withProjection) type = type or ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION
+        ServiceCompat.startForeground(this, NOTIFICATION_ID, buildNotification(withProjection), type)
+    }
+
+    private fun createChannel() {
+        val nm = getSystemService(NotificationManager::class.java)
+        nm.createNotificationChannel(
+            NotificationChannel(CHANNEL_ID, "Floating bubble", NotificationManager.IMPORTANCE_LOW).apply {
+                description = "Shown while the CC Advisor bubble is on screen"
+            },
+        )
+    }
+
+    private fun buildNotification(capturing: Boolean): Notification {
+        val open = PendingIntent.getActivity(
+            this, 0, Intent(this, MainActivity::class.java),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        )
+        val stop = PendingIntent.getService(
+            this, 1, Intent(this, OverlayService::class.java).setAction(ACTION_STOP),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        )
+        return NotificationCompat.Builder(this, CHANNEL_ID)
+            .setSmallIcon(R.drawable.ic_stat_bubble)
+            .setContentTitle("CC Advisor bubble is on")
+            .setContentText(if (capturing) "Screen capture session active" else "Tap the bubble to capture the game screen")
+            .setOngoing(true)
+            .setContentIntent(open)
+            .addAction(0, "Stop", stop)
+            .build()
+    }
+
+    // ---------------------------------------------------------------- capture session
+
+    private fun onProjectionGranted(intent: Intent) {
+        val code = intent.getIntExtra(EXTRA_RESULT_CODE, 0)
+        val data = IntentCompat.getParcelableExtra(intent, EXTRA_RESULT_DATA, Intent::class.java) ?: return
+        capturer?.stop()
+        val mpm = getSystemService(MediaProjectionManager::class.java)
+        val projection = runCatching { mpm.getMediaProjection(code, data) }.getOrNull()
+        if (projection == null) {
+            toast("Couldn't start screen capture. Try again, or share a screenshot into the app.")
+            return
+        }
+        capturer = runCatching {
+            ScreenCapturer(this, projection) { scope.launch { onSessionEnded() } }
+        }.onFailure { Log.e(TAG, "capturer init failed", it) }.getOrNull()
+        OverlayState._captureSessionActive.value = capturer != null
+        updateBubbleStyle()
+        if (captureAfterGrant && capturer != null) {
+            captureAfterGrant = false
+            // Give the consent dialog time to disappear before grabbing the screen.
+            scope.launch {
+                delay(700)
+                captureNow()
+            }
+        }
+    }
+
+    private fun onSessionEnded() {
+        capturer = null
+        OverlayState._captureSessionActive.value = false
+        updateBubbleStyle()
+        if (OverlayState.bubbleRunning.value) startInForeground(withProjection = false)
+    }
+
+    private fun endCaptureSession() {
+        capturer?.stop()
+        onSessionEnded()
+    }
+
+    private fun onBubbleTap() {
+        if (capturing) return
+        val c = capturer
+        if (c == null || !c.isActive) {
+            captureAfterGrant = true
+            startActivity(
+                Intent(this, CaptureConsentActivity::class.java)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_NO_ANIMATION),
+            )
+            return
+        }
+        scope.launch { captureNow() }
+    }
+
+    private suspend fun captureNow() {
+        val c = capturer ?: return
+        if (capturing) return
+        capturing = true
+        removeMenu()
+        try {
+            val bitmap = c.capture(hideOverlay = {
+                bubble?.visibility = View.INVISIBLE
+            })
+            bubble?.visibility = View.VISIBLE
+            if (bitmap == null) {
+                toast("No frame received. Try again, or share a screenshot into the app.")
+                return
+            }
+            val dark = CaptureStore.isMostlyBlack(bitmap)
+            val file = withContext(Dispatchers.IO) { CaptureStore.saveBitmap(this@OverlayService, bitmap, CaptureSource.BUBBLE) }
+            bitmap.recycle()
+            if (dark) {
+                toast("Saved, but the image is black. The game may block capture: use the share-sheet fallback.")
+            } else {
+                flashBubble()
+                toast("Captured ${file.nameWithoutExtension.substringAfter("cap_").take(15).replace('_', ' ')}")
+            }
+        } catch (t: Throwable) {
+            Log.e(TAG, "capture failed", t)
+            toast("Capture failed: ${t.message}")
+        } finally {
+            bubble?.visibility = View.VISIBLE
+            capturing = false
+        }
+    }
+
+    // ---------------------------------------------------------------- bubble
+
+    private fun dp(v: Float): Int = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, resources.displayMetrics).toInt()
+
+    private fun overlayParams(w: Int, h: Int, extraFlags: Int = 0) = WindowManager.LayoutParams(
+        w, h,
+        WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
+        WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or extraFlags,
+        PixelFormat.TRANSLUCENT,
+    ).apply { gravity = Gravity.TOP or Gravity.START }
+
+    @SuppressLint("ClickableViewAccessibility")
+    private fun showBubble() {
+        if (bubble != null) return
+        val size = dp(52f)
+        val view = TextView(this).apply {
+            text = "CC"
+            setTextColor(Color.WHITE)
+            typeface = Typeface.DEFAULT_BOLD
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            gravity = Gravity.CENTER
+            elevation = dp(6f).toFloat()
+            alpha = 0.92f
+            contentDescription = "CC Advisor bubble"
+        }
+        bubbleParams = overlayParams(size, size).apply {
+            x = 0
+            y = dp(120f)
+        }
+        val slop = ViewConfiguration.get(this).scaledTouchSlop
+        val longPressMs = ViewConfiguration.getLongPressTimeout().toLong()
+        var downX = 0f
+        var downY = 0f
+        var startX = 0
+        var startY = 0
+        var moved = false
+        var longFired = false
+        val longPress = Runnable {
+            longFired = true
+            view.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS)
+            showMenu()
+        }
+        view.setOnTouchListener { v, e ->
+            when (e.actionMasked) {
+                MotionEvent.ACTION_DOWN -> {
+                    downX = e.rawX; downY = e.rawY
+                    startX = bubbleParams.x; startY = bubbleParams.y
+                    moved = false; longFired = false
+                    v.postDelayed(longPress, longPressMs)
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    val dx = e.rawX - downX
+                    val dy = e.rawY - downY
+                    if (!moved && (abs(dx) > slop || abs(dy) > slop)) {
+                        moved = true
+                        v.removeCallbacks(longPress)
+                        removeMenu()
+                    }
+                    if (moved) {
+                        bubbleParams.x = startX + dx.toInt()
+                        bubbleParams.y = startY + dy.toInt()
+                        wm.updateViewLayout(v, bubbleParams)
+                    }
+                }
+                MotionEvent.ACTION_UP -> {
+                    v.removeCallbacks(longPress)
+                    if (moved) snapToEdge() else if (!longFired) {
+                        if (menu != null) removeMenu() else onBubbleTap()
+                    }
+                }
+                MotionEvent.ACTION_CANCEL -> v.removeCallbacks(longPress)
+            }
+            true
+        }
+        bubble = view
+        updateBubbleStyle()
+        wm.addView(view, bubbleParams)
+        OverlayState._bubbleRunning.value = true
+    }
+
+    /** Blue = no capture session yet; green ring = session active. */
+    private fun updateBubbleStyle() {
+        val b = bubble ?: return
+        b.background = GradientDrawable().apply {
+            shape = GradientDrawable.OVAL
+            setColor(Color.parseColor("#0E4C92"))
+            setStroke(dp(3f), if (capturer != null) Color.parseColor("#3DDC84") else Color.WHITE)
+        }
+    }
+
+    private fun flashBubble() {
+        val b = bubble ?: return
+        b.animate().scaleX(1.25f).scaleY(1.25f).setDuration(120).withEndAction {
+            b.animate().scaleX(1f).scaleY(1f).setDuration(120).start()
+        }.start()
+    }
+
+    private fun screenBounds(): Pair<Int, Int> {
+        val r = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) wm.currentWindowMetrics.bounds else null
+        return if (r != null) r.width() to r.height() else resources.displayMetrics.let { it.widthPixels to it.heightPixels }
+    }
+
+    private fun snapToEdge() {
+        val b = bubble ?: return
+        val (sw, sh) = screenBounds()
+        val size = bubbleParams.width
+        val targetX = if (bubbleParams.x + size / 2 < sw / 2) 0 else sw - size
+        bubbleParams.y = bubbleParams.y.coerceIn(0, (sh - size).coerceAtLeast(0))
+        ValueAnimator.ofInt(bubbleParams.x, targetX).apply {
+            duration = 180
+            interpolator = DecelerateInterpolator()
+            addUpdateListener {
+                bubbleParams.x = it.animatedValue as Int
+                if (b.isAttachedToWindow) wm.updateViewLayout(b, bubbleParams)
+            }
+            start()
+        }
+    }
+
+    // ---------------------------------------------------------------- long-press menu
+
+    @SuppressLint("ClickableViewAccessibility")
+    private fun showMenu() {
+        removeMenu()
+        val panel = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(4f), dp(4f), dp(4f), dp(4f))
+            background = GradientDrawable().apply {
+                cornerRadius = dp(12f).toFloat()
+                setColor(Color.parseColor("#F01E2228"))
+                setStroke(dp(1f), Color.parseColor("#44FFFFFF"))
+            }
+            elevation = dp(8f).toFloat()
+        }
+        fun item(label: String, action: () -> Unit) {
+            panel.addView(TextView(this).apply {
+                text = label
+                setTextColor(Color.WHITE)
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
+                setPadding(dp(16f), dp(10f), dp(16f), dp(10f))
+                setOnClickListener {
+                    removeMenu()
+                    action()
+                }
+            })
+        }
+        item("Capture screen") { onBubbleTap() }
+        item("Open captures") {
+            startActivity(
+                Intent(this, MainActivity::class.java)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                    .putExtra(MainActivity.EXTRA_OPEN_CAPTURES, true),
+            )
+        }
+        if (capturer != null) item("End capture session") { endCaptureSession() }
+        item("Hide bubble") { stopEverything() }
+        item("Cancel") {}
+
+        val (sw, _) = screenBounds()
+        val onLeft = bubbleParams.x + bubbleParams.width / 2 < sw / 2
+        val params = overlayParams(
+            WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT,
+            WindowManager.LayoutParams.FLAG_WATCH_OUTSIDE_TOUCH,
+        ).apply {
+            gravity = Gravity.TOP or (if (onLeft) Gravity.START else Gravity.END)
+            x = if (onLeft) bubbleParams.x + bubbleParams.width + dp(8f) else sw - bubbleParams.x + dp(8f)
+            y = bubbleParams.y
+        }
+        panel.setOnTouchListener { _, e ->
+            if (e.actionMasked == MotionEvent.ACTION_OUTSIDE) {
+                removeMenu(); true
+            } else false
+        }
+        menu = panel
+        wm.addView(panel, params)
+    }
+
+    private fun removeMenu() {
+        menu?.let { runCatching { wm.removeView(it) } }
+        menu = null
+    }
+
+    private fun stopEverything() {
+        ServiceCompat.stopForeground(this, ServiceCompat.STOP_FOREGROUND_REMOVE)
+        stopSelf()
+    }
+
+    private fun toast(msg: String) = Toast.makeText(applicationContext, msg, Toast.LENGTH_SHORT).show()
+
+    companion object {
+        private const val TAG = "OverlayService"
+        private const val CHANNEL_ID = "bubble"
+        private const val NOTIFICATION_ID = 1
+
+        const val ACTION_STOP = "com.ccadvisor.app.STOP"
+        const val ACTION_END_SESSION = "com.ccadvisor.app.END_SESSION"
+        const val ACTION_PROJECTION_GRANTED = "com.ccadvisor.app.PROJECTION_GRANTED"
+        const val ACTION_PROJECTION_DENIED = "com.ccadvisor.app.PROJECTION_DENIED"
+        const val EXTRA_RESULT_CODE = "resultCode"
+        const val EXTRA_RESULT_DATA = "resultData"
+
+        fun start(context: Context) {
+            androidx.core.content.ContextCompat.startForegroundService(context, Intent(context, OverlayService::class.java))
+        }
+
+        fun stop(context: Context) {
+            context.startService(Intent(context, OverlayService::class.java).setAction(ACTION_STOP))
+        }
+    }
+}
