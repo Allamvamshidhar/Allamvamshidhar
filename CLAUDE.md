@@ -221,11 +221,14 @@ Not yet received: game Options and Load Game screens; Domestic and Youth tabs in
 
 ### Status
 - **Phase 1: released as v1.0.0** and approved by the user. This includes the multi-select share feature: Select all / Clear, Share (ACTION_SEND_MULTIPLE), Share as ZIP, count and size summary, Delete selected, and multi-image share-in.
-- **Phase 2 is ON HOLD. Do not start it until the user explicitly says so.**
+- **Phase 4 preview released as v1.1.0, at the user's request, ahead of Phases 2 and 3.** It is a one-button scan:
+  - Tap the bubble → auto-scroll and capture every list → tap again → the gallery opens with the scan pre-selected for sharing.
+  - The user wants one button. For now the analysis is done by sharing the screenshots with Claude in chat. This is manual and user-initiated, not an API call from the app, so the no-paid-API rule still holds.
+- **Phase 2 is ON HOLD. Do not start it until the user explicitly says so.** Phases 3 and 5 are not started either.
 
 ### Build and release
 - Gradle 8.14.3 wrapper, AGP 8.13.2, Kotlin 2.2.21, Compose BOM 2025.06.01, compileSdk/targetSdk 36, minSdk 29, Java 17 bytecode.
-- The version lives in `app/version.properties` (`versionName=1.0.0`).
+- The version lives in `app/version.properties` (currently `versionName=1.1.0`).
 - `.github/workflows/android.yml` runs on every push: `assembleDebug testDebugUnitTest`, then uploads the APK as an artifact.
   - **Official release:** if `docs/releases/v<version>.md` exists and GitHub has no release `v<version>` yet, CI sets `RELEASE_BUILD=true` (versionName exactly `<version>`) and publishes release `v<version>`, using that file as the notes and attaching `cc-contract-advisor-<version>.apk`.
   - **Test build:** otherwise it publishes pre-release `build-<run>`, with versionName `<version>-build.<run>`.
@@ -236,9 +239,9 @@ Not yet received: game Options and Load Game screens; Domestic and Youth tabs in
 - The app declares **no INTERNET permission** (verified on the built APK with `aapt2 dump permissions`). Keep it that way for the core flow. When ML Kit is added in Phase 2, re-check the merged manifest and remove any INTERNET it pulls in with `tools:node="remove"`.
 
 ### Code layout
-- `core/` — pure Kotlin, no Android imports, unit-tested (`CaptureName`, `FrameCheck`, `Retention`, `ShareNaming`).
+- `core/` — pure Kotlin, no Android imports, unit-tested (`CaptureName`, `FrameCheck`, `Retention`, `ShareNaming`, `FrameAnalysis`, `Scanner`). Fixture images load in tests through reflection on `javax.imageio`, because unit tests compile against android.jar.
 - `capture/` — `ScreenCapturer` (one MediaProjection session), `CaptureStore` (files/captures, 7-day retention), `CaptureConsentActivity` (transparent consent prompt).
-- `overlay/` — `OverlayService` (foreground service: `specialUse` while only the bubble shows, plus `mediaProjection` once consent is given), `OverlayState`.
+- `overlay/` — `OverlayService` (foreground service: `specialUse` while only the bubble shows, plus `mediaProjection` once consent is given; bubble tap = start/finish scan), `OverlayState`, `ScrollService` (swipe-only accessibility service).
 - `ui/` — Compose: onboarding/home (`App.kt`), captures gallery with select mode (`CapturesScreen.kt`), zoomable viewer with Share/Delete, share-sheet import (`MainActivity`), and `ShareUtil` (multi-share and ZIP built in `cache/share/`; only the latest ZIP is kept).
 
 ### Phase 1 decisions
@@ -248,6 +251,25 @@ Not yet received: game Options and Load Game screens; Domestic and Youth tabs in
 - Overlay views are plain Android Views (not Compose) for robustness inside a Service.
 - Capture filenames carry a millisecond timestamp. `CaptureStore.uniqueFile` steps it forward on a collision, so bulk imports never overwrite each other.
 - Incoming shares read `EXTRA_STREAM`, falling back to `ClipData` for apps that only fill that.
+
+### Phase 4 preview decisions (v1.1.0)
+- There is no OCR yet, so all scan decisions are **pixel-based** (`core/FrameAnalysis`, tuned and tested on the fixtures):
+  - **Table:** the band between the blue header row (top 25%, 2–8% tall, ≥62% of the screen wide) and the blue filter bar (below 60%). Pop-ups have narrower blue bars, so they fail the width check.
+  - **Dimmed (pop-up or dropdown open):** mean luminance of the title strip (y 1–7%, x 38–62%) < 150. It is about 228 normally and about 66 dimmed.
+  - **Same / stable:** 96×48 grey block-average signature of the table; mean abs difference < 0.8 means the same screen, < 0.5 means it has stopped moving. Career vs Current Year on the same squad differs by more than 0.8.
+- `core/Scanner` runs as follows:
+  1. Wait for a stable, undimmed list.
+  2. Rewind: swipe down until nothing changes.
+  3. Page: swipe up, saving each new stable frame, until nothing changes. Saves are deduped against everything already saved this scan.
+  4. Wait for a different list (tab or filter change), then repeat.
+  - With the scroller off, it runs in burst mode: no swipes, and it saves every new stable view.
+  - It pauses (no swipes) whenever the screen is dimmed or isn't a list.
+- `overlay/ScrollService` is an AccessibilityService with `canPerformGestures` only and `canRetrieveWindowContent=false`. Each swipe drags through the table centre from 85% to 15% of its height in 450 ms, then holds still for 250 ms so the list doesn't fling.
+- During a scan, the bubble is snapped to the screen-edge margin and is not hidden for grabs (no flicker). There are no toasts during a scan; status goes to the bubble (count + ring colour) and the notification. FLAG_KEEP_SCREEN_ON is set on the bubble window while scanning.
+- Not verified on device yet:
+  - whether the game accepts injected swipes;
+  - whether a 70% table-height drag pages about 5–6 rows (enough overlap);
+  - whether a tab switch keeps the scroll position. Rewinding to the top handles either case.
 
 ### Open questions for the user
 - What does the small green digit on some role icons mean? (store as `greenBadge`)

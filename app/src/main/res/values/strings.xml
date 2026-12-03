@@ -1,4 +1,6 @@
 <resources>
     <string name="app_name">CC Advisor</string>
     <string name="share_label">CC Advisor</string>
+    <string name="scroll_service_label">CC Advisor scroller</string>
+    <string name="scroll_service_desc">Lets CC Advisor scroll the player list in Cricket Captain during a scan. It only swipes inside the player table. It never taps, and it cannot read anything on screen.</string>
 </resources>

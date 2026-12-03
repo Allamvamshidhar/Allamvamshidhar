@@ -37,6 +37,11 @@ import com.ccadvisor.app.capture.CaptureConsentActivity
 import com.ccadvisor.app.capture.CaptureStore
 import com.ccadvisor.app.capture.ScreenCapturer
 import com.ccadvisor.app.core.CaptureSource
+import com.ccadvisor.app.core.Frame
+import com.ccadvisor.app.core.ScanStatus
+import com.ccadvisor.app.core.Scanner
+import kotlinx.coroutines.Job
+import java.io.File
 import com.ccadvisor.app.ui.MainActivity
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -50,9 +55,10 @@ import kotlin.math.abs
 /**
  * Foreground service that owns the floating bubble and the screen-capture session.
  *
- * Phase 1 behaviour:
- *  - Tap the bubble: capture the screen (asks for capture consent the first time per session).
- *  - Long-press: small menu.
+ * Behaviour:
+ *  - Tap the bubble: start a scan (asks for capture consent the first time per session).
+ *    Tap again: finish, and open the gallery with this scan's screenshots selected for sharing.
+ *  - Long-press: menu, including a single "Capture screen".
  *  - Drag: move; on release it snaps to the nearest side edge.
  * The service never touches the game: it only draws its own windows and reads pixels.
  */
@@ -66,7 +72,12 @@ class OverlayService : Service() {
     private var menu: View? = null
 
     private var capturer: ScreenCapturer? = null
-    private var captureAfterGrant = false
+    /** What to do once the user grants screen capture (scan, or a single capture). */
+    private var afterGrant: (() -> Unit)? = null
+
+    private var scanJob: Job? = null
+    private var scanStatus: ScanStatus? = null
+    private val scanFiles = ArrayList<File>()
     private var capturing = false
 
     override fun onBind(intent: Intent?): IBinder? = null
@@ -92,7 +103,7 @@ class OverlayService : Service() {
             ACTION_PROJECTION_DENIED -> {
                 startInForeground(withProjection = capturer != null)
                 showBubble()
-                captureAfterGrant = false
+                afterGrant = null
                 toast("Screen capture not allowed. Tap the bubble to try again.")
             }
             ACTION_END_SESSION -> {
@@ -116,6 +127,7 @@ class OverlayService : Service() {
         removeMenu()
         bubble?.let { runCatching { wm.removeView(it) } }
         bubble = null
+        scanJob?.cancel()
         capturer?.stop()
         capturer = null
         OverlayState._bubbleRunning.value = false
@@ -142,7 +154,7 @@ class OverlayService : Service() {
         )
     }
 
-    private fun buildNotification(capturing: Boolean): Notification {
+    private fun buildNotification(capturing: Boolean, text: String? = null): Notification {
         val open = PendingIntent.getActivity(
             this, 0, Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
@@ -154,7 +166,8 @@ class OverlayService : Service() {
         return NotificationCompat.Builder(this, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_stat_bubble)
             .setContentTitle("CC Advisor bubble is on")
-            .setContentText(if (capturing) "Screen capture session active" else "Tap the bubble to capture the game screen")
+            .setContentText(text ?: if (capturing) "Capture session active. Tap the bubble to scan." else "Tap the bubble to scan the game's contract lists")
+            .setOnlyAlertOnce(true)
             .setOngoing(true)
             .setContentIntent(open)
             .addAction(0, "Stop", stop)
@@ -178,17 +191,19 @@ class OverlayService : Service() {
         }.onFailure { Log.e(TAG, "capturer init failed", it) }.getOrNull()
         OverlayState._captureSessionActive.value = capturer != null
         updateBubbleStyle()
-        if (captureAfterGrant && capturer != null) {
-            captureAfterGrant = false
+        val action = afterGrant
+        afterGrant = null
+        if (action != null && capturer != null) {
             // Give the consent dialog time to disappear before grabbing the screen.
             scope.launch {
                 delay(700)
-                captureNow()
+                action()
             }
         }
     }
 
     private fun onSessionEnded() {
+        if (scanJob?.isActive == true) finishScan()
         capturer = null
         OverlayState._captureSessionActive.value = false
         updateBubbleStyle()
@@ -201,17 +216,100 @@ class OverlayService : Service() {
     }
 
     private fun onBubbleTap() {
+        if (scanJob?.isActive == true) finishScan() else withSession { startScan() }
+    }
+
+    /** Runs [action] now if a capture session is active, otherwise after the user grants one. */
+    private fun withSession(action: () -> Unit) {
         if (capturing) return
         val c = capturer
         if (c == null || !c.isActive) {
-            captureAfterGrant = true
+            afterGrant = action
             startActivity(
                 Intent(this, CaptureConsentActivity::class.java)
                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_NO_ANIMATION),
             )
             return
         }
-        scope.launch { captureNow() }
+        action()
+    }
+
+    // ---------------------------------------------------------------- scan
+
+    private fun startScan() {
+        val c = capturer ?: return
+        removeMenu()
+        snapToEdge() // keep the bubble on the background margin, off the player table
+        scanFiles.clear()
+        setKeepScreenOn(true)
+        val scroller = ScrollService.instance
+        if (scroller == null) toast("Auto-scroll is off: scroll slowly by hand and I'll save each new view.")
+        val scanner = Scanner(
+            grab = { grabFrame(c) },
+            swipe = scroller?.let { svc -> { box, fw, fh, up -> svc.swipeIn(box, fw, fh, up) } },
+            save = { f -> saveFrame(f) },
+            report = { st -> onScanStatus(st) },
+        )
+        scanJob = scope.launch {
+            try {
+                scanner.run()
+            } catch (t: Throwable) {
+                if (t is kotlinx.coroutines.CancellationException) throw t
+                Log.e(TAG, "scan failed", t)
+                onScanStatus(ScanStatus(ScanStatus.Kind.PAUSED, scanFiles.size, "Scan stopped: ${t.message}"))
+            }
+        }
+        updateBubbleStyle()
+    }
+
+    /** Stops the scan and opens the gallery with this scan's screenshots selected for sharing. */
+    private fun finishScan() {
+        scanJob?.cancel()
+        scanJob = null
+        scanStatus = null
+        setKeepScreenOn(false)
+        updateBubbleStyle()
+        if (capturer != null) startInForeground(withProjection = true)
+        if (scanFiles.isEmpty()) {
+            toast("Scan finished: no screenshots saved.")
+            return
+        }
+        startActivity(
+            Intent(this, MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                .putStringArrayListExtra(MainActivity.EXTRA_SELECT, ArrayList(scanFiles.map { it.name })),
+        )
+    }
+
+    // The bubble sits on the screen-edge margin during a scan, so frames are grabbed without hiding it.
+    private suspend fun grabFrame(c: ScreenCapturer): Frame? {
+        val bmp = c.capture(settleMs = 60) {} ?: return null
+        val px = IntArray(bmp.width * bmp.height)
+        bmp.getPixels(px, 0, bmp.width, 0, 0, bmp.width, bmp.height)
+        return Frame(bmp.width, bmp.height, px).also { bmp.recycle() }
+    }
+
+    private suspend fun saveFrame(f: Frame) {
+        val file = withContext(Dispatchers.IO) {
+            val bmp = android.graphics.Bitmap.createBitmap(f.argb, f.width, f.height, android.graphics.Bitmap.Config.ARGB_8888)
+            CaptureStore.saveBitmap(this@OverlayService, bmp, CaptureSource.SCAN).also { bmp.recycle() }
+        }
+        scanFiles += file
+    }
+
+    // No toasts during a scan: they would appear in the screenshots. Status goes to the bubble and notification.
+    private fun onScanStatus(st: ScanStatus) {
+        scanStatus = st
+        updateBubbleStyle()
+        getSystemService(NotificationManager::class.java)
+            .notify(NOTIFICATION_ID, buildNotification(true, "${st.message} Tap the bubble to finish."))
+    }
+
+    private fun setKeepScreenOn(on: Boolean) {
+        val b = bubble ?: return
+        bubbleParams.flags = if (on) bubbleParams.flags or WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON
+        else bubbleParams.flags and WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON.inv()
+        if (b.isAttachedToWindow) wm.updateViewLayout(b, bubbleParams)
     }
 
     private suspend fun captureNow() {
@@ -326,13 +424,27 @@ class OverlayService : Service() {
         OverlayState._bubbleRunning.value = true
     }
 
-    /** Blue = no capture session yet; green ring = session active. */
+    /**
+     * Ring: white = no capture session, green = session ready.
+     * While scanning, the bubble shows the screenshot count and the ring shows the scan state:
+     * orange = scanning, yellow = list done (switch tab or finish), red = paused (pop-up or not a list).
+     */
     private fun updateBubbleStyle() {
         val b = bubble ?: return
+        val st = scanStatus
+        val scanning = scanJob?.isActive == true
+        b.text = if (scanning) (st?.saved ?: 0).toString() else "CC"
+        val ring = when {
+            scanning && st?.kind == ScanStatus.Kind.PAUSED -> "#FF5252"
+            scanning && st?.kind == ScanStatus.Kind.TAB_DONE -> "#FFD54F"
+            scanning -> "#FF9800"
+            capturer != null -> "#3DDC84"
+            else -> "#FFFFFF"
+        }
         b.background = GradientDrawable().apply {
             shape = GradientDrawable.OVAL
             setColor(Color.parseColor("#0E4C92"))
-            setStroke(dp(3f), if (capturer != null) Color.parseColor("#3DDC84") else Color.WHITE)
+            setStroke(dp(4f), Color.parseColor(ring))
         }
     }
 
@@ -392,7 +504,12 @@ class OverlayService : Service() {
                 }
             })
         }
-        item("Capture screen") { onBubbleTap() }
+        if (scanJob?.isActive == true) {
+            item("Finish scan") { finishScan() }
+        } else {
+            item("Start scan") { withSession { startScan() } }
+            item("Capture screen (single)") { withSession { scope.launch { captureNow() } } }
+        }
         item("Open captures") {
             startActivity(
                 Intent(this, MainActivity::class.java)

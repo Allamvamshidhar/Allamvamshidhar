@@ -80,6 +80,7 @@ import com.ccadvisor.app.core.CaptureName
 import com.ccadvisor.app.core.CaptureSource
 import com.ccadvisor.app.overlay.OverlayService
 import com.ccadvisor.app.overlay.OverlayState
+import com.ccadvisor.app.overlay.ScrollService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
@@ -88,14 +89,14 @@ import java.time.format.DateTimeFormatter
 @Composable
 fun App(screen: MutableState<Screen>) {
     when (val s = screen.value) {
-        Screen.Home -> HomeScreen(onOpenCaptures = { screen.value = Screen.Captures })
-        Screen.Captures -> {
+        Screen.Home -> HomeScreen(onOpenCaptures = { screen.value = Screen.Captures() })
+        is Screen.Captures -> {
             BackHandler { screen.value = Screen.Home }
-            CapturesScreen(onBack = { screen.value = Screen.Home }, onOpen = { screen.value = Screen.Viewer(it) })
+            CapturesScreen(s.select, onBack = { screen.value = Screen.Home }, onOpen = { screen.value = Screen.Viewer(it) })
         }
         is Screen.Viewer -> {
-            BackHandler { screen.value = Screen.Captures }
-            ViewerScreen(s.file, onBack = { screen.value = Screen.Captures })
+            BackHandler { screen.value = Screen.Captures() }
+            ViewerScreen(s.file, onBack = { screen.value = Screen.Captures() })
         }
     }
 }
@@ -108,9 +109,11 @@ private fun HomeScreen(onOpenCaptures: () -> Unit) {
     val context = LocalContext.current
     var hasOverlay by remember { mutableStateOf(Settings.canDrawOverlays(context)) }
     var hasNotif by remember { mutableStateOf(notificationsAllowed(context)) }
+    var hasScroller by remember { mutableStateOf(ScrollService.isEnabled(context)) }
     LifecycleResumeEffect(Unit) {
         hasOverlay = Settings.canDrawOverlays(context)
         hasNotif = notificationsAllowed(context)
+        hasScroller = ScrollService.isEnabled(context)
         onPauseOrDispose { }
     }
     val bubbleOn by OverlayState.bubbleRunning.collectAsState()
@@ -168,11 +171,32 @@ private fun HomeScreen(onOpenCaptures: () -> Unit) {
                     "Android asks again each time a new capture session starts. The bubble's ring turns green while a session is active.",
             ) {}
 
+            StepCard(
+                number = 4,
+                title = "Auto-scroll (recommended)",
+                done = hasScroller,
+                body = "Lets the scan scroll the player list for you. It only swipes inside the table; it never taps and can't read the screen. " +
+                    "Android blocks this for apps installed outside the Play Store until you allow it:\n" +
+                    "a) Tap Accessibility settings → Installed apps → CC Advisor scroller. Android says \"Restricted setting\". Tap OK.\n" +
+                    "b) Tap App info → ⋮ (top right) → Allow restricted settings → confirm.\n" +
+                    "c) Back in Accessibility settings → CC Advisor scroller → switch On → Allow.\n" +
+                    "Without it, the scan still works: you scroll by hand and it saves each new view.",
+            ) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Button(onClick = { context.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }) { Text("Accessibility settings") }
+                    OutlinedButton(onClick = {
+                        context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, "package:${context.packageName}".toUri()))
+                    }) { Text("App info") }
+                }
+            }
+
             Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh)) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(if (bubbleOn) "Bubble is on" else "Bubble is off", fontWeight = FontWeight.Bold)
                     Text(
-                        "Tap the bubble = capture the screen. Long-press = menu. Drag to move; it snaps to the side.",
+                        "Open a contracts list in the game, then tap the bubble once: it scans the list. " +
+                            "Switch tab or filter and it scans that too. Tap the bubble again to finish: the screenshots open ready to share. " +
+                            "Long-press = menu. Ring: orange scanning · yellow list done · red paused (close the pop-up).",
                         style = MaterialTheme.typography.bodyMedium,
                     )
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

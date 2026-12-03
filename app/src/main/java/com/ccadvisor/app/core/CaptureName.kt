@@ -6,7 +6,8 @@ import java.time.format.DateTimeFormatter
 /** Where a stored screenshot came from. */
 enum class CaptureSource(val tag: String) {
     BUBBLE("bubble"),
-    SHARE("share");
+    SHARE("share"),
+    SCAN("scan");
 
     companion object {
         fun fromTag(tag: String): CaptureSource? = entries.firstOrNull { it.tag == tag }

@@ -66,14 +66,14 @@ class ScreenCapturer(
      * Captures one frame. [hideOverlay] runs after the reader is attached; it should hide the
      * bubble, and the resulting screen change guarantees a fresh frame is composed.
      */
-    suspend fun capture(hideOverlay: suspend () -> Unit): Bitmap? {
+    suspend fun capture(settleMs: Long = SETTLE_MS, hideOverlay: suspend () -> Unit): Bitmap? {
         if (!isActive) return null
         ensureSize()
         drain()
         display.surface = reader.surface
         try {
             hideOverlay()
-            delay(SETTLE_MS)
+            delay(settleMs)
             val image = withTimeoutOrNull(FRAME_TIMEOUT_MS) {
                 var img: Image? = reader.acquireLatestImage()
                 while (img == null) {

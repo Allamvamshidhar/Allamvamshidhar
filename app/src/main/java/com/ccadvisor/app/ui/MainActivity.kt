@@ -35,7 +35,11 @@ class MainActivity : ComponentActivity() {
 
     private fun handleIntent(intent: Intent?) {
         if (intent == null) return
-        if (intent.getBooleanExtra(EXTRA_OPEN_CAPTURES, false)) screen.value = Screen.Captures
+        if (intent.getBooleanExtra(EXTRA_OPEN_CAPTURES, false)) screen.value = Screen.Captures()
+        intent.getStringArrayListExtra(EXTRA_SELECT)?.let {
+            screen.value = Screen.Captures(it)
+            intent.removeExtra(EXTRA_SELECT) // don't reselect after rotation
+        }
         val uris: List<Uri> = when (intent.action) {
             Intent.ACTION_SEND ->
                 listOfNotNull(IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)).ifEmpty { clipUris(intent) }
@@ -54,7 +58,7 @@ class MainActivity : ComponentActivity() {
                 "Imported ${saved.size} screenshot(s)" + if (failed > 0) ", $failed failed" else "",
                 Toast.LENGTH_SHORT,
             ).show()
-            screen.value = if (saved.size == 1) Screen.Viewer(saved.first()) else Screen.Captures
+            screen.value = if (saved.size == 1) Screen.Viewer(saved.first()) else Screen.Captures()
         }
     }
 
@@ -66,11 +70,13 @@ class MainActivity : ComponentActivity() {
 
     companion object {
         const val EXTRA_OPEN_CAPTURES = "openCaptures"
+        const val EXTRA_SELECT = "selectCaptures"
     }
 }
 
 sealed interface Screen {
     data object Home : Screen
-    data object Captures : Screen
+    /** [select]: capture file names to open pre-selected (e.g. a finished scan). */
+    data class Captures(val select: List<String> = emptyList()) : Screen
     data class Viewer(val file: File) : Screen
 }

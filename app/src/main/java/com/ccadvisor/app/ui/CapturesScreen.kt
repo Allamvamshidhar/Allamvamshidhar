@@ -81,14 +81,14 @@ private val LABEL_TIME: DateTimeFormatter = DateTimeFormatter.ofPattern("d MMM H
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun CapturesScreen(onBack: () -> Unit, onOpen: (File) -> Unit) {
+internal fun CapturesScreen(initialSelect: List<String>, onBack: () -> Unit, onOpen: (File) -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val version by CaptureStore.version.collectAsState()
     val files = remember(version) { CaptureStore.list(context) }
 
-    var selecting by remember { mutableStateOf(false) }
-    var selectedNames by remember { mutableStateOf(emptySet<String>()) }
+    var selecting by remember(initialSelect) { mutableStateOf(initialSelect.isNotEmpty()) }
+    var selectedNames by remember(initialSelect) { mutableStateOf(initialSelect.toSet()) }
     // Drop names of files that no longer exist (deleted or expired).
     val selected = remember(files, selectedNames) { files.filter { it.name in selectedNames } }
     val selectedBytes = remember(selected) { selected.sumOf { it.length() } }
@@ -267,6 +267,7 @@ private fun CaptureTile(file: File, selecting: Boolean, selected: Boolean, onCli
                 when {
                     meta?.dark == true -> "black!"
                     meta?.source == CaptureSource.SHARE -> "shared"
+                    meta?.source == CaptureSource.SCAN -> "scan"
                     else -> "bubble"
                 },
                 style = MaterialTheme.typography.labelSmall,

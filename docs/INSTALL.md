@@ -44,3 +44,33 @@ Report anything odd, ideally with the capture shared from the viewer's **Share**
 7. In the Samsung Gallery, select several screenshots → **Share → CC Advisor**.
    You should see "Imported N screenshot(s)" and all of them in the gallery, marked "shared".
 8. Press the phone's Back button in select mode. It should leave select mode, not the screen.
+
+## 1.1.0 test checklist (one-button scan)
+
+Setup, once:
+1. Open CC Advisor and do **step 4 (Auto-scroll)** as written on the card:
+   - Accessibility settings → Installed apps → CC Advisor scroller → OK on "Restricted setting".
+   - App info → ⋮ → Allow restricted settings.
+   - Back in Accessibility settings → CC Advisor scroller → On.
+   Step 4 shows a green tick when it's done.
+
+Scan:
+2. Start the bubble, open Cricket Captain, and go to **New Contracts → Domestic**. Leave the list scrolled somewhere in the middle.
+3. Tap the bubble once and allow screen sharing if asked (**A single app → Cricket Captain 2026**).
+4. Watch without touching. The list should scroll to the top, then page down. The bubble's number goes up and its ring is orange.
+5. At the end of the list, the ring turns **yellow**.
+6. Tap the **Youth** tab. Within a couple of seconds the ring turns orange again and it scans Youth. Repeat for **Overseas** and **Your Squad**.
+7. During a scan, tap a player row so the pop-up opens. The ring should turn **red** and scrolling should stop. Tap **Cancel** in the game; the scan should continue.
+8. Tap the bubble to finish. The gallery should open with the scan's screenshots selected, showing something like "52 screenshots · 90 MB".
+9. Open a few screenshots and check that:
+   - no rows are missing between consecutive shots (they should overlap by a row or two);
+   - the bubble isn't covering any player data.
+10. Tap **Share** or **Share as ZIP** and send them to me (Claude).
+
+Please report:
+- how long each tab took;
+- whether it ever scrolled too far and skipped rows;
+- whether the scan stopped early or kept going after the end;
+- anything it did that looked like a tap.
+
+Without step 4 (burst mode): tap the bubble, then scroll the list slowly by hand, pausing for about a second each time. The number should go up once per new view.
