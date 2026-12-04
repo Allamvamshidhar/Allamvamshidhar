@@ -1,6 +1,8 @@
 package com.ccadvisor.app.ui
 
+import android.content.ActivityNotFoundException
 import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -66,6 +68,30 @@ object ShareUtil {
         intent.clipData = clipOf(listOf(uri))
         context.startActivity(Intent.createChooser(intent, "Share ${zip.name}"))
     }
+
+    /**
+     * Opens the Claude app with [files] attached and [prompt] as the message (the share sheet if Claude
+     * isn't installed). The prompt is also put on the clipboard, in case Claude ignores the text.
+     * Works from a Service.
+     */
+    fun sendToClaude(context: Context, files: List<File>, prompt: String) {
+        val uris = ArrayList(files.map { uriFor(context, it) })
+        val send = (if (uris.size == 1) Intent(Intent.ACTION_SEND).putExtra(Intent.EXTRA_STREAM, uris[0])
+        else Intent(Intent.ACTION_SEND_MULTIPLE).putParcelableArrayListExtra(Intent.EXTRA_STREAM, uris))
+            .setType("image/jpeg")
+            .putExtra(Intent.EXTRA_TEXT, prompt)
+            .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
+        send.clipData = clipOf(uris)
+        context.getSystemService(ClipboardManager::class.java)
+            .setPrimaryClip(ClipData.newPlainText("CC Advisor prompt", prompt))
+        try {
+            context.startActivity(Intent(send).setPackage(CLAUDE_PACKAGE))
+        } catch (_: ActivityNotFoundException) {
+            context.startActivity(Intent.createChooser(send, "Send to Claude").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        }
+    }
+
+    private const val CLAUDE_PACKAGE = "com.anthropic.claude"
 
     private fun clipOf(uris: List<Uri>): ClipData =
         ClipData.newRawUri("captures", uris.first()).apply { uris.drop(1).forEach { addItem(ClipData.Item(it)) } }

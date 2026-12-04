@@ -195,7 +195,8 @@ private fun HomeScreen(onOpenCaptures: () -> Unit) {
                     Text(if (bubbleOn) "Bubble is on" else "Bubble is off", fontWeight = FontWeight.Bold)
                     Text(
                         "Open a contracts list in the game, then tap the bubble once: it scans the list. " +
-                            "Switch tab or filter and it scans that too. Tap the bubble again to finish: the screenshots open ready to share. " +
+                            "Switch tab or filter and it scans that too. Tap the bubble again to finish: the scan opens in the Claude app with the question ready; tap Send. " +
+                            "Copy Claude's reply, come back to the game, long-press the bubble → Claude's advice. " +
                             "Long-press = menu. Ring: orange scanning · yellow list done · red paused (close the pop-up).",
                         style = MaterialTheme.typography.bodyMedium,
                     )

@@ -35,7 +35,10 @@ import androidx.core.content.IntentCompat
 import com.ccadvisor.app.R
 import com.ccadvisor.app.capture.CaptureConsentActivity
 import com.ccadvisor.app.capture.CaptureStore
+import com.ccadvisor.app.capture.ScanPack
 import com.ccadvisor.app.capture.ScreenCapturer
+import com.ccadvisor.app.core.ClaudeHandoff
+import com.ccadvisor.app.ui.ShareUtil
 import com.ccadvisor.app.core.CaptureSource
 import com.ccadvisor.app.core.Frame
 import com.ccadvisor.app.core.ScanStatus
@@ -57,7 +60,7 @@ import kotlin.math.abs
  *
  * Behaviour:
  *  - Tap the bubble: start a scan (asks for capture consent the first time per session).
- *    Tap again: finish, and open the gallery with this scan's screenshots selected for sharing.
+ *    Tap again: finish, and send the scan to the Claude app with a ready-made prompt.
  *  - Long-press: menu, including a single "Capture screen".
  *  - Drag: move; on release it snaps to the nearest side edge.
  * The service never touches the game: it only draws its own windows and reads pixels.
@@ -78,6 +81,13 @@ class OverlayService : Service() {
     private var scanJob: Job? = null
     private var scanStatus: ScanStatus? = null
     private val scanFiles = ArrayList<File>()
+    /** Scan files that are the first view of a list (sent full-screen to Claude). */
+    private val listStarts = HashSet<String>()
+    private var nextIsListStart = false
+    /** The last scan packed for Claude, one entry per share; [nextPart] is the next to send. */
+    private var claudeParts: List<List<File>> = emptyList()
+    private var nextPart = 0
+    private lateinit var answer: AnswerPanel
     private var capturing = false
 
     override fun onBind(intent: Intent?): IBinder? = null
@@ -85,6 +95,7 @@ class OverlayService : Service() {
     override fun onCreate() {
         super.onCreate()
         wm = getSystemService(WindowManager::class.java)
+        answer = AnswerPanel(this, wm)
         createChannel()
         CaptureStore.cleanup(this)
     }
@@ -125,6 +136,7 @@ class OverlayService : Service() {
 
     override fun onDestroy() {
         removeMenu()
+        answer.hide()
         bubble?.let { runCatching { wm.removeView(it) } }
         bubble = null
         scanJob?.cancel()
@@ -241,6 +253,9 @@ class OverlayService : Service() {
         removeMenu()
         snapToEdge() // keep the bubble on the background margin, off the player table
         scanFiles.clear()
+        listStarts.clear()
+        nextIsListStart = true
+        answer.hide()
         setKeepScreenOn(true)
         val scroller = ScrollService.instance
         if (scroller == null) toast("Auto-scroll is off: scroll slowly by hand and I'll save each new view.")
@@ -262,7 +277,7 @@ class OverlayService : Service() {
         updateBubbleStyle()
     }
 
-    /** Stops the scan and opens the gallery with this scan's screenshots selected for sharing. */
+    /** Stops the scan and sends it to the Claude app (the gallery is still in the menu). */
     private fun finishScan() {
         scanJob?.cancel()
         scanJob = null
@@ -274,6 +289,35 @@ class OverlayService : Service() {
             toast("Scan finished: no screenshots saved.")
             return
         }
+        val files = scanFiles.toList()
+        val starts = listStarts.toSet()
+        scope.launch {
+            toast("Preparing ${files.size} screenshots for Claude…")
+            claudeParts = withContext(Dispatchers.IO) {
+                runCatching { ScanPack.build(this@OverlayService, files, starts) }
+                    .onFailure { Log.e(TAG, "pack failed", it) }.getOrDefault(emptyList())
+            }
+            nextPart = 0
+            if (claudeParts.isEmpty()) {
+                toast("Couldn't prepare the images. Use Open last scan in the menu to share them.")
+                openLastScan()
+            } else sendNextPart()
+        }
+    }
+
+    private fun sendNextPart() {
+        val part = claudeParts.getOrNull(nextPart) ?: return
+        nextPart++
+        val prompt = ClaudeHandoff.prompt(nextPart, claudeParts.size, answer.saved())
+        ShareUtil.sendToClaude(this, part, prompt)
+        if (nextPart < claudeParts.size) {
+            toast("Part $nextPart of ${claudeParts.size} sent. Send it, then long-press the bubble → Send part ${nextPart + 1}.")
+        } else {
+            toast("Send it in Claude. When it replies: Copy, come back, long-press the bubble → Claude's advice.")
+        }
+    }
+
+    private fun openLastScan() {
         startActivity(
             Intent(this, MainActivity::class.java)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
@@ -294,12 +338,15 @@ class OverlayService : Service() {
             val bmp = android.graphics.Bitmap.createBitmap(f.argb, f.width, f.height, android.graphics.Bitmap.Config.ARGB_8888)
             CaptureStore.saveBitmap(this@OverlayService, bmp, CaptureSource.SCAN).also { bmp.recycle() }
         }
+        if (nextIsListStart) listStarts += file.name
+        nextIsListStart = false
         scanFiles += file
     }
 
     // No toasts during a scan: they would appear in the screenshots. Status goes to the bubble and notification.
     private fun onScanStatus(st: ScanStatus) {
         scanStatus = st
+        if (st.kind == ScanStatus.Kind.REWINDING) nextIsListStart = true
         updateBubbleStyle()
         getSystemService(NotificationManager::class.java)
             .notify(NOTIFICATION_ID, buildNotification(true, "${st.message} Tap the bubble to finish."))
@@ -508,6 +555,10 @@ class OverlayService : Service() {
             item("Finish scan") { finishScan() }
         } else {
             item("Start scan") { withSession { startScan() } }
+            if (nextPart in 1 until claudeParts.size) item("Send part ${nextPart + 1} of ${claudeParts.size} to Claude") { sendNextPart() }
+            item(if (answer.isShowing) "Hide Claude's advice" else "Claude's advice") {
+                if (answer.isShowing) answer.hide() else answer.show()
+            }
             item("Capture screen (single)") { withSession { scope.launch { captureNow() } } }
         }
         item("Open captures") {
@@ -517,6 +568,7 @@ class OverlayService : Service() {
                     .putExtra(MainActivity.EXTRA_OPEN_CAPTURES, true),
             )
         }
+        if (scanFiles.isNotEmpty() && scanJob?.isActive != true) item("Open last scan (share manually)") { openLastScan() }
         if (capturer != null) item("End capture session") { endCaptureSession() }
         item("Hide bubble") { stopEverything() }
         item("Cancel") {}

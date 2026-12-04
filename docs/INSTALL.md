@@ -74,3 +74,20 @@ Please report:
 - anything it did that looked like a tap.
 
 Without step 4 (burst mode): tap the bubble, then scroll the list slowly by hand, pausing for about a second each time. The number should go up once per new view.
+
+## 1.2.0 test checklist (free Send to Claude)
+
+1. Do a short scan of one tab, then tap the bubble to finish.
+2. Check that the Claude app opens with the images attached and the question in the message box.
+   - If it opens a "Share with" list instead, pick Claude.
+   - If the box is empty, long-press it and choose Paste.
+3. Note how many images were attached, and whether Claude complained about the number or size of the images.
+4. Send it. When Claude replies, tap Copy, go back to the game, long-press the bubble and choose **Claude's advice**.
+   - Did the advice appear by itself, or did you have to tap Paste?
+   - Is the panel readable in landscape, and does the game still respond to touches outside it?
+5. Do what "Need more info" asks, scan again, and send it. Claude should update its earlier advice rather than start over.
+6. Close the app completely, reopen it, and check that "Claude's advice" is still there.
+
+Please report:
+- whether Claude read the names and numbers correctly; spot-check 3 players;
+- whether the game restarted while you were in Claude (normal app switch vs pop-up view).

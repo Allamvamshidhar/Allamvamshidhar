@@ -224,11 +224,16 @@ Not yet received: game Options and Load Game screens; Domestic and Youth tabs in
 - **Phase 4 preview released as v1.1.0, at the user's request, ahead of Phases 2 and 3.** It is a one-button scan:
   - Tap the bubble → auto-scroll and capture every list → tap again → the gallery opens with the scan pre-selected for sharing.
   - The user wants one button. For now the analysis is done by sharing the screenshots with Claude in chat. This is manual and user-initiated, not an API call from the app, so the no-paid-API rule still holds.
+- **v1.2.0: free "Send to Claude" loop.** The user doesn't want any paid API, so there is no API call and no key. It works as follows:
+  - Finishing a scan shares it into the Claude Android app (`com.anthropic.claude`, with a chooser fallback). The prompt goes in EXTRA_TEXT and is also copied to the clipboard.
+  - `capture/ScanPack` keeps each list's first view full-screen. The other views are cropped from 9% above the table down to the bottom of the screen (so the filters and tabs stay in) and stacked 2 per JPEG, at most 20 images per share; a larger scan is split into parts.
+  - `overlay/AnswerPanel` is a focusable overlay (FLAG_NOT_TOUCH_MODAL), because Android lets only the focused app read the clipboard. It auto-pastes a reply that contains the `=== CC ADVISOR ===` markers, and keeps the advice in `files/claude_answer.txt`. That saved advice is sent back with the next scan as session memory.
+  - The app still has no INTERNET permission.
 - **Phase 2 is ON HOLD. Do not start it until the user explicitly says so.** Phases 3 and 5 are not started either.
 
 ### Build and release
 - Gradle 8.14.3 wrapper, AGP 8.13.2, Kotlin 2.2.21, Compose BOM 2025.06.01, compileSdk/targetSdk 36, minSdk 29, Java 17 bytecode.
-- The version lives in `app/version.properties` (currently `versionName=1.1.0`).
+- The version lives in `app/version.properties` (currently `versionName=1.2.0`).
 - `.github/workflows/android.yml` runs on every push: `assembleDebug testDebugUnitTest`, then uploads the APK as an artifact.
   - **Official release:** if `docs/releases/v<version>.md` exists and GitHub has no release `v<version>` yet, CI sets `RELEASE_BUILD=true` (versionName exactly `<version>`) and publishes release `v<version>`, using that file as the notes and attaching `cc-contract-advisor-<version>.apk`.
   - **Test build:** otherwise it publishes pre-release `build-<run>`, with versionName `<version>-build.<run>`.
@@ -239,7 +244,7 @@ Not yet received: game Options and Load Game screens; Domestic and Youth tabs in
 - The app declares **no INTERNET permission** (verified on the built APK with `aapt2 dump permissions`). Keep it that way for the core flow. When ML Kit is added in Phase 2, re-check the merged manifest and remove any INTERNET it pulls in with `tools:node="remove"`.
 
 ### Code layout
-- `core/` — pure Kotlin, no Android imports, unit-tested (`CaptureName`, `FrameCheck`, `Retention`, `ShareNaming`, `FrameAnalysis`, `Scanner`). Fixture images load in tests through reflection on `javax.imageio`, because unit tests compile against android.jar.
+- `core/` — pure Kotlin, no Android imports, unit-tested (`CaptureName`, `FrameCheck`, `Retention`, `ShareNaming`, `FrameAnalysis`, `Scanner`, `ClaudeHandoff`). Fixture images load in tests through reflection on `javax.imageio`, because unit tests compile against android.jar.
 - `capture/` — `ScreenCapturer` (one MediaProjection session), `CaptureStore` (files/captures, 7-day retention), `CaptureConsentActivity` (transparent consent prompt).
 - `overlay/` — `OverlayService` (foreground service: `specialUse` while only the bubble shows, plus `mediaProjection` once consent is given; bubble tap = start/finish scan), `OverlayState`, `ScrollService` (swipe-only accessibility service).
 - `ui/` — Compose: onboarding/home (`App.kt`), captures gallery with select mode (`CapturesScreen.kt`), zoomable viewer with Share/Delete, share-sheet import (`MainActivity`), and `ShareUtil` (multi-share and ZIP built in `cache/share/`; only the latest ZIP is kept).
