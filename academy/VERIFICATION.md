@@ -103,3 +103,7 @@ _Phase (e) will record 20 random facts checked against their sources._
 - No GL-specific profile option names are given: the faigl pages used describe profile options generically, and none were invented.
 - Journal source approval checkbox label remains ⚠ Unverified (see 1B note); 2F.1 refers to it generically.
 - Cited by page purpose only: "Overview of Financials Configurable Workflow Notifications", "Modify Journal Approval Notifications with Analytics Publisher".
+
+## 2G Intercompany setup
+- Sources: faigl intercompany chapter (system options, transaction types, period status, organizations, BSV association, customer/supplier assignment, credit memo configuration, receivables assignments, balancing rules and clearing options).
+- Vision Group IC accounts and clearing value 199 are illustrative.

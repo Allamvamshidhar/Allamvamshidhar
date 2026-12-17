@@ -234,5 +234,15 @@ FFA.errors.gl.push(
     fix: ['Check the Exclusions section on Manage Accounting Automation.', 'Complete incomplete batches.', 'Account and post older transactions with the normal processes (Create Accounting, Import Journals, Post Journals).'],
     prevention: 'Clear backlogs before enabling automation and review exclusions after each change.',
     topics: ['gl-2f-5'], sources: [FFA.S('faigl', 'Accounting Automation')] },
+  { id: 'ic-period-close-blocked', title: 'Intercompany period won\'t close',
+    cause: 'Transactions for that period are still in Sent, Error or Received status.',
+    fix: ['On the Intercompany Period Status page identify the transaction type and period.', 'Process the transactions to completion, or move them to the next period.', 'Close the period again.'],
+    prevention: 'Set transaction-type cut-off dates and chase receivers before period end.',
+    topics: ['gl-2g-1'], sources: [FFA.S('faigl', 'Intercompany Period Status')] },
+  { id: 'ic-many-to-many', title: 'Posting or Create Accounting fails on a many-to-many intercompany journal',
+    cause: 'The journal has several debit and several credit balancing segment values and the Clearing Company Condition is the default, Error out if many-to-many journal; or no balancing rule applies.',
+    fix: ['In the ledger\'s Additional Intercompany Balancing and Clearing options, set Clearing Company Condition to use a clearing company for many-to-many (or intracompany) journals.', 'Choose Default clearing balancing segment value and a Clearing Company Value (manual entry doesn\'t work for subledger journals).', 'Check a chart of accounts rule with source and category Other exists, then post or run Create Accounting again.'],
+    prevention: 'Oracle recommends always setting clearing company options; keep a COA-level catch-all rule.',
+    topics: ['gl-2g-3'], sources: [FFA.S('faigl', 'Intercompany Balancing Rules')] },
 );
 })();
