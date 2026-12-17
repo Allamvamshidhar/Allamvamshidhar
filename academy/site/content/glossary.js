@@ -83,5 +83,6 @@ FFA.glossary.push(
   { term: 'Mass addition', def: 'A source line sent to Assets from Payables, Project Costing or Receiving. It waits outside the main asset tables until you review it and post it as an asset.', source: FFA.S('faalm', 'Mass Additions') },
   { term: 'CIP asset', def: 'A construction-in-process asset that collects costs while you build it. It does not depreciate until you place it in service.', source: FFA.S('faalm', "What's a CIP asset?") },
   { term:'Group asset', def:'An asset that pools member assets so depreciation is set and calculated at group level; cost is tracked per member and accumulated depreciation only for the group.', source: FFA.S('faalm','Guidelines for Creating Group and Member Assets') },
+  { term:'Finance lease', def:'A lease that meets any finance criterion (purchase option, major lease term, substantial present value, ownership transfer or specialized asset); Assets charges depreciation and interest on the liability separately. Otherwise the lease is an operating lease.', source: FFA.S('faalm','Overview of Asset Leases') },
 );
 })();

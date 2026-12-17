@@ -21,3 +21,9 @@
 - The CIP-to-cost-account GL movement isn't described in these pages, so it's tagged "⚠ Unverified — field knowledge".
 - Group options marked "See the Group Asset Options topic in the Implementing Assets guide" (Recognize Gain or Loss, Terminal Gain or Loss, Tracking Method) are only named here. They're explained in config section 2 from faias.
 - No errors added: these pages give rules, not error and fix pairs.
+
+## Fixed Assets 1J (Leases)
+- Sources: faalm a34–a43 (26D).
+- The lessor, lease number and description in Oracle's "Create a Leased Asset" example are not reproduced. The example uses Vision US with Oracle's amounts (60 months, 1,000, 5%, 800).
+- The termination example (250,000 at 6.33%, and so on) is generic, with no company names, and is quoted as Oracle's.
+- The 26D text says the lease liability to be retired is "minus the increase in the termination penalty" in the formula but "plus" in the worked example. The topic gives the formula as written.

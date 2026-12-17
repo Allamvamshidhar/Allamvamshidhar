@@ -106,5 +106,7 @@ window.FFA_MANIFEST = [
   'content/fa/quiz-1H.js',
   'content/fa/1i-group-assets.js',
   'content/fa/quiz-1I.js',
+  'content/fa/1j-leases.js',
+  'content/fa/quiz-1J.js',
   'content/fa/errors.js',
 ];
