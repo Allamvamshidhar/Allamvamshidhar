@@ -276,3 +276,10 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - The role descriptions are paraphrased. The full duty and privilege tables are in oafrm and are not reproduced.
 - The required roles to enable the business events profile options didn't come through in the PDF text extraction, so they are left out.
 - ⚠ Unverified, in ap-2i-1: the segregation-of-duties advice is field knowledge.
+
+## AP 3 What's New (ap-3-1)
+- Fetched live on 2026-12-17 from the Financials What's New readiness pages for 26A, 26B, 26C, 26D and 27A (their toc.js and feature pages), plus Current Opt-In Expirations.
+- 22 Payables and Payments features were picked by functional area: ERP Agents › Payables/Payments Agent, Payables Invoice Processing, Payment Processing, Touchless Payables, Virtual Card, and Collaboration Messaging features that touch invoices.
+- Lease, Expenses, Receivables and Federal features were left out. They belong to other modules.
+- 27A features are tagged Upcoming.
+- The Payables Agent 26B enablement wording is summarised. Oracle's page says it's enabled by default and also describes a service request step, so readers are pointed to the page.
