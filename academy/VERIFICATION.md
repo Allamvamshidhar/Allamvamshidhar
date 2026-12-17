@@ -941,3 +941,10 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Oracle's Create Accounting example shows only Draft mode. Final as the default comes from Using Subledger Accounting (How You Submit Accounting Process).
 - The Using Assets page titled "Subledger Accounting Rules" covers only book-transfer intercompany accounts, so it is used in 1E.2, not here.
 - No 1A errors: neither page documents an error with a fix.
+
+## Fixed Assets 1B
+
+- Every example uses Oracle's own figures: the split of invoice 2000, the USD 5,000 + 67 merge, the EUR 4,000 at 1.25 import, receipt assets of 1,305 and 5,220, and CAD 1,563.45 / USD 1,420.70 clearing. Only company names were changed to Vision Group.
+- Assets at receipt needs the PO to be created after an opt-in cut-off date (How Oracle Receiving Source Lines Are Imported). The opt-in itself is covered in section 3.
+- GASB 34 expense-to-asset clearing is a public sector case. It is summarized in 1B.3 and not developed further.
+- Errors added: fa-post-no-book, fa-post-lines-failed, fa-rc-init-missing-asset. Each fix comes from an Oracle 26D page.
