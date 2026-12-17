@@ -85,5 +85,6 @@ window.FFA_MANIFEST = [
   'content/ar/3-whatsnew.js',
   'content/ar/quiz-3.js',
   'content/ar/errors.js',
+  'content/ar/qa.js',
   'content/cm/errors.js',
 ];

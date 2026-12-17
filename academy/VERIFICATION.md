@@ -901,3 +901,7 @@ Notes:
 - The e-invoicing partner is named only in Oracle's feature title (kept in the citation); the course text says "partner network". Partner contact details are not reproduced.
 - Oracle's sample user names in the self-approval page are not reproduced.
 - Not included: REST-only features (26A review and complete via REST, 26B installment creation via REST), Bill Management, Joint Venture, US Federal, regional fiscal documents, Collections and Revenue Management items (out of scope).
+
+## Receivables Q&A bank
+
+185 standalone questions in `site/content/ar/qa.js` (interview 84, easy-to-miss 70, support 31). Each one cites one of its topic's own sources. None repeats a quiz question; this was checked by script against every AR quiz question, and four that matched were reworded as Vision Group scenarios.
