@@ -36,7 +36,7 @@ function rich(html) {
   const idx = termIndex();
   return String(html ?? '').replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, term, shown) => {
     const g = idx[slug(term)];
-    return `<a class="term" href="#/glossary/${slug(term)}" title="${esc(g ? strip(g.def) : 'Glossary entry coming soon')}">${esc(shown || term)}</a>`;
+    return `<a class="term" href="#glossary--${slug(term)}" title="${esc(g ? strip(g.def) : 'Glossary entry coming soon')}">${esc(shown || term)}</a>`;
   });
 }
 const srcLinks = list => (list || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ');
@@ -46,16 +46,16 @@ const tagChip = t => t === 'community' ? '<span class="chip tag">⚠ Community-s
 // ---------- sidebar ----------
 function renderSide(route) {
   const cur = route.join('/');
-  let h = `<div class="tools"><a href="#/" class="${cur === '' ? 'on' : ''}">🏠 Dashboard</a><a href="#/revise" class="${cur === 'revise' ? 'on' : ''}">🔁 Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#/glossary" class="${route[0] === 'glossary' ? 'on' : ''}">📖 Glossary</a></div>`;
+  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a></div>`;
   mods().forEach(m => {
     const st = modStats(m), open = route[1] === m.id ? ' open' : '';
-    h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#/m/${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
+    h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#m--${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
     PATHS.forEach(([pid, plabel]) => {
       const secs = m.sections.filter(s => s.path === pid);
       if (pid === 'qa') {
         h += `<h5>${plabel}</h5><ul>`;
-        if (F.qa[m.id]) h += `<li><a href="#/qa/${m.id}" class="${cur === 'qa/' + m.id ? 'on' : ''}">Q&amp;A bank (${F.qa[m.id].length})</a></li><li><a href="#/cards/${m.id}" class="${cur === 'cards/' + m.id ? 'on' : ''}">Flashcards</a></li>`;
-        if (F.errors[m.id]) h += `<li><a href="#/errors/${m.id}" class="${cur === 'errors/' + m.id ? 'on' : ''}">Errors and solutions (${F.errors[m.id].length})</a></li>`;
+        if (F.qa[m.id]) h += `<li><a href="#qa--${m.id}" class="${cur === 'qa/' + m.id ? 'on' : ''}">Q&amp;A bank (${F.qa[m.id].length})</a></li><li><a href="#cards--${m.id}" class="${cur === 'cards/' + m.id ? 'on' : ''}">Flashcards</a></li>`;
+        if (F.errors[m.id]) h += `<li><a href="#errors--${m.id}" class="${cur === 'errors/' + m.id ? 'on' : ''}">Errors and solutions (${F.errors[m.id].length})</a></li>`;
         h += '</ul>';
       }
       if (!secs.length) return;
@@ -64,11 +64,11 @@ function renderSide(route) {
         h += `<div class="sec">${esc(s.id)}. ${esc(s.title)}</div><ul>`;
         s.topics.forEach(([id, title]) => {
           h += F.topics[id]
-            ? `<li><a href="#/t/${m.id}/${id}" class="${route[2] === id ? 'on' : ''}"><i class="tick${P.done[id] ? ' y' : ''}"></i>${esc(title)}</a></li>`
+            ? `<li><a href="#t--${m.id}--${id}" class="${route[2] === id ? 'on' : ''}"><i class="tick${P.done[id] ? ' y' : ''}"></i>${esc(title)}</a></li>`
             : `<li><span title="Planned"><i class="tick"></i>${esc(title)}</span></li>`;
         });
         const q = F.quizzes[quizKey(m, s)];
-        if (q) { const r = P.quiz[quizKey(m, s)]; h += `<li><a class="quizlink${cur === 'quiz/' + quizKey(m, s) ? ' on' : ''}" href="#/quiz/${quizKey(m, s)}">✎ Section quiz${r ? ` (best ${r.best}/${r.total})` : ''}</a></li>`; }
+        if (q) { const r = P.quiz[quizKey(m, s)]; h += `<li><a class="quizlink${cur === 'quiz/' + quizKey(m, s) ? ' on' : ''}" href="#quiz--${m.id}--${s.id}">✎ Section quiz${r ? ` (best ${r.best}/${r.total})` : ''}</a></li>`; }
         h += '</ul>';
       });
     });
@@ -86,33 +86,33 @@ function dashboard() {
   mods().forEach(m => {
     const s = modStats(m), quizzes = m.sections.map(x => P.quiz[quizKey(m, x)]).filter(Boolean);
     const avg = quizzes.length ? Math.round(quizzes.reduce((a, q) => a + q.best / q.total, 0) / quizzes.length * 100) : null;
-    h += `<div class="card"><h3><a href="#/m/${m.id}">${esc(m.title)}</a></h3><p>${esc(m.summary)}</p><div class="big">${s.pct}%</div>
+    h += `<div class="card"><h3><a href="#m--${m.id}">${esc(m.title)}</a></h3><p>${esc(m.summary)}</p><div class="big">${s.pct}%</div>
       <span class="meter" style="width:100%"><i style="width:${s.pct}%"></i></span>
       <p style="margin-top:8px">${s.done} of ${s.written} written topics done · ${s.total - s.written} planned${avg !== null ? ` · quiz average ${avg}%` : ''}</p></div>`;
   });
   h += '</div>';
   const wrong = Object.keys(P.wrong).length;
-  h += `<div class="status info">${wrong ? `You have <b>${wrong}</b> question${wrong === 1 ? '' : 's'} to revise. <a href="#/revise">Revise weak areas →</a>` : 'Wrong quiz answers collect in <a href="#/revise">Revise weak areas</a> so you can retry them.'}</div>`;
+  h += `<div class="status info">${wrong ? `You have <b>${wrong}</b> question${wrong === 1 ? '' : 's'} to revise. <a href="#revise">Revise weak areas →</a>` : 'Wrong quiz answers collect in <a href="#revise">Revise weak areas</a> so you can retry them.'}</div>`;
   h += '<p class="lede" style="margin-top:20px">Progress is saved in this browser only.</p>';
   return h;
 }
 
 function modulePage(m) {
   const s = modStats(m);
-  let h = `<div class="crumb"><a href="#/">Dashboard</a></div><h1>${esc(m.title)}</h1><p class="lede">${esc(m.summary)}${m.release ? ` <span class="chip rel">Docs: ${esc(m.release)}</span>` : ''}</p>
+  let h = `<div class="crumb"><a href="#">Dashboard</a></div><h1>${esc(m.title)}</h1><p class="lede">${esc(m.summary)}${m.release ? ` <span class="chip rel">Docs: ${esc(m.release)}</span>` : ''}</p>
     <p>${s.done} of ${s.written} written topics complete (${s.total} in the full map).</p>`;
   PATHS.forEach(([pid, label]) => {
     const secs = m.sections.filter(x => x.path === pid);
     if (!secs.length && pid !== 'qa') return;
     h += `<h2 style="margin-top:24px">${label}</h2>`;
     if (pid === 'qa') {
-      h += '<div class="bar">' + (F.qa[m.id] ? `<a class="btn" href="#/qa/${m.id}">Q&amp;A bank</a><a class="btn" href="#/cards/${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#/errors/${m.id}">Errors and solutions</a>` : '') + '</div>';
+      h += '<div class="bar">' + (F.qa[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + '</div>';
     }
     secs.forEach(sec => {
       h += `<h3>${esc(sec.id)}. ${esc(sec.title)}</h3><ul>`;
-      sec.topics.forEach(([id, title, lv]) => { h += `<li>${F.topics[id] ? `<a href="#/t/${m.id}/${id}">${esc(title)}</a>` : `${esc(title)} <small style="color:var(--muted)">(planned)</small>`} ${levelChip(lv)}${P.done[id] ? ' ✓' : ''}</li>`; });
+      sec.topics.forEach(([id, title, lv]) => { h += `<li>${F.topics[id] ? `<a href="#t--${m.id}--${id}">${esc(title)}</a>` : `${esc(title)} <small style="color:var(--muted)">(planned)</small>`} ${levelChip(lv)}${P.done[id] ? ' ✓' : ''}</li>`; });
       h += '</ul>';
-      if (F.quizzes[quizKey(m, sec)]) h += `<p><a href="#/quiz/${quizKey(m, sec)}">✎ Section quiz</a></p>`;
+      if (F.quizzes[quizKey(m, sec)]) h += `<p><a href="#quiz--${m.id}--${sec.id}">✎ Section quiz</a></p>`;
     });
   });
   return h;
@@ -127,13 +127,13 @@ function topicPage(m, id) {
   const t = F.topics[id], ref = topicRefs(m).find(r => r.id === id);
   if (!t || !ref) return notFound();
   const errs = (F.errors[m.id] || []).filter(e => e.topics.includes(id));
-  let h = `<div class="crumb"><a href="#/m/${m.id}">${esc(m.title)}</a> › ${esc(ref.section.id)}. ${esc(ref.section.title)}</div>
+  let h = `<div class="crumb"><a href="#m--${m.id}">${esc(m.title)}</a> › ${esc(ref.section.id)}. ${esc(ref.section.title)}</div>
     <h1>${esc(ref.title)}</h1><p>${levelChip(ref.level)}${t.release ? `<span class="chip rel">Docs: ${esc(t.release)}</span>` : ''}</p>`;
   BLOCKS.forEach(([k, label]) => {
     let body = t[k];
     if (k === 'errors') {
       if (!errs.length && !body) return;
-      body = (body ? rich(body) : '') + (errs.length ? '<ul>' + errs.map(e => `<li><a href="#/errors/${m.id}/${e.id}">${esc(e.title)}</a> ${tagChip(e.tag)}</li>`).join('') + '</ul>' : '');
+      body = (body ? rich(body) : '') + (errs.length ? '<ul>' + errs.map(e => `<li><a href="#errors--${m.id}--${e.id}">${esc(e.title)}</a> ${tagChip(e.tag)}</li>`).join('') + '</ul>' : '');
     } else if (!body) return;
     else if (k === 'flow') body = flowHtml(body);
     else if (k === 'sources') body = '<ol>' + body.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>${s.note ? ` — ${esc(s.note)}` : ''}</li>`).join('') + '</ol>';
@@ -141,9 +141,9 @@ function topicPage(m, id) {
     h += `<section class="block b-${k}"><h2>${label}</h2>${body}</section>`;
   });
   const avail = written(m), i = avail.findIndex(r => r.id === id), prev = avail[i - 1], next = avail[i + 1];
-  h += `<div class="bar"><button class="btn ${P.done[id] ? '' : 'primary'}" id="doneBtn">${P.done[id] ? '✓ Completed (undo)' : 'Mark as complete'}</button><button class="btn" onclick="print()">Print</button>`;
-  if (F.quizzes[quizKey(m, ref.section)]) h += `<a class="btn" href="#/quiz/${quizKey(m, ref.section)}">Section quiz</a>`;
-  h += `</div><div class="pager"><span>${prev ? `<a href="#/t/${m.id}/${prev.id}">← ${esc(prev.title)}</a>` : ''}</span><span>${next ? `<a href="#/t/${m.id}/${next.id}">${esc(next.title)} →</a>` : ''}</span></div>`;
+  h += `<div class="bar"><button class="btn ${P.done[id] ? '' : 'primary'}" id="doneBtn">${P.done[id] ? '✓ Completed (undo)' : 'Mark as complete'}</button>${window.self === window.top ? '<button class="btn" onclick="print()">Print</button>' : ''}`;
+  if (F.quizzes[quizKey(m, ref.section)]) h += `<a class="btn" href="#quiz--${m.id}--${ref.section.id}">Section quiz</a>`;
+  h += `</div><div class="pager"><span>${prev ? `<a href="#t--${m.id}--${prev.id}">← ${esc(prev.title)}</a>` : ''}</span><span>${next ? `<a href="#t--${m.id}--${next.id}">${esc(next.title)} →</a>` : ''}</span></div>`;
   return { html: h, after() { $('#doneBtn').onclick = () => { if (P.done[id]) delete P.done[id]; else P.done[id] = Date.now(); save(); render(); }; } };
 }
 
@@ -179,7 +179,7 @@ function quizPage(title, crumb, qs, key) {
 function qaPage(m) {
   const qs = F.qa[m.id] || [];
   const tags = [...new Set(qs.flatMap(q => q.tags || []))].sort();
-  let h = `<div class="crumb"><a href="#/m/${m.id}">${esc(m.title)}</a></div><h1>${esc(m.title)}: Q&amp;A bank</h1><p class="lede">Easy-to-miss rules, support scenarios and interview questions. Open a question to see the answer. <a href="#/cards/${m.id}">Flashcard mode →</a></p>
+  let h = `<div class="crumb"><a href="#m--${m.id}">${esc(m.title)}</a></div><h1>${esc(m.title)}: Q&amp;A bank</h1><p class="lede">Easy-to-miss rules, support scenarios and interview questions. Open a question to see the answer. <a href="#cards--${m.id}">Flashcard mode →</a></p>
     <input class="filter" id="qaf" type="search" placeholder="Filter questions…"><div class="bar"><select id="qat" class="btn"><option value="">All tags</option>${tags.map(t => `<option>${esc(t)}</option>`).join('')}</select><span id="qac" style="color:var(--muted);font-size:14px"></span></div><div id="qal"></div>`;
   return { html: h, after() {
     const draw = () => {
@@ -196,7 +196,7 @@ function cardsPage(m) {
   const qs = (F.qa[m.id] || []).slice();
   if (!qs.length) return `<h1>Flashcards</h1><div class="status info">No questions yet.</div>`;
   let i = 0, flipped = false;
-  const h = `<div class="crumb"><a href="#/m/${m.id}">${esc(m.title)}</a></div><h1>${esc(m.title)}: Flashcards</h1><p class="lede">Tap the card to flip it. "Missed it" adds the card to Revise weak areas.</p>
+  const h = `<div class="crumb"><a href="#m--${m.id}">${esc(m.title)}</a></div><h1>${esc(m.title)}: Flashcards</h1><p class="lede">Tap the card to flip it. "Missed it" adds the card to Revise weak areas.</p>
     <div class="flash" id="fc" tabindex="0" role="button" aria-label="Flip card"></div>
     <div class="bar"><button class="btn" id="fprev">←</button><button class="btn" id="fmiss">Missed it</button><button class="btn primary" id="fgot">Knew it</button><button class="btn" id="fnext">→</button><button class="btn" id="fshuf">Shuffle</button><span id="fpos" style="color:var(--muted)"></span></div>`;
   return { html: h, after() {
@@ -223,8 +223,8 @@ function errorsPage(m, focus) {
   const topicTitle = id => (topicRefs(m).find(t => t.id === id) || {}).title || id;
   const card = e => `<article class="err" id="err-${e.id}"><h3>${esc(e.title)} ${tagChip(e.tag)}</h3>${e.message ? `<div class="msg">${esc(e.message)}</div>` : ''}<dl>
     <dt>Why</dt><dd>${rich(e.cause)}</dd><dt>Fix</dt><dd><ol>${e.fix.map(f => `<li>${rich(f)}</li>`).join('')}</ol></dd><dt>Prevent</dt><dd>${rich(e.prevention)}</dd>
-    <dt>Topics</dt><dd>${e.topics.map(t => F.topics[t] ? `<a href="#/t/${m.id}/${t}">${esc(topicTitle(t))}</a>` : esc(topicTitle(t))).join(', ')}</dd><dt>Sources</dt><dd>${srcLinks(e.sources)}</dd></dl></article>`;
-  const h = `<div class="crumb"><a href="#/m/${m.id}">${esc(m.title)}</a></div><h1>${esc(m.title)}: Errors and solutions</h1><p class="lede">Symptom → cause → fix → prevention. Each fix cites the Oracle doc that confirms it; anything not in the docs is tagged.</p>
+    <dt>Topics</dt><dd>${e.topics.map(t => F.topics[t] ? `<a href="#t--${m.id}--${t}">${esc(topicTitle(t))}</a>` : esc(topicTitle(t))).join(', ')}</dd><dt>Sources</dt><dd>${srcLinks(e.sources)}</dd></dl></article>`;
+  const h = `<div class="crumb"><a href="#m--${m.id}">${esc(m.title)}</a></div><h1>${esc(m.title)}: Errors and solutions</h1><p class="lede">Symptom → cause → fix → prevention. Each fix cites the Oracle doc that confirms it; anything not in the docs is tagged.</p>
     <input class="filter" id="ef" type="search" placeholder="Filter by message, symptom or cause…" value=""><p id="ec" style="color:var(--muted);font-size:14px"></p><div id="el"></div>`;
   return { html: h, after() {
     const draw = () => { const f = $('#ef').value.toLowerCase(); const l = list.filter(e => !f || strip([e.title, e.message, e.cause, e.fix.join(' '), e.prevention].join(' ')).toLowerCase().includes(f)); $('#ec').textContent = `${l.length} of ${list.length} entries`; $('#el').innerHTML = l.map(card).join(''); };
@@ -249,23 +249,25 @@ function searchPage(q) {
   const score = (title, text) => { const T = title.toLowerCase(), X = text.toLowerCase(); if (!words.every(w => T.includes(w) || X.includes(w))) return 0; return words.reduce((s, w) => s + (T.includes(w) ? 5 : 0) + (X.split(w).length - 1), 0); };
   const snip = text => { const X = text.toLowerCase(), at = Math.max(0, X.indexOf(words[0]) - 60); let s = esc(text.slice(at, at + 200)); words.forEach(w => { s = s.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), m => `<mark>${m}</mark>`); }); return (at ? '…' : '') + s + '…'; };
   mods().forEach(m => {
-    written(m).forEach(r => { const t = F.topics[r.id], text = strip(BLOCKS.map(([k]) => k === 'sources' ? '' : (Array.isArray(t[k]) ? t[k].flat().join(' ') : t[k] || '')).join(' ')); const s = score(r.title, text); if (s) hits.push({ s, kind: m.title + ' topic', title: r.title, href: `#/t/${m.id}/${r.id}`, text }); });
-    (F.errors[m.id] || []).forEach(e => { const text = strip([e.message, e.cause, e.fix.join(' ')].join(' ')); const s = score(e.title, text); if (s) hits.push({ s, kind: m.title + ' error', title: e.title, href: `#/errors/${m.id}/${e.id}`, text }); });
-    (F.qa[m.id] || []).forEach(x => { const text = strip(x.explain); const s = score(strip(x.q), text); if (s) hits.push({ s: s / 2, kind: m.title + ' Q&A', title: strip(x.q), href: `#/qa/${m.id}`, text }); });
+    written(m).forEach(r => { const t = F.topics[r.id], text = strip(BLOCKS.map(([k]) => k === 'sources' ? '' : (Array.isArray(t[k]) ? t[k].flat().join(' ') : t[k] || '')).join(' ')); const s = score(r.title, text); if (s) hits.push({ s, kind: m.title + ' topic', title: r.title, href: `#t--${m.id}--${r.id}`, text }); });
+    (F.errors[m.id] || []).forEach(e => { const text = strip([e.message, e.cause, e.fix.join(' ')].join(' ')); const s = score(e.title, text); if (s) hits.push({ s, kind: m.title + ' error', title: e.title, href: `#errors--${m.id}--${e.id}`, text }); });
+    (F.qa[m.id] || []).forEach(x => { const text = strip(x.explain); const s = score(strip(x.q), text); if (s) hits.push({ s: s / 2, kind: m.title + ' Q&A', title: strip(x.q), href: `#qa--${m.id}`, text }); });
   });
-  F.glossary.forEach(g => { const s = score(g.term, strip(g.def)); if (s) hits.push({ s: s * 1.5, kind: 'Glossary', title: g.term, href: `#/glossary/${slug(g.term)}`, text: strip(g.def) }); });
+  F.glossary.forEach(g => { const s = score(g.term, strip(g.def)); if (s) hits.push({ s: s * 1.5, kind: 'Glossary', title: g.term, href: `#glossary--${slug(g.term)}`, text: strip(g.def) }); });
   hits.sort((a, b) => b.s - a.s);
   return `<h1>Search: ${esc(q)}</h1><p class="lede">${hits.length} result${hits.length === 1 ? '' : 's'}</p>` + hits.slice(0, 60).map(x => `<div class="hit"><small>${esc(x.kind)}</small><br><a href="${x.href}"><b>${esc(x.title)}</b></a><div>${snip(x.text)}</div></div>`).join('');
 }
 
 function revisePage() {
   const ids = P.wrong, qs = allQuestions().filter(q => ids[q.id]);
-  return quizPage('Revise weak areas', '<div class="crumb"><a href="#/">Dashboard</a></div>', qs, null);
+  return quizPage('Revise weak areas', '<div class="crumb"><a href="#">Dashboard</a></div>', qs, null);
 }
-const notFound = () => '<h1>Page not found</h1><p><a href="#/">Back to the dashboard</a></p>';
+const notFound = () => '<h1>Page not found</h1><p><a href="#">Back to the dashboard</a></p>';
 
 // ---------- router ----------
-const route = () => decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/').filter(Boolean);
+// Hashes use only letters, digits and '--' separators (#t--gl--gl-1b-1) so claude.ai keeps them in the address bar.
+const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boolean);
+let searchQ = '';
 function render() {
   const r = route(); document.body.classList.remove('nav-open');
   let out;
@@ -274,12 +276,12 @@ function render() {
     case undefined: out = dashboard(); break;
     case 'm': out = m ? modulePage(m) : notFound(); break;
     case 't': out = m ? topicPage(m, r[2]) : notFound(); break;
-    case 'quiz': { const sec = m && m.sections.find(s => s.id === r[2]); out = sec ? quizPage(`${sec.id}. ${sec.title}: quiz`, `<div class="crumb"><a href="#/m/${m.id}">${esc(m.title)}</a></div>`, F.quizzes[quizKey(m, sec)] || [], quizKey(m, sec)) : notFound(); break; }
+    case 'quiz': { const sec = m && m.sections.find(s => s.id === r[2]); out = sec ? quizPage(`${sec.id}. ${sec.title}: quiz`, `<div class="crumb"><a href="#m--${m.id}">${esc(m.title)}</a></div>`, F.quizzes[quizKey(m, sec)] || [], quizKey(m, sec)) : notFound(); break; }
     case 'qa': out = m ? qaPage(m) : notFound(); break;
     case 'cards': out = m ? cardsPage(m) : notFound(); break;
     case 'errors': out = m ? errorsPage(m, r[2]) : notFound(); break;
     case 'glossary': out = glossaryPage(r[1]); break;
-    case 'search': out = searchPage(r.slice(1).join('/')); break;
+    case 'search': out = searchQ ? searchPage(searchQ) : '<h1>Search</h1><p>Type in the search box above.</p>'; break;
     case 'revise': out = revisePage(); break;
     default: out = notFound();
   }
@@ -294,7 +296,7 @@ function render() {
 function loadAll(files) {
   return files.reduce((p, f) => p.then(() => new Promise(res => { const s = document.createElement('script'); s.src = f; s.onload = res; s.onerror = () => { console.error('Could not load ' + f); res(); }; document.body.appendChild(s); })), Promise.resolve());
 }
-$('#searchForm').onsubmit = e => { e.preventDefault(); const q = $('#q').value.trim(); if (q) location.hash = '#/search/' + encodeURIComponent(q); };
+$('#searchForm').onsubmit = e => { e.preventDefault(); const q = $('#q').value.trim(); if (!q) return; searchQ = q; if (location.hash === '#search') render(); else location.hash = '#search'; };
 $('#menuBtn').onclick = () => document.body.classList.toggle('nav-open');
 $('#themeBtn').onclick = () => { const dark = document.documentElement.dataset.theme !== 'dark'; document.documentElement.dataset.theme = dark ? 'dark' : 'light'; LS.set('ffa-theme', dark ? 'dark' : 'light'); };
 window.addEventListener('hashchange', render);
