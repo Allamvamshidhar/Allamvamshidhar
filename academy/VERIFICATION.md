@@ -333,3 +333,14 @@ Sources: Using Receivables Credit to Cash (faofc) and Implementing Receivables C
 | Errors cm-bu-not-available, cm-bank-account-not-visible, cm-import-too-many-records | Same pages as above | Supported |
 
 Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are deferred to the Receivables module (approved scope).
+
+## Cash Management 1C (bank statements, external transactions)
+
+| Claim | Source | Status |
+|---|---|---|
+| Formats, extensions, retrieve/load/import phases, prerequisites, SFTP_GET/HTTPS GET, Load and Import Bank Statement parameters, Statement ID and intraday rules | faofc: How You Process Electronic Bank Statements | Supported |
+| Load Error / Import Error / Import Warning, Retry behaviour, troubleshooting Q&A (duplicates, code maps, balance codes) | faofc: Overview of Bank Statement Processing and Troubleshooting | Supported |
+| Spreadsheet statement import rules, balance codes CLAV/CLBD/OPAV/OPBD, CE_TRX_TYPE values, whole-import failure after load | faofc: How Bank Statements Import Data is Processed | Supported |
+| External transaction sources, difference accounts by matching type, conversion rate type, opt-in Assign User Exchange Rate | faofc: Overview of External Cash Transactions | Supported |
+| External transactions import and Correct Import Errors | faofc: How External Transactions Import Data is Processed | Supported |
+| 8 errors (cm-stmt-duplicate … cm-ext-trx-import-errors) | Same pages | Supported |

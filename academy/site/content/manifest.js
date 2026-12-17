@@ -16,5 +16,7 @@ window.FFA_MANIFEST = [
   'content/cm/module.js',
   'content/cm/1a-1b-banks.js',
   'content/cm/quiz-1A-1B.js',
+  'content/cm/1c-statements.js',
+  'content/cm/quiz-1C.js',
   'content/cm/errors.js',
 ];
