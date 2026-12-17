@@ -37,5 +37,7 @@ FFA.glossary.push(
   { term: 'Encumbrance', def: 'An amount set aside for a future expense: a requisition (commitment) or purchase order (obligation). Tracked as an encumbrance balance type, separate from actuals.', source: FFA.S('faups', 'Overview of Budgetary Control and Encumbrance Accounting') },
   { term: 'Ledger set', def: 'A group of ledgers that share a chart of accounts and calendar, processed or reported together (open periods, translation, Close Monitor, reporting-only consolidation).', source: FFA.S('faugl', 'Overview of Close Monitor') },
   { term: 'Accounting method', def: 'The subledger accounting method: the set of rules that turns subledger transactions into journal entries for a ledger, for example standard accrual.', source: IS('How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets', 'how-charts-of-accounts-ledgers-legal-entities-and-business-units.html#s20035557') },
+  { term: 'Accounting Scenario', def: 'The predefined value set that holds budget names such as Budget 2027 or Forecast. Each value becomes a member of the Scenario dimension in the GL balances cubes.', source: FFA.S('faigl', 'Considerations for GL Balance Cube Dimension Values That Are Customer-Specific') },
+  { term: 'Smart View', def: 'The Excel add-in used to query GL balances cubes ad hoc, for example budget vs actual by account and period.', source: FFA.S('faugl', 'Overview of Budget Uploads') },
 );
 })();

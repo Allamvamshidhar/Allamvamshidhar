@@ -56,3 +56,10 @@ _Phase (e) will record 20 random facts checked against their sources._
 | Foreign currency encumbrance journals: "How Journals Are Imported" says they can be imported; error EC10 says they can't be created in a foreign currency | Conflict in FAUGL 26D; both shown in gl-1b-17 |
 | Predefined encumbrance types (Commitment, Obligation) | ⚠ Unverified — field knowledge |
 | Glossary "GL balances cube … one per chart of accounts and calendar" | To confirm at gl-1h-1 |
+
+## 1E GL budgets (gl-1e-1 to 1e-3)
+- All facts cite faugl Budget Uploads chapter (Overview, Flat File, How Processed, Spreadsheet, Correct Errors, Change to Zero, Inquire on Detail Balances), faigl customer-specific cube dimension values, faups Load Budgets / Loading Budget from EPM / Budget Scenario.
+- Skipped: faups "Set Up Financials Cloud for Loading Budget from EPM" (title not resolved in TOC; not needed).
+- Not stated: BUDGET_AMOUNT doc text reads "for account types, expense and assets" (ambiguous); course says only "the amount".
+- Errors budget-period-closed and budget-scenario-missing are written from documented rules, not from a quoted error message.
+- Glossary: Smart View definition ("Excel add-in") to re-cite from the Smart View topic in 1H.

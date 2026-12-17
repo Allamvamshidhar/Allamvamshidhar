@@ -5,8 +5,8 @@ window.FFA_MANIFEST = [
   'content/gl/module.js',
   'content/gl/1a-foundations.js',
   'content/gl/1b-journals.js', 'content/gl/1b-journals-2.js', 'content/gl/1b-journals-3.js', 'content/gl/1b-journals-4.js',
-  'content/gl/1c-close.js', 'content/gl/1d-intercompany.js',
-  'content/gl/quiz-1B.js', 'content/gl/quiz-1C.js', 'content/gl/quiz-1D.js',
+  'content/gl/1c-close.js', 'content/gl/1d-intercompany.js', 'content/gl/1e-budgets.js',
+  'content/gl/quiz-1B.js', 'content/gl/quiz-1C.js', 'content/gl/quiz-1D.js', 'content/gl/quiz-1E.js',
   'content/gl/errors.js',
   'content/gl/qa.js',
 ];

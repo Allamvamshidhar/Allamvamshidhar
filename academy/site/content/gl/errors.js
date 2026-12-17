@@ -144,5 +144,15 @@ FFA.errors.gl.push(
     fix: ['Run translation once for the new balancing segment value to set its initial period.', 'Later runs for all values will include it.'],
     prevention: 'Add translation of new companies to the new-entity checklist.',
     topics: ['gl-1c-6'], sources: [FFA.S('faugl', 'How General Ledger Account Balances Are Translated')] },
+  { id: 'budget-period-closed', title: 'Budget rows rejected for the period',
+    cause: 'Budget data can be loaded only to Never Opened, Future Enterable and Open periods; the row names a Closed or Permanently Closed period, or a ledger with another chart of accounts in the same run.',
+    fix: ['Read the Validate and Upload Budgets log and output for the failing rows.', 'Open Correct Budget Import Errors on the General Accounting Dashboard and search by run name.', 'Change the period, or open the period, then resubmit.', 'Split ledgers with different charts of accounts into separate runs.'],
+    prevention: 'Load budgets before periods are closed; keep one chart of accounts per run name.',
+    topics: ['gl-1e-1'], sources: [FFA.S('faugl', 'Import Budget Data from a Flat File'), FFA.S('faugl', 'How General Ledger Budget Balance Import Data Is Processed')] },
+  { id: 'budget-scenario-missing', title: 'Budget name not found or missing from the cube',
+    cause: 'The BUDGET_NAME isn\'t a value in the Accounting Scenario value set, or the value was added after the cubes were created and Create Scenario Dimension Members wasn\'t run.',
+    fix: ['Add the budget name to the Accounting Scenario value set.', 'Run Create Scenario Dimension Members.', 'Reload the budget.', 'Check the result in Smart View or Financial Reporting.'],
+    prevention: 'Create budget scenarios before the first ledger, or right after adding a new budget name.',
+    topics: ['gl-1e-1', 'gl-1e-3'], sources: [FFA.S('faigl', 'Considerations for GL Balance Cube Dimension Values That Are Customer-Specific'), FFA.S('faugl', 'Import Budget Data from a Flat File')] },
 );
 })();
