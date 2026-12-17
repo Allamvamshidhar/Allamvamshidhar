@@ -1,0 +1,19 @@
+// Section quiz for FA 1C.
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src });
+FFA.quizzes['fa/1C'] = [
+  Q('q-fa-1c-001', 'fa-1c-1', 'basic', 'In the period an asset was added, what financial information can you change?', ['Only cost', 'All of it', 'Only life', 'Nothing'], 1, 'Later periods allow a listed set of fields.', 'faalm', 'Guidelines for Changing Financial and Depreciation Information'),
+  Q('q-fa-1c-002', 'fa-1c-1', 'intermediate', 'After depreciation has run, an expensed adjustment does what?', ['Spreads over remaining life', 'Takes the whole difference in the current period', 'Changes cost only', 'Reverses depreciation'], 1, 'Amortized adjustments spread forward.', 'faalm', 'Adjustments'),
+  Q('q-fa-1c-003', 'fa-1c-1', 'advanced', 'You amortized an adjustment on an asset. Can a later adjustment on it in the same book be expensed?', ['Yes', 'No', 'Only in the tax book', 'Only for category changes'], 1, 'Once amortized, future adjustments can\'t be expensed.', 'faalm', 'Adjustments'),
+  Q('q-fa-1c-004', 'fa-1c-1', 'intermediate', 'You change one asset\'s category. Do its depreciation rules change to the new category\'s defaults?', ['Yes, automatically', 'No, change them manually', 'Only life changes', 'Only in tax books'], 1, 'A mass change can inherit the new rules.', 'faalm', 'Change Categories'),
+  Q('q-fa-1c-005', 'fa-1c-1', 'basic', 'When can you delete an asset?', ['Any time', 'In the period added, before accounting', 'After retirement', 'Only group assets'], 1, 'Group assets can be disabled, not deleted.', 'faalm', 'How can I delete an asset?'),
+  Q('q-fa-1c-006', 'fa-1c-2', 'intermediate', 'Which source line transfer is NOT allowed?', ['CIP to capitalized', 'Capitalized to CIP', 'Expensed to capitalized', 'Expensed to expensed'], 2, 'Expensed lines stay with expensed assets.', 'faalm', 'Source Line Transfers'),
+  Q('q-fa-1c-007', 'fa-1c-2', 'intermediate', 'Moving 28,000 freight from a CIP asset to a capitalized asset debits which account?', ['CIP Cost', 'Asset Cost', 'Asset Clearing', 'Depreciation Expense'], 1, 'CR CIP Cost.', 'faalm', 'Transfer Source Lines from CIP Assets to Capitalized Assets', 'Vision India freight split.'),
+  Q('q-fa-1c-008', 'fa-1c-3', 'advanced', 'For a table method, when is depreciation missed during a suspension caught up?', ['On resume', 'In the last period of the asset\'s life', 'At year end', 'Never'], 1, 'The life includes the periods not depreciated.', 'faalm', 'Guidelines for Suspending and Resuming Depreciation'),
+  Q('q-fa-1c-009', 'fa-1c-3', 'intermediate', 'What does unplanned depreciation NOT change?', ['NBV', 'Accumulated depreciation', 'Asset cost', 'Year-to-date depreciation'], 2, 'It adjusts NBV without affecting cost.', 'faalm', 'Unplanned Depreciation'),
+  Q('q-fa-1c-010', 'fa-1c-3', 'advanced', 'Which asset can take unplanned depreciation?', ['One using a table-based method', 'One shared between balancing segments', 'One using straight line in one balancing segment', 'One about to be prior-period retired'], 2, 'The others are restricted.', 'faalm', 'Unplanned Depreciation'),
+  Q('q-fa-1c-011', 'fa-1c-3', 'intermediate', 'Units of production depreciation for a period equals:', ['Cost ÷ life', '(Production ÷ capacity) × recoverable cost', 'NBV × rate', 'Capacity × cost'], 1, 'Time is ignored.', 'faalm', 'Units of Production Depreciation'),
+  Q('q-fa-1c-012', 'fa-1c-4', 'basic', 'Which mass adjustment posting status is processed by Post Mass Financial Transactions?', ['New', 'On Hold', 'Post', 'Error'], 2, 'Errors can be set to Delete.', 'faalm', 'How Fixed Asset Mass Adjustments Import Data Is Processed'),
+];
+})();

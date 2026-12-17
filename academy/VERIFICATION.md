@@ -948,3 +948,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Assets at receipt needs the PO to be created after an opt-in cut-off date (How Oracle Receiving Source Lines Are Imported). The opt-in itself is covered in section 3.
 - GASB 34 expense-to-asset clearing is a public sector case. It is summarized in 1B.3 and not developed further.
 - Errors added: fa-post-no-book, fa-post-lines-failed, fa-rc-init-missing-asset. Each fix comes from an Oracle 26D page.
+
+## Fixed Assets 1C
+
+- **Conflicting Oracle pages.** "Source Lines" says feeder-system source lines can't be changed at all. "Update Source Lines" allows the description, and on CIP assets the line amount. 1C.2 follows the more detailed page and says so.
+- The unplanned depreciation and freight transfer examples use Oracle's figures (EUR press of 120,000; USD 28,000 freight). Only company names were changed.
+- Errors added: fa-massadj-deprn, fa-massadj-rows-error.
