@@ -1,0 +1,235 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/get-help-FA.html#PREFACE_FA
+Overview of Define Oracle Fusion Accounting Hub Configuration for Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-define-oracle-fusion-accounting-hub-configuration.html#s20035709
+Create an Oracle Accounting Hub Cloud Rapid Implementation Project	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-an-oracle-accounting-hub-cloud-rapid-implementation.html#s20035789
+Overview of Oracle Accounting Hub Cloud Features	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-oracle-accounting-hub-cloud-features.html#s20032075
+How Oracle Accounting Hub Cloud Works	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-oracle-accounting-hub-cloud-works.html#s20032076
+Overview of Accounting Configuration Offerings	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-accounting-configuration-offerings.html#s20032645
+Overview of Implementation Options for Oracle Accounting Hub Cloud	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-implementation-options-for-oracle-accounting-hub.html#s20033251
+Setup Data Import and Export for Oracle Accounting Hub Cloud	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/setup-data-import-and-export-for-oracle-accounting-hub-cloud.html#s20036011
+Overview of Implementing Financials	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-implementing-financials.html#s20066347
+Overview of Enterprise Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-enterprise-structures.html#s20067050
+Overview of Common Financials Configuration for Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-common-financials-configuration-for-rapid.html#s20067051
+Overview of Initial Configuration with the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-initial-configuration-with-the-enterprise-structures.html#s20067053
+What happens if I don't use the Enterprise Structures Configurator to set up my enterprise structures?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-happens-if-i-don-t-use-the-enterprise-structures.html#s20032844
+What's an ultimate holding company?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-s-an-ultimate-holding-company.html#s20032083
+Define Enterprises	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/define-enterprises.html#s20029876
+Enterprise Information for Non-HCM Users	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/enterprise-information-for-non-hcm-users.html#s20032753
+Overview of Legal Jurisdictions and Authorities	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-legal-jurisdictions-and-authorities.html#s20067054
+Overview of Geographies	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-geographies.html#s20058178
+Overview of Legal Entities	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-legal-entities.html#s20067056
+Overview of Financial Reporting Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-financial-reporting-structure.html#s20066748
+Overview of Chart of Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-chart-of-accounts.html#s20066752
+Chart of Accounts Structures and Instances	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/chart-of-accounts-structures-and-instances.html#s20033869
+Overview of Creating and Configuring Chart of Accounts Structure and Instances	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-creating-and-configuring-chart-of-accounts-structure.html#s20066754
+How can I use future accounting segments?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-use-future-accounting-segments.html#s20032053
+Overview of Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-value-sets.html#s20066753
+Overview of Trees	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-trees.html#s20030937
+Overview of Managing Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-managing-account-hierarchies.html#s20066960
+Overview of Maintaining Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-maintaining-account-hierarchies.html#s20066962
+How can I manage and review account hierarchies?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-manage-and-review-account-hierarchies.html#s20045257
+When do I manually submit row and column flattening for tree versions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/when-do-i-manually-submit-row-and-column-flattening-for-tree.html#s20047639
+Overview of Managing Tree Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-managing-tree-structures.html#s20066964
+Tree Labels	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/tree-labels.html#s20030938
+Overview of Managing Tree Versions	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-managing-tree-versions.html#s20067019
+Segment Labels	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/segment-labels.html#s20032046
+Example of Segment Labels	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/example-of-segment-labels.html#s20032031
+Overview of Balancing Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-balancing-segments.html#s20067020
+Examples of Segment Value Inheritance	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/examples-of-segment-value-inheritance.html#s20032051
+How can I change segments in an existing chart of accounts structure?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-change-segments-in-an-existing-chart-of-accounts.html#s20032359
+Overview of Deploying Flexfield	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-deploying-flexfield.html#s20067027
+Overview of Creating Cross-Validation Rules in a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-creating-cross-validation-rules-in-a-spreadsheet.html#s20067029
+Overview of Managing Cross-Validation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-managing-cross-validation-rules.html#s20067028
+Segment Rules and Account Rules for Chart of Accounts Mapping	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/segment-rules-and-account-rules-for-chart-of-accounts-mapping.html#s20034181
+What's the difference between mapping with segment rules and mapping with account rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-s-the-difference-between-mapping-with-segment-rules-and.html#s20032050
+When do account rules override segment rules in a chart of accounts mapping?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/when-do-account-rules-override-segment-rules-in-a-chart-of.html#s20032148
+Overview of Defining Calendars	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-defining-calendars.html#s20067030
+How can I identify errors in my accounting calendar?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-identify-errors-in-my-accounting-calendar.html#s20030142
+What's the difference between calendar and fiscal period naming?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-s-the-difference-between-calendar-and-fiscal-period-naming.html#s20030125
+When do I update an existing calendar?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/when-do-i-update-an-existing-calendar.html#s20030150
+What happens if I upgrade my calendar from Oracle E-Business Suite Release 12?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-happens-if-i-upgrade-my-calendar-from-oracle-e-business.html#s20034179
+Considerations for Defining Currencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/considerations-for-defining-currencies.html#s20033496
+Euro Currency Derivation	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/euro-currency-derivation.html#s20033495
+When do I create or enable currencies?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/when-do-i-create-or-enable-currencies.html#s20029408
+What's the difference between precision, extended precision, and minimum accountable unit for a currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-s-the-difference-between-precision-extended-precision-and.html#s20029407
+Guidelines for Creating Conversion Rate Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/guidelines-for-creating-conversion-rate-types.html#s20030273
+Examples of Using Conversion Rate Types in a Journal	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/examples-of-using-conversion-rate-types-in-a-journal.html#s20030654
+What's the difference between spot, corporate, user, and fixed rate types?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-s-the-difference-between-spot-corporate-user-and-fixed-rate.html#s20030643
+What's a statistical unit currency type?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-s-a-statistical-unit-currency-type.html#s20033494
+Overview of GL Currency Rates Upload	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-gl-currency-rates-upload.html#s20049931
+Update Currency Rates	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/update-currency-rates.html#s20034196
+Overview of Ledger and Subledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-ledger-and-subledgers.html#s20067188
+What happens if I change the cumulative translation adjustment account?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-happens-if-i-change-the-cumulative-translation-adjustment.html#s20032355
+What happens if I change the retained earnings account?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-happens-if-i-change-the-retained-earnings-account.html#s20032350
+Overview of Accounting Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-accounting-configuration.html#s20067192
+Overview of Dimension Values in Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-dimension-values-in-reporting.html#s20067194
+How can I inquire on translated balances?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-inquire-on-translated-balances.html#s20034915
+When do I rebuild the GL balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/when-do-i-rebuild-the-gl-balances-cubes.html#s20034919
+How can I refresh balances in the GL balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-refresh-balances-in-the-gl-balances-cubes.html#s20034916
+Assign Legal Entities and Balancing Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/assign-legal-entities-and-balancing-segments.html#s20034225
+Overview of General Ledger Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-general-ledger-security.html#s20067196
+When does security take effect on chart of accounts value sets for balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/when-does-security-take-effect-on-chart-of-accounts-value-sets.html#s20035994
+What happens when changes are made to an account hierarchy that's referenced in segment value security rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-happens-when-changes-are-made-to-an-account-hierarchy-that.html#s20049890
+How can I secure the data in GL balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-secure-the-data-in-gl-balances-cubes.html#s20034913
+How Balances for Reporting Currencies Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-balances-for-reporting-currencies-are-calculated.html#s20030211
+Examples of Ledger Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/examples-of-ledger-sets.html#s20027937
+Overview of Accounting and Reporting Sequences	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-accounting-and-reporting-sequences.html#s20046649
+How to Define Journal Sequences Manually	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-to-define-journal-sequences-manually.html#s20046655
+What happens when I enable sequencing in the rapid implementation spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-happens-when-i-enable-sequencing-in-the-rapid.html#s20046683
+Create Journal Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/example-of-creating-journal-approval-rules.html#s20062164
+Considerations for Defining Journal Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/considerations-for-defining-journal-approval-rules.html#s20030743
+Create an AutoPost Criteria Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-an-autopost-criteria-set.html#s20026799
+Examples of Manually Running the AutoPost Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/examples-of-manually-running-the-autopost-process.html#s20026791
+How can I run the AutoPost process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-run-the-autopost-process.html#s20026787
+How can I identify errors that occurred during the AutoPost process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-identify-errors-that-occurred-during-the-autopost.html#s20026785
+Why didn't the AutoPost process post journal batches as expected?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/why-didn-t-the-autopost-process-post-journal-batches-as-expected.html#s20027237
+Journal Reversals	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/journal-reversals.html#s20067786
+Overview of Clearing Accounts Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-clearing-accounts-reconciliation.html#s20067199
+Overview of Period Close	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-period-close.html#s20067201
+Create an Allocation Rule and Generate Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/example-of-creating-an-allocation-rule-and-generating.html#s20062165
+Overview of Allocation and Periodic Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-allocation-and-periodic-entries.html#s20067202
+Overview of Recurring Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-recurring-entries.html#s20067238
+Overview of Using Calculation Manger	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-using-calculation-manger.html#s20067240
+How can I access the Calculation Manager?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-access-the-calculation-manager.html#s20033475
+How can I create a folder in the Custom View?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-create-a-folder-in-the-custom-view.html#s20033480
+How can I rename a folder in the Custom View?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-rename-a-folder-in-the-custom-view.html#s20033482
+How can I migrate allocation rules from one environment to another?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-migrate-allocation-rules-from-one-environment-to.html#s20066504
+Overview of Allocation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-allocation-rules.html#s20067242
+Edit an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/edit-an-allocation-rule.html#s20036072
+Print an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/print-an-allocation-rule.html#s20036076
+How can I open an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-open-an-allocation-rule.html#s20036071
+How can I save an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-save-an-allocation-rule.html#s20036075
+How can I save an allocation rule with a different name?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-save-an-allocation-rule-with-a-different-name.html#s20036074
+How can I delete an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-delete-an-allocation-rule.html#s20036069
+Overview of Allocation Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-allocation-rule-sets.html#s20067243
+Copy an Allocation Rule Set to Another Application	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/copy-an-allocation-rule-set-to-another-application.html#s20041653
+Save an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/save-an-allocation-rule-set.html#s20041654
+Save an Allocation Rule Set with a Different Name	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/save-an-allocation-rule-set-with-a-different-name.html#s20041657
+Delete an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/delete-an-allocation-rule-set.html#s20041658
+Refresh Allocation Rules or Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/refresh-allocation-rules-or-rule-sets.html#s20041659
+Change Owner of an Allocation Rule or Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/change-owner-of-an-allocation-rule-or-rule-set.html#s20041668
+How can I open an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-open-an-allocation-rule-set.html#s20036073
+How can I open an allocation rule within an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-open-an-allocation-rule-within-an-allocation-rule-set.html#s20036077
+How can I remove an allocation rule from an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-remove-an-allocation-rule-from-an-allocation-rule-set.html#s20036079
+Overview of Point of View and Allocation Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-point-of-view-and-allocation-components.html#s20067244
+How can I open a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-open-a-point-of-view-or-allocation-component.html#s20043676
+How can I save a point of view or allocation component ?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-save-a-point-of-view-or-allocation-component.html#s20043708
+How can I copy and paste a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-copy-and-paste-a-point-of-view-or-allocation-component.html#s20043707
+How can I delete a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-delete-a-point-of-view-or-allocation-component.html#s20043675
+Generate Allocations and Periodic Entries Manually	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/generate-allocations-and-periodic-entries-manually.html#s20030740
+Overview of Revaluations	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-revaluations.html#s20067246
+Overview of Oracle Accounting Hub Cloud	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-oracle-accounting-hub-cloud.html#s20060419
+Accounting Transformations	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accounting-transformations.html#s20060430
+How You Analyze Source Systems	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-you-analyze-source-systems.html#s20060466
+Register a Source System	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/register-a-source-system.html#s20062172
+Register a Source System Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/register-a-source-system-using-a-spreadsheet.html#s20060503
+Considerations for Registering a Source System	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/considerations-for-registering-a-source-system.html#s20060575
+Accounting Event Model	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accounting-event-model.html#s20060599
+Accounting Sources	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accounting-sources.html#s20031133
+Accounting Attribute Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accounting-attribute-assignments.html#s20060657
+Manage Transaction Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/manage-transaction-objects.html#s20076287
+Create an Accounting Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-an-accounting-method.html#s20062183
+Accounting Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accounting-method.html#s20031093
+Create a Journal Entry Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-journal-entry-rule-set.html#s20062180
+Subledger Journal Entry Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/subledger-journal-entry-rule-set.html#s20031081
+Create a Journal Line Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-a-journal-line-rule.html#s20062175
+Journal Line Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/journal-line-rules.html#s20030802
+Create Account Rules and Mapping Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-account-rules-and-mapping-set.html#s20062176
+Account Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/account-rules.html#s20030741
+How You Define Account Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-you-define-account-rules.html#s20031777
+Mapping Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/mapping-sets.html#s20034399
+How You Define Mapping Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-you-define-mapping-sets.html#s20034400
+Import Subledger Accounting Mappings	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/import-subledger-accounting-mappings.html#s20069015
+Create Description Rules and a User-Defined Formula	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-description-rules-and-a-user-defined-formula.html#s20062177
+Description Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/description-rules.html#s20031105
+Examples of Creating Condition	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/examples-of-creating-condition.html#s20030798
+Create a User-Defined Formula	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-a-user-defined-formula.html#s20062187
+Manage User-Defined Formulas	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/manage-user-defined-formulas.html#s20051983
+Supporting References	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/supporting-references.html#s20031102
+Create Supporting References	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-supporting-references.html#s20062178
+Assign Supporting References	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/assign-supporting-references.html#s20077555
+View and Delete Supporting Reference Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/view-and-delete-supporting-reference-assignments.html#s20077557
+Considerations for Supporting Reference Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/considerations-for-supporting-reference-assignments.html#s20030270
+Considerations for Migrating Accounting Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/considerations-for-migrating-accounting-rules.html#s20034053
+Security for Accounting Transformations in Accounting Hub	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/security-for-accounting-transformations-in-accounting-hub.html#s20060668
+How Subledger Journal Entries are Created and Processed in Accounting Hub	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-subledger-journal-entries-are-created-and-processed-in.html#s20060675
+What's the character limit for supporting reference values?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-s-the-character-limit-for-supporting-reference-values.html#s20074813
+Why can't I assign some account rules to a rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/why-can-t-i-assign-some-account-rules-to-a-rule-set.html#s20074816
+Can I delete a source that's no longer used in accounting rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/can-i-delete-a-source-that-s-no-longer-used-in-accounting-rules.html#s20074827
+How can I use a mapping set across subledger applications?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-use-a-mapping-set-across-subledger-applications.html#s20074823
+Can I restrict access by subledger application?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/can-i-restrict-access-by-subledger-application.html#s20074836
+Overview of Manage Subledger Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-manage-subledger-accounting.html#s20033828
+Upload Transaction Data for Accounting Hub	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/upload-transaction-data-for-accounting-hub.html#s20060521
+Advanced Features for Importing Transaction Data to Accounting Hub	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/advanced-features-for-importing-transaction-data-to-accounting.html#s20067934
+Validations for the Import Accounting Transactions Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/validations-for-the-import-accounting-transactions-process.html#s20067828
+Ledger Derivation Rules for Accounting Hub Transaction Import	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/ledger-derivation-rules-for-accounting-hub-transaction-import.html#u30260207
+Overview of Accounting Hub Maintenance	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-accounting-hub-maintenance.html#s20071650
+Run the Accounting Hub Maintenance Process to Delete Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/run-the-accounting-hub-maintenance-process-to-delete.html#s20071659
+Sweep Accounting Hub Transactions to Next Open Period	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/sweep-accounting-hub-transactions-to-next-open-period-0.html#u30252188
+Subledger Accounting Options for Accounting Hub	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/subledger-accounting-options-for-accounting-hub.html#s20073813
+Advanced Event Model Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/advanced-event-model-configuration.html#advanced_event_model_configuration
+How You Submit Accounting Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-you-submit-accounting-process.html#s20033619
+Tips to Improve Accounting Performance	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/tips-to-improve-accounting-performance.html#s20080352
+Create Accounting Execution Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-accounting-execution-report.html#s20033839
+Diagnose Subledger Accounting Event Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/diagnose-subledger-accounting-event-data.html#s20034401
+Automatically Prepare Large Volume Transactions for Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/automatic-preparation-for-large-volume-transactions.html#u30256340
+Create Accounting for Multiple Ledger Processing in Accounting Automation	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-accounting-for-multiple-ledgers-in-accounting-automation.html#u30260210
+Post Subledger Transactions to the General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/post-subledger-transactions-to-the-general-ledger.html#s20034678
+How You Manage Subledger Journal Adjustments	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-you-manage-subledger-journal-adjustments.html#s20030272
+How You Create a Manual Subledger Journal Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-you-create-a-manual-subledger-journal-entry.html#s20030252
+Exception-Based Approvals for Manual Subledger Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/exception-based-approvals-for-manual-subledger-entries.html#u30252173
+Automatic Posting After Approval of Manual Subledger Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/automatic-posting-after-approval-of-manual-subledger-entries.html#u30260209
+Guidelines for Validating a Third-Party Control Account	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/guidelines-for-validating-a-third-party-control-account.html#s20030337
+How Foreign Currency Journals are Balanced	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-foreign-currency-journals-are-balanced.html#u30239870
+Overview of Subledger Journal Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-subledger-journal-entry.html#s20030245
+Guidelines for Reviewing a Subledger Journal Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/guidelines-for-reviewing-a-subledger-journal-entry.html#s20031228
+Analyze Journal Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/analyze-journal-entry.html#s20079389
+Projected Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/projected-balances.html#s20031239
+Manage Accounting Reversals	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/manage-accounting-reversals.html#s20041646
+Correct Accounting Hub Transaction Data for Invalid Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/correct-accounting-hub-transaction-data-for-invalid-entries.html#s20060532
+Adjust Supporting Reference Initial Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/adjust-supporting-reference-initial-balances.html#s20035471
+Update Subledger Accounting Balances Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/update-subledger-accounting-balances-process.html#s20035470
+Carry Forward Subledger Accounting Balances Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/carry-forward-subledger-accounting-balances-process.html#s20035668
+Opt Out of Supporting Reference Balance Maintenance	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/opt-out-of-supporting-reference-balance-maintenance.html#u30260205
+Accounting Class Usages	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accounting-class-usages.html#s20035482
+Accrual Reversals in Accounting Hub	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accrual-reversals-in-accounting-hub.html#s20071735
+Examples of Accrual Reversal	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/examples-of-accrual-reversal.html#s20058383
+How You Submit the Create Accrual Reversal Accounting Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-you-submit-the-create-accrual-reversal-accounting-process.html#s20058386
+Multiperiod Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/multiperiod-accounting.html#s20056451
+Example of Multiperiod Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/example-of-multiperiod-accounting.html#s20056452
+Considerations for Multiperiod Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/considerations-for-multiperiod-accounting.html#s20056453
+Overview of Sequencing of Accounting Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-sequencing-of-accounting-entries.html#s20035479
+Subledger Accounting Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/subledger-accounting-profile-options.html#s20041639
+Transaction Reversal	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/transaction-reversal.html#s20069039
+Oracle Fusion Subledger Accounting Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/oracle-fusion-subledger-accounting-predefined-reports.html#s20047329
+Subledger Accounting Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/subledger-accounting-subject-areas-folders-and-attributes.html#s20047330
+Access the Create Multiperiod Accounting Execution Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/access-the-create-multiperiod-accounting-execution-report.html#s20058129
+Use the Supporting References Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/use-the-supporting-references-report.html#s20062186
+Can I have multiple event classes for applications created in spreadsheets?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/can-i-have-multiple-event-classes-for-applications-created-in.html#s20074838
+Can I have subledger accounting entries in Adjustment Only ledgers?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/can-i-have-subledger-accounting-entries-in-adjustment-only.html#s20074841
+Can I import transactions into adjusting periods directly?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/can-i-import-transactions-into-adjusting-periods-directly.html#s20074842
+Can I enable flexible configuration only for select subledger applications?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/can-i-enable-flexible-configuration-only-for-select-subledger.html#s20074843
+Can I adjust accounting date when processing backdated transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/can-i-adjust-accounting-date-when-processing-backdated.html#s20074839
+How do the Subledger Journal Entry Descriptions Get Translated?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-do-the-subledger-journal-entry-descriptions-get-translated.html#u30240682
+Overview of Intercompany Processing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-intercompany-processing-rules.html#s20067058
+Overview of Intercompany Balancing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-intercompany-balancing-rules.html#s20067059
+Overview of Intercompany Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-intercompany-allocations.html#s20067060
+How can I use social networking to discuss intercompany allocation adjustments with cost center owners?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-use-social-networking-to-discuss-intercompany.html#s20043058
+Generate the Intercompany Reconciliation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/generate-the-intercompany-reconciliation-report.html#s20062191
+Overview of Intercompany Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-intercompany-reconciliation.html#s20067094
+Overview of Consolidation	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-consolidation.html#s20067093
+Example of Mapping Segments to Financial Management Dimensions	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/example-of-mapping-segments-to-financial-management-dimensions.html#s20036131
+How can I secure balance transfer drill down?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-secure-balance-transfer-drill-down.html#s20042843
+Overview of Budget Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-budget-configuration.html#s20067091
+Overview of Integration with Oracle Enterprise Planning and Budgeting Cloud Service	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-integration-with-oracle-enterprise-planning-and.html#s20058504
+Overview of Financial Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-financial-reporting.html#s20067089
+How can I apply permissions to objects from Financial Reporting in Workspace?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-apply-permissions-to-objects-from-financial-reporting.html#s20043880
+How can I migrate Financial Reports from one environment to another?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-migrate-financial-reports-from-one-environment-to.html#s20066491
+Define a Basic Financial Report Using the Reporting Web Studio	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/define-a-basic-financial-report-using-the-reporting-web-studio.html#s20035409
+Add Formulas to a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/add-formulas-to-a-financial-reporting-report.html#s20071127
+Define Range Functions for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/define-range-functions-for-a-financial-reporting-report.html#s20071128
+Set User and Grid Points of View for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/set-user-and-grid-points-of-view-for-a-financial-reporting.html#s20071131
+Work with Grid Point of View Setup and Page Axis for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/work-with-grid-point-of-view-setup-and-page-axis-for-a-financial.html#s20071132
+Add Formats and Graphs to a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/add-formats-and-graphs-to-a-financial-reporting-report.html#s20071133
+Overview of Managing Job Definitions and Job Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-managing-job-definitions-and-job-sets.html#s20059604
+Manage List of Values Sources	https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/manage-list-of-values-sources.html#s20059933

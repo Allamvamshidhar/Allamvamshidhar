@@ -1,0 +1,84 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/get-help-FA.html#PREFACE_FA
+Overview of Functional Setup Manager	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/overview-of-functional-setup-manager.html#s20033218
+Who Uses the Functional Setup Manager	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/who-uses-the-functional-setup-manager.html#s20033279
+How Functional Setup Manager Components Work Together	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-functional-setup-manager-components-work-together.html#s20033385
+Functional Setup Manager Work Areas	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/functional-setup-manager-work-areas.html#s20061915
+Implementation Process	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/implementation-process.html#s20051180
+Plan Your Implementation	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/plan-your-implementation.html#s20060660
+Use Promotion Codes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/use-promotion-codes.html#s20062634
+Overview of Configuring Offerings	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/overview-of-configuring-offerings.html#s20051182
+Configure Offerings	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/configure-offerings.html#s20058272
+Opt In To New Features After Update	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/opt-in-to-new-features-after-update.html#s20060701
+Review Feature Updates	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/review-feature-updates.html#s20073246
+Review Opt-In History	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/review-opt-in-history.html#s20063052
+Why can't I enable a feature?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-can-t-i-enable-a-feature.html#s20064309
+Why is the opt-in setting of an enabled functional area or feature read-only?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-is-the-opt-in-setting-of-an-enabled-functional-area-or.html#s20064310
+Why is a functional area or feature enabled when its parent isn't yet enabled?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-is-a-functional-area-or-feature-enabled-when-its-parent-isn.html#s20064311
+Why is the Setup icon not displayed for a functional area or feature?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-is-the-setup-icon-not-displayed-for-a-functional-area-or.html#s20064312
+Why is the Setup icon disabled for a functional area or feature?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-is-the-setup-icon-disabled-for-a-functional-area-or-feature.html#s20064313
+Why does the icon in the Requires Setup column show read-only?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-does-the-icon-in-the-requires-setup-column-show-read-only.html#s20064317
+Why doesn't a feature allow opt-in when it's not enabled? How do I enable it?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-doesn-t-a-feature-allow-opt-in-when-it-s-not-enabled-how-do.html#s20064318
+Why do some values in the Changes In column show an exclamation mark?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-do-some-values-in-the-changes-in-column-show-an-exclamation.html#s20073373
+How You Use Functional Areas to Manage Setup	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-you-use-functional-areas-to-manage-setup.html#s20051183
+Set Up an Offering	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/set-up-an-offering.html#s20071135
+Set Up an Offering with Scope	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/set-up-an-offering-with-scope.html#s20067021
+How do I update existing setup data?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/update-existing-setup-data.html#s20051179
+Why can't I find the offering I want to set up in page header menu?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-can-t-i-find-the-offering-i-want-to-set-up-in-page-header.html#s20064321
+Why can't I find a functional area I want to set up for my offering in the list of the functional areas shown on the Setup page?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-can-t-i-find-a-functional-area-i-want-to-set-up-for-my.html#s20064322
+How can I find a task when I don't know which functional area it's related to?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-can-i-find-a-task-when-i-don-t-know-which-functional-area-it.html#s20064323
+How You Use Implementation Projects to Manage Setup	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-you-use-implementation-projects-to-manage-setup.html#s20051185
+Manage Setup Using Implementation Projects	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/manage-setup-using-implementation-projects.html#s20033219
+Assign Setup Tasks	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/assign-setup-tasks.html#s20062607
+How You Use Assigned Tasks to Enter Setup Data	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-you-use-assigned-tasks-to-enter-setup-data.html#s20033280
+Enter Setup Data Using Assigned Tasks	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/enter-setup-data-using-assigned-tasks.html#s20062608
+How You Monitor Progress of Implementation Projects	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-you-monitor-progress-of-implementation-projects.html#s20033313
+Monitor Progress of an Implementation Project	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/monitor-progress-of-an-implementation-project.html#s20062610
+Why doesn't my implementation project show the tasks for a functional area or feature I recently enabled?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-doesn-t-my-implementation-project-show-the-tasks-for-a.html#s20033243
+Why do my implementation projects include some common tasks regardless of which offering I use to create it?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-do-my-implementation-projects-include-some-common-tasks.html#s20033250
+Does a common task duplicate setup data if I use it in multiple implementation projects?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/does-a-common-task-duplicate-setup-data-if-i-use-it-in-multiple.html#s20033281
+How can I see what types of setup data I enter using an implementation project?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-can-i-see-what-types-of-setup-data-i-enter-using-an.html#s20033270
+Why didn't the task show as completed when I returned to my assigned task list after entering data?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-didn-t-the-task-show-as-completed-when-i-returned-to-my.html#s20033271
+Why did a common task I already performed and set to completed not show as completed in every instance of the task across multiple implementation projects?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-did-a-common-task-i-already-performed-and-set-to-completed.html#s20033282
+What happens if I change the task list of an implementation project after I start entering data?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/what-happens-if-i-change-the-task-list-of-an-implementation.html#s20032769
+How can I view implementation-specific reports?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-can-i-view-implementation-specific-reports.html#s20033272
+Export and Import of CSV File Packages	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/export-and-import-of-csv-file-packages.html#s20062625
+Export and Import CSV File Packages	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/export-and-import-csv-file-packages.html#s20062601
+Import Offering Setup Data from a CSV File	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/import-offering-setup-data-from-a-csv-file.html#s20070822
+Compare Task Setup Data	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/compare-task-setup-data.html#s20070843
+Automate Export and Import of CSV File Packages	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/automate-export-and-import-of-csv-file-packages.html#s20068206
+Overview of Setup Data Export and Import	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/overview-of-setup-data-export-and-import.html#s20050124
+Key Information About Setup Data Export and Import Processes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/key-information-about-setup-data-export-and-import-processes.html#s20063958
+Review of Setup Data	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/review-of-setup-data.html#s20064611
+Best Practices for Migrating Setup Data from Test to Production	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/best-practices-for-migrating-setup-data-from-test-to-production.html#s20064292
+Setup Data Export and Import Using an Offering or a Functional Area	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/setup-data-export-and-import-using-an-offering-or-a-functional.html#s20064091
+Export Setup Data Using Offering or Functional Area	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/export-setup-data-using-offering-or-functional-area.html#s20064295
+Export a Subset of an Offering or Functional Area Setup Data	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/export-a-subset-of-an-offering-or-functional-area-setup-data.html#s20073857
+Import Setup Data Using Offering or Functional Area	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/import-setup-data-using-offering-or-functional-area.html#s20062153
+Compare Offering Setup Data During Import	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/compare-offering-setup-data-during-import.html#s20071144
+Compare Setup Data Using Offering or Functional Area	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/compare-setup-data-using-offering-or-functional-area.html#s20063990
+Setup Data Export and Import Using Implementation Project	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/setup-data-export-and-import-using-implementation-project.html#s20064517
+Export Setup Data Using Implementation Project	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/export-setup-data-using-implementation-project.html#s20062199
+Import Setup Data Using Implementation Project	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/import-setup-data-using-implementation-project.html#s20062200
+Compare Setup Data Using Implementation Project	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/compare-setup-data-using-implementation-project.html#s20064521
+Setup Data Comparison Results	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/setup-data-comparison-results.html#s20063114
+Setup Data Reports	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/setup-data-reports.html#s20064094
+Generate Setup Data Reports	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/generate-setup-data-reports.html#s20064095
+Review of Export and Import Process Results	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/review-of-export-and-import-process-results.html#s20064595
+Additional Access Required for Exporting and Importing Setup Data	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/additional-access-required-for-exporting-and-importing-setup.html#s20051214
+Additional Settings for Setup Data Export and Import Processes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/additional-settings-for-setup-data-export-and-import-processes.html#s20071838
+Guidelines for Troubleshooting Errors from Setup Data Export and Import Processes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/guidelines-for-troubleshooting-errors-from-setup-data-export-and.html#s20069222
+How can I view and print any errors generated while importing or exporting offering setup data?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-can-i-view-and-print-any-errors-generated-while-importing-or.html#s20063093
+Why is an import process stuck with User Action Required status?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-is-an-import-process-stuck-with-user-action-required-status.html#s20051234
+How can I exclude a business object from exporting?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-can-i-exclude-a-business-object-from-exporting.html#s20033237
+Why does the configuration package show preselected scope values for some business objects?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-does-the-configuration-package-show-preselected-scope-values.html#s20033276
+How can I cancel an export or import process that I submitted?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-can-i-cancel-an-export-or-import-process-that-i-submitted.html#s20033246
+Why can't I modify a configuration package I recently created?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-can-t-i-modify-a-configuration-package-i-recently-created.html#s20033260
+Why aren't all ready to use setup data exported?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-aren-t-all-ready-to-use-setup-data-exported.html#s20076081
+Security Requirements	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/security-requirements.html#s20075595
+Mapping of Setup Activities and Required Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/mapping-of-setup-activities-and-required-roles.html#s20075606
+Why do I have access to more setup tasks than my granted access?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/why-do-i-have-access-to-more-setup-tasks-than-my-granted-access.html#s20075607
+How Copying Setup Configuration Helps	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-copying-setup-configuration-helps.html#s20051138
+Copy Setup Configuration	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/copy-setup-configuration.html#s20062612
+Search for a Task	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/search-for-a-task.html#s20062624
+How can I integrate external applications with Fusion Applications?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/manage-integration-of-additional-applications.html#s20067285

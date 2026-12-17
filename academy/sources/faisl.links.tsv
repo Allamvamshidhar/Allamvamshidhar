@@ -1,0 +1,38 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/get-help-FA.html#PREFACE_FA
+Accounting Attribute Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-attribute-assignments.html#s20060657
+Create an Accounting Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-an-accounting-method.html#s20062183
+Accounting Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-method.html#s20031093
+Create a Journal Entry Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-journal-entry-rule-set.html#s20062180
+Subledger Journal Entry Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-journal-entry-rule-set.html#s20031081
+Create a Journal Line Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-a-journal-line-rule.html#s20062175
+Journal Line Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/journal-line-rules.html#s20030802
+Create Account Rules and Mapping Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-account-rules-and-mapping-set.html#s20062176
+Account Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/account-rules.html#s20030741
+How You Define Account Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/how-you-define-account-rules.html#s20031777
+Mapping Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/mapping-sets.html#s20034399
+How You Define Mapping Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/how-you-define-mapping-sets.html#s20034400
+Import Subledger Accounting Mappings	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/import-subledger-accounting-mappings.html#s20069015
+Create Description Rules and a User-Defined Formula	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-description-rules-and-a-user-defined-formula.html#s20062177
+Description Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/description-rules.html#s20031105
+Examples of Creating Condition	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/examples-of-creating-condition.html#s20030798
+Create a User-Defined Formula	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-a-user-defined-formula.html#s20062187
+Manage User-Defined Formulas	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/manage-user-defined-formulas.html#s20051983
+Supporting References	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/supporting-references.html#s20031102
+Create Supporting References	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-supporting-references.html#s20062178
+Assign Supporting References	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/assign-supporting-references.html#s20077555
+View and Delete Supporting Reference Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/view-and-delete-supporting-reference-assignments.html#s20077557
+Considerations for Migrating Accounting Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/considerations-for-migrating-accounting-rules.html#s20034053
+Transaction Account Builder	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/transaction-account-builder.html#s20034972
+Accounting Class Usages	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-class-usages.html#s20035482
+Subledger Accounting Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-accounting-options.html#s20041571
+Tips to Improve Accounting Performance	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/tips-to-improve-accounting-performance.html#s20080352
+Security for Subledger Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/security-for-subledger-accounting.html#s20035005
+Disable Posting Subledger Transactions to General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/disable-posting-subledger-transactions-to-the-general-ledger.html#s20034676
+Subledger Accounting-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/overview-of-subledger-accounting-security.html#u30251915
+Segment Value Security by Business Function Implementation in Subledger Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/segment-value-security-by-business-function-implementation-in-subledger-accounting.html#u30251917
+Subledger Accounting Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-accounting-profile-options.html#s20041639
+Accrual Reversals	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accrual-reversals.html#s20058366
+How can I disable posting to the Oracle Fusion General Ledger for Oracle Fusion Subledger Accounting users?	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/how-can-i-disable-posting-to-the-oracle-fusion-general-ledger.html#s20034635
+What is the impact of changing General Ledger Journal Entry Summarization from Summarization to Grouping?	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/what-is-the-impact-of-changing-general-ledger-journal-entry-summarization-from-summarization-to-grouping.html#u30119609
+How do the Subledger Journal Entry Descriptions Get Translated?	https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/how-do-the-subledger-journal-entry-descriptions-get-translated.html#u30240682

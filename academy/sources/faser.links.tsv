@@ -1,0 +1,305 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/get-help-FA.html#PREFACE_FA
+Securing Oracle ERP Cloud: Overview	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/securing-oracle-erp-cloud-overview.html#s20058418
+Overview of ERP Security Implementation	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-erp-security-implementation.html#s20047772
+Options for Viewing a Visualization Graph	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/options-for-viewing-a-visualization-graph.html#s20058134
+Role Types	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/role-types.html#s20050911
+Role Inheritance	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/role-inheritance.html#s20050912
+Security Visualizations	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/security-visualizations.html#s20046854
+Duty Role Components	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/duty-role-components.html#s20050913
+Aggregate Privileges	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/aggregate-privileges.html#s20050914
+Guidelines for Configuring Security in Oracle Applications Cloud	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/guidelines-for-configuring-security-in-oracle-applications-cloud.html#s20050916
+Overview of Security Console	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-security-console.html#s20050965
+Analytics for Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/analytics-for-roles.html#s20050739
+Configure the Security Console	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/configure-the-security-console.html#s20050658
+Retrieve Latest LDAP Changes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/retrieve-latest-ldap-changes.html#s20045329
+Visualization Table Display Options	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/visualization-table-display-options.html#s20058135
+Generate a Visualization	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/generate-a-visualization.html#s20058133
+Simulate Navigator Menus in the Security Console	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/simulate-navigator-menus-in-the-security-console.html#s20047007
+Analytics for Data Resources	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/analytics-for-data-resources.html#s20060590
+What's the difference between private, personally identifiable, and sensitive information?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-s-the-difference-between-private-personally-identifiable.html#s20029423
+Overview of Applications Security Setup Tasks	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-applications-security-setup-tasks.html#s20081247
+User-Name Formats	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-name-formats.html#s20081248
+Password Policy	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/password-policy.html#s20057217
+Role Preferences	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/role-preferences.html#s20081345
+User Categories	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-categories.html#s20065617
+Add Users to a User Category	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/add-users-to-a-user-category.html#s20065532
+Enable Multifactor Authentication	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enable-multifactor-authentication.html#u30256104
+User-Name and Password Notifications	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-name-and-password-notifications.html#s20057247
+How can I enable notifications for pending workers?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-enable-notifications-for-pending-workers.html#s20079890
+Why don't I see my user name in the forgot password email notification?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-don-t-i-see-my-user-name-in-the-forgot-password-email.html#s20079900
+Why don't I see my user name in the forgot user name email notification?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-don-t-i-see-my-user-name-in-the-forgot-user-name-email.html#s20079901
+Create a Notification Template	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/create-a-notification-template.html#s20057248
+Schedule the Import User and Role Application Security Data Process	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/schedule-the-import-user-and-role-application-security-data.html#s20053617
+Schedule the Import User Login History Process	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/schedule-the-import-user-login-history-process.html#s20057256
+Why You Should Run the Send Pending LDAP Requests Process	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-you-should-run-the-send-pending-ldap-requests-process.html#s20044259
+Schedule the Send Pending LDAP Requests Process	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/schedule-the-send-pending-ldap-requests-process.html#s20044285
+Retrieve Latest LDAP Changes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/Chunk1225858213.html#s20045329
+Overview of Bridge for Microsoft Active Directory	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-bridge-for-microsoft-active-directory.html#s20058381
+Active Directory Synchronization	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/active-directory-synchronization.html#s20063045
+User Account Attribute Mapping	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-account-attribute-mapping.html#s20063049
+Prepare Oracle Applications Cloud to Connect with Microsoft Active Directory	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/prepare-oracle-applications-cloud-to-connect-with-microsoft.html#s20063053
+Download and Install the Bridge for Active Directory	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/download-and-install-the-bridge-for-active-directory.html#s20063061
+Map Attributes and Groups for Synchronization	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/map-attributes-and-groups-for-synchronization.html#s20063060
+Perform Initial Synchronization	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/perform-initial-synchronization.html#s20063062
+Run Synchronization	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/run-synchronization.html#s20064456
+Can the bridge support other LDAP directories?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/can-the-bridge-support-other-ldap-directories.html#s20064407
+How often can I synchronize information?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-often-can-i-synchronize-information.html#s20064422
+What Active Directory objects can I synchronize?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-active-directory-objects-can-i-synchronize.html#s20064426
+What attributes can I synchronize?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-attributes-can-i-synchronize.html#s20064430
+How can I view the log files?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-view-the-log-files.html#s20064294
+Before You Start	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/before-you-start-0.html#u30230747
+HCM Abstract Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/hcm-abstract-roles.html#u30230749
+ERP Self-Service Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/erp-self-service-roles.html#u30230751
+Enterprise Resource Planning Self Service User	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enterprise-resource-planning-self-service-user.html#u30230752
+Enterprise Resource Planning Approval Duty	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enterprise-resource-planning-approval-duty.html#u30230754
+Self Service Reporting Duties	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/self-service-reporting-duties.html#u30230755
+Which roles should I be using?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/which-roles-should-i-be-using.html#u30230757
+Should I be switching to use the ERP role if I have started my implementation?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/should-i-be-switching-to-use-the-erp-role-if-i-have-started-my-implementation.html#u30230758
+I am using the predefined Employee / Contingent Worker / Line Manager roles today. What should I do?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/i-am-using-the-predefined-employee-contingent-worker-line-manager-roles-today--what-should-i-do.html#u30230759
+How do I switch to use the ERP role?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-do-i-switch-to-use-the-erp-role.html#u30230760
+Before You Start	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/before-you-start-enabling-basic-data.html#u30011191
+Why You Assign Security Profiles to Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-you-assign-security-profiles-to-roles.html#s20081216
+Assign Security Profiles to Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assign-security-profiles-to-roles.html#s20081217
+Configure Employee List of Values	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/configure-employee-list-of-values.html#s20081218
+Implementation Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/implementation-users.html#s20081271
+Overview of ERP Implementation Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-erp-implementation-users.html#s20050918
+User Accounts	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-accounts.html#s20058149
+User Account Details	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-account-details.html#s20058151
+Create User Accounts for Implementation Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/create-user-accounts-for-implementation-users.html#s20081272
+Assign Roles to Implementation Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assign-roles-to-implementation-users.html#s20081273
+Delete Implementation User Accounts	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/delete-implementation-user-accounts.html#s20081274
+Synchronize User and Role Information	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/synchronize-user-and-role-information.html#s20044392
+Reset the Cloud Service Administrator Sign-In Details	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/reset-the-cloud-service-administrator-sign-in-details.html#s20044658
+Before You Start	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/before-you-start.html#s20081420
+Preparing for Application Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/preparing-for-application-users.html#s20081280
+User and Role-Provisioning Setup Options	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-and-role-provisioning-setup-options.html#s20034717
+User Account Creation Option	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-account-creation-option.html#s20044266
+User Account Role Provisioning Option	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-account-role-provisioning-option.html#s20044283
+User Account Maintenance Option	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-account-maintenance-option.html#s20044282
+User Account Creation for Terminated Workers Option	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-account-creation-for-terminated-workers-option.html#s20081281
+Set the User and Role Provisioning Options	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/set-the-user-and-role-provisioning-options.html#s20044286
+Provision Self Service Roles to Users Automatically	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/provision-abstract-roles-to-users-automatically.html#s20081282
+Can I implement single sign-on in the cloud?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/can-i-implement-single-sign-on-in-the-cloud.html#s20044367
+Before You Start	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/before-you-start-creating-app-users.html#u30011192
+Options for Creating Application Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/options-for-creating-application-users.html#s20081305
+Create Application Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/create-application-users.html#s20081324
+Enable Validation of Work Email for Users and Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enable-validation-of-work-email-for-users-and-roles.html#s20081326
+Manage Application Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/manage-application-users.html#s20081327
+Terminate User Accounts	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/terminate-user-accounts.html#s20081337
+Link an Existing User Account to a Person Record	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/link-an-existing-user-account-to-a-person-record.html#s20081339
+How to Get User Sign-in Sign-out Information?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/get-user-sign-in-sign-out-information.html#s20073058
+Why did some roles appear automatically?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-did-some-roles-appear-automatically.html#s20031029
+What happens when I autoprovision roles for a user?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-happens-when-i-autoprovision-roles-for-a-user.html#s20031036
+Why is the user losing roles automatically?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-is-the-user-losing-roles-automatically.html#s20031027
+Why can't I see the roles that I want to assign to a user?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-can-t-i-see-the-roles-that-i-want-to-assign-to-a-user.html#s20030580
+What happens if I deprovision a role from a user?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-happens-if-i-deprovision-a-role-from-a-user.html#s20031184
+What happens if I edit a user name?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-happens-if-i-edit-a-user-name.html#s20081341
+What happens if I send the user name and password?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-happens-if-i-send-the-user-name-and-password.html#s20034742
+What happens if I reset a user's password?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-happens-if-i-reset-a-user-s-password.html#s20034718
+How can I notify users of their user names and passwords?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-notify-users-of-their-user-names-and-passwords.html#s20034741
+Role Mappings	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/role-mappings.html#s20030173
+Create a Role Mapping	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/create-a-role-mapping.html#s20058597
+Role Provisioning and Deprovisioning	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/role-provisioning-and-deprovisioning.html#s20030578
+Autoprovisioning	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/autoprovisioning.html#s20044743
+Roles That Give Workflow Administrators Access	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/roles-that-give-workflow-administrators-access.html#s20066646
+Manage Roles in Custom OAuth Client Applications Using Application Extensions Page	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/manage-roles-in-custom-oauth-client-applications-using-application-extensions-page.html#u30256098
+What's a role-mapping condition?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-s-a-role-mapping-condition.html#s20032454
+What's an associated role in a role mapping?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-s-an-associated-role-in-a-role-mapping.html#s20032458
+What's the provisioning method?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-s-the-provisioning-method.html#s20032527
+How do I provision roles to users?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-do-i-provision-roles-to-users.html#s20032575
+How do I view the privileges or policies for a job role?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-do-i-view-the-privileges-or-policies-for-a-job-role.html#s20032293
+How can I tell which roles are provisioned to a user?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-tell-which-roles-are-provisioned-to-a-user.html#s20032546
+Why can't a user access a task?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-can-t-a-user-access-a-task.html#s20030061
+Data Access	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-access.html#s20052512
+Assign Data Access to Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assign-data-access-to-users.html#s20052513
+Revoke Data Access from Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/revoke-data-access-from-users.html#u30253070
+Automatic Data Provisioning	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/automatic-data-provisioning.html#s20067423
+Creating a Data Provisioning Rule	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/creating-a-data-provisioning-rule.html#s20067424
+Automatic Data Provisioning and Deprovisioning	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/automatic-data-provisioning-and-deprovisioning.html#s20067425
+Configure Advanced Implicit Data Security for Non-Discretionary Access	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/configure-advanced-implicit-data-security-for-non-discretionary-access.html#u30240452
+How can I autoprovision data assignments for users?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-autoprovision-data-assignments-for-users.html#s20067426
+What happens if I autoprovision data assignments for a user?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-happens-if-i-autoprovision-data-assignments-for-a-user.html#s20067427
+Why can't I see the data assignments for a user that I expect to be autoprovisioned?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-can-t-i-see-the-data-assignments-for-a-user-that-i-expect-to.html#s20067428
+What data security contexts are supported in automatic data provisioning?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-data-security-contexts-are-supported-in-automatic-data.html#s20067429
+Run the User Details System Extract Report	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/run-the-user-details-system-extract-report.html#s20045049
+User Details System Extract Report Parameters	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-details-system-extract-report-parameters.html#s20045083
+User Details System Extract Report	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-details-system-extract-report.html#s20035526
+Person User Information Reports	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/person-user-information-reports.html#s20057489
+User History Report	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-history-report.html#s20063899
+View Role Information Using Security Dashboard	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/view-role-information-using-security-dashboard.html#s20070163
+LDAP Request Information Reports	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/ldap-request-information-reports.html#s20057492
+Inactive Users Report	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/inactive-users-report.html#s20053937
+User and Role Access Audit Report	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-and-role-access-audit-report.html#s20053959
+User Role Membership Report	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-role-membership-report.html#s20053138
+User and Role Access Audit Report	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/Chunk1063985633.html#s20053959
+User Password Changes Audit Report	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/user-password-changes-audit-report.html#s20057331
+View Locked Users and Unlock Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/view-locked-users-and-unlock-users.html#s20070161
+Can I extract details of all Oracle Fusion Applications users?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/can-i-extract-details-of-all-oracle-fusion-applications-users.html#s20035533
+How can I find out which roles a user has?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-find-out-which-roles-a-user-has.html#s20053933
+Overview of Location-Based Access	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-location-based-access.html#s20068058
+How Location-Based Access Works	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-location-based-access-works.html#s20068079
+Enable and Disable Location-Based Access	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enable-and-disable-location-based-access.html#s20068080
+What is allowlisting?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-is-allowlisting.html#s20068062
+Why can't I see the Location Based Access tab on the Administration page?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-can-t-i-see-the-location-based-access-tab-on-the.html#s20068066
+How can I make a role public?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-make-a-role-public.html#s20068069
+How can I ensure that I always have access to the Security Console?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-ensure-that-i-always-have-access-to-the-security.html#s20068071
+How can I disable Location-based Access when I am not signed in to the application?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-disable-location-based-access-when-i-am-not-signed-in.html#s20069750
+How can I disable Location-based Access when I am locked out of the application?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-disable-location-based-access-when-i-am-locked-out-of.html#s20070123
+Configure Single Sign-On	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/configure-single-sign-on.html#s20069737
+Oracle Applications Cloud as the Single Sign-On (SSO) Service Provider	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/oracle-applications-cloud-as-the-single-sign-on-sso-service.html#s20069736
+Does the service provider store user passwords?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/does-the-service-provider-store-user-passwords.html#s20069738
+Can I set up an identity provider without enabling it?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/can-i-set-up-an-identity-provider-without-enabling-it.html#s20069739
+How can I allow my users to sign in using their company's credentials?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-allow-my-users-to-sign-in-using-their-company-s.html#s20069741
+What should I do to extend the validity of certificates provided by the identity provider?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-should-i-do-to-extend-the-validity-of-certificates-provided.html#s20069740
+How can the identity provider obtain renewed certificates from the service provider?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-the-identity-provider-obtain-renewed-certificates-from.html#s20069742
+How can I disable Single Sign-On when I am not signed in to the application?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-disable-single-sign-on-when-i-am-not-signed-in-to-the.html#s20069743
+What are the different events and notifications associated with the Single Sign-On functionality?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-are-the-different-events-and-notifications-associated-with.html#s20069745
+How do I reimport Identity Provider metadata?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-do-i-reimport-identity-provider-metadata.html#s20070239
+How can I disable Single Sign-On when I am locked out of the application?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-disable-single-sign-on-when-i-am-locked-out-of-the.html#s20070121
+Configure Outbound API Authentication Using JWT Custom Claims	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/configure-outbound-api-authentication-using-jwt-custom-claims.html#s20073312
+Configure Outbound API Authentication Using Three Legged OAuth Authorization Protocol	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/configure-outbound-api-authentication-using-three-legged-oauth.html#s20076114
+Configure Inbound Authentication	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/configure-inbound-authentication.html#s20076125
+Is there a recommended format for the public certificate?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/is-there-a-recommended-format-for-the-public-certificate.html#s20076165
+Export and Import of Security Console Data	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/export-and-import-of-security-console-data.html#s20074510
+Export and Import of Custom Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/export-and-import-of-custom-roles.html#s20074511
+Export and Import a Custom Role	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/export-and-import-a-custom-role.html#s20081242
+Export and Import of ERP Security Setups	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/export-and-import-of-erp-security-setups.html#s20081243
+Data Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-security.html#s20027761
+Advanced Data Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/advanced-data-security.html#s20048421
+How Data Resources and Data Security Policies Work Together	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-data-resources-and-data-security-policies-work-together.html#s20029011
+What's the difference between function security and data security?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-s-the-difference-between-function-security-and-data.html#s20027749
+How can I design roles?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-design-roles.html#s20046861
+How can I mask data in an environment?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-mask-data-in-an-environment.html#s20049707
+How do I create a role hierarchy?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-do-i-create-a-role-hierarchy.html#s20032581
+Why would I need to remove duty roles from a role hierarchy?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-would-i-need-to-remove-duty-roles-from-a-role-hierarchy.html#s20032540
+How do I create a new job role?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-do-i-create-a-new-job-role.html#s20032542
+Review Role Assignments	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/review-role-assignments.html#s20045945
+Review Role Hierarchies	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/review-role-hierarchies.html#s20050520
+Compare Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/compare-roles.html#s20050364
+Create ERP Roles in the Security Console	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/create-erp-roles-in-the-security-console.html#s20077674
+Role Copying or Editing	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/role-copying-or-editing.html#s20050601
+Guidelines for Copying ERP Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/guidelines-for-copying-erp-roles.html#s20072820
+Security Console Role-Copy Options	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/security-console-role-copy-options.html#s20053374
+Copy Job Role and Abstract Role	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/copy-job-role-and-abstract-role.html#s20045766
+Edit Job and Abstract Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/edit-job-and-abstract-roles.html#s20072617
+Create Job and Abstract Roles from Scratch	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/create-job-and-abstract-roles-from-scratch.html#s20072825
+Copy and Edit Duty Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/copy-and-edit-duty-roles.html#s20072826
+Overview of Certificates	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-certificates.html#s20047999
+Types of Certificates	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/types-of-certificates.html#s20050587
+Sign a X.509 Certificate	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/sign-a-x-509-certificate.html#s20050588
+Import and Export X.509 Certificates	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/import-and-export-x-509-certificates.html#s20050589
+Import and Export PGP Certificates	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/import-and-export-pgp-certificates.html#s20050591
+Delete Certificates	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/delete-certificates.html#s20050592
+Security for Country-Specific Features	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/security-for-country-specific-features.html#s20052312
+Overview of General Ledger Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-general-ledger-security.html#s20044500
+Overview of Data Access Set Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-data-access-set-security.html#s20035219
+Examples of Data Access Set Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-data-access-set-security.html#s20035565
+Overview of Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-segment-value-security.html#u30251546
+Key Steps for Configuring Chart of Accounts Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251547
+Select Business Functions That Enforce Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251549
+Enable Security for a Value Set	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251550
+Deploy the Accounting Flexfield and Publish Account Hierarchies	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251448
+Open the Manage Segment Value Security Rules Spreadsheet	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251447
+Using the Manage Segment Value Security Rules Spreadsheet	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251443
+Create Rules	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251552
+Create Rule Assignments	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251442
+Edit Rules and Rule Assignments	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251426
+Best Practices for Creating Segment Value Security Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/best-practices-for-creating-segment-value-security-roles.html#u30251425
+Assign Segment Value Security Roles to Users	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assign-segment-value-security-roles-to-users.html#u30251424
+Examples of Generic User Rule Assignments for Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251420
+Rule Assignments Without a Specified User Name	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251421
+Rule Assignments Without a Specified Business Function	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251422
+Rule Assignments Without a Specified Security Context	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251423
+Using Export and Import Services with Segment Value Security by Business Functions Configurations	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/using-export-and-import-services-with-segment-value-security-by-business-functions-configurations.html#u30251553
+Enforcement of Segment Value Security by Business Function	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enforcement-of-segment-value-security-by-business-function.html#u30251554
+Journal Entry	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enforcement-of-segment-value-security-by-business-function.html#u30251599
+Standard Reports	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enforcement-of-segment-value-security-by-business-function.html#u30251600
+Account Monitor Inquiries	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enforcement-of-segment-value-security-by-business-function.html#u30251603
+Smart View Inquiries	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enforcement-of-segment-value-security-by-business-function.html#u30251604
+Special Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/special-considerations-for-segment-value-security.html#u30251605
+Back-End Processes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/special-considerations-for-segment-value-security.html#u30251606
+Setup Tasks	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/special-considerations-for-segment-value-security.html#u30251607
+Oracle Transactional Business Intelligence Reporting	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/special-considerations-for-segment-value-security.html#u30251929
+Features Without a Data Security Context	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/special-considerations-for-segment-value-security.html#u30251608
+Multiple Secured Chart of Account Segments	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/special-considerations-for-segment-value-security.html#u30251609
+Primary Balancing Segment Value Assignments to a Ledger and Its Legal Entities	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/special-considerations-for-segment-value-security.html#u30251610
+Switching from Secured to Unsecured Modules	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/special-considerations-for-segment-value-security.html#u30251611
+General Ledger-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/general-ledger-specific-considerations-for-general-ledger-security.html#u30251614
+Data Access Sets	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-access-sets.html#u30251615
+Using Primary Balancing Segment Value-Based Data Access Sets with a Secured Primary Balancing Segment	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-access-sets.html#u30251616
+How Data Security Works When Using Primary Balancing Segment Value-Based Data Access Sets with a Secured Primary Balancing Segment	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-access-sets.html#u30251617
+Example of Primary Balancing Segment Value Access for Features Directly Based on Balances Cubes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-access-sets.html#u30251618
+Example of Primary Balancing Segment Value Access for Features Not Based on Balances Cubes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-access-sets.html#u30251619
+Read-Only Data Access Sets with Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-access-sets.html#u30251620
+Reporting on General Ledger Balances Cubes Reports with Account Hierarchies	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251621
+Segment Value Security Rules Based on Account Hierarchies	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251622
+Considerations When Using Parent Account References in Hierarchical Rules for Balances Cubes	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251623
+Journal Approval	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/journal-approval.html#u30251625
+Back-End Processes That Generate Journals or Update Balances	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/back-end-processes-that-generate-journals-or-update-balances.html#u30251626
+Feature Setups	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/feature-setups.html#u30251647
+Assets-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assets-specific-considerations-for-segment-value-security.html#u30251867
+Segment Value Security by Business Function for Oracle Assets	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assets-specific-considerations-for-segment-value-security.html#u30251868
+Segment Value Security Enforcement in Assets Transactions	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assets-specific-considerations-for-segment-value-security.html#u30251903
+Example of Segment Value Security by Business Function	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assets-specific-considerations-for-segment-value-security.html#u30251907
+Example of Accounting in Oracle Assets	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assets-specific-considerations-for-segment-value-security.html#u30251908
+Example of Reports in Oracle Assets	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assets-specific-considerations-for-segment-value-security.html#u30251909
+Intercompany-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/intercompany-specific-considerations-for-segment-value-security.html#u30252016
+Payables-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/segment-value-security-by-business-function-for-payables.html#u30251874
+Enforcing Segment Value Security by Business Function in Payables	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/segment-value-security-by-business-function-for-payables.html#u30251875
+Examples of Enforcing Segment Value Security While Creating or Processing Payables Invoices	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/segment-value-security-by-business-function-for-payables.html#u30252085
+Examples of Enforcing Segment Value Security While Viewing Payables Invoice Lines	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/segment-value-security-by-business-function-for-payables.html#u30251877
+Receivables-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/receivables-specific-considerations-for-segment-value-security.html#u30252087
+Subledger Accounting-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-subledger-accounting-security.html#u30251915
+Segment Value Security by Business Function Implementation in Subledger Accounting	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-subledger-accounting-security.html#u30251917
+How You Segregate Import Journals Access from FBDI Import for Journals Access	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-you-segregate-import-journals-access-from-fbdi-import-for-journals-access.html#u30241069
+What happens when changes are made to an account hierarchy that's referenced in segment value security rules?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-happens-when-changes-are-made-to-an-account-hierarchy-that.html#s20049890
+When does security take effect on chart of accounts value sets for balances cubes?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/when-does-security-take-effect-on-chart-of-accounts-value-sets.html#s20035994
+How can I secure the data in GL balances cubes?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-secure-the-data-in-gl-balances-cubes.html#s20034913
+Payables Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/payables-security.html#s20044502
+Security for Subledger Accounting	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/security-for-subledger-accounting.html#s20035005
+Security for Accounting Transformations in Accounting Hub	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/security-for-accounting-transformations-in-accounting-hub.html#s20060668
+Considerations When You Create Accounts	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/considerations-when-you-create-accounts.html#s20029797
+Assets Data Security Components	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/assets-data-security-components.html#s20031977
+Options for System Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/options-for-system-security.html#s20029662
+Enable Encryption of Sensitive Payment Information	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/enable-encryption-of-sensitive-payment-information.html#s20045238
+Overview of Financial Reporting Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-financial-reporting-security.html#s20058205
+Oracle Fusion Transactional Business Intelligence Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/oracle-fusion-transactional-business-intelligence-security.html#s20058227
+How Reporting Data Is Secured	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-reporting-data-is-secured.html#s20058229
+Business Intelligence Roles	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/business-intelligence-roles-explained.html#s20058230
+Delivered Roles for Financials Subject Areas	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/delivered-roles-for-financials-subject-areas.html#s20058537
+Reporting Roles and Permissions	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/reporting-roles-and-permissions.html#s20058536
+Configure Security for Oracle Transactional Business Intelligence	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/configure-security-for-oracle-transactional-business.html#s20058234
+Business Intelligence Publisher Secured List Views	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/business-intelligence-publisher-secured-list-views.html#s20058526
+Overview of Project Management Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-project-management-security.html#s20051666
+Creating Custom Roles for Projects	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/creating-custom-roles-for-projects.html#s20054320
+Overview of User Creation and Role Provisioning	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-user-creation-and-role-provisioning.html#s20035793
+Provision Project Resources from the Manage Project Enterprise Resources Page	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/provision-project-resources-from-the-manage-project-enterprise.html#s20045970
+Project Roles in Project Execution Management Applications	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/project-roles-in-project-execution-management-applications.html#s20035774
+Project Roles with Limited Actions for Managing Resources on a Project	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/project-roles-with-limited-actions-for-managing-resources-on-a.html#s20069402
+How can I assign project roles by default when I import project enterprise labor resources?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-assign-project-roles-by-default-when-i-import-project.html#s20044921
+Why can't I view project management or resource management pages?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/why-can-t-i-view-project-management-or-resource-management-pages.html#s20044920
+Security Privileges for Budgets and Forecasts	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/security-privileges-for-budgets-and-forecasts.html#s20028551
+Project Roles in Budgeting and Forecasting	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/project-roles-in-budgeting-and-forecasting.html#s20028550
+Secure Project Rate Schedules	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/secure-project-rate-schedules.html#s20077532
+What's a project role?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-s-a-project-role.html#s20031031
+What's the difference between a job title and a project role?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/what-s-the-difference-between-a-job-title-and-a-project-role.html#s20030963
+Project Management Work Area Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/project-management-work-area-security.html#u30011313
+Expanded View Project Plan Access for Non-Team Members	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/expanded-view-project-plan-access-for-non-team-members.html#u30226634
+Security for Subject Areas	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/security-for-subject-areas.html#s20053427
+Set Up Security Profile to View Employee Names in Analyses	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/set-up-security-profile-to-view-employee-names-in-analyses.html#s20053722
+View Reporting Roles and Permissions	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/view-reporting-roles-and-permissions.html#s20064444
+Oracle Transactional Business Intelligence Security Configuration	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/oracle-transactional-business-intelligence-security.html#s20064447
+Business Intelligence Publisher Secured List Views	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/Chunk805947110.html#s20058526
+Overview of Security for Oracle Fusion Cloud Procurement	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-security-for-oracle-fusion-cloud-procurement.html#s20057112
+Procurement Requester Data Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/procurement-requester-data-security.html#s20057060
+How You Manage Procurement Agent Security	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-you-manage-procurement-agent-security.html#s20027933
+Procurement Agents	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/procurement-agents.html#s20028092
+How Supplier User Provisioning Works	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-supplier-user-provisioning-works.html#s20030225
+Supplier User Account Administration	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/supplier-user-account-administration.html#s20031032
+Set Up Supplier Related Privileges	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/set-up-supplier-roles.html#s20030226
+Security for Individual Supplier Information	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/security-for-individual-supplier-information.html#s20031238
+How can I view and update a supplier contact's mobile phone?	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/how-can-i-view-and-update-a-supplier-contact-s-mobile-phone.html#s20061262
+Overview of Security for Oracle Procurement Cloud Business Intelligence	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/overview-of-security-for-oracle-procurement-cloud-business.html#s20050019
+Setting Up Security Profile to View Employee Names in Procurement Analyses	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/setting-up-security-profile-to-view-employee-names-in.html#s20061180
+Reporting Roles and Permissions	https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/Chunk1903560614.html#s20079385

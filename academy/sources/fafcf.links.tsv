@@ -1,0 +1,444 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/get-help-FA.html#PREFACE_FA
+Overview of Common Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-common-implementation.html#s20032644
+Purchase and Activation of Oracle Fusion Cloud Applications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/purchase-and-activation-of-oracle-cloud-application-services.html#s20035494
+Diagnose and Synchronize Application Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/diagnose-and-synchronize-application-data-using-scheduled-process.html#u30239726
+How can I configure a friendly URL for accessing Oracle Fusion Cloud Applications?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-configure-a-friendly-url-for-accessing-oracle-fusion-cloud-applications.html#u30266541
+Why can't I edit setup data?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-edit-setup-data.html#s20045940
+Why does the Date field display a different value than my preferred date?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-does-the-date-field-display-a-different-value-than-my-preferred-date.html#u30228552
+Set General Preferences for All Users	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-general-preferences-for-all-users.html#s20072146
+Set Value Formats for Regional Preferences for All Users	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-value-formats-for-regional-preferences-for-all-users.html#s20080694
+Set a Banner Message in the Global Header	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-a-banner-message-in-the-global-header.html#s20079264
+Set CSV as the Default Option for Exporting Table Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-csv-as-the-default-option-for-exporting-table-data.html#s20080693
+How can I determine which languages appear in the Translation Editor in Fusion Applications?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-determine-which-languages-appear-in-the-translation-in-fusion-applications.html#s20063151
+How do I define whether the user image, name, or initials display in the global header?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-do-i-define-whether-the-user-image-name-or-initials-display.html#s20060327
+Overview of Application Taxonomy	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-application-taxonomy.html#s20029490
+Modules in Application Taxonomy	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/modules-in-application-taxonomy.html#s20029489
+Guidelines for Managing Modules in Application Taxonomy	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-managing-modules-in-application-taxonomy.html#s20029488
+Language Packs on Your Application	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/language-packs-on-your-application.html#s20077491
+Considerations for Natural Languages	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-natural-languages.html#s20029413
+When do I create or edit territories?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-do-i-create-or-edit-territories.html#s20029414
+When do I create or edit industries?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-do-i-create-or-edit-industries.html#s20029410
+When do I associate industries with territories?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-do-i-associate-industries-with-territories.html#s20029409
+When do I create or enable currencies?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-do-i-create-or-enable-currencies.html#s20029408
+What do I do if a currency code I am still using in my existing transactions is desupported?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-do-i-do-if-a-currency-code-i-am-still-using-in-my-existing.html#s20077486
+What's the difference between precision, extended precision, and minimum accountable unit for a currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-the-difference-between-precision-extended-precision-and.html#s20029407
+What's a statistical unit currency type?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-a-statistical-unit-currency-type.html#s20033494
+When do I create or edit ISO languages?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-do-i-create-or-edit-iso-languages.html#s20029411
+Can I add or edit time zones?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-add-or-edit-time-zones.html#s20029415
+Overview of Search	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-search.html#s20075979
+Enable Search Extension Framework	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/enable-search-extension-framework.html#s20075984
+What do I do if the process for creating indexes keeps failing?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-do-i-do-if-the-process-for-creating-indexes-keeps-failing.html#s20076047
+What do I do if I get errors about enabling the search extension framework?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-do-i-do-if-i-get-errors-about-enabling-the-search-extension.html#s20076048
+What do I do if I get errors stating that the Oracle Search Cloud Service or OSCS isn't reachable?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-do-i-do-if-i-get-errors-stating-that-the-oscs-isn-t.html#s20076055
+Overview of Global Search Setup	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-global-search-setup.html#s20050653
+Examples of Global Search Configurations Set as Enabled or Default	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/examples-of-global-search-configurations-set-as-enabled-or.html#s20050654
+Create Global Search Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-global-search-configurations.html#s20048854
+Configure Attachment Search	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/configure-attachment-search.html#s20075988
+Set Up Autosuggest for Global Search	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-autosuggest-for-global-search.html#s20050655
+Considerations for Disabling Saved and Recent Searches for Global Search	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-disabling-saved-and-recent-searches-for.html#s20048855
+Set Up Filters for Global Search	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-filters-for-global-search.html#s20048865
+Specify Pages for Global Search Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/specify-pages-for-global-search-configuration.html#s20050656
+Suggestion Groups for Global Search	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/suggestion-groups-for-global-search.html#s20050657
+Change Heading Text and Icons for Suggestion Groups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/change-heading-text-and-icons-for-suggestion-groups.html#s20048883
+Audit Policies	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/audit-policies.html#s20035674
+Audit Configuration for Business Object Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/audit-configuration-for-business-object-attributes.html#s20029521
+Overview of Audit Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-audit-configuration.html#s20035705
+Considerations for Defining Currencies	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-defining-currencies.html#s20033496
+Euro Currency Derivation	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/euro-currency-derivation.html#s20033495
+Guidelines for Creating Conversion Rate Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-creating-conversion-rate-types.html#s20030273
+Examples of Using Conversion Rate Types in a Journal	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/examples-of-using-conversion-rate-types-in-a-journal.html#s20030654
+What's the difference between spot, corporate, user, and fixed rate types?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-the-difference-between-spot-corporate-user-and-fixed-rate.html#s20030643
+Overview of Enterprise Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview.html#s20029802
+Enterprise Structures Business Process Model	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/enterprise-structures-business-process-model.html#s20029833
+Guidelines for Configuring Global Enterprises	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-configuring-global-enterprises.html#s20029875
+Model Your Enterprise Management Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/model-your-enterprise-management-structure.html#s20030693
+Essbase Character and Word Limitations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/essbase-character-and-word-limitations.html#s20035445
+How You Establish Enterprise Structures Using the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-establish-enterprise-structures-using-the-enterprise.html#s20032493
+How You Roll Back an Enterprise Structure Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-roll-back-an-enterprise-structure-configuration.html#s20035820
+Design an Enterprise Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/design-an-enterprise-configuration.html#s20029065
+Divisions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/divisions.html#s20029789
+How You Create Legal Entities in the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-create-legal-entities-in-the-enterprise-structures.html#s20032250
+Considerations for Creating Business Units in the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-creating-business-units-in-the-enterprise.html#s20032252
+How Business Units Work with Reference Data Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-business-units-work-with-reference-data-sets.html#s20033034
+How You Create Reference Data Sets in the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-create-reference-data-sets-in-the-enterprise-structures.html#s20032545
+Examples of Positions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/examples-of-positions.html#s20031580
+Examples of Jobs	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/examples-of-jobs.html#s20031576
+Job and Position Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/job-and-position-structures.html#s20032358
+What happens if I don't use the Enterprise Structures Configurator to set up my enterprise structures?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-if-i-don-t-use-the-enterprise-structures.html#s20032844
+What's an ultimate holding company?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-an-ultimate-holding-company.html#s20032083
+What's the default reference data set?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-the-default-reference-data-set.html#s20032294
+What happens if I override the set assignment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-if-i-override-the-set-assignment.html#s20032357
+Reference Data Sharing	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/reference-data-sharing.html#s20030264
+Reference Data Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/reference-data-sets.html#s20030374
+Reference Data Sets and Sharing Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/reference-data-sets-and-sharing-methods.html#s20028701
+Assignment of Reference Data Sets to Reference Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/assignment-of-reference-data-sets-to-reference-objects.html#s20030439
+Items and Supplier Site Reference Data Sharing	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/items-and-supplier-site-reference-data-sharing.html#s20029230
+What reference data objects can be shared across business units?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-reference-data-objects-can-be-shared-across-business-units.html#s20029259
+What reference data objects can be shared across asset books?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-reference-data-objects-can-be-shared-across-asset-books.html#s20029261
+What reference data objects can be shared across cost organizations?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-reference-data-objects-can-be-shared-across-cost.html#s20029263
+What reference data objects can be shared across project units?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-reference-data-objects-can-be-shared-across-project-units.html#s20029264
+Define Enterprises	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-enterprises.html#s20029876
+Enterprise Information for Non-HCM Users	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/enterprise-information-for-non-hcm-users.html#s20032753
+Locations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/locations.html#s20029267
+Why can't I see my location in the search results?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-see-my-location-in-the-search-results.html#s20029269
+What happens if I select a geographic hierarchy node when I create or edit a location?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-if-i-select-a-geographic-hierarchy-node-when-i.html#s20029195
+What happens if I select an inventory organization when I am creating or editing a location?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-if-i-select-an-inventory-organization-when-i-am.html#s20029271
+What happens if I inactivate a location?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-if-i-inactivate-a-location.html#s20029270
+How can I associate a location with an inventory organization?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-associate-a-location-with-an-inventory-organization.html#s20029362
+Overview of Geographies, Geographic Entities, and Locations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-geographies-geographic-entities-and-locations.html#s20079766
+How Geography Structure, Hierarchy, and Validation Fit Together	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-geography-structure-hierarchy-and-validation-fit-together.html#s20031968
+Geography Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/geography-structures.html#s20032016
+Geography Hierarchy	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/geography-hierarchy.html#s20031928
+How do I manage geography validation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/geography-validation.html#s20032045
+Setting Up Geography Validation	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/setting-up-geography-validation.html#s20045300
+Best Practices for Geography Validation	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/best-practices-for-geography-validation.html#u30231713
+How do I manage Geography Structures, Hierarchies, and Validation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-geography-structures-hierarchies-and-validation.html#s20033985
+Considerations While Working With Master Reference Geographies	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-while-working-with-master-geographies.html#u30231714
+Manage Geography Lookups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-geography-lookups.html#s20080483
+Manage Territory Geography Splits	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-territory-geography-splits.html#s20060510
+How Territory Geographies are Grouped	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-territory-geographies-are-grouped.html#s20060460
+What are the best practices for managing Geography mismatches?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/best-practices-for-managing-geography-mismatches.html#s20058333
+Overview of Zone Types and Zones	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-zone-types-and-zones.html#s20080358
+How do I import geographies?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-import-geographies.html#s20033880
+List of Available Countries with Loqate Geography Reference Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/list-of-available-countries-with-loqate-geography-reference-data.html#s20065538
+How do I replace the existing master geography data with revised Oracle-Licensed geography data?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/replace-existing-master-geography-data-with-revised-oracle.html#s20048866
+Create Countries	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-countries.html#s20051104
+How do I import Non-Oracle Licensed geography data?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-your-geography-data.html#s20072220
+Can you provide an example of importing geography data?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/example-of-importing-geography-data.html#s20074591
+Import Your Country Structure Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-your-country-structure-data.html#s20074172
+Example of Importing Country Structure Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/example-of-importing-country-structure-data.html#s20074617
+How You Import and Export Territory Geography Zones	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-import-and-export-territory-geography-zones.html#s20034204
+What attributes are referenced to populate latitude and longitude during geocoding?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/geocoding.html#s20043160
+Set Up Geocoding	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-geocoding.html#s20045230
+Use Web Services to Populate Location Attributes for the Around Me Feature	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/use-web-services-to-populate-location-attributes-for-the-around.html#s20050549
+How You Set up Address Cleansing	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-set-up-address-cleansing.html#s20032003
+How to Import Nokia Geography Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-to-import-nokia-geography-data.html#s20071790
+How many countries does Loqate support? How do I get support for any additional country?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-many-countries-does-loqate-support.html#s20071797
+Will I be charged for Loqate data?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/will-i-be-charged-for-loqate-data.html#s20071799
+I am an existing customer, how will I be impacted? Can I import both Loqate and Nokia geography data?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/i-am-an-existing-customer-how-will-i-be-impacted-can-i-import.html#s20071800
+How frequent are updates to Oracle licensed geography reference data available?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-often-are-updates-to-oracle-licensed-geography-reference.html#s20071801
+How is geography data updated? Are updates available for all countries at the same time?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-is-the-geography-data-updated-are-updates-available-for-all.html#s20071802
+Can I import Vertex or other third-party geography data in Manage Geographies?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-import-vertex-or-other-third-party-geography-data-in.html#s20071803
+Can I import geography data for multiple countries in one import job?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-import-geography-data-for-multiple-countries-in-one-import.html#s20071806
+Can I get support for a country that is not part of the list of supported countries in Manage Geographies	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-get-support-for-a-country-that-is-not-part-of-the-list-of-supported-countries-in-manage-geographies.html#u30231729
+How You Search Geographies in the Language You Prefer	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-search-geographies-in-the-language-you-prefer.html#s20078075
+Why is Import Geography Data Disabled in Manage Geographies?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-is-import-geography-data-disabled-in-manage-geographies.html#u30007086
+When do I define address cleansing?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-do-i-define-address-cleansing.html#s20033923
+Why can't I update a geography structure by copying an existing country structure?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-update-a-geography-structure-by-copying-an-existing.html#s20033915
+How many levels in a geography structure can I define?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-many-levels-in-a-geography-structure-can-i-define.html#s20072093
+Why can't I delete a level of the country geography structure?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-delete-a-level-of-the-country-geography-structure.html#s20033924
+How do I add a geography to the geography hierarchy?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-add-any-geography-to-the-geography-hierarchy.html#s20033925
+How do I edit a specific geography in the geography hierarchy?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-edit-a-specific-geography-in-the-geography-hierarchy.html#s20033926
+How do I edit alternative names and codes for an existing country?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-add-alternative-names-and-codes-for-an-existing-country.html#s20075821
+What happens if I add or update the details of a country?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-if-i-add-or-update-the-details-of-a-country.html#s20081933
+How can I add a geography that's at a lower level to any geography in a geography hierarchy?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-add-a-geography-that-s-at-a-lower-level-to-any.html#s20033928
+How can I verify whether the third-party geography structure and hierarchy I imported are available in the application?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-verify-whether-the-third-party-geography-structure-and.html#s20043287
+How can I enable geocoding?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-enable-geocoding.html#s20043229
+Where can I view the geocode values of a location?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/where-can-i-view-the-geocode-values-of-a-location.html#s20043406
+What are Spatial Services?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-are-spatial-services.html#s20043162
+Where can I update and view the geography name reference information for parties?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/where-can-i-update-and-view-the-geography-name-reference.html#s20043407
+How can I save an address that didn't pass geography validation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-save-an-address-that-didn-t-pass-geography-validation.html#s20049678
+Overview of Legal Jurisdiction and Authorities	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-legal-jurisdiction-and-authorities.html#s20028649
+Jurisdictions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/jurisdictions.html#s20028626
+Legal Authorities	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/legal-authorities.html#s20028651
+Create Legal Jurisdictions, Addresses and Authorities	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-legal-jurisdictions-addresses-and-authorities.html#s20034240
+Create Legal Entities, Registrations, and Reporting Units	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-legal-entities-registrations-and-reporting-units.html#s20034241
+Overview	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/Chunk330317459.html#s20028656
+Model Legal Entities	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/model-legal-entities.html#s20028682
+How Legal Employers Work with Payroll Statutory Units and Tax Reporting Units	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-legal-employers-work-with-payroll-statutory-units-and-tax.html#s20030259
+What's a legal employer?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-a-legal-employer.html#s20028982
+What's a payroll statutory unit?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-a-payroll-statutory-unit.html#s20028983
+Party Tax Profiles	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/party-tax-profiles.html#s20029805
+Considerations for Specifying First-Party Tax Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-specifying-first-party-tax-profile-options.html#s20030444
+When does a party tax profile get created for a legal entity?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-does-a-party-tax-profile-get-created-for-a-legal-entity.html#s20030423
+Plan Legal Reporting Units	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/plan-legal-reporting-units.html#s20028683
+Business Units	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/business-units.html#s20028820
+Business Functions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/business-functions.html#s20029092
+Shared Service Centers	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/shared-service-centers.html#s20029918
+Guidelines for Shared Service Centers	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-shared-service-centers.html#s20029106
+Service Provider Models	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/service-provider-models.html#s20029108
+Overview of Contracts Business Functions Setup	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/customer-contracts-business-unit-setup.html#s20032313
+Set Up Business Unit for Supplier Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-business-unit-for-supplier-contracts.html#s20032609
+Contract Terms Library Business Unit Setup	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/contract-terms-library-business-unit-setup.html#s20029453
+Configure Workflow Approvals and Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/configure-workflow-approvals-and-notifications.html#s20078349
+Roles That Give Workflow Administrators Access	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/roles-that-give-workflow-administrators-access.html#s20066646
+Search for Workflow Tasks to Configure	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/search-for-workflow-tasks-to-configure.html#s20080940
+How Workflow Task Routing Is Mapped Out	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-workflow-task-routing-is-mapped-out.html#s20075957
+Types of Participants	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/types-of-participants.html#s20075958
+Disable Stages or Participants	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/disable-stages-or-participants.html#s20075959
+Create Approval Groups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-approval-groups.html#s20074380
+Configure Approval Rule Sets and Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/configure-approval-rule-sets-and-rules.html#s20074381
+List Builders	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/list-builders.html#s20075960
+Define Rules to Automatically Approve or Reject Workflow Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-rules-to-automatically-approve-or-reject-workflow-tasks.html#s20075709
+Create Rules in Advanced Mode	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-rules-in-advanced-mode.html#u30006637
+Prevent Assigning Approvals to Specific Users	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/prevent-assigning-approvals-to-specific-users.html#s20072141
+When Tasks Are Automatically Released to Approval Groups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-tasks-are-automatically-released-to-approval-groups.html#u30230430
+Change the Workflow Task Priority	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/when-tasks-are-automatically-released-to-approval-groups.html#u30230432
+Limit Whom to Reassign or Delegate Workflow Tasks To	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/limit-whom-to-reassign-or-delegate-workflow-tasks-to.html#s20081465
+Define People to Support Workflow Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-people-to-support-workflow-tasks.html#s20069545
+Define the Due Date and Expiration Policies for Workflow Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-the-due-date-and-expiration-policies-for-workflow-tasks.html#s20067961
+Disable or Enable Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/disable-or-enable-workflow-notifications.html#s20061015
+Define When to Send Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-when-to-send-workflow-notifications.html#s20064305
+Aggregate Tasks to Minimize the Number of Notifications to Send	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/aggregate-tasks-to-minimize-the-number-of-notifications-to-send.html#s20075961
+Remove Prefix from Subject Lines and Titles in Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/remove-prefix-from-subject-lines-and-titles-in-workflow-notifications.html#u30239959
+Show Approve and Reject Options in Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/show-approve-and-reject-options-in-notifications.html#s20077433
+How do I sync in-app notifications for all users in Fusion Applications?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-do-i-sync-in-app-notifications-for-all-users-in-fusion-applications.html#s20060664
+Add Header Content to Workflow Email Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/add-header-content-to-workflow-email-notifications.html#s20064304
+Set Up the From Field in Workflow Email Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-the-from-field-in-workflow-email-notifications.html#s20064301
+Change the From and Reply-To Address	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-the-from-field-in-workflow-email-notifications.html#u30230428
+Add Sender Name to the From Field	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-the-from-field-in-workflow-email-notifications.html#u30230427
+Set Up Attachments in Workflow Email Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-attachments-in-workflow-email-notifications.html#s20074379
+Send Test Workflow Email Notifications to One Address	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/send-test-workflow-email-notifications-to-one-address.html#s20064300
+More Setup for Workflow Email Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/more-setup-for-workflow-email-notifications.html#s20064306
+Overview of Financials Configurable Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-financials-configurable-workflow-notifications.html#s20062795
+Best Practices for Working on Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/best-practices-for-working-on-workflow-notifications.html#u30237552
+Best Practices for Content and Layout in Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/best-practices-for-content-and-layout-in-workflow-notifications.html#s20060051
+Add a Branding Logo and Change Other Shared Components in Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/add-a-branding-logo-and-change-other-shared-components-in.html#s20060173
+Use Quick Parts for Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/use-quick-parts-for-workflow-notifications.html#s20060191
+Set Up Content to Appear in Only Email or In-App Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-content-to-appear-in-only-email-or-in-app-workflow.html#s20065279
+Preview Changes and Upload Layout Templates for Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/preview-changes-and-upload-layout-templates-for-workflow.html#s20062562
+Approval and Notification History	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/approval-and-notification-history.html#u30247014
+Create Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-workflow-rules-using-a-spreadsheet.html#s20067008
+Manage Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-workflow-rules-using-a-spreadsheet.html#s20067017
+Name the Rule Blocks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/name-the-rule-blocks.html#u30240357
+Enable Rule Block Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/enable-rule-block-configuration.html#u30240355
+Additional Rule Blocks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/additional-rule-blocks.html#u30251842
+Types of Rule Blocks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/types-of-rule-blocks.html#u30251843
+Migrate Workflow Rules to Simplified Workflow Rules Configuration Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/migrate-workflow-rules-to-simplified-workflow-rules.html#s20076259
+Modify Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/modify-workflow-rules-using-a-spreadsheet.html#s20067018
+Simplified Rules Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/simplified-rules-configuration.html#u30251835
+Rules Definition Guidelines for the Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/rules-definition-guidelines-for-the-spreadsheet.html#u30251836
+Operators Supported for Defining Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/operators-supported-for-defining-rules.html#u30251841
+Data Set Configuration for Approval Groups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/data-set-configuration-for-approval-groups.html#u30251845
+Additional Settings	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/additional-settings.html#u30251848
+Aggregate Functions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/aggregate-functions.html#u30251849
+Method Functions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/method-functions.html#u30251850
+Example Using SUM	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/example-using-sum.html#u30251854
+There is No Case Where Condition	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/there-is-no-case-where-condition.html#u30251855
+What version of MS Excel is supported for rule creation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-version-of-ms-excel-is-supported-for-rule-creation.html#s20069077
+How can I generate the rule file??	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-generate-the-rule-file.html#s20069079
+How can I make my existing BPM rules available in the rule template?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-make-my-existing-bpm-rules-available-in-the-rule.html#s20069081
+Why can't I see the rules that I created using the rule template in BPM?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-see-the-rules-that-i-created-using-the-rule-template.html#s20069078
+What happens to my existing rules when I successfully upload a rule file for a workflow?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-to-my-existing-rules-when-i-successfully-upload-a.html#s20069080
+Define Where and How Users Can Act On Workflow Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-where-and-how-users-can-act-on-workflow-tasks.html#s20072962
+Change Workflow Task Titles	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/change-workflow-task-titles.html#s20069543
+Define When to Automatically Dismiss or Withdraw Workflow Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-when-to-automatically-dismiss-or-withdraw-workflow-tasks.html#s20056246
+How Workflow Tasks Are Archived and Purged	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-workflow-tasks-are-archived-and-purged.html#s20058910
+Set Up the Worklist Region on My Dashboard	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-the-worklist-region-on-my-dashboard.html#s20053345
+Use Direct Attribute Reference	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/use-direct-attribute-reference.html#s20072012
+Use Null Checks for Optional Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/use-null-checks-for-optional-attributes.html#s20072032
+Optimize Rule Evaluation	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/optimize-rule-evaluation.html#s20072033
+Overview of Workflow Transaction Console for Financials	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-workflow-transaction-console-for-financials.html#s20071752
+Give Users Access to Manage Financials Workflow Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/give-users-access-to-manage-financials-workflow-transactions.html#s20071691
+Things to Check If There Are Issues with Workflow Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/things-to-check-if-there-are-issues-with-workflow-tasks.html#s20075962
+Audit the Changes Made to Task Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/audit-the-changes-made-to-task-configurations.html#u30006943
+Things to Check If There Are Issues with Workflow Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/Chunk1722761406.html#s20075962
+Manage Workflow Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-workflow-transactions.html#s20070145
+Statuses for Filtering Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/statuses-for-filtering-transactions.html#s20070146
+Automatically Refresh Transaction Statuses	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/automatically-refresh-transaction-statuses.html#u30236412
+Actions for Managing Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/actions-for-managing-transactions.html#s20070147
+Manage Included Sections in Logs	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-included-sections-in-logs.html#u30242079
+Control Display of Approval History	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/control-display-of-approval-history.html#u30242997
+Archive and Purge Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/archive-and-purge-transactions.html#u30236413
+Make the Days Parameter Available for Archiving Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/make-the-days-parameter-available-for-archiving-transactions.html#u30236415
+Employee Vacation and Delegation Rules Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/employee-vacation-and-delegation-rules-report.html#u30227814
+Review Employee Vacation and Delegation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/review-employee-vacation-and-delegation-rules.html#u30226981
+How You Can Regularly Reassign Pending Approvals for Workers That Become Inactive	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-you-can-regularly-reassign-pending-approvals-for-workers.html#s20072168
+Workflow Transactions Reassignments and Delegations Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/workflow-transactions-reassignments-and-delegations-report.html#u30239774
+Synchronize Transaction Workflow Status	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/synchronize-transaction-workflow-status.html#u30242334
+Set Up Help	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-up-help.html#s20032332
+Hide or Show Help Icons	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/hide-or-show-help-icons.html#s20071096
+Give People Access to Create and Edit Help	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/give-people-access-to-create-and-edit-help.html#s20071129
+Create Groups to Limit Access to Added Help	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-groups-to-limit-access-to-added-help.html#s20031324
+Disable or Enable Watchlist Categories and Items	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/disable-or-enable-watchlist-categories-and-items.html#s20028841
+Refresh Intervals for Watchlist Items	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/refresh-intervals-for-watchlist-items.html#s20049652
+How can I change predefined Watchlist category and item names?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-change-predefined-watchlist-category-and-item-names.html#s20049651
+Overview of Managing Job Definitions and Job Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-managing-job-definitions-and-job-sets.html#s20059604
+Manage List of Values Sources	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-list-of-values-sources.html#s20059933
+Job Definitions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/job-definitions.html#s20059603
+Create Job Definitions to Run Reports as Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-job-definitions-to-run-reports-as-scheduled-processes.html#s20059934
+Duplicate Job Definitions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/duplicate-job-definitions.html#u30006846
+Edit Job Definitions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/edit-job-definitions.html#s20059938
+Define Parameters for Job Definitions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-parameters-for-job-definitions.html#s20059605
+Define Dependent Parameters in Job Definitions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/define-dependent-parameters-in-job-definitions.html#s20059942
+Job Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/job-sets.html#s20059945
+Create Job Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-job-sets.html#s20059946
+System Properties for Job Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/system-properties-for-job-sets.html#s20059967
+Assign Roles for Access to Manage Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/assign-roles-for-access-to-manage-scheduled-processes.html#s20078491
+Allow Updates to Scheduled Process Priority	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/allow-updates-to-scheduled-process-priority.html#u30006668
+Why can't I see certain job definitions, and how do I find them?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-see-certain-job-definitions-and-how-do-i-find-them.html#u30006837
+Why can't I see all the parameters in a predefined job definition?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-see-all-the-parameters-in-a-predefined-job-definition.html#u30016978
+What do I select for job application name when I create a job definition?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-do-i-select-for-job-application-name-when-i-create-a-job-definition.html#u30006841
+Can I use a table value set as the list of values for a parameter?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-use-a-table-value-set-as-the-list-of-values-for-a-parameter.html#u30006842
+How can I restrict user access so that they can run only custom scheduled processes?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-restrict-user-access-so-that-they-can-run-only-custom-scheduled-processes.html#u30006843
+Can I create a job set with jobs from multiple modules?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-create-a-job-set-with-jobs-from-multiple-modules.html#u30252375
+Overview of Lookups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-lookups.html#s20030035
+Example of a Standard Lookup	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/example-of-a-standard-lookup.html#s20030151
+Example of a Set-Enabled Lookup	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/example-of-a-set-enabled-lookup.html#s20030046
+Import Lookups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-lookups.html#s20055908
+File Format for Importing Lookups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/file-format-for-importing-lookups.html#s20055910
+How can I access predefined lookups?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-access-predefined-lookups.html#s20054290
+How can I edit lookups?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-edit-lookups.html#s20030037
+Why can't I see my lookup types?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-see-my-lookup-types.html#s20030040
+What's the difference between a lookup type and a value set?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-the-difference-between-a-lookup-type-and-a-value-set.html#s20030041
+What's a lookup tag used for?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-a-lookup-tag-used-for.html#s20030042
+How can I search for a specific lookup code?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-search-for-a-specific-lookup-code.html#s20046720
+Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/messages.html#s20054144
+Message Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/message-types.html#s20053989
+Message Groups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/message-groups.html#s20053980
+Create and Edit Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-and-edit-messages.html#s20054194
+Use of Tokens in Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/use-of-tokens-in-messages.html#s20053973
+Common Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/common-messages.html#s20029522
+How can I make message components visible only to specific users?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-make-message-components-visible-only-to-specific-users.html#s20054167
+Document Sequences	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/document-sequences.html#s20030036
+Document Sequence Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/document-sequence-categories.html#s20030086
+Guidelines for Managing Document Sequences	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-managing-document-sequences.html#s20030087
+Overview of Trees	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-trees.html#s20030937
+Tree Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/tree-structures.html#s20030939
+Guidelines for Defining the Tree Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-defining-the-tree-structure.html#s20030942
+Guidelines for Managing Tree Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-managing-tree-structures.html#s20030940
+Tree Structure Audit Results	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/tree-structure-audit-results.html#s20033957
+Guidelines for Specifying Data Sources for Tree Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-specifying-data-sources-for-tree-structures.html#s20030943
+Guidelines for Improving the Performance of a Tree Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-improving-the-performance-of-a-tree-structure.html#s20030955
+Tree Labels	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/tree-labels.html#s20030938
+Guidelines for Managing Trees and Tree Versions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-managing-trees-and-tree-versions.html#s20030956
+Tree Version Audit Results	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/tree-version-audit-results.html#s20033974
+Copy, Audit, and Flatten Tree Versions Using a Scheduled Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-the-setup-audit-and-flattening-operations-of-trees.html#u30238483
+Why is it taking so long to duplicate my tree version?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-get-faster-response-when-duplicating-tree-version.html#u30238487
+How Trees and Data Sources Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-trees-and-data-sources-work-together.html#s20030965
+Tree Nodes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/tree-nodes.html#s20030961
+File Format for Importing Data Loaders of Tree Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/file-format-for-importing-hierarchies-tree-data-loader.html#u30235394
+Overview of Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-profile-options.html#s20052785
+Hierarchy in Profile Levels	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/hierarchy-in-profile-levels.html#s20030156
+Set Profile Option Values	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/set-profile-option-values.html#s20052787
+Import Profile Values	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-profile-values.html#s20055906
+File Format for Importing Profile Values	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/file-format-for-importing-profile-values.html#s20055907
+Create and Edit Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-and-edit-profile-options.html#s20052786
+Profile Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/profile-categories.html#s20031828
+How can I access predefined profile options?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-access-predefined-profile-options.html#s20054296
+How can I bulk update user preferences?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-bulk-update-user-preferences.html#s20078800
+Overview of Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-flexfields.html#s20030415
+Flexfield Components	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/flexfield-components.html#s20053864
+Overview of Flexfield Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-flexfield-configuration.html#s20042993
+Flexfields at Runtime	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/flexfields-at-runtime.html#s20042994
+Modify Flexfields Using Page Composer	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/flexfield-modification-using-page-composer.html#s20043369
+File Format for Importing Extensible Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/file-format-for-importing-extensible-flexfields.html#s20055929
+How Flexfields Work with Oracle Application Cloud Architecture	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-flexfields-work-with-oracle-application-cloud-architecture.html#s20030838
+Considerations for Managing Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-managing-flexfields.html#s20030420
+Flexfield Segment Properties	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/flexfield-segment-properties.html#s20031917
+Naming Conventions for Flexfield APIs	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/naming-conventions-for-flexfield-apis.html#s20067867
+How Flexfield Segments are Rendered on Pages	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-flexfield-segments-are-rendered-on-pages.html#s20042858
+How Flexfields and Value Sets Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-flexfields-and-value-sets-work-together.html#s20030936
+Default Segment Values	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/default-segment-values.html#s20030916
+Flexfield Usages	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/flexfield-usages.html#s20035022
+How can I access predefined flexfields?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-access-predefined-flexfields.html#s20054298
+Why can't I edit my flexfield or value set configuration?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-edit-my-flexfield-or-value-set-configuration.html#s20046306
+Why did my page not display any flexfield?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-did-my-page-not-display-any-flexfield.html#s20053900
+Why did my flexfield changes not appear in the UI?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-did-my-flexfield-changes-not-appear-in-the-ui.html#s20030920
+Overview of Flexfield Deployment	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-flexfield-deployment.html#s20030917
+How Flexfield Deployment Status is Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-flexfield-deployment-status-is-calculated.html#s20030919
+How Deploying a Flexfield-Enabled Sandbox Works with Mainline Metadata	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-deploying-a-flexfield-enabled-sandbox-works-with-mainline.html#s20030863
+Considerations for Deploying a Descriptive Flexfield to a Sandbox	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-deploying-a-descriptive-flexfield-to-a.html#s20030645
+Overview of Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-value-sets.html#s20030926
+Validation Type Options for Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/validation-type-options-for-value-sets.html#s20030927
+Considerations for Planning Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-planning-value-sets.html#s20043506
+Considerations for Bind Variables in Table-Validated Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-bind-variables-in-table-validated-value-sets.html#s20043007
+Create and Edit Table-Validated Value Sets Based on Lookups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/create-and-edit-table-validated-value-sets-based-on-lookups.html#s20043009
+Add Attributes to the Manage Value Sets Page	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/add-attributes-to-the-manage-value-sets-page.html#s20043010
+Import Value Set Values	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-value-set-values.html#s20047403
+Import Related Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-related-value-sets.html#s20074815
+Requirements for Flat Files to Upload Value Set Values	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/requirements-for-flat-files-to-upload-value-set-values.html#s20046739
+Manage Values	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-values.html#s20077513
+Upload Value Set Values Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/upload-value-set-values-process.html#s20046731
+Upload Comma-Separated Values File for Import Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/upload-comma-separated-value-files-for-import-process-.html#u30235375
+Translation of Flexfield and Value Set Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/translation-of-flexfield-and-value-set-configurations.html#s20043632
+What happens if a value set is security enabled?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-if-a-value-set-is-security-enabled.html#s20030931
+How can I set a default value for a flexfield segment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-set-a-default-value-for-a-flexfield-segment.html#s20030933
+Overview of Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-descriptive-flexfields.html#s20030935
+Considerations for Planning Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-planning-descriptive-flexfields.html#s20043508
+Considerations for Managing Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-managing-descriptive-flexfields.html#s20030923
+Edit Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/edit-descriptive-flexfields.html#s20081840
+Validate Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/validate-descriptive-flexfields.html#s20081848
+Deploy Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/deploy-descriptive-flexfields.html#s20081849
+Manage Global Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-global-segments.html#s20081852
+Manage Contexts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-contexts.html#s20081862
+Manage Context-Sensitive Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-context-sensitive-segments.html#s20081864
+Configure Descriptive Flexfield Segments for a Lookup Type	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/configure-descriptive-flexfield-segments-for-a-lookup-type.html#s20081268
+Considerations for Enabling Descriptive Flexfield Segments for Business Intelligence	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-enabling-descriptive-flexfield-segments-for.html#s20035021
+File Format for Importing Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/file-format-for-importing-descriptive-flexfields.html#u30235386
+Enable Auditing for Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/enable-auditing-for-descriptive-flexfields.html#u30231884
+Overview of Extensible Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-extensible-flexfields.html#s20030924
+Considerations for Planning Extensible Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-planning-extensible-flexfields.html#s20043650
+Considerations for Managing Extensible Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-managing-extensible-flexfields.html#s20030925
+Considerations for Enabling Extensible Flexfield Segments for Business Intelligence	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-enabling-extensible-flexfield-segments-for.html#s20044441
+Considerations for Managing Extensible Flexfield Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-managing-extensible-flexfield-categories.html#s20043652
+Example of Configuring an Item Extended Attributes Flexfield	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/example-of-configuring-an-item-extended-attributes-flexfield.html#s20042905
+File Format for Importing Extensible Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/Chunk807877009.html#s20055929
+Import Extensible Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-extensible-flexfields.html#s20055919
+Why did the extensible flexfield context not appear at run time?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-did-the-extensible-flexfield-context-not-appear-at-run-time.html#s20043161
+Overview of Key Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-key-flexfields.html#s20030921
+Considerations for Planning Key Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-planning-key-flexfields.html#s20043519
+Considerations for Managing Key Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-managing-key-flexfields.html#s20031773
+Key Flexfield Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/key-flexfield-structures.html#s20031774
+Key Flexfield Structure Instances and Segment Instances	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/key-flexfield-structure-instances-and-segment-instances.html#s20031820
+Cross-Validation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/cross-validation-rules.html#s20043536
+Considerations for Cross-Validation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-cross-validation-rules.html#s20043538
+Overview of Cross-Validation Rules in General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-cross-validation-rules-in-general-ledger.html#s20032658
+Considerations for Enabling Key Flexfield Segments for Business Intelligence	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/considerations-for-enabling-key-flexfield-segments-for-business.html#s20035020
+Example of a Key Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/example-of-a-key-flexfields.html#s20032596
+Attachments	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/attachments.html#s20029470
+Attachment Entities	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/attachment-entities.html#s20029467
+How Attachment Entities and Attachment Categories Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-attachment-entities-and-attachment-categories-work-together.html#s20029469
+Attachments Troubleshooting	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/attachments-troubleshooting.html#s20034429
+What's an attachment category?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-an-attachment-category.html#s20029468
+Overview of Web Services	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-web-services.html#s20035538
+Overview of Developer Connect	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-developer-connect.html#s20049509
+Web Service Life Cycle	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/web-service-life-cycle.html#s20049300
+Message Patterns	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/message-patterns.html#s20049439
+Manage Web Service Sample Payloads	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/manage-web-service-sample-payloads.html#s20049301
+Import Value Set Values to Oracle Applications Cloud	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-value-set-values-to-oracle-applications-cloud.html#s20050279
+CORS	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/cors.html#s20054292
+Configure CORS Headers	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/configure-cors-headers.html#s20054254
+View Details About Predefined Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/view-details-about-predefined-scheduled-processes.html#s20054709
+Deep Links	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/deep-links.html#s20059100
+Overview of External Data Integration Services for Importing Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-external-data-integration-services-for-importing.html#s20034653
+File Import Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/file-import-templates.html#s20035658
+Use Excel Integration Templates to Generate Data Files	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/use-excel-integration-templates-to-generate-data-files.html#s20034961
+Transfer Data Files to UCM Using Manual Flow	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/transfer-data-files-to-oracle-webcenter-content-using-manual.html#s20035695
+Document Transfer Utility	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/document-transfer-utility.html#s20035785
+Load Interface File for Import Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/load-interface-file-for-import-process.html#s20034965
+Import Data into Application Tables	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/import-data-into-application-tables.html#s20034960
+Correct Import Load Process Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/correcting-import-load-process-errors-explained.html#s20035706
+Overview of Files for Import and Export	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-files-for-import-and-export.html#s20035715
+Guidelines for File Import and Export	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-file-import-and-export.html#s20035716
+What are scheduled processes?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-scheduled-processes.html#s20030383
+Process Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/process-sets.html#s20030380
+Submit Scheduled Processes and Process Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/submit-scheduled-processes-and-process-sets.html#s20048442
+Examples of Process Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/examples-of-process-options.html#s20033546
+Example of Process Details for a Process Set	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/example-of-process-details-for-a-process-set.html#s20048441
+Statuses of Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/statuses-of-scheduled-processes.html#s20043204
+View Status and Other Details for Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/view-status-and-other-details-for-scheduled-processes.html#s20043201
+Cancel or Make Changes to Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/cancel-or-make-changes-to-scheduled-processes.html#s20069556
+Resolve Blocked or Incompatible Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/resolve-blocked-or-incompatible-processes.html#u30007007
+View Output from Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/view-output-from-scheduled-processes.html#s20048440
+Resubmit Scheduled Processes and Process Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/resubmit-scheduled-processes-and-process-sets.html#s20069555
+What do I do if I can't find scheduled processes that were already submitted?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-do-i-do-if-i-can-t-find-scheduled-processes-that-were.html#s20074171
+Which role gives me access to the Scheduled Processes work area?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/which-role-gives-me-access-to-the-scheduled-processes-work-area.html#u30008903
+Why can't I see Scheduled Processes in the Navigator or home page?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-see-scheduled-processes-in-the-navigator-or-home-page.html#u30008905
+Why can't I find the scheduled process that I need to run?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-find-the-scheduled-process-that-i-need-to-run.html#u30008899
+What's the maximum number of scheduled processes that can run at the same time?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-s-the-maximum-number-of-scheduled-processes-that-can-run-at-the-same-time.html#u30007009
+What do I get if I view scheduled processes in a hierarchy?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-do-i-get-if-i-view-scheduled-processes-in-a-hierarchy.html#s20033547
+How do I cancel or make changes to scheduled processes that are submitted to run on a recurring schedule?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-do-i-cancel-or-make-changes-to-scheduled-processes-that-are-submitted-to-run-on-a-recurring-schedule.html#u30007026
+Why can't I force cancel a scheduled process?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-can-t-i-force-cancel-a-scheduled-process.html#u30008898
+How can I export search results for scheduled processes to a spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/how-can-i-export-search-results-for-scheduled-processes-to-a.html#s20067052
+Why doesn’t the time zone for a submitted process match the time zone I used to submit or search for the process?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-doesn-t-the-time-zone-for-a-submitted-process-match-the-time-zone-i-used-to-submit-or-search-for-the-process.html#u30007012
+Why don’t notifications reflect my language or time zone?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/why-don-t-notifications-reflect-my-language-or-time-zone.html#u30007013
+Can I get notified every time a process within a process set ends?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/can-i-get-notified-every-time-a-process-within-a-process-set-ends.html#u30007011
+What happens to processes scheduled by a user who is no longer here?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/what-happens-to-processes-scheduled-by-a-user-who-is-no-longer-here.html#u30007067
+Where to Find Information About Financials Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/where-to-find-information-about-financials-scheduled-processes.html#u30228707
+Where to Find Information About Common Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/where-to-find-information-about-common-scheduled-processes.html#s20076610
+Overview of Moving Common Reference Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/overview-of-moving-common-reference-objects.html#s20031596
+Business Objects for Moving Common Reference Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/business-objects-for-moving-common-reference-objects.html#s20031647
+Guidelines for Moving Related Common Reference Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-moving-related-common-reference-objects.html#s20031650
+Guidelines for Moving Common Reference Objects Using the Seed Data Framework	https://docs.oracle.com/en/cloud/saas/financials/26d/fafcf/guidelines-for-moving-common-reference-objects-using-the-seed.html#s20031654

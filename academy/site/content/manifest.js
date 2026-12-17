@@ -1,10 +1,10 @@
 // Every content file, loaded in this order. To add a module: create content/<module>/ and list its files here. No other code change.
 window.FFA_MANIFEST = [
-  'content/glossary.js',
+  'content/doclinks.js', 'content/glossary.js',
   'content/basics/module.js',
   'content/gl/module.js',
   'content/gl/1a-foundations.js',
-  'content/gl/1b-journals.js', 'content/gl/1b-journals-2.js', 'content/gl/1b-journals-3.js',
+  'content/gl/1b-journals.js', 'content/gl/1b-journals-2.js', 'content/gl/1b-journals-3.js', 'content/gl/1b-journals-4.js',
   'content/gl/quiz-1B.js',
   'content/gl/errors.js',
   'content/gl/qa.js',

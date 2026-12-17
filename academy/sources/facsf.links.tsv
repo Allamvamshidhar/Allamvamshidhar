@@ -1,0 +1,140 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/get-help-FA.html#PREFACE_FA
+Overview of Implementing Oracle Financials Cloud	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-implementing-oracle-financials-cloud.html#s20035326
+Overview of Oracle Financials Cloud	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-oracle-financials-cloud.html#s20044318
+Overview of Using Infolets to Identify Issues and Prioritize Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-using-infolets-to-identify-issues-and-prioritize.html#s20062162
+Overview of Using Work Areas to Streamline Business Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-using-work-areas-to-streamline-business-processes.html#s20062166
+Overview of Your System Integrator	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-your-system-integrator.html#s20044365
+Purchase and Activation of Oracle Fusion Cloud Applications	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/purchase-and-activation-of-oracle-cloud-application-services.html#s20035494
+Overview of Implementing Financials Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-implementing-financials-security.html#s20044498
+Other Financials Security Considerations	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/other-financials-security-considerations.html#s20044503
+Security for Country-Specific Features	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/security-for-country-specific-features.html#s20052312
+Overview of General Ledger Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-general-ledger-security.html#s20044500
+Overview of Data Access Set Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-data-access-set-security.html#s20035219
+Examples of Data Access Set Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-data-access-set-security.html#s20035565
+Overview of Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-segment-value-security.html#u30251546
+Key Steps for Configuring Chart of Accounts Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251547
+Select Business Functions That Enforce Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251549
+Enable Security for a Value Set	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251550
+Deploy the Accounting Flexfield and Publish Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251448
+Open the Manage Segment Value Security Rules Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251447
+Using the Manage Segment Value Security Rules Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251443
+Create Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251552
+Create Rule Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251442
+Edit Rules and Rule Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251426
+Best Practices for Creating Segment Value Security Roles	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/best-practices-for-creating-segment-value-security-roles.html#u30251425
+Assign Segment Value Security Roles to Users	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/assign-segment-value-security-roles-to-users.html#u30251424
+Examples of Generic User Rule Assignments for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251420
+Rule Assignments Without a Specified User Name	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251421
+Rule Assignments Without a Specified Business Function	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251422
+Rule Assignments Without a Specified Security Context	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251423
+Using Export and Import Services with Segment Value Security by Business Functions Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/using-export-and-import-services-with-segment-value-security-by-business-functions-configurations.html#u30251553
+Enforcement of Segment Value Security by Business Function	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/enforcement-of-segment-value-security-by-business-function.html#u30251554
+Journal Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/enforcement-of-segment-value-security-by-business-function.html#u30251599
+Standard Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/enforcement-of-segment-value-security-by-business-function.html#u30251600
+Account Monitor Inquiries	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/enforcement-of-segment-value-security-by-business-function.html#u30251603
+Smart View Inquiries	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/enforcement-of-segment-value-security-by-business-function.html#u30251604
+Special Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/special-considerations-for-segment-value-security.html#u30251605
+Back-End Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/special-considerations-for-segment-value-security.html#u30251606
+Setup Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/special-considerations-for-segment-value-security.html#u30251607
+Oracle Transactional Business Intelligence Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/special-considerations-for-segment-value-security.html#u30251929
+Features Without a Data Security Context	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/special-considerations-for-segment-value-security.html#u30251608
+Multiple Secured Chart of Account Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/special-considerations-for-segment-value-security.html#u30251609
+Primary Balancing Segment Value Assignments to a Ledger and Its Legal Entities	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/special-considerations-for-segment-value-security.html#u30251610
+Switching from Secured to Unsecured Modules	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/special-considerations-for-segment-value-security.html#u30251611
+General Ledger-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/general-ledger-specific-considerations-for-general-ledger-security.html#u30251614
+Data Access Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/data-access-sets.html#u30251615
+Using Primary Balancing Segment Value-Based Data Access Sets with a Secured Primary Balancing Segment	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/data-access-sets.html#u30251616
+How Data Security Works When Using Primary Balancing Segment Value-Based Data Access Sets with a Secured Primary Balancing Segment	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/data-access-sets.html#u30251617
+Example of Primary Balancing Segment Value Access for Features Directly Based on Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/data-access-sets.html#u30251618
+Example of Primary Balancing Segment Value Access for Features Not Based on Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/data-access-sets.html#u30251619
+Read-Only Data Access Sets with Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/data-access-sets.html#u30251620
+Reporting on General Ledger Balances Cubes Reports with Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251621
+Segment Value Security Rules Based on Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251622
+Considerations When Using Parent Account References in Hierarchical Rules for Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251623
+Journal Approval	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/journal-approval.html#u30251625
+Back-End Processes That Generate Journals or Update Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/back-end-processes-that-generate-journals-or-update-balances.html#u30251626
+Feature Setups	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/feature-setups.html#u30251647
+Assets-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/assets-specific-considerations-for-segment-value-security.html#u30251867
+Segment Value Security by Business Function for Oracle Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/assets-specific-considerations-for-segment-value-security.html#u30251868
+Segment Value Security Enforcement in Assets Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/assets-specific-considerations-for-segment-value-security.html#u30251903
+Example of Segment Value Security by Business Function	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/assets-specific-considerations-for-segment-value-security.html#u30251907
+Example of Accounting in Oracle Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/assets-specific-considerations-for-segment-value-security.html#u30251908
+Example of Reports in Oracle Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/assets-specific-considerations-for-segment-value-security.html#u30251909
+Intercompany-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/intercompany-specific-considerations-for-segment-value-security.html#u30252016
+Payables-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/segment-value-security-by-business-function-for-payables.html#u30251874
+Enforcing Segment Value Security by Business Function in Payables	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/segment-value-security-by-business-function-for-payables.html#u30251875
+Examples of Enforcing Segment Value Security While Creating or Processing Payables Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/segment-value-security-by-business-function-for-payables.html#u30252085
+Examples of Enforcing Segment Value Security While Viewing Payables Invoice Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/segment-value-security-by-business-function-for-payables.html#u30251877
+Receivables-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/receivables-specific-considerations-for-segment-value-security.html#u30252087
+Subledger Accounting-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-subledger-accounting-security.html#u30251915
+Segment Value Security by Business Function Implementation in Subledger Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-subledger-accounting-security.html#u30251917
+How You Segregate Import Journals Access from FBDI Import for Journals Access	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/how-you-segregate-import-journals-access-from-fbdi-import-for-journals-access.html#u30241069
+What happens when changes are made to an account hierarchy that's referenced in segment value security rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/what-happens-when-changes-are-made-to-an-account-hierarchy-that.html#s20049890
+When does security take effect on chart of accounts value sets for balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/when-does-security-take-effect-on-chart-of-accounts-value-sets.html#s20035994
+How can I secure the data in GL balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/how-can-i-secure-the-data-in-gl-balances-cubes.html#s20034913
+Payables Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/payables-security.html#s20044502
+Security for Subledger Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/security-for-subledger-accounting.html#s20035005
+Security for Accounting Transformations in Accounting Hub	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/security-for-accounting-transformations-in-accounting-hub.html#s20060668
+Considerations When You Create Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/considerations-when-you-create-accounts.html#s20029797
+Assets Data Security Components	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/assets-data-security-components.html#s20031977
+Options for System Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/options-for-system-security.html#s20029662
+Enable Encryption of Sensitive Payment Information	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/enable-encryption-of-sensitive-payment-information.html#s20045238
+Overview of Financial Reporting Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-financial-reporting-security.html#s20058205
+Oracle Fusion Transactional Business Intelligence Security	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/oracle-fusion-transactional-business-intelligence-security.html#s20058227
+How Reporting Data Is Secured	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/how-reporting-data-is-secured.html#s20058229
+Business Intelligence Roles	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/business-intelligence-roles-explained.html#s20058230
+Delivered Roles for Financials Subject Areas	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/delivered-roles-for-financials-subject-areas.html#s20058537
+Reporting Roles and Permissions	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/reporting-roles-and-permissions.html#s20058536
+Configure Security for Oracle Transactional Business Intelligence	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/configure-security-for-oracle-transactional-business.html#s20058234
+Business Intelligence Publisher Secured List Views	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/business-intelligence-publisher-secured-list-views.html#s20058526
+Overview of Implementing Financials	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-implementing-financials.html#s20066347
+Overview of the Financials Configuration for Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-the-financials-configuration-for-rapid.html#s20034975
+Example of an Oracle Financials Cloud Rapid Implementation Project	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/example-of-an-oracle-financials-cloud-rapid-implementation.html#s20034988
+Overview of Geographies	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-geographies.html#s20058178
+Implement Enterprise Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/implement-enterprise-structures.html#s20044481
+How You Implement Cash Management	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/how-you-implement-cash-management.html#s20044378
+Implement Tax	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/implement-tax.html#s20044363
+Implement U.S. Federal Financials	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/implement-u-s-federal-financials.html#s20077662
+Implement General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/implement-general-ledger.html#s20044478
+Intercompany Balancing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/intercompany-balancing-rules.html#s20032116
+Example of Intercompany Balancing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/example-of-intercompany-balancing-rules.html#s20032143
+How You Implement Payables and Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/how-you-implement-payables-and-payments.html#s20044364
+Implement Expenses	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/implement-expenses.html#s20044449
+Implement Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/implement-assets.html#s20044469
+Implementation Procedures for Receivables and Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/implementation-procedures-for-receivables-and-payments.html#s20044446
+Overview of Financial Reporting Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-financial-reporting-configuration.html#s20052484
+Overview of Financial Reporting Center	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-financial-reporting-center.html#s20033201
+Create a Folder from the Financial Reporting Center	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/create-a-folder-from-the-financial-reporting-center.html#s20035399
+Configure Smart View Client for Users	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/configure-smart-view-client-for-users.html#s20035401
+Define Database Connections in Workspace for Financial Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/define-database-connections-in-workspace-for-financial-reports.html#s20035402
+Define a Basic Financial Report Using the Reporting Web Studio	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/define-a-basic-financial-report-using-the-reporting-web-studio.html#s20035409
+Add Formulas to a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/add-formulas-to-a-financial-reporting-report.html#s20071127
+Define Range Functions for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/define-range-functions-for-a-financial-reporting-report.html#s20071128
+Set User and Grid Points of View for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/set-user-and-grid-points-of-view-for-a-financial-reporting.html#s20071131
+Work with Grid Point of View Setup and Page Axis for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/work-with-grid-point-of-view-setup-and-page-axis-for-a-financial.html#s20071132
+Add Formats and Graphs to a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/add-formats-and-graphs-to-a-financial-reporting-report.html#s20071133
+AI Apps Implementation Workflow	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/ai-apps-implementation-workflow.html#s20078874
+Enable permissions group for the AI Applications Administrator role	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/enable-permissions-group-for-the-adaptive-intelligence-applications-administrator-role.html#u30269147
+Activate Intelligent Account Combination Defaulting and Download the Evaluation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/train-models-for-ai-apps-features-and-download-evaluation-reports.html#u30239868
+Opt In for Intelligent Account Combination Defaulting	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/opt-in-for-intelligent-account-combination-defaulting.html#u30236536
+Create Chart of Accounts, Ledger, Legal Entities, and Business Units in Spreadsheets	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/create-chart-of-accounts-ledger-legal-entities-and-business.html#s20035556
+How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/how-charts-of-accounts-ledgers-legal-entities-and-business-units.html#s20035557
+Overview of Cross-Validation Rules in General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-cross-validation-rules-in-general-ledger.html#s20032658
+Cross-Validation Rules Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/cross-validation-rules-spreadsheet.html#s20048684
+Overview of Cash Management Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-cash-management-rapid-implementation.html#s20035087
+Tax Configuration Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/tax-configuration-workbook.html#s20043188
+Example of Creating Tax Setup Using the Tax Configuration Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/example-of-creating-tax-setup-using-the-tax-configuration.html#s20043196
+Guidelines for Uploading Customer Data Using a Simplified Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/guidelines-for-uploading-customer-data-using-a-simplified.html#s20048928
+Examples of Validations in Customer Spreadsheet Upload Data	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/examples-of-validations-in-customer-spreadsheet-upload-data.html#s20048929
+Overview of Budget Uploads	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-budget-uploads.html#s20034857
+Import Budget Data from a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/import-budget-data-from-a-spreadsheet.html#s20034860
+How General Ledger Budget Balance Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/how-general-ledger-budget-balance-import-data-is-processed.html#s20064332
+Import Budget Data from a Flat File	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/import-budget-data-from-a-flat-file.html#s20034684
+Load Budgets	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/load-budgets.html#s20065799
+Overview of External Data Integration Services for Importing Data	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/overview-of-external-data-integration-services-for-importing.html#s20034653
+Considerations for Integrating with Financial External Systems	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/considerations-for-integrating-with-financial-external-systems.html#s20044547
+Embedded Banking Services	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/embedded-banking-services.html#u30244260
+Which embedded banking features are offered by the participating banks?	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/embedded-banking-services.html#u30257149
+Bank Account Validation Service	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/bank-account-validation-service.html#u30259063
+Touchless Expenses with J.P. Morgan Corporate Cards	https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/touchless-expenses-with-j-p--morgan-corporate-cards.html#u30244261

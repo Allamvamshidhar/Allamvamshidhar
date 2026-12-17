@@ -49,3 +49,10 @@ _Phase (e) will record 20 random facts checked against their sources._
 | "Allocation journals aren't routed through the approval process" vs Sample Template 2 rules for the Allocations source | Ambiguous in FAUGL 26D; both shown in the topic. Re-check at gl-1b-15 |
 | Deleting unposted journals (Delete in Batch Actions) | ⚠ Unverified — field knowledge; docs read cover only "can't delete posted" |
 | Ledger options Enable journal approval, Notify when prior period journal, suspense/rounding/threshold fields | Confirmed: FAIGL 26D Specify Ledger Options example |
+
+## 1B.14–1B.17
+| Item | Status |
+|---|---|
+| Foreign currency encumbrance journals: "How Journals Are Imported" says they can be imported; error EC10 says they can't be created in a foreign currency | Conflict in FAUGL 26D; both shown in gl-1b-17 |
+| Predefined encumbrance types (Commitment, Obligation) | ⚠ Unverified — field knowledge |
+| Glossary "GL balances cube … one per chart of accounts and calendar" | To confirm at gl-1h-1 |

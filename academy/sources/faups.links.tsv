@@ -1,0 +1,97 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/get-help-FA.html#PREFACE_FA
+Overview of Budgetary Control and Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budgetary-control-and-encumbrance-accounting.html#s20080759
+Difference between Budgetary Control and Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/difference-between-budgetary-control-and-encumbrance-accounting.html#s20080766
+Implementation Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/implementation-options.html#s20080768
+Deciding Between Budgetary Control and Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/deciding-between-budgetary-control-and-encumbrance-accounting.html#s20080769
+Enabling Budgetary Control and Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enabling-budgetary-control-and-encumbrance-accounting.html#s20080771
+Enterprise Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enterprise-structures.html#s20080780
+Overview	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview.html#s20077389
+Overview of Enterprise Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-enterprise-options.html#s20077392
+Additional Budgetary Control Liquidation Validation	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/additional-budgetary-control-liquidation-validation.html#s20075881
+Secure Control Budget Definitions	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/secure-control-budget-definitions.html#s20075947
+Synchronize Hierarchy Maintenance	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/synchronize-hierarchy-maintenance.html#s20075993
+Budget to Summary Accounts in General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-to-summary-accounts-in-general-ledger.html#s20075995
+Enable Budgetary Control	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-budgetary-control.html#s20051428
+Example of Setting the Control Budget Filter	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/example-of-setting-the-control-budget-filter.html#s20051612
+Chart of Accounts and Budgets Accounts Mapping	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/chart-of-accounts-and-budgets-accounts-mapping.html#s20080450
+Revenue and Cash Controls	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/revenue-and-cash-controls.html#u30230949
+Accounts in Journals Subject to Cash Controls	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/revenue-and-cash-controls.html#u30230950
+Budgetary Control Journal Exceptions	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-journal-exceptions.html#u30243193
+Budgetary Control and Encumbrance Accounting Enablement Diagnostic Test	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-and-encumbrance-accounting-enablement.html#s20059571
+Control Budgets	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budgets.html#s20052265
+Change Budgetary Control Validations	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/change-budgetary-control-validations.html#s20051647
+Control Budget Validation Diagnostic	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budget-validation-diagnostic.html#s20062636
+Load Budgets	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/load-budgets.html#s20065799
+Import Budget Data from a Flat File for Budgetary Control	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/import-budget-data-from-a-flat-file-for-budgetary-control.html#s20073723
+Import Budget Data for Budgetary Control and General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/import-budget-data-for-budgetary-control-and-general-ledger.html#s20077407
+Import Budget Data from a Spreadsheet for Budgetary Control	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/import-budget-data-from-a-spreadsheet-for-budgetary-control.html#s20072232
+Budget Transfer	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-transfer.html#s20077412
+Budget Import Results Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-import-results-report.html#s20049428
+Automated Funding of Expense Budgets from Revenue	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/automated-funding-of-expense-budgets-from-revenue.html#u30251509
+Create Budget Entry from Revenue Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/create-budget-entry-from-revenue-process.html#u30251510
+Expense Budget Entry from Revenue Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/expense-budget-entry-from-revenue-report.html#u30251904
+How You Determine Applicable Control Budgets	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/how-you-determine-applicable-control-budgets.html#s20051564
+Control Budget Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budget-options.html#s20051651
+Budget Period Status Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-period-status-options.html#u30239941
+Budgetary Control Results	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-results.html#s20044693
+Budgetary Control Validation Failures and Corrective Actions	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-validation-failures-and-corrective-actions.html#u30239176
+Budgetary Control Validation Diagnostic Test	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-validation-diagnostic-test.html#s20059570
+Budgetary Control Validation of Receivables Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-validation-of-receivables-receipts.html#u30239910
+Failures Requiring Attention	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/failures-requiring-attention.html#u30239923
+Budgetary Control Validation of Payables Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-validation-of-payables-payments.html#u30239936
+Overview of Budgetary Control Inquiry and Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budgetary-control-inquiry-and-reporting.html#u30216933
+Budget Monitor	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-monitor.html#u30216934
+Design Your Drill Path	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/design-your-drill-path.html#u30216935
+General Accounting Infolets for Budget Consumed and Funds Available	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/general-accounting-infolets-for-budget-consumed-and-funds-available.html#u30216936
+Review Budgetary Control Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/review-budgetary-control-balances.html#u30216937
+Oracle Fusion Budgetary Control Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/oracle-fusion-budgetary-control-predefined-reports.html#s20047349
+Budgetary Control Analysis Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-analysis-report.html#s20049429
+Budgetary Control Results Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-results-reports.html#s20049427
+Budgetary Control Exception Analysis Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-exception-analysis-report.html#s20049430
+Budgetary Control Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-subject-areas-folders-and-attributes.html#s20047571
+Balances Real Time Subject Area for Budgetary Control	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/balances-real-time-subject-area-for-budgetary-control.html#s20060891
+Transactions Real Time Subject Area for Budgetary Control	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/transactions-real-time-subject-area-for-budgetary-control.html#s20049431
+Financial Reporting and Smart View	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/financial-reporting-and-smart-view.html#s20076010
+Deep Links in Budgetary Control	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/deep-links-in-budgetary-control.html#u30229178
+Clear Budgetary Control Budget Interface Records	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/clear-budgetary-control-budget-interface-records.html#s20077468
+Clear Budgetary Control Funds Check or Failures Requests	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/clear-budgetary-control-funds-check-or-failures-requests.html#s20077470
+Enable Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-encumbrance-accounting.html#s20051429
+Budgetary Control and Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-and-encumbrance-accounting.html#s20051427
+Overview of Invoice Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-invoice-encumbrance-accounting.html#s20077509
+Setting Up Invoice Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/setting-up-invoice-encumbrance-accounting.html#s20077527
+Project and Grants Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/project-and-grants-management.html#s20077538
+Overview of Enterprise Performance Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-enterprise-performance-management.html#s20077587
+Loading Budget from EPM to Cloud Financials	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/loading-budget-from-epm-to-cloud-financials.html#s20080879
+Control Budget	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budget.html#s20080880
+Calendar and Chart of Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/calendar-and-chart-of-accounts.html#s20080909
+Budget Scenario	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-scenario.html#s20080910
+Additional Budget Revision Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/additional-budget-revision-attributes.html#s20078333
+Overview of Budget End Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budget-end-process.html#u30009224
+Control Budget Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budget-implementation.html#u30010045
+Accounts and Transactions That Should Not Be Carried Forward	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/accounts-and-transactions-that-should-not-be-carried-forward.html#u30010046
+Surplus Funds to Carry Forward	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/surplus-funds-to-carry-forward.html#u30010047
+Purchase Order Carry Forward	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/purchase-order-carry-forward.html#u30010062
+Automated Purchase Order Carry Forward	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/automated-purchase-order-carry-forward.html#u30010064
+Carry Forward Purchase Order Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/carry-forward-purchase-order-reports.html#u30010066
+Carry Forward Purchase Orders Control Budget Summary Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/carry-forward-purchase-order-reports.html#u30216256
+Carry Forward Purchase Orders Control Budget Details Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/carry-forward-purchase-order-reports.html#u30010068
+Carry Forward Purchase Order Exclusions Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/carry-forward-purchase-order-reports.html#u30247285
+Budget Import Results Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-import-results.html#u30010071
+Important Considerations	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/important-considerations.html#u30010065
+Reopen Budget Date	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/important-considerations.html#u30251672
+Carry Forward Amount	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/important-considerations.html#u30251673
+Projects Control Budget Impact	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/important-considerations.html#u30010152
+EPM Control Budget Impact	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/important-considerations.html#u30247507
+Budget Consumption of Carried Forward Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/important-considerations.html#u30010156
+Encumbrance Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/encumbrance-accounting.html#u30121031
+Period End Accrual	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/period-end-accrual.html#u30121032
+Other Obligation Balances Single Accounting Year Control Budgets	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/other-obligation-balances-single-accounting-year-control-budgets.html#u30121033
+Other Obligation Balances Cross Accounting Year Control Budgets	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/other-obligation-balances-cross-accounting-year-contro-budgets.html#u30167314
+Reporting and Inquiry for the Budget End Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/reporting-and-inquiry.html#u30010155
+Budgetary Control Implementation: Vision City	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/case-study-for-budgetary-control-implementation.html#u30229148
+Year-End Carry Forward with GL Account and Project Level Control: City of Sunshine	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/year-end-carry-forward-case-study-with-accrual-at-receipt-the-city-of-sunshine.html#u30229176
+Year-End Carry Forward with Project Level Control: City of Marquee	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/year-end-carry-forward-case-study-with-projects-city-of-marquee.html#u30229177
+Understanding When a Cash Basis Ledger Should be Used	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/understanding-when-a-cash-basis-ledger-should-be-used.html#u30250712
+Definition of Cash Basis of Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/definition-of-cash-basis-of-accounting.html#u30250713
+GASB 34 Asset Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faups/gasb-34-asset-accounting.html#u30250711
