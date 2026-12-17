@@ -120,3 +120,11 @@ _Phase (e) will record 20 random facts checked against their sources._
 ## 2J Setup administration
 - Sources: oafsm (offerings, functional areas, implementation projects, setup export/import, CSV packages) and faigl archive and purge chapter.
 - Retention years in the example are illustrative.
+
+## GL 3 — What's New 26A–27A (gl-3-1, quiz-3)
+
+- Every feature row cites its Financials What's New readiness page (26A–26D). Pages were fetched live from docs.oracle.com, December 2026.
+- 27A: the readiness index listed no GL-specific features at the time of writing; shown as "Upcoming".
+- Opt-in expirations come from optincurrent.html and the 26D Opt In page. The local copy of whatsnew/optin.html was stale (it stops at 24C) and was not used.
+- Skipped because they need sign-in: Cloud Customer Connect forums, where Oracle says future expirations are announced.
+- The 5 quiz questions were checked against the same pages as the topic.
