@@ -36,5 +36,6 @@ window.FFA_MANIFEST = [
   'content/cm/quiz-2E-2G.js',
   'content/cm/3-whatsnew.js',
   'content/cm/quiz-3.js',
+  'content/cm/qa.js',
   'content/cm/errors.js',
 ];

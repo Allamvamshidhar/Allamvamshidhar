@@ -457,3 +457,36 @@ Fetched live from the Financials What's New readiness pages (public, no login).
 | Opt-in expirations: none listed for Cash Management | Current Opt-In Expirations page | Supported (checked 2026-12-17) |
 
 Bank names in feature descriptions are kept only where they're part of Oracle's official feature title (in the source label).
+
+## Cash Management Q&A bank
+
+169 standalone questions in `site/content/cm/qa.js` (support 21; the rest are interview and easy-to-miss). Each one cites one of its topic's own sources. None repeats a quiz question; this was checked by script against every CM quiz question.
+
+## Cash Management 20-fact self-check (seeded random sample of cited sentences)
+
+| # | Topic | Claim (short) | Source page | Result |
+|---|---|---|---|---|
+| 1 | cm-1e-1 | Transfer creates an outflow (From) and an inflow (To) | When does the accounting for bank transfers take place? | Supported |
+| 2 | cm-1c-2 | Transaction Code from Manage Bank Statement Transaction Codes | How Bank Statements Import Data is Processed | Supported |
+| 3 | cm-1g-2 | One fact folder, dimension folders, common folders such as Time | Cash Management Subject Areas, Folders, and Attributes | Supported |
+| 4 | cm-1d-3 | Exception definition | Overview of Reconciliation Exceptions | Supported |
+| 5 | cm-2d-1 | Reconcile before transaction creation | Overview of Bank Statement Transaction Creation Rules | Supported |
+| 6 | cm-1c-1 | Several prior-day statements per range; one intraday per day | How You Process Electronic Bank Statements | Supported |
+| 7 | cm-1f-4 | Mid-term 12–26 weeks forecasting by legal entity | Overview of Predictive Cash Forecasting | Supported |
+| 8 | cm-2b-3 | Payments setup must also be reviewed and edited | How You Set Up Oracle Fusion Payments for Cash Management | Supported |
+| 9 | cm-1c-4 | Import External Transactions runs automatically after load | How External Transactions Import Data is Processed | Supported |
+| 10 | cm-1a-1 | Cash Manager job role | Cash Manager (Job Role) | Supported |
+| 11 | cm-3-1 | From-currency transfers controlled release; rest no setup | 26B f43608 | Supported |
+| 12 | cm-2g-1 | Cash Manager inherits SLA Manager and SLA Reporting | Cash Manager (Job Role) | Supported |
+| 13 | cm-2b-2 | 856→275 CREDIT, 868→575 DEBIT | How You Map Configurable BAI2 Transaction Codes | Supported |
+| 14 | cm-1b-1 | Account creation steps | How Bank, Branch, and Account Components Work Together | Supported |
+| 15 | cm-2c-2 | Reference-ID rules first, others last | Overview of Reconciliation Rules Sets | Supported |
+| 16 | cm-1d-4 | Open output, filter and sort, add groups | How Mass Reconciliation… | Supported |
+| 17 | cm-1c-3 | Opt-in Assign User Exchange Rate for Cash External Transactions | Overview of External Cash Transactions | Supported |
+| 18 | cm-1e-2 | Resolve Document Validation Errors page | How Ad Hoc Payments Are Made | Supported |
+| 19 | cm-2c-1 | Amount tolerance one-to-one only | Overview of Tolerance Rules | Supported |
+| 20 | cm-2a-1 | Legal entity must be associated with a primary ledger | Overview of Cash Management Rapid Implementation | Supported |
+
+Result: 20/20 supported.
+
+Module totals: 35 topics, 33 errors (below the 40 target; the approved scope allows this, because only fixes that Oracle's pages support are included), 71 quiz questions, 169 Q&A.

@@ -54,6 +54,18 @@
   "FAIPP": {
    "title": "Implementing Payables Invoice to Pay",
    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/index.html"
+  },
+  "FAOFC": {
+   "title": "Using Receivables Credit to Cash",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/index.html"
+  },
+  "FAIRP": {
+   "title": "Implementing Receivables Credit to Cash",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/index.html"
+  },
+  "FACSF": {
+   "title": "Getting Started with Your Financials Implementation",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/index.html"
   }
  },
  "topics": {
@@ -4645,6 +4657,521 @@
     "book": "WHATSNEW-27A",
     "section": "Role based unmasking of bank account digits",
     "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52336.htm"
+   },
+   {
+    "book": "OTHER",
+    "section": "Current Opt-In Expirations",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html"
+   }
+  ],
+  "cm-1a-1": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Cash Management Dashboard",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-cash-management-dashboard.html#s20052469"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Bank, Branch, and Account Components Work Together",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-branch-and-account-components-work-together.html#s20029785"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Automatic Reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-reconciliation.html#s20028891"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of Cash Positioning and Forecasting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-cash-positioning-and-forecasting.html#s20052402"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Cash Manager (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Cash_Manager_job_roles.html#Cash_Manager_job_roles"
+   }
+  ],
+  "cm-1a-2": [
+   {
+    "book": "FAIRP",
+    "section": "Considerations When You Create Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/considerations-when-you-create-accounts.html#s20029797"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Bank, Branch, and Account Components Work Together",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-branch-and-account-components-work-together.html#s20029785"
+   }
+  ],
+  "cm-1b-1": [
+   {
+    "book": "FAOFC",
+    "section": "How Bank, Branch, and Account Components Work Together",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-branch-and-account-components-work-together.html#s20029785"
+   }
+  ],
+  "cm-1b-2": [
+   {
+    "book": "FAIRP",
+    "section": "Considerations When You Create Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/considerations-when-you-create-accounts.html#s20029797"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Bank, Branch, and Account Components Work Together",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-branch-and-account-components-work-together.html#s20029785"
+   }
+  ],
+  "cm-1b-3": [
+   {
+    "book": "FAOFC",
+    "section": "Bulk Maintenance of Banks and Bank Branches in Japan",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bulk-maintenance-of-banks-and-bank-branches-in-japan.html#u30242103"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Upload Addresses for Existing Banks and Bank Branches",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-upload-addresses-for-existing-banks-and-bank-branches.html#s20056039"
+   }
+  ],
+  "cm-1c-1": [
+   {
+    "book": "FAOFC",
+    "section": "How You Process Electronic Bank Statements",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-process-electronic-bank-statements.html#s20032192"
+   }
+  ],
+  "cm-1c-2": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Bank Statement Processing and Troubleshooting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-bank-statement-processing-and-troubleshooting.html#s20032212"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Bank Statements Import Data is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-statements-import-data-is-processed.html#s20064459"
+   }
+  ],
+  "cm-1c-3": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of External Cash Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-external-cash-transactions.html#s20031275"
+   }
+  ],
+  "cm-1c-4": [
+   {
+    "book": "FAOFC",
+    "section": "How External Transactions Import Data is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-external-transactions-import-data-is-processed.html#s20064458"
+   }
+  ],
+  "cm-1d-1": [
+   {
+    "book": "FAOFC",
+    "section": "Automatic Reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-reconciliation.html#s20028891"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Overview of Reconciling Rejected Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-reconciling-rejected-payments.html#s20070635"
+   }
+  ],
+  "cm-1d-2": [
+   {
+    "book": "FAOFC",
+    "section": "How You Manually Reconcile a Bank Statement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-manually-reconcile-a-bank-statement.html#s20031273"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How can I exclude reversal journal entries from the bank statement reconciliation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-exclude-reversal-journal-entries-from-the-bank.html#s20081758"
+   }
+  ],
+  "cm-1d-3": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Reconciliation Exceptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-reconciliation-exceptions.html#s20031283"
+   }
+  ],
+  "cm-1d-4": [
+   {
+    "book": "FAOFC",
+    "section": "How Mass Reconciliation of Bank Statement Lines and System Transactions Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-mass-reconciliation-of-bank-statement-lines-and-system.html#s20081918"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Bank Statement Reconciliation Data is Imported",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-statement-reconciliation-data-is-imported.html#s20081919"
+   }
+  ],
+  "cm-1d-5": [
+   {
+    "book": "FAOFC",
+    "section": "Considerations for Remitting Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/considerations-for-remitting-receipts.html#s20030283"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Automatic Clearing of Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-clearing-of-receipts.html#s20030281"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Automatic Reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-reconciliation.html#s20028891"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Manually Reconcile a Bank Statement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-manually-reconcile-a-bank-statement.html#s20031273"
+   }
+  ],
+  "cm-1e-1": [
+   {
+    "book": "FAOFC",
+    "section": "How You Transfer Funds Between Bank Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-transfer-funds-between-bank-accounts.html#s20052414"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Cancel Bank Account Transfers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cancel-bank-account-transfers.html#u30237924"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When does the accounting for bank transfers take place?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-the-accounting-for-bank-transfers-take-place.html#s20052429"
+   }
+  ],
+  "cm-1e-2": [
+   {
+    "book": "FAOFC",
+    "section": "How Ad Hoc Payments Are Made",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-ad-hoc-payments-are-made.html#s20052460"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When does the accounting for ad hoc payments take place?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-the-accounting-for-ad-hoc-payments-take-place.html#s20052462"
+   }
+  ],
+  "cm-1e-3": [
+   {
+    "book": "FAOFC",
+    "section": "Additional Governance for Bank Account Transfers and Ad Hoc Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/additional-governance-for-bank-account-transfers-and-ad-hoc-payments.html#u30265993"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When does the accounting for bank transfers take place?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-the-accounting-for-bank-transfers-take-place.html#s20052429"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When does the accounting for ad hoc payments take place?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-the-accounting-for-ad-hoc-payments-take-place.html#s20052462"
+   }
+  ],
+  "cm-1f-1": [
+   {
+    "book": "FAOFC",
+    "section": "Cash Positioning",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-positioning.html#s20052409"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of Cash Positioning and Forecasting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-cash-positioning-and-forecasting.html#s20052402"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Cash Position Import Data is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-cash-position-import-data-is-processed.html#s20065230"
+   }
+  ],
+  "cm-1f-2": [
+   {
+    "book": "FAOFC",
+    "section": "Considerations for Cash Forecasting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/considerations-for-cash-forecasting.html#s20052410"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of Cash Positioning and Forecasting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-cash-positioning-and-forecasting.html#s20052402"
+   }
+  ],
+  "cm-1f-3": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Cash Management Dashboard",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-cash-management-dashboard.html#s20052469"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I see the bank accounts for some transactions in the Cash Balances work area?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-see-the-bank-accounts-for-some-transactions-in-the.html#s20056997"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why are system transactions available but the bank accounts aren't displayed on the Cash Balances work area or the Cash Position page?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-are-system-transactions-available-but-the-bank-accounts-aren.html#s20056999"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How can I change the reporting currency for the Cash Management infotiles, Cash Balances work area, and 5 Day Forecast after creating the cash position cube?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-change-the-reporting-currency-for-the-cash-management.html#s20057080"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why does the Cash Position Data Extraction program show error messages for missing conversion rates in the log file?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-does-the-cash-position-data-extraction-program-show-error.html#s20056998"
+   }
+  ],
+  "cm-1f-4": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Predictive Cash Forecasting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-predictive-cash-forecasting.html#u30266073"
+   }
+  ],
+  "cm-1g-1": [
+   {
+    "book": "FAOFC",
+    "section": "Oracle Fusion Cash Management Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/oracle-fusion-cash-management-predefined-reports.html#s20047249"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Cash Management Bank Statement Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-management-bank-statement-report.html#s20049136"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Cash in Transit Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-in-transit-report.html#s20049141"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Cash to General Ledger Reconciliation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-to-general-ledger-reconciliation-report.html#s20049130"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How can I exclude reversal journal entries from the bank statement reconciliation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-exclude-reversal-journal-entries-from-the-bank.html#s20081758"
+   }
+  ],
+  "cm-1g-2": [
+   {
+    "book": "FAOFC",
+    "section": "Cash Management Subject Areas, Folders, and Attributes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-management-subject-areas-folders-and-attributes.html#s20047565"
+   }
+  ],
+  "cm-2a-1": [
+   {
+    "book": "FAIRP",
+    "section": "Overview of Cash Management Rapid Implementation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-cash-management-rapid-implementation.html#s20035087"
+   }
+  ],
+  "cm-2a-2": [
+   {
+    "book": "FAIRP",
+    "section": "Cash Management Profile Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/cash-management-profile-options.html#s20067292"
+   }
+  ],
+  "cm-2b-1": [
+   {
+    "book": "FAIRP",
+    "section": "Overview of Parse Rule Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-parse-rule-sets.html#s20031122"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Process Electronic Bank Statements",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-process-electronic-bank-statements.html#s20032192"
+   }
+  ],
+  "cm-2b-2": [
+   {
+    "book": "FAIRP",
+    "section": "Overview of Bank Statement Transaction Codes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-bank-statement-transaction-codes.html#s20031134"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Map Configurable BAI2 Transaction Codes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-map-configurable-bai2-transaction-codes.html#s20064467"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Process Electronic Bank Statements",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-process-electronic-bank-statements.html#s20032192"
+   }
+  ],
+  "cm-2b-3": [
+   {
+    "book": "FAIRP",
+    "section": "How You Set Up Oracle Fusion Payments for Cash Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-oracle-fusion-payments-for-cash-management.html#s20052464"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Set Up Wildcard Support for Bank Statement Processing Using UCM Protocol",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-wildcard-support-for-bank-statement-processing-using-UCM-protocol.html#u30230591"
+   }
+  ],
+  "cm-2c-1": [
+   {
+    "book": "FAIRP",
+    "section": "Overview of Transaction Type Mapping",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-transaction-type-mapping.html#s20031118"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Overview of Tolerance Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-tolerance-rules.html#s20031075"
+   }
+  ],
+  "cm-2c-2": [
+   {
+    "book": "FAIRP",
+    "section": "Reconciliation Matching Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/reconciliation-matching-rules.html#s20056689"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Overview of Reconciliation Rules Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-reconciliation-rules-sets.html#s20031092"
+   }
+  ],
+  "cm-2d-1": [
+   {
+    "book": "FAIRP",
+    "section": "Overview of Bank Statement Transaction Creation Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-bank-statement-transaction-creation-rules.html#s20031132"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of External Cash Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-external-cash-transactions.html#s20031275"
+   }
+  ],
+  "cm-2e-1": [
+   {
+    "book": "FAIRP",
+    "section": "How You Set Up Cash Positioning and Forecasting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-cash-positioning-and-forecasting.html#s20052412"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of Cash Positioning and Forecasting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-cash-positioning-and-forecasting.html#s20052402"
+   }
+  ],
+  "cm-2f-1": [
+   {
+    "book": "FACSF",
+    "section": "Embedded Banking Services",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/embedded-banking-services.html#u30244260"
+   },
+   {
+    "book": "FACSF",
+    "section": "Which embedded banking features are offered by the participating banks?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/embedded-banking-services.html#u30257149"
+   }
+  ],
+  "cm-2g-1": [
+   {
+    "book": "OAFRM",
+    "section": "Cash Manager (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Cash_Manager_job_roles.html#Cash_Manager_job_roles"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Considerations When You Create Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/considerations-when-you-create-accounts.html#s20029797"
+   }
+  ],
+  "cm-3-1": [
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Bank of America SEPA Payment Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f42542.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Parallel Approval Workflows for Bank Account Transfers and Ad Hoc Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f42530.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Cash Processing from Bank Statements and Remittance Advices",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f44411.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Additional Governance for Bank Account Transfers and Ad Hoc Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f43608.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Predictive Cash Forecasting with Subledger Transaction Traceability",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f44369.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Cash Processing Agent for Receipt Processing and Cash Application",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f50544.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Cash Processing Agent for Cash Positioning and Improved Liquidity",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f50616.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Cash Processing Agent for bank statement reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51246.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Cash Processing Agent for cash positioning and improved liquidity",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51245.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Cash Processing Agent for receipt processing and cash application",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51477.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Embedded Banking Services - Intraday bank statement processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51247.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Automated Zengin master data upload for bulk maintenance of banks and bank branches in Japan",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51248.htm"
+   },
+   {
+    "book": "WHATSNEW-27A",
+    "section": "Remittance Batch Approval Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52860.htm"
+   },
+   {
+    "book": "WHATSNEW-27A",
+    "section": "Partner File Processing Status Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52561.htm"
    },
    {
     "book": "OTHER",
