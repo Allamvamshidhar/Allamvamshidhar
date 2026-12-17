@@ -737,3 +737,24 @@ Credit Management (ar-1l-1 to 1l-2, quiz-1L with 14 questions, 5 errors, glossar
 | Scoring model creation rules and score calculation (52.5 example) | fairp: Create a Scoring Model; How You Define a Scoring Model Calculation | Supported |
 | Templates, default template, summary data refresh, third-party import, currency fallback, FAQs | fairp pages | Supported |
 | Summary table names differ between Oracle pages (AR_TRX_BALANCES_SUMMARY vs AR_TRX_BAL_SUMMARY); the course names the process only | faofc FAQ vs fairp summary page | Oracle inconsistency, avoided |
+
+## Receivables 1M
+
+Reconciliation, period close and reporting (ar-1m-1 to 1m-4, quiz-1M with 14 questions, 7 errors).
+
+| Claim | Source | Status |
+|---|---|---|
+| Scope (accrual, primary ledgers), reconciled classes, BU vs ledger rule | faofc: How are accounts reconciled to general ledger?; Guidelines for Receivables to General Ledger Reconciliation | Supported |
+| Financial category requirement, purge and zero-amount profile options, segment security and FND grants | faofc: Guidelines for Receivables to General Ledger Reconciliation | Supported |
+| Extract parameters; miscellaneous receipts excluded | faofc: Extract Reconciliation Data from Receivables to General Ledger | Supported |
+| Causes of differences; receipts at risk and open credits settings for aging comparison | faofc: Guidelines for Using the Receivables to General Ledger Reconciliation Report | Supported |
+| Closed vs Close Pending; no reopen after GL close; close exceptions | faofc period FAQs | Supported |
+| Sweep period statuses and output report; Potential Reconciling Items usage | faofc: Sweep Subledger Transactions to Another Period; Potential Reconciling Items Report | Supported |
+| Revaluation and projected gains report parameters and manual-journal-and-reverse practice | faofc revaluation and projected gains pages | Supported |
+| Bad debt Collectible percent; account status parameters; receipts at risk; last transaction rule; account vs transaction activity | faofc customer account balances pages and FAQs | Supported |
+| Predefined report groups; 14 subject areas; summary synchronization processes | faofc: Oracle Receivables Predefined Reports; Receivables Subject Areas, Folders, and Attributes; Processes for Synchronizing Receivables Transaction Data | Supported |
+
+Notes:
+- Oracle inconsistency: the Open Items Revaluation page says Open Revalued Amount is the higher of the before and after values but then says it serves the lower market value; the Customer Balance Revaluation page says lower. The course doesn't state either rule for Open Items Revaluation.
+- Out of scope and skipped: Receivables Aging by General Ledger Account and Multifund Accounting Report; table-level pages (How Transaction/Payment Activities are Stored) are technical.
+- Bad debt example amounts are illustrative arithmetic from the documented rule.
