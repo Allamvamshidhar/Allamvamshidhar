@@ -318,3 +318,18 @@ I picked 20 cited sentences at random from rendered AP topics. Each was checked 
 Notes:
 - #16: the source phrases the condition as "the sum of the selected installments is negative after grouping". The topic's "credits exceed the invoices" matches that.
 - #11: the source also says auto approval doesn't work for invoices created by REST API.
+
+## Cash Management 1A/1B (banks, branches, accounts)
+
+Sources: Using Receivables Credit to Cash (faofc) and Implementing Receivables Credit to Cash (fairp), both 26D, plus the Cash Manager job role in the Security Reference.
+
+| Claim | Source | Status |
+|---|---|---|
+| Dashboard infotiles: Cash Balance, Unreconciled, At Risk, 5 Day Forecast, Missing Statements | faofc: Overview of the Cash Management Dashboard | Supported |
+| Bank → branch → account model; access by BU, function and user; Payroll accounts identified by legal entity | faofc: How Bank, Branch, and Account Components Work Together | Supported |
+| One GL cash account per bank account; BU access limited to BUs on the owning legal entity's ledger; secure by users and roles defaults to No; CE_MANAGE_BANK_ACCOUNT_SECURITY_PRIV | fairp: Considerations When You Create Accounts | Supported |
+| Zengin upload: file type, ZenginResults.txt, only sequence code 1 branch rows processed, no automatic end dating | faofc: Bulk Maintenance of Banks and Bank Branches in Japan | Supported |
+| Address upload through Import Management, 50,000-record limit | faofc: How You Upload Addresses for Existing Banks and Bank Branches | Supported |
+| Errors cm-bu-not-available, cm-bank-account-not-visible, cm-import-too-many-records | Same pages as above | Supported |
+
+Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are deferred to the Receivables module (approved scope).

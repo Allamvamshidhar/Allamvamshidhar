@@ -1,0 +1,410 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/get-help-FA.html#PREFACE_FA
+Requirements for Completing a Receivables Transaction	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/requirements-for-completing-a-receivables-transaction.html#s20028420
+Automatic Assignment of Third-Party Tax Registration Number During Transaction Creation	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-assignment-of-third-party-tax-registration-number-during-transaction-creation.html#u30247822
+Invoice Distributions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/invoice-distributions.html#s20028427
+Guidelines for Entering Invoice Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-entering-invoice-lines.html#s20028428
+Create a Salesperson	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-a-salesperson.html#s20045884
+How Revenue Scheduling Rules Are Used	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-revenue-scheduling-rules-are-used.html#s20028429
+How Foreign Currency Transactions Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-foreign-currency-transactions-are-processed.html#s20028422
+Guidelines for Updating Installments on Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-updating-installments-on-transactions.html#s20057157
+Structured Payment References on Transactions and Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/structured-payment-references-on-transactions-and-receipts.html#s20068748
+Notes Mapping for Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/notes-mapping-for-receivables.html#s20032931
+Billing History Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/billing-history-report.html#s20048987
+Document Number Audit Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/document-number-audit-report.html#s20049038
+Overview of the Invoices Posted to Suspense Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-invoices-posted-to-suspense-report.html#s20049337
+Invoices Posted to Suspense Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/invoices-posted-to-suspense-report.html#s20049040
+Overview of the Transaction Details Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-transaction-details-report.html#s20049361
+Transaction Details Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/transaction-details-report.html#s20049058
+Overview of the Transaction Register	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-transaction-register.html#s20049363
+Transaction Register	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/transaction-register.html#s20049059
+When do I enter an invoicing rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-enter-an-invoicing-rule.html#s20028432
+What's the difference between the various customers?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-the-various-customers.html#s20028431
+What legal entity is assigned to a transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-legal-entity-is-assigned-to-a-transaction.html#s20033497
+How do I create and update installments?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-create-and-update-installments.html#s20028423
+How do I manage sales credits?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-manage-sales-credits.html#s20028426
+How do I manage freight charges?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-manage-freight-charges.html#s20028425
+How do I manage default tax exemption handling for invoice lines?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-manage-default-tax-exemption-handling-for-invoice-lines.html#s20028424
+Why can't I incomplete the transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-incomplete-the-transaction.html#s20056150
+Why can't I update freight information for the entire invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-update-freight-information-for-the-entire-invoice.html#s20028433
+Why can't I update an installment on the transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-update-an-installment-on-the-transaction.html#s20057201
+Can I enter a document number on a void transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-enter-a-document-number-on-a-void-transaction.html#s20046551
+Control of Transaction Completion Overview	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/control-of-transaction-completion-overview.html#u30255920
+Control of Transaction Completion Setup	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/control-of-transaction-completion-setup.html#u30256109
+External Control of Transaction Completion	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/external-control-of-transaction-completion.html#u30256139
+Role-Based and User-Based Control of Transaction Completion	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/role-based-and-user-based-control-of-transaction-completion.html#u30256148
+AutoInvoice and Control of Transaction Completion	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-and-control-of-transaction-completion.html#u30256242
+AutoInvoice Import and External Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-import-and-external-data.html#s20033500
+AutoInvoice Validations on Imported Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-validations-on-imported-data.html#s20033505
+How AutoInvoice Processes Data During Import	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-autoinvoice-processes-data-during-import.html#s20033501
+AutoInvoice Execution Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-execution-report.html#s20048978
+How You Correct AutoInvoice Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-correct-autoinvoice-errors.html#s20028421
+AutoInvoice Import and Credit Memos	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-import-and-credit-memos.html#s20033504
+AutoInvoice Import and Transaction Distributions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-import-and-transaction-distributions.html#s20033506
+AutoInvoice and Transaction Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-and-transaction-flexfields.html#s20033507
+Accounting Date Derivation During AutoInvoice Import	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/accounting-date-derivation-during-autoinvoice-import.html#s20033509
+Process CPQ Cloud Orders Using AutoInvoice	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/process-cpq-cloud-orders-using-autoinvoice.html#s20049966
+How You Import Credit Card Transactions with Tokens	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-import-credit-card-transactions-with-tokens.html#s20061063
+AutoInvoice Interface Table RA_INTERFACE_LINES_ALL	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-interface-table-ra-interface-lines-all.html#s20033209
+AutoInvoice Interface Table RA_INTERFACE_SALESCREDITS_ALL	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-interface-table-ra-interface-salescredits-all.html#s20033263
+AutoInvoice Interface Table RA_INTERFACE_DISTRIBUTIONS_ALL	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-interface-table-ra-interface-distributions-all.html#s20033285
+AutoInvoice Interface Table AR_INTERFACE_CONTS_ALL	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-interface-table-ar-interface-conts-all.html#s20033288
+AutoInvoice Interface Table RA_INTERFACE_ERRORS_ALL	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-interface-table-ra-interface-errors-all.html#s20033289
+What's the difference between AutoInvoice exceptions and unprocessed lines?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-autoinvoice-exceptions-and.html#s20077918
+Why did AutoInvoice reject the invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-autoinvoice-reject-the-invoice.html#s20031002
+Why did AutoInvoice process fewer lines than were selected?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-autoinvoice-process-fewer-lines-than-were-selected.html#s20033499
+When does AutoInvoice purge processed data?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-autoinvoice-purge-processed-data.html#s20033498
+How does AutoInvoice process recurring invoices?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-does-autoinvoice-process-recurring-invoices.html#s20049964
+How can I authorize a credit card transaction with token?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-authorize-a-credit-card-transaction-with-token.html#s20061067
+Print Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/print-receivables-transactions.html#s20049186
+How You Store Printed Transactions as Attachments	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-store-printed-transactions-as-attachments.html#s20064825
+How To Print Transaction Attachments	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-to-print-transaction-attachments.html#s20067218
+Portal Upload and Custom Delivery Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/portal-upload-and-custom-delivery-methods.html#u30231046
+How can I order names and numbers on searches and selections?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-order-names-and-numbers-on-searches-and-selections.html#s20033082
+How do I print Receivables transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-print-receivables-transactions.html#s20028505
+How do I manage templates for printing transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-manage-templates-for-printing-transactions.html#s20028504
+How Adjustments to Transactions Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-adjustments-to-transactions-are-calculated.html#s20028928
+Automatic Adjustments to Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-adjustments-to-receivables-transactions.html#s20028929
+How You Manage Adjustments to Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-manage-adjustments-to-receivables-transactions.html#s20028930
+Revenue Reversal Rules on Credit Memos	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/revenue-reversal-rules-on-credit-memos.html#s20028920
+Split Term Methods on Credit Memos	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/split-term-methods-on-credit-memos.html#s20028921
+How You Update Sales Credits on Credit Memo Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-update-sales-credits-on-credit-memo-lines.html#s20028927
+Manual Credit Memo Request Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manual-credit-memo-request-workflow-notifications.html#s20068739
+Review of Dispute and Collections Information on Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/review-of-dispute-and-collections-information-on-receivables.html#s20065054
+Unapply Receipts During Credit Memo Request Approval	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/unapply-receipts-during-credit-memo-request-approval.html#s20072644
+How Credit Memo Distributions Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-credit-memo-distributions-are-calculated.html#s20028924
+Credit Memo Accounting Against the In Advance Invoicing Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/credit-memo-accounting-against-the-in-advance-invoicing-rule.html#u30230777
+Credit Memo Accounting Against the In Arrears Invoicing Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/credit-memo-accounting-against-the-in-arrears-invoicing-rule.html#s20028972
+Examples of Accounting for Credit Memos with Installments	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-accounting-for-credit-memos-with-installments.html#s20028975
+Overview of the Adjustment Register	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-adjustment-register.html#s20049319
+Adjustment Register	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/adjustment-register.html#s20048973
+Overview of the AutoAdjustment Preview Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-autoadjustment-preview-report.html#s20049323
+AutoAdjustment Preview Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoadjustment-preview-report.html#s20048975
+Print Adjustments Process and Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/print-adjustments-process-and-report.html#s20049043
+When do I create a debit memo?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-create-a-debit-memo.html#s20028926
+How can I credit a transaction that was already paid?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-credit-a-transaction-that-was-already-paid.html#s20028919
+How can I credit only part of the balance due on a transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-credit-only-part-of-the-balance-due-on-a-transaction.html#s20028922
+How can I credit tax amounts?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-credit-tax-amounts.html#s20029262
+How do I credit and rebill a transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-credit-and-rebill-a-transaction.html#s20028923
+Can I unapply a standard credit memo?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-unapply-a-standard-credit-memo.html#s20061068
+What's the credit memo request approval process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-credit-memo-request-approval-process.html#s20029266
+When do I enter a credit memo manually?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-enter-a-credit-memo-manually.html#s20028931
+What accounting date is assigned to the credit memo?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-accounting-date-is-assigned-to-the-credit-memo.html#s20076004
+Overview of Recurring Billing	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-recurring-billing.html#s20057114
+How You Implement Recurring Billing	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-implement-recurring-billing.html#s20057115
+How You Use the Dates on a Recurring Bill Plan	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-use-the-dates-on-a-recurring-bill-plan.html#s20057147
+How Recurring Bill Plans Generate Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-recurring-bill-plans-generate-invoices.html#s20057148
+Guidelines for Updating Recurring Bill Plans	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-updating-recurring-bill-plans.html#s20057149
+How You Create Invoices for a Recurring Bill Plan	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-create-invoices-for-a-recurring-bill-plan.html#s20057150
+Review Transactions Generated by a Recurring Bill Plan	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/review-transactions-generated-by-a-recurring-bill-plan.html#s20057151
+Can I change the contract dates on a bill plan?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-change-the-contract-dates-on-a-bill-plan.html#s20057152
+What happens if the bill plan isn't in the ledger currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-the-bill-plan-isn-t-in-the-ledger-currency.html#s20057153
+Can I defer revenue on invoices generated by a bill plan?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-defer-revenue-on-invoices-generated-by-a-bill-plan.html#s20057154
+What happens if I inactivate a bill plan?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-inactivate-a-bill-plan.html#s20057155
+What's the difference between the transaction dates and the billing period dates?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-the-transaction-dates-and-the.html#s20057156
+Review of Transactions and Transaction Activities	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/review-of-transactions-and-transaction-activities.html#s20028430
+Receivables Tables	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-tables.html#s20033918
+Receivables Accrual Accounting Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-accrual-accounting-entries.html#s20029373
+Examples of Accounting Entries for Invoicing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-accounting-entries-for-invoicing-rules.html#s20029444
+Intercompany Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/intercompany-receivables-transactions.html#s20029346
+Legal Entity Time Zones in Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/legal-entity-time-zones-in-receivables.html#s20031600
+Receivables Integration with Oracle Project Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-integration-with-oracle-project.html#s20032932
+Overview of Consolidated Billing	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-consolidated-billing.html#u30266729
+Time-Based Consolidated Billing Terms	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/time-based-consolidated-billing-terms.html#u30266968
+Fulfillment-Based Consolidated Billing Terms	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/fulfillment-based-consolidated-billing-terms.html#u30266969
+Enable Customer Accounts for Consolidated Billing	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/enable-customer-accounts-for-consolidated-billing.html#u30266726
+Preparation for Processing Consolidated Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/preparation-for-processing-consolidated-invoices.html#u30266903
+Consolidated Invoice Processing Sequence	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/consolidated-invoice-processing-sequence.html#u30266918
+Consolidated Invoice Examples	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/consolidated-invoice-examples.html#u30266933
+Manage Draft and Ad Hoc Consolidated Billing	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-draft-and-ad-hoc-consolidated-billing.html#u30266728
+Guidelines for Applying Receipts and On-Account Credit Memos	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-applying-receipts-and-on-account-credit-memos.html#s20030191
+How Recommendations for Receipt Application Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-recommendations-for-receipt-application-are-calculated.html#s20030197
+Receipt-to-Receipt Applications	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receipt-to-receipt-applications.html#s20030196
+Write-offs and Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/write-offs-and-receipts.html#s20030202
+How Cross-Currency Receipts Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-cross-currency-receipts-are-processed.html#s20030192
+Examples of Cross-Currency Receipt Applications	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-cross-currency-receipt-applications.html#s20030190
+Credit Card Chargebacks	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/credit-card-chargebacks.html#s20033545
+Miscellaneous Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/miscellaneous-receipts.html#s20031011
+Overview of the Applied Receipts Register	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-applied-receipts-register.html#s20049322
+Applied Receipts Register	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/applied-receipts-register.html#s20048974
+Overview of the Receipts Days Late Analysis Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receipts-days-late-analysis-report.html#s20049341
+Receipts Days Late Analysis Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receipts-days-late-analysis-report.html#s20049111
+Overview of the Unapplied Receipts Register	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-unapplied-receipts-register.html#s20049367
+Unapplied Receipts Register	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/unapplied-receipts-register.html#s20049060
+Write-off Unapplied Receipt Balances Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/write-off-unapplied-receipt-balances-report.html#s20049061
+Why can't I apply a receipt amount to a closed debit item?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-apply-a-receipt-amount-to-a-closed-debit-item.html#s20030201
+Why did changing the receipt application reverse an adjustment?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-changing-the-receipt-application-reverse-an-adjustment.html#s20067217
+Can I credit receipts against the transactions of other business units?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-credit-receipts-against-the-transactions-of-other-business.html#s20045928
+How are transaction line amounts reduced?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-are-transaction-line-amounts-reduced.html#s20030193
+How do I use transaction and customer recommendations?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-use-transaction-and-customer-recommendations.html#s20030195
+What are exception trends?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-are-exception-trends.html#s20030198
+How can I reapply a receipt applied in error?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-reapply-a-receipt-applied-in-error.html#s20030194
+When do I create a chargeback?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-create-a-chargeback.html#s20030200
+What's the difference between a chargeback and a credit card chargeback?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-a-chargeback-and-a-credit-card.html#s20030199
+How Automatic Receipts Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-automatic-receipts-are-processed.html#s20031012
+Guidelines for Automatic Receipt Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-automatic-receipt-processing.html#s20031010
+How You Approve Automatic Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-approve-automatic-receipts.html#s20031003
+How You Confirm Automatic Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-confirm-automatic-receipts.html#s20031008
+ISO Rejection Code Mapping to Reversal Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/iso-rejection-code-mapping-to-reversal-categories.html#s20045995
+How Automatic Receipts Are Reversed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-automatic-receipts-are-reversed.html#s20045991
+How You Create Receipts for Credit Card Transactions with Tokens	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-create-receipts-for-credit-card-transactions-with-tokens.html#s20061065
+Can I manually enter an automatic receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-manually-enter-an-automatic-receipt.html#s20031004
+Why can't I find a transaction in the automatic receipt batch?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-find-a-transaction-in-the-automatic-receipt-batch.html#s20031018
+Can I unconfirm an automatic receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-unconfirm-an-automatic-receipt.html#s20031005
+What's ISO direct debit?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-iso-direct-debit.html#s20076000
+Considerations for Reversing Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/considerations-for-reversing-receipts.html#s20031014
+Debit Memo Reversals	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/debit-memo-reversals.html#s20031009
+Overview of the Reversed Receipts Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-reversed-receipts-report.html#s20049349
+Reversed Receipts Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/reversed-receipts-report.html#s20049113
+What's the difference between reversing a receipt, unapplying a receipt, and deleting a receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-reversing-a-receipt-unapplying-a.html#s20031015
+Why can't I reverse a receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-reverse-a-receipt.html#s20034941
+Lockbox Standard Receipt Import Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/lockbox-standard-receipt-import-process.html#s20031211
+Lockbox and Cross Currency Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/lockbox-and-cross-currency-receipts.html#s20031013
+Process Receipts Through Lockbox Execution Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/process-receipts-through-lockbox-execution-report.html#s20049046
+Can one customer pay for another customer's transactions using lockbox?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-one-customer-pay-for-another-customer-s-transactions-using.html#s20031007
+Can I process receipts from multiple business units in one lockbox transmission?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-process-receipts-from-multiple-business-units-in-one.html#s20077928
+Why are there duplicate transactions in a lockbox?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-are-there-duplicate-transactions-in-a-lockbox.html#s20031016
+Can lockbox overapply a receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-lockbox-overapply-a-receipt.html#s20031006
+How You Issue Manual Refunds	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-issue-manual-refunds.html#s20030187
+How Manual Credit Card Refunds Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-manual-credit-card-refunds-are-processed.html#s20030188
+How AutoInvoice Processes Credited Amounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-autoinvoice-processes-credited-amounts.html#s20030185
+What happens if I apply a credit card refund to a receipt in a different currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-apply-a-credit-card-refund-to-a-receipt-in-a.html#s20030189
+Considerations for Remitting Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/considerations-for-remitting-receipts.html#s20030283
+Corrective Actions to Funds Transfer Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/corrective-actions-to-funds-transfer-errors.html#s20030282
+Automatic Clearing of Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-clearing-of-receipts.html#s20030281
+Bank Risk Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bank-risk-report.html#s20048986
+Clear Receipts Automatically Execution Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/clear-receipts-automatically-execution-report.html#s20048998
+Overview of the Receipts Awaiting Bank Clearance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receipts-awaiting-bank-clearance-report.html#s20049339
+Receipts Awaiting Bank Clearance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receipts-awaiting-bank-clearance-report.html#s20049054
+Overview of the Receipts Awaiting Remittance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receipts-awaiting-remittance-report.html#s20049340
+Receipts Awaiting Remittance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receipts-awaiting-remittance-report.html#s20049056
+Why can't I add receipts to a remittance batch?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-add-receipts-to-a-remittance-batch.html#s20030284
+Why can't I change the remittance bank on the receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-change-the-remittance-bank-on-the-receipt.html#s20057078
+Why can't I override a receipt's remittance bank account?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-override-a-receipt-s-remittance-bank-account.html#s20030285
+Channel Revenue Management in Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/channel-revenue-management-in-receivables.html#s20081406
+Channel Revenue Management Non-Invoice-Related Claim Investigations	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/channel-revenue-management-non-invoice-related-claim.html#s20076802
+Channel Revenue Management Invoice-Related Channel Revenue Claims	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/channel-revenue-management-invoice-related-channel-revenue.html#s20080112
+Channel Revenue Management Claim Creation and Settlement for Lockbox Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/channel-revenue-management-claim-creation-and-settlement-for.html#s20080122
+Manage Claims for Lockbox Receipts with Invalid Transaction References	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-claims-for-lockbox-receipts-with-invalid-transaction-references.html#u30237920
+Channel Revenue Management Claim Creation and Settlement for Batch Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/channel-revenue-claimcreate-settlement-for-batchreceipts.html#s20080150
+What's the difference between invoice-related and non-invoice-related claims in Channel Revenue Management?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-invoice-related-and-non-invoice.html#s20080152
+How Authorizations for Credit Cards Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-authorizations-for-credit-cards-are-processed.html#s20033617
+Create Credit Card Token Using the Correct Merchant Identifier	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-credit-card-token-using-the-correct-merchant-identifier.html#s20080166
+How Settlement Batches Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-settlement-batches-are-processed.html#s20033618
+Examples of Settlement Grouping Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-settlement-grouping-rules.html#s20033626
+How Settlement Transaction Files Are Merged into One Settlement Batch	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-settlement-transaction-files-are-merged-into-one-settlement.html#s20034970
+Oracle Payments Funds Capture Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/oracle-payments-funds-capture-predefined-reports.html#s20047678
+ISO 20022 Direct Debit Prenotifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/iso-20022-direct-debit-prenotifications.html#s20045863
+ISO 20022 Payment Status Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/iso-20022-payment-status-reports.html#s20045872
+Logical Grouping in ISO 20022 SEPA and CGI Direct Debit Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/logical-grouping-in-iso-20022-sepa-and-cgi-direct-debit-messages.html#s20045891
+Validations for ISO 20022 SEPA and CGI Direct Debit Settlement Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/validations-for-iso-20022-sepa-and-cgi-direct-debit-settlement.html#s20046154
+Set Up a Customer Bank Account	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/set-up-a-customer-bank-account.html#s20045899
+How You Update Bank, Branch, and Bank Account Numbers on External Bank Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-update-bank-branch-and-bank-account-numbers-on-external.html#s20067980
+How You Create and Edit a SEPA Debit Authorization	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-create-and-edit-a-sepa-debit-authorization.html#s20045868
+Payments Mapping of ISO 20022 Direct Debit Message Structure for SEPA and CGI	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/payments-mapping-of-iso-20022-direct-debit-message-structure-for.html#s20045987
+Update of a Settlement Batch from Stuck to Success	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/update-of-a-settlement-batch-from-stuck-to-success.html#s20069944
+Retrieval of Funds Capture Acknowledgment Files Using a Wildcard	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/retrieval-of-funds-capture-acknowledgment-files-using-a-wildcard.html#s20069943
+Funds Capture Accompanying Letters	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/funds-capture-accompanying-letters.html#s20048909
+Funds Capture Payer Notification Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/funds-capture-payer-notification-reports.html#s20048888
+What happens if I don't disable the transaction testing function before going live?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-don-t-disable-the-transaction-testing-function.html#s20029538
+What's the difference between credit card payments made with a CVN or without a CVN?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-credit-card-payments-made-with-a.html#s20056365
+What's the difference between application behavior for credit card payments made with a CVN or without a CVN?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-application-behavior-for-credit.html#s20060264
+When do customers use the simplified payment UI?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-customers-use-the-simplified-payment-ui.html#s20056381
+When can I derive a bank account number from IBAN?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-can-i-derive-a-bank-account-number-from-iban.html#s20066699
+What happens if the settlement batch creation fails during formatting?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-the-settlement-batch-creation-fails-during.html#s20080164
+Oracle Receivables Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/oracle-receivables-predefined-reports.html#s20047342
+Receivables Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-subject-areas-folders-and-attributes.html#s20047353
+How Transaction Activities are Stored	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-transaction-activities-are-stored.html#s20033921
+How Payment Activities are Stored	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-payment-activities-are-stored.html#s20033937
+Processes for Synchronizing Receivables Transaction Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/processes-for-synchronizing-receivables-transaction-data.html#s20034926
+Late Charge Interest Calculation Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/late-charge-interest-calculation-methods.html#s20032555
+Late Charge Interest Calculation Formulas	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/late-charge-interest-calculation-formulas.html#s20032556
+How Late Charges Are Calculated Using Interest Tiers	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-late-charges-are-calculated-using-interest-tiers.html#s20032550
+How Late Charges Are Calculated Using Average Daily Balance	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-late-charges-are-calculated-using-average-daily-balance.html#s20032552
+Guidelines for Presenting Late Charges	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-presenting-late-charges.html#s20032557
+Guidelines for Processing Interest Invoice Late Charges by Legal Entity	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-processing-interest-invoice-late-charges-by-legal.html#s20067267
+Examples of Using a Minimum Customer Balance with Late Charges	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-using-a-minimum-customer-balance-with-late-charges.html#s20032554
+Example of Setting Up a Late Charge Policy	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/example-of-setting-up-a-late-charge-policy.html#s20032587
+Generate Late Charges Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/generate-late-charges-report.html#s20049039
+Why didn't late charges appear on transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-didn-t-late-charges-appear-on-transactions.html#s20032543
+Example of Cross-Site and Cross-Customer Receipts on Statements	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/example-of-cross-site-and-cross-customer-receipts-on-statements.html#s20033594
+Create Customer Statements Execution Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-customer-statements-execution-report.html#s20049003
+What's the difference between printing a statement and a draft statement?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-printing-a-statement-and-a-draft.html#s20034920
+What's the difference between a statement and a balance forward bill?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-a-statement-and-a-balance-forward.html#s20033588
+How many statements will a customer receive?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-many-statements-will-a-customer-receive.html#s20033589
+Guidelines for Receivables to General Ledger Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-receivables-to-general-ledger-reconciliation.html#s20032938
+Extract Reconciliation Data from Receivables to General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/extract-reconciliation-data-from-receivables-to-general-ledger.html#s20032935
+Overview of the Receivables to General Ledger Reconciliation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receivables-to-general-ledger-reconciliation.html#s20049347
+Guidelines for Using the Receivables to General Ledger Reconciliation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-using-the-receivables-to-general-ledger.html#s20032937
+Sweep Subledger Transactions to Another Period	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/transaction-sweep-to-future-accounting-period-process.html#u30242979
+Potential Reconciling Items Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/potential-reconciling-items-report.html#s20049042
+Overview of the Projected Gains and Losses Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-projected-gains-and-losses-report.html#s20049338
+Projected Gains and Losses Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/projected-gains-and-losses-report.html#s20049047
+Overview of the Receivables Aging by General Ledger Account Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receivables-aging-by-general-ledger-account.html#s20049343
+Receivables Aging by General Ledger Account Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-aging-by-general-ledger-account-report.html#s20049057
+Receivables Aging by General Ledger Account and Multifund Accounting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-aging-by-general-ledger-account-and-multifund.html#s20075641
+Overview of the Receivables Open Items Revaluation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receivables-open-items-revaluation-report.html#s20049346
+Receivables Open Items Revaluation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-open-items-revaluation-report.html#s20049114
+How are accounts reconciled to general ledger?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-are-accounts-reconciled-to-general-ledger.html#s20032936
+What happens to accounting periods during reconciliation?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-to-accounting-periods-during-reconciliation.html#s20032940
+What's a variance amount?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-variance-amount.html#s20033658
+Why can't I close an accounting period?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-close-an-accounting-period.html#s20035781
+What's the difference between a closed and close pending accounting period?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-a-closed-and-close-pending.html#s20035782
+Overview of the Bad Debt Provision Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-bad-debt-provision-report.html#s20049326
+Bad Debt Provision Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bad-debt-provision-report.html#s20048982
+Overview of the Customer Account Status Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-customer-account-status-report.html#s20049334
+Customer Account Status Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/customer-account-status-report.html#s20049006
+Overview of the Customer Balance Revaluation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-customer-balance-revaluation-report.html#s20049335
+Customer Balance Revaluation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/customer-balance-revaluation-report.html#s20049036
+When is a receipt at risk?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-is-a-receipt-at-risk.html#s20033805
+What's the total open receivables amount?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-total-open-receivables-amount.html#s20033806
+What's the last transaction and last receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-last-transaction-and-last-receipt.html#s20033807
+How can I review project and contract information by customer account?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-review-project-and-contract-information-by-customer-account.html#u30252780
+What's the difference between account activity and transaction activity?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-account-activity-and-transaction.html#s20033809
+How You Recognize Revenue on Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-recognize-revenue-on-transactions.html#s20029445
+Examples of Deferred and Non-Deferred Revenue Scheduling Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-deferred-and-non-deferred-revenue-scheduling-rules.html#s20029443
+How does my revenue policy affect revenue recognition?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-does-my-revenue-policy-affect-revenue-recognition.html#s20029751
+Why do transactions require manual scheduling?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-do-transactions-require-manual-scheduling.html#s20029753
+When do I expire a revenue contingency?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-expire-a-revenue-contingency.html#s20029752
+Implementation Settings for Revenue Recognition	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/implementation-settings-for-revenue-recognition.html#s20029760
+Modifications to Invoices with Deferred Revenue	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/modifications-to-invoices-with-deferred-revenue.html#s20029757
+How You Transfer Sales Credits	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-transfer-sales-credits.html#s20029755
+Sales Credits and AutoAccounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/sales-credits-and-autoaccounting.html#s20029761
+How Multiple Contingencies Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-multiple-contingencies-are-processed.html#s20029758
+Examples of Revenue Recognition after Receipt Application	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-revenue-recognition-after-receipt-application.html#s20029759
+Examples of Accounting for Credit Memos Against Invoices with Revenue Contingencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/accounting-for-credit-memos-revenue-contingencies.html#s20029754
+What's the difference between scheduled revenue and unscheduled revenue?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-scheduled-revenue-and-unscheduled.html#s20029764
+What happens if I change the accounting date?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-change-the-accounting-date.html#s20029762
+What's the difference between revenue and nonrevenue sales credits?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-revenue-and-nonrevenue-sales.html#s20029763
+Can I update sales credits on the transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-update-sales-credits-on-the-transaction.html#s20029756
+Guidelines for Applying Transactions to Bills Receivable	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-applying-transactions-to-bills-receivable.html#s20046017
+Guidelines for Batching Transactions for Bills Receivable	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-batching-transactions-for-bills-receivable.html#s20046068
+How Bills Receivable Are Numbered in a Batch	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bills-receivable-are-numbered-in-a-batch.html#s20046066
+Requirements for Completing a Bill Receivable	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/requirements-for-completing-a-bill-receivable.html#s20046015
+Record Drawee Acceptance of a Bill Receivable	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/record-drawee-acceptance-of-a-bill-receivable.html#s20046046
+What's a bill receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-bill-receivable.html#s20045999
+What's a drawee?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-drawee.html#s20046000
+When do I number a bill receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-number-a-bill-receivable.html#s20046004
+What happens if I assign an amount to the bill receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-assign-an-amount-to-the-bill-receivable.html#s20046006
+Why doesn't the bill receivable have an accounting date?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-doesn-t-the-bill-receivable-have-an-accounting-date.html#s20046007
+Can I continue to add and remove transactions to and from the bill receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-continue-to-add-and-remove-transactions-to-and-from-the.html#s20046016
+Why can't I create bills receivable from transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-create-bills-receivable-from-transactions.html#s20046065
+Can I incomplete and delete a bill receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-incomplete-and-delete-a-bill-receivable.html#s20046002
+Overview of Bills Receivable Remittances	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-bills-receivable-remittances.html#s20046018
+Create a Bills Receivable Remittance Batch	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-a-bills-receivable-remittance-batch.html#s20046023
+Create and Clear Receipts for Bills Receivable Remittances	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-and-clear-receipts-for-bills-receivable-remittances.html#s20046025
+Close Matured Bills Receivable Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/close-matured-bills-receivable-process.html#s20046031
+When can I approve a bills receivable remittance batch?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-can-i-approve-a-bills-receivable-remittance-batch.html#s20046030
+What happens if the drawee makes a payment prior to remittance approval?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-the-drawee-makes-a-payment-prior-to-remittance.html#s20046028
+Can I reverse or unapply bills receivable receipts?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-reverse-or-unapply-bills-receivable-receipts.html#s20046029
+Bills Receivable Statuses	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bills-receivable-statuses.html#s20046001
+Bills Receivable Risk	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bills-receivable-risk.html#s20046026
+Unpaid Bills Receivable	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/unpaid-bills-receivable.html#s20046047
+Recall a Bill Receivable from Remittance	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/recall-a-bill-receivable-from-remittance.html#s20046050
+Examples of Accounting Entries for Bills Receivable Activities	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-accounting-entries-for-bills-receivable-activities.html#s20046165
+When do I cancel a bill receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-cancel-a-bill-receivable.html#s20046044
+What's the difference between holding and protesting a bill receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-holding-and-protesting-a-bill.html#s20046045
+Overview of the Automatic Bills Receivable Transactions Batch Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-automatic-bills-receivable-transactions-batch.html#s20049324
+Automatic Bills Receivable Transactions Batch Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-bills-receivable-transactions-batch-report.html#s20048979
+Overview of the Bills Receivable Remittance Batch Management Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-bills-receivable-remittance-batch-management.html#s20049327
+Bills Receivable Remittance Batch Management Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bills-receivable-remittance-batch-management-report.html#s20048988
+Print Bills Receivable Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/print-bills-receivable-report.html#s20049045
+Overview of Credit Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-credit-management.html#s20062538
+Components of a Credit Case Folder	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/components-of-a-credit-case-folder.html#s20062500
+How the Credit Limit is Derived in a Party Hierarchy	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-the-credit-limit-is-derived-in-a-party-hierarchy.html#s20062542
+Overview of Data Points	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-data-points.html#s20062514
+Guidelines for Updating Data Points in a Credit Case Folder	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-updating-data-points-in-a-credit-case-folder.html#s20062499
+Guidelines for Entering Recommendations for Customer Credit	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-entering-recommendations-for-customer-credit.html#s20062498
+Credit Case Folder Approvals	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/credit-case-folder-approvals.html#s20067350
+How You Run Periodic Credit Reviews	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-run-periodic-credit-reviews.html#s20062539
+When does a customer exceed the credit limit?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-a-customer-exceed-the-credit-limit.html#s20062475
+How can I review a credit checking failure?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-review-a-credit-checking-failure.html#s20062490
+How can I use additional data points?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-use-additional-data-points.html#s20062482
+What happens when the summary tables are updated?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-when-the-summary-tables-are-updated.html#s20062478
+What are points earned and weighted points earned?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-are-points-earned-and-weighted-points-earned.html#s20062489
+What happens when I close a credit case folder?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-when-i-close-a-credit-case-folder.html#s20064679
+What's the difference between closing, withdrawing and rejecting a case folder?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-closing-withdrawing-and-rejecting.html#s20062473
+How Bank, Branch, and Account Components Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-branch-and-account-components-work-together.html#s20029785
+Bulk Maintenance of Banks and Bank Branches in Japan	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bulk-maintenance-of-banks-and-bank-branches-in-japan.html#u30242103
+How You Upload Addresses for Existing Banks and Bank Branches	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-upload-addresses-for-existing-banks-and-bank-branches.html#s20056039
+How You Process Electronic Bank Statements	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-process-electronic-bank-statements.html#s20032192
+Overview of Bank Statement Processing and Troubleshooting	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-bank-statement-processing-and-troubleshooting.html#s20032212
+How Bank Statements Import Data is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-statements-import-data-is-processed.html#s20064459
+Overview of External Cash Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-external-cash-transactions.html#s20031275
+How External Transactions Import Data is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-external-transactions-import-data-is-processed.html#s20064458
+Automatic Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-reconciliation.html#s20028891
+Overview of Reconciliation Exceptions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-reconciliation-exceptions.html#s20031283
+How You Manually Reconcile a Bank Statement	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-manually-reconcile-a-bank-statement.html#s20031273
+How Bank Statement Reconciliation Data is Imported	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bank-statement-reconciliation-data-is-imported.html#s20081919
+How Mass Reconciliation of Bank Statement Lines and System Transactions Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-mass-reconciliation-of-bank-statement-lines-and-system.html#s20081918
+Overview of Cash Positioning and Forecasting	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-cash-positioning-and-forecasting.html#s20052402
+Cash Positioning	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-positioning.html#s20052409
+How Cash Position Import Data is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-cash-position-import-data-is-processed.html#s20065230
+Considerations for Cash Forecasting	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/considerations-for-cash-forecasting.html#s20052410
+Overview of the Cash Management Dashboard	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-cash-management-dashboard.html#s20052469
+Why can't I see the bank accounts for some transactions in the Cash Balances work area?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-see-the-bank-accounts-for-some-transactions-in-the.html#s20056997
+Why are system transactions available but the bank accounts aren't displayed on the Cash Balances work area or the Cash Position page?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-are-system-transactions-available-but-the-bank-accounts-aren.html#s20056999
+How can I change the reporting currency for the Cash Management infotiles, Cash Balances work area, and 5 Day Forecast after creating the cash position cube?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-change-the-reporting-currency-for-the-cash-management.html#s20057080
+Why does the Cash Position Data Extraction program show error messages for missing conversion rates in the log file?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-does-the-cash-position-data-extraction-program-show-error.html#s20056998
+Overview of Predictive Cash Forecasting	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-predictive-cash-forecasting.html#u30266073
+How Ad Hoc Payments Are Made	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-ad-hoc-payments-are-made.html#s20052460
+How You Transfer Funds Between Bank Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-transfer-funds-between-bank-accounts.html#s20052414
+Cancel Bank Account Transfers	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cancel-bank-account-transfers.html#u30237924
+Additional Governance for Bank Account Transfers and Ad Hoc Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/additional-governance-for-bank-account-transfers-and-ad-hoc-payments.html#u30265993
+When does the accounting for ad hoc payments take place?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-the-accounting-for-ad-hoc-payments-take-place.html#s20052462
+When does the accounting for bank transfers take place?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-the-accounting-for-bank-transfers-take-place.html#s20052429
+Oracle Fusion Cash Management Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/oracle-fusion-cash-management-predefined-reports.html#s20047249
+Cash Management Bank Statement Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-management-bank-statement-report.html#s20049136
+Cash in Transit Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-in-transit-report.html#s20049141
+Cash to General Ledger Reconciliation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-to-general-ledger-reconciliation-report.html#s20049130
+Cash Management Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-management-subject-areas-folders-and-attributes.html#s20047565
+Bank Account Validation by Country: Albania to Guatemala	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bank-account-validation-by-country-albania-to-guatemala.html#s20041591
+Bank Account Validation by Country: Hungary to Norway	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bank-account-validation-by-country-hungary-to-norway.html#s20042746
+Bank Account Validation by Country: Pakistan to the United States	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bank-account-validation-by-country-pakistan-to-the-united-states.html#s20043080
+Manage Customer Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-customer-data.html#s20069713
+Overview of Processing Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-processing-payments.html#s20030882
+Make Credit Card Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/make-credit-card-payments.html#s20069727
+Make Electronic Fund Transfer Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/make-electronic-fund-transfer-payments.html#s20069761
+Create a Dispute	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-a-dispute.html#s20062318
+Create an Adjustment Request	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-an-adjustment-request.html#s20062320
+How does the dispute apply to my customer's outstanding balance?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-does-the-dispute-apply-to-my-customer-s-outstanding-balance.html#s20031307
+What's the difference between freight and shipping?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-freight-and-shipping.html#s20030831
+Overview of Dunning	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-dunning.html#s20030750
+Why did my Dunning Process end in Error?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-my-dunning-process-end-in-error.html#s20034652
+Overview of Advanced Collections Work Area	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-advanced-collections-work-area.html#s20030715
+Request for Bankruptcy	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/request-for-bankruptcy.html#s20046752
+Why did my collections dashboard fail to display delinquent customers?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-my-collections-dashboard-fail-to-display-delinquent.html#s20034654
+Overview of Collections Manager Dashboard	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-collections-manager-dashboard.html#s20035466
+Delinquent Customers Work Status	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/delinquent-customers-work-status.html#s20051544
+Manage Collectors	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-collectors.html#s20035512
+Promise to Pay	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/promise-to-pay.html#s20044681
+Create Promise to Pay	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-promise-to-pay.html#s20044685
+When does the customer account get updated with the promise to pay information?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-the-customer-account-get-updated-with-the-promise-to.html#s20044687
+Collections Task	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/collections-task.html#s20046745
+What's a Collections method set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-collections-method-set.html#s20046746
+How can I assign a strategy to a customer?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-assign-a-strategy-to-a-customer.html#s20045074
+How do scoring engines and strategies work together?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-scoring-engines-and-strategies-work-together.html#s20045073
+Collections Effectiveness Index Metrics	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/collections-effectiveness-index-metrics.html#s20035486
+Days Sales Outstanding	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/days-sales-outstanding.html#s20035468
+How You Calculate Weighted Average Metrics	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-calculate-weighted-average-metrics.html#s20035509
+Promise Metrics	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/promise-metrics.html#s20052361
+What's a metric?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-metric.html#s20052382
+Manage Case Folder	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-case-folder.html#s20052388
+What's a case folder?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-case-folder.html#s20052384
+Oracle Fusion Advanced Collections Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/oracle-fusion-advanced-collections-predefined-reports.html#s20047300
+Aging Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/aging-reports.html#s20049150
+Validate Customer Dunning Setup Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/validate-customer-dunning-setup-report.html#s20049160
+Promise Reconciliation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/promise-reconciliation-report.html#s20049167
+Overview of Bill Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-bill-management.html#s20068336
+Register External Users	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/register-external-users.html#s20068338
+Select Your Customer Account	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/select-your-customer-account.html#s20068631
+Review Customer Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/review-customer-accounts.html#s20068377
+Print Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/print-transactions.html#s20068378
+Dispute Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/dispute-transactions.html#s20068379
+Make Online Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/make-online-payments.html#s20068356
+Why can't my customer access Bill Management?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-my-customer-access-bill-management.html#s20060857
+Why can't the customer see the Request Credit button and the Dispute infotile?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-the-customer-see-the-request-credit-button-and-the.html#s20068632
+Can I register my customer as a single user for multiple customer accounts?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-register-my-customer-as-a-single-user-for-multiple.html#s20068340
+How can the customer register for Bill Management?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-the-customer-register-for-bill-management.html#s20060869
+What happens if multiple users are registered for an account?	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-multiple-users-are-registered-for-an-account.html#s20060859
+How do I view and download customer balance forward bills	https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-view-and-download-customer-balance-forward-bills.html#u30236713

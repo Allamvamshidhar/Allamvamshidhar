@@ -10,6 +10,7 @@ for u in $B/faigl/implementing-enterprise-structures-and-general-ledger.pdf $B/f
   $B/faups/using-financials-for-the-public-sector.pdf $C/oacpr/using-common-features.pdf $C/oafsm/using-functional-setup-manager.pdf \
   $C/faesc/understanding-enterprise-structures.pdf $C/faser/securing-erp.pdf \
   $B/faipp/implementing-payables-invoice-to-pay.pdf $B/fappp/using-payables-invoice-to-pay.pdf \
+  $B/faofc/using-receivables-credit-to-cash.pdf $B/fairp/implementing-receivables-credit-to-cash.pdf \
   https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/using-procurement.pdf; do
   f=pdf/$(basename "$u"); [ -s "$f" ] || curl -sS --retry 3 -o "$f" "$u"
   pdftotext -layout "$f" "txt/$(basename "$f" .pdf).txt"

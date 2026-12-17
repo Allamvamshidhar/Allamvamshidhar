@@ -1,0 +1,333 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/get-help-FA.html#PREFACE_FA
+Overview of Oracle Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-oracle-receivables.html#s20033038
+Simple Configuration to Operate Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/simple-configuration-to-operate-receivables.html#s20032933
+Predefined Receivables Data in Subledger Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/predefined-receivables-data-in-subledger-accounting.html#s20033724
+Receivables Accounting Event Model	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/receivables-accounting-event-model.html#s20033624
+Reference Data Sets in Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/reference-data-sets-in-receivables.html#u30250723
+Translated Display of Transaction Type, Transaction Source, and Receipt Method	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/translated-display-of-transaction-type-transaction-source-and-receipt-method.html#u30242919
+Ledger and Legal Entity Document Sequencing in Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/ledger-and-legal-entity-document-sequencing-in-receivables.html#s20046556
+How AutoInvoice Processes Transactions with Document Sequencing	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-autoinvoice-processes-transactions-with-document-sequencing.html#s20046575
+Can I share document sequences across ledgers or business units?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-share-document-sequences-across-ledgers-or-business-units.html#s20046546
+Receivables Activity Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/receivables-activity-types.html#s20031141
+GL Account Source	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/gl-account-source.html#s20031142
+Tax Rate Code Source	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/tax-rate-code-source.html#s20031143
+Examples of Using Each AutoCash Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-using-each-autocash-rule.html#s20031160
+Example of Using an AutoCash Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-using-an-autocash-rule-set.html#s20031193
+How is an AutoCash rule set selected and used?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-is-an-autocash-rule-set-selected-and-used.html#s20031155
+Why can't the AutoCash rule apply a receipt to a related customer account?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-the-autocash-rule-apply-a-receipt-to-a-related.html#s20079840
+How can I use partial receipts?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-partial-receipts.html#s20031156
+Approval Limits Document Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/approval-limits-document-types.html#s20031707
+How can I manage the users that have approval limits?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-manage-the-users-that-have-approval-limits.html#s20031706
+Configure Manual Review of Credit Memo Requests	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/configure-manual-review-of-credit-memo-requests.html#s20068741
+How You Define Approval Groups for the Credit Memo Workflow	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-define-approval-groups-for-the-credit-memo-workflow.html#s20034918
+How You Implement Customer Statements	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-implement-customer-statements.html#s20045925
+How You Use Statement Cycles	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-use-statement-cycles.html#s20033595
+How can I create a statement site?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-create-a-statement-site.html#s20033591
+How do on-account and unapplied receipts appear on statements?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-do-on-account-and-unapplied-receipts-appear-on-statements.html#s20033590
+Overview of Multifund Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-multifund-accounting.html#s20069893
+Guidelines for Enabling Multifund Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-enabling-multifund-accounting.html#s20069876
+Subledger Accounting Setup for Multifund Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/subledger-accounting-setup-for-multifund-accounting.html#s20069878
+Cash Pooling for Multifund Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/cash-pooling-for-multifund-accounting.html#s20079280
+Can I write messages in different languages?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-write-messages-in-different-languages.html#s20033551
+How can I add a message to a document?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-add-a-message-to-a-document.html#s20033552
+What are distribution sets?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-are-distribution-sets.html#s20031209
+Why can't I create transactions or generate accounting?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-create-transactions-or-generate-accounting.html#s20041573
+Guidelines for Receivables System Option Settings	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-receivables-system-option-settings.html#s20031599
+Example of Header Level Rounding	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-header-level-rounding.html#s20031601
+AutoInvoice Tuning Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-tuning-segments.html#s20031606
+AutoInvoice Log File Message Levels	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-log-file-message-levels.html#s20031607
+What's the days per posting cycle?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-days-per-posting-cycle.html#s20031602
+What happens if I allow transaction deletion?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-allow-transaction-deletion.html#s20031603
+How can I determine the memory allocation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-determine-the-memory-allocation.html#s20031605
+When do I use days to AutoApply a receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-use-days-to-autoapply-a-receipt.html#s20031775
+What are the exception rule activities?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-are-the-exception-rule-activities.html#s20031609
+When are receipts required for a bill-to site?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-are-receipts-required-for-a-bill-to-site.html#s20031610
+What's the difference between the realized gains and losses accounts and the cross currency rounding account?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-the-realized-gains-and-losses.html#s20031611
+How Transaction and Statement Delivery Using Email Works	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-transaction-and-statement-delivery-using-email-works.html#s20041879
+Examples of Using the Transaction and Statement Delivery Email Subject Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-using-the-transaction-and-statement-delivery-email.html#s20041878
+Why can't I print transactions or statements using email delivery?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-print-transactions-or-statements-using-email.html#s20041852
+AutoInvoice Data Preparation	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-data-preparation.html#s20031696
+AutoInvoice Grouping Rule Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-grouping-rule-attributes.html#s20031693
+AutoInvoice Line Ordering Rule Transaction Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-line-ordering-rule-transaction-attributes.html#s20031698
+Example of an AutoInvoice Grouping Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-an-autoinvoice-grouping-rule.html#s20032819
+Why did AutoInvoice reject transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-did-autoinvoice-reject-transactions.html#s20031691
+Why did AutoInvoice create transactions with duplicate transaction numbers?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-did-autoinvoice-create-transactions-with-duplicate.html#s20031692
+What happens if AutoInvoice processes a transaction class that's not defined for a grouping rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-autoinvoice-processes-a-transaction-class-that-s.html#s20031694
+When does a grouping rule need a line ordering rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-does-a-grouping-rule-need-a-line-ordering-rule.html#s20031697
+Guidelines for Defining Payment Terms	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-defining-payment-terms.html#s20031674
+Split Payment Terms and Amounts Due	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/split-payment-terms-and-amounts-due.html#s20031675
+Payment Terms Discount Basis	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/payment-terms-discount-basis.html#s20031677
+How Discounts Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-discounts-are-calculated.html#s20032815
+Example of Deriving Discount Amounts	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-deriving-discount-amounts.html#s20032816
+What's the difference between balance forward payment terms and other payment terms?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-balance-forward-payment-terms-and.html#s20031672
+AutoAccounting Account Types and Segment Values	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoaccounting-account-types-and-segment-values.html#s20031686
+Guidelines for Creating an AutoAccounting Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-creating-an-autoaccounting-structure.html#s20032818
+Example of Deriving Accounting Flexfield Segments in AutoAccounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-deriving-accounting-flexfield-segments-in.html#s20032817
+When does AutoAccounting create subledger accounting?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-does-autoaccounting-create-subledger-accounting.html#s20031678
+Options for Posted and Non-Posted Activities using Transaction Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/options-for-posted-and-non-posted-activities-using-transaction.html#s20031667
+Natural Application and Overapplication	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/natural-application-and-overapplication.html#s20031668
+Guidelines for Transaction Type Reference Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-transaction-type-reference-accounts.html#s20031670
+How can I arrange the creation of transaction types?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-arrange-the-creation-of-transaction-types.html#s20031664
+How can I use transaction types to review and update customer balances?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-transaction-types-to-review-and-update-customer.html#s20031665
+Guidelines for Transaction Numbering	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-transaction-numbering.html#s20031659
+AutoInvoice and Sales Credit Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-and-sales-credit-information.html#s20031662
+How AutoInvoice Validates Imported Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-autoinvoice-validates-imported-transactions.html#s20031663
+How You Implement CPQ Cloud and Receivables Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-implement-cpq-cloud-and-receivables-processing.html#s20049967
+What do I create before creating transaction sources?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-do-i-create-before-creating-transaction-sources.html#s20031657
+How can I manage credit memos with transaction sources?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-manage-credit-memos-with-transaction-sources.html#s20031658
+What happens if I don't enter an AutoInvoice grouping rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-don-t-enter-an-autoinvoice-grouping-rule.html#s20031660
+What happens if I don't create a clearing account?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-don-t-create-a-clearing-account.html#s20031661
+Revenue Accounts and Memo Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/revenue-accounts-and-memo-lines.html#s20031689
+When do I use memo lines?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-use-memo-lines.html#s20031687
+How can I use tax memo lines?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-tax-memo-lines.html#s20031688
+How You Create a Remit-to Address	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-create-a-remit-to-address.html#s20075105
+How can I use remit-to addresses?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-remit-to-addresses.html#s20031700
+How does AutoInvoice validate remit-to addresses?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-does-autoinvoice-validate-remit-to-addresses.html#s20031702
+How can I define a default remit-to address?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-define-a-default-remit-to-address.html#s20031703
+Why did the country appear?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-did-the-country-appear.html#s20031704
+Why do I verify the address?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-do-i-verify-the-address.html#s20031705
+Overview of Prepayments in Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-prepayments-in-receivables.html#u30251130
+Create Prepayment Receivables Activities	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-prepayment-receivables-activities.html#u30251158
+Create Prepayment Transaction Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-prepayment-transaction-types.html#u30251159
+Create Prepayment Transaction Sources	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-prepayment-transaction-sources.html#u30251164
+Create and Apply Manual Prepayments to Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-and-apply-manual-prepayments-to-transactions.html#u30258921
+Manually Create Prepayment Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/manually-create-prepayment-invoices.html#u30258922
+Manually Apply Prepayment Invoices to Sales Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/manually-apply-prepayment-invoices-to-sales-invoices.html#u30258923
+Create and Apply Imported Prepayments to Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-create-and-apply-prepayments-to-transactions.html#u30251165
+Create Imported Prepayment Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-create-and-apply-prepayments-to-transactions.html#u30251166
+Apply Imported Prepayment Invoices to Sales Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-create-and-apply-prepayments-to-transactions.html#u30251167
+How can I use prepayment credit memos?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-prepayment-credit-memos.html#u30251169
+Overview of Balance Forward Billing	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-balance-forward-billing.html#s20028502
+Balance Forward Billing on Customer Accounts and Sites	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/balance-forward-billing-on-customer-accounts-and-sites.html#s20032821
+Example of Setting Up Balance Forward Billing	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-setting-up-balance-forward-billing.html#s20032820
+How Transactions for Balance Forward Billing Are Selected	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-transactions-for-balance-forward-billing-are-selected.html#s20028506
+Example of Creating a Balance Forward Bill	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-creating-a-balance-forward-bill.html#s20028901
+Email Delivery of Balance Forward Bills	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/email-delivery-of-balance-forward-bills.html#s20070475
+How To Set Up for Email Delivery of Balance Forward Bills	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-to-set-up-for-email-delivery-of-balance-forward-bills.html#s20070476
+What's a balance forward billing cycle?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-balance-forward-billing-cycle.html#s20031699
+How can I change a customer's billing cycle?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-change-a-customer-s-billing-cycle.html#s20028503
+Can I generate balance forward bills in advance of the scheduled billing cycle date?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-generate-balance-forward-bills-in-advance-of-the-scheduled.html#s20078618
+B2B XML Invoicing in Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/b2b-xml-invoicing-in-receivables.html#s20041804
+XML Transactions in Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/xml-transactions-in-receivables.html#s20041806
+Set Up Oracle B2B to Send Receivables XML Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/set-up-oracle-b2b-to-send-receivables-xml-transactions.html#s20042092
+Why can't I configure B2B XML on the profile class?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-configure-b2b-xml-on-the-profile-class.html#s20041803
+Overview of OAGIS 10.1 XML Transaction Delivery for Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-oagis-10-1-xml-transaction-delivery-for-receivables.html#s20065056
+How You Set Up Receivables for OAGIS 10.1 XML Transaction Delivery	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-receivables-for-oagis-10-1-xml-transaction.html#s20065058
+How You Set Up Collaboration Messaging for OAGIS 10.1 XML Transaction Delivery	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-collaboration-messaging-for-oagis-10-1-xml.html#s20065068
+Import Setup Data for OAGIS 10.1 XML Transaction Delivery Using the Customer Import FBDI	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/import-setup-data-for-oagis-10-1-xml-transaction-delivery-using.html#s20065059
+How You Add User-Defined Attributes to OAGIS 10.1 XML Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-add-user-defined-attributes-to-oagis-10-1-xml.html#s20065060
+OAGIS 10.1 XML Delivery Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/oagis-10-1-xml-delivery-errors.html#s20065083
+UBL 2.1 XML Transaction Delivery for Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/ubl-2-1-xml-transaction-delivery-for-receivables.html#s20067260
+Set Up UBL 2.1 XML Transaction Delivery	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/xml-ubl-2-1-transaction-delivery-and-final-printing.html#u30251170
+Configure the Legal Entity for XML UBL 2.1 Transaction Delivery	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/xml-ubl-2-1-transaction-delivery-and-final-printing.html#u30251171
+Define XML UBL 2.1 Transaction Delivery Statuses	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/xml-ubl-2-1-transaction-delivery-and-final-printing.html#u30251172
+Prepare Receivables Transactions and Customers for XML UBL 2.1 Transaction Delivery	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/xml-ubl-2-1-transaction-delivery-and-final-printing.html#u30251173
+Deliver UBL 2.1 XML Transactions and Print Final Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/deliver-xml-ubl-2-1-transactions-and-print-final-transactions.html#u30251174
+Verify Legal Entity Configuration for XML UBL 2.1 Transaction Delivery	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/deliver-xml-ubl-2-1-transactions-and-print-final-transactions.html#u30251175
+Generate and Deliver XML UBL 2.1 Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/deliver-xml-ubl-2-1-transactions-and-print-final-transactions.html#u30251177
+Review XML UBL 2.1 Transaction Delivery and Correct Failures	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/deliver-xml-ubl-2-1-transactions-and-print-final-transactions.html#u30251179
+Print and Deliver Final Transactions after XML UBL 2.1 Transaction Delivery	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/deliver-xml-ubl-2-1-transactions-and-print-final-transactions.html#u30251180
+UBL 2.1 XML Data Elements for B2B Electronic Invoicing	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/ubl-2-1-data-elements-for-b2b-electronic-invoicing.html#u30254355
+UBL 2.1 XML Electronic Invoicing for France	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/ubl-2-1-xml-electronic-invoicing-for-france.html#u30254378
+Create a Shared Service Model in Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-shared-service-model-in-receivables.html#s20048930
+Rules of the Application Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/rules-of-the-application-rule-set.html#s20031208
+Examples of Using Application Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-using-application-rules.html#s20031200
+Example of Using Application Rules with Transactions with Mixed Sign Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-using-application-rules-with-transactions-with-mixed.html#s20031202
+What's the tax treatment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-tax-treatment.html#s20031204
+How can I use the rounding correction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-the-rounding-correction.html#s20031207
+Remittance Methods and Clearance Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/remittance-methods-and-clearance-methods.html#s20031145
+Guidelines for Defining Automatic Receipt Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-defining-automatic-receipt-methods.html#s20031148
+Fund Transfer Error Handling on Automatic Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/fund-transfer-error-handling-on-automatic-receipts.html#s20031149
+Remittance Bank Accounts on Receipt Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/remittance-bank-accounts-on-receipt-methods.html#s20031151
+What creation method should a receipt class have?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-creation-method-should-a-receipt-class-have.html#s20031144
+What's the relationship between the receipt class and receipt methods?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-relationship-between-the-receipt-class-and-receipt.html#s20031146
+What legal entity is assigned to a receipt?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-legal-entity-is-assigned-to-a-receipt.html#s20031150
+How Lockbox File Transmissions Are Validated	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-lockbox-file-transmissions-are-validated.html#s20031230
+Receipt Application Using the Match Receipts By Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/receipt-application-using-the-match-receipts-by-rule.html#s20031215
+Lockbox Underpaid Receipt Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/lockbox-underpaid-receipt-processing.html#u30254778
+Lockbox Interface Table AR_PAYMENTS_INTERFACE_ALL	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/lockbox-interface-table-ar-payments-interface-all.html#s20033329
+Lockbox Transmission Formats	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/lockbox-transmission-formats.html#s20031233
+Lockbox Transmission Format Record Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/lockbox-transmission-format-record-types.html#s20031270
+Lockbox Transmission Format Field Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/lockbox-transmission-format-field-types.html#s20031272
+Define Context Sensitive Segments for Zengin Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-context-sensitive-segments-for-zengin-receipts.html#u30235590
+Define Zengin Alternate Payer Name Mapping Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-zengin-alternate-payer-name-mapping-rules.html#u30235589
+Zengin Format for Japan Lockbox Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/zengin-format-for-japan-lockbox-processing.html#u30235586
+Zengin Format for Japan Lockbox Processing with VAN	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/zengin-format-for-japan-lockbox-processing-with-van.html#u30235587
+Review and Update Zengin Unidentified Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/review-and-update-zengin-unidentified-receipts.html#u30235588
+Why can't I find a receipt source in the lockbox?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-find-a-receipt-source-in-the-lockbox.html#s20031210
+How can I calculate the lockbox batch size?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-calculate-the-lockbox-batch-size.html#s20031212
+How can I use the accounting date source?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-the-accounting-date-source.html#s20031213
+Can I reformat the transmission amount?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-reformat-the-transmission-amount.html#s20031234
+What's an overflow record?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-an-overflow-record.html#s20031235
+How does AutoApply manage invalid transaction numbers?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-does-autoapply-manage-invalid-transaction-numbers.html#s20031216
+How AutoMatch Recommendations Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-automatch-recommendations-are-calculated.html#s20031237
+AutoMatch Combined Weighted Thresholds	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/automatch-combined-weighted-thresholds.html#s20031249
+AutoMatch Amount Weight Exceptions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/automatch-amount-weight-exceptions.html#s20031250
+How AutoMatch String Handling Works	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-automatch-string-handling-works.html#s20031240
+Application Exception Rule Conditions and Actions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/application-exception-rule-conditions-and-actions.html#s20031199
+When do I use an application exception rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-use-an-application-exception-rule-set.html#s20031197
+What's the difference between the AutoMatch rule set and the application exception rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-the-automatch-rule-set-and-the.html#s20031198
+Customer Hierarchies and Paying Relationships	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-hierarchies-and-paying-relationships.html#s20031251
+What's the difference between an account relationship and a paying relationship?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-an-account-relationship-and-a.html#s20031241
+What happens if a customer hierarchy type is deactivated?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-a-customer-hierarchy-type-is-deactivated.html#s20031242
+How does automatic batch numbering work?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-does-automatic-batch-numbering-work.html#s20031152
+Where are receipt sources used?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/where-are-receipt-sources-used.html#s20031154
+Options for Validations	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/options-for-validations.html#s20030344
+How You Set Up Formats	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-formats.html#s20031243
+Transmission Protocols	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/transmission-protocols.html#s20031247
+Transmission Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/transmission-configurations.html#s20031248
+How You Set Up Transmission Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-transmission-configurations.html#s20048279
+Considerations for Environment Cloning	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/considerations-for-environment-cloning.html#u30242706
+How You Configure Pretty Good Privacy (PGP) Encryption and Digital Signature for Outbound and Inbound Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-configure-pretty-good-privacy-pgp-encryption-and-digital.html#s20057358
+How You Configure Two-Factor Authentication Using A Security Key File	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-configure-two-factor-authentication-using-a-security-key.html#s20076707
+How You Test the Transmission Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-test-the-transmission-configuration.html#s20057409
+How You Configure a Communication Channel to a Payment System	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-configure-a-communication-channel-to-a-payment-system.html#s20033898
+How You Set Up a Payment System	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-a-payment-system.html#s20031715
+Payment System Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/payment-system-accounts.html#s20031714
+How You Set Up Payment System Connections for Multiple Business Units	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-payment-system-connections-for-multiple-business.html#s20065268
+Import and Export Tokenization Setup Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/import-and-export-tokenization-setup-data.html#s20067892
+Import a Security Credential File	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/import-a-security-credential-file.html#s20047643
+What's a format type?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-format-type.html#s20031244
+Can I set up payment system connections for multiple business units?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-set-up-payment-system-connections-for-multiple-business.html#s20065421
+Funds Capture Process Profiles	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/funds-capture-process-profiles.html#s20032383
+External Settlement of Credit Card and Bank Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/external-settlement-of-credit-card-and-bank-accounts.html#s20078642
+Examples of Settlement Grouping Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-settlement-grouping-rules.html#s20033626
+Routing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/routing-rules.html#s20032078
+Reevaluate Routing Rules During Receipt Remittance	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/reevaluate-routing-rules-during-receipt-remittance.html#s20080167
+How You Use Oracle Analytics Publisher to Modify Templates for Use with Formats	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-use-oracle-bi-publisher-enterprise-to-modify-templates.html#s20043132
+What's a payment code?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-payment-code.html#s20031973
+What's a bank instruction code?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-bank-instruction-code.html#s20031974
+What's a delivery channel code?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-delivery-channel-code.html#s20031975
+What's a payment reason code?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-payment-reason-code.html#s20031976
+What's an online verification?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-an-online-verification.html#s20032009
+How can I record a credit card or bank account settlement performed outside Oracle Cloud?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-record-a-credit-card-or-bank-account-settlement.html#s20078624
+Options for System Security	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/options-for-system-security.html#s20029662
+Enable Encryption of Sensitive Payment Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/enable-encryption-of-sensitive-payment-information.html#s20045238
+PCI DSS Credit Card Processing Requirements	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/pci-dss-credit-card-processing-requirements.html#s20079709
+How You Enable Credit Card Tokenization	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-enable-credit-card-tokenization.html#s20056304
+How Imported Legacy Credit Cards Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-imported-legacy-credit-cards-are-processed.html#s20065752
+Removal of Personally Identifiable Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/removal-of-personally-identifiable-information.html#s20069945
+Customer Account Relationships	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-account-relationships.html#s20033253
+Customer Account Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-account-information.html#s20033646
+Guidelines for Customer Addresses	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-customer-addresses.html#s20033648
+How You Display Additional Customer Sites	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-display-additional-customer-sites.html#s20033655
+How You Use Customer Profile Classes	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-use-customer-profile-classes.html#s20033261
+How You Update and Version Profile Classes	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-update-and-version-profile-classes.html#s20033649
+How You Set Up a Customer Profile for Credit Checks	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-a-customer-profile-for-credit-checks.html#s20049971
+When are profile class defaults used?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-are-profile-class-defaults-used.html#s20033259
+Customer and Party Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-and-party-structure.html#s20033252
+How You Use Party Relationships	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-use-party-relationships.html#s20033425
+How You Use Customer Tax Profiles	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-use-customer-tax-profiles.html#s20033426
+How You Merge Customers	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-merge-customers.html#s20033644
+Does a new customer belong to a customer account?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/does-a-new-customer-belong-to-a-customer-account.html#s20033422
+What happens if I enter customer information that already exists?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-enter-customer-information-that-already-exists.html#s20033423
+How can I update other customer information?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-update-other-customer-information.html#s20033424
+How You Import Customer Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-import-customer-data.html#s20064438
+Guidelines for Uploading Customer Data Using a Simplified Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-uploading-customer-data-using-a-simplified.html#s20048928
+Examples of Validations in Customer Spreadsheet Upload Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-validations-in-customer-spreadsheet-upload-data.html#s20048929
+Customer Listing Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-listing-report.html#s20051772
+Import Legacy Customer Credit Card Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/import-legacy-customer-credit-card-data.html#s20056368
+Why can't I upload the customer spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-upload-the-customer-spreadsheet.html#s20048926
+Why are there errors in the customer upload batch?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-are-there-errors-in-the-customer-upload-batch.html#s20048927
+Data Import for Customers and Consumers	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/data-import-for-customers-and-consumers.html#s20031503
+Example of a Data Import Batch for Customers and Consumers	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-a-data-import-batch-for-customers-and-consumers.html#s20032621
+Data Import for Resources and Partners	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/data-import-for-resources-and-partners.html#s20031758
+Example of a Data Import Batch for Resources and Partners	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-a-data-import-batch-for-resources-and-partners.html#s20032630
+Example of a What-If Analysis on a Data Import Batch	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-a-what-if-analysis-on-a-data-import-batch.html#s20031760
+Data Quality Services and Data Import	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/data-quality-services-and-data-import.html#s20034422
+Why can't I view the import process details?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-view-the-import-process-details.html#s20032499
+Can I import a batch again?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-import-a-batch-again.html#s20032572
+Can I redefine the data import process for an already imported batch and reimport it?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-redefine-the-data-import-process-for-an-already-imported.html#s20031492
+How can I view the errors that occurred during preimport processing?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-view-the-errors-that-occurred-during-preimport.html#s20031552
+What happens if I purge a data import batch?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-purge-a-data-import-batch.html#s20032175
+Why can't I purge a data import batch?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-purge-a-data-import-batch.html#s20032463
+Enable System Options for Bills Receivable	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/enable-system-options-for-bills-receivable.html#s20046091
+Create a Bills Receivable Creation Receipt Method	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-bills-receivable-creation-receipt-method.html#s20046083
+Prepare Transactions for Bills Receivable Batches	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/prepare-transactions-for-bills-receivable-batches.html#s20046067
+Create a Bills Receivable Remittance Receipt Method	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-bills-receivable-remittance-receipt-method.html#s20046089
+Create a Remittance Bank Account for Bills Receivable	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-remittance-bank-account-for-bills-receivable.html#s20046090
+How can I create a customer drawee?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-create-a-customer-drawee.html#s20046107
+What's the difference between a signed and unsigned bill receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-a-signed-and-unsigned-bill.html#s20046081
+When is a bill receivable issued by the drawee?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-is-a-bill-receivable-issued-by-the-drawee.html#s20046082
+How can I present late charges on bills receivable?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-present-late-charges-on-bills-receivable.html#s20046105
+Guidelines for Defining Revenue Policies	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-defining-revenue-policies.html#s20032777
+How Event-Based Revenue Management Works	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-event-based-revenue-management-works.html#s20032778
+Revenue Contingencies	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/revenue-contingencies.html#s20032779
+Payment-Based Revenue Contingencies	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/payment-based-revenue-contingencies.html#s20033796
+Revenue Contingency Removal Events	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/revenue-contingency-removal-events.html#s20033793
+Revenue Contingency Assignment Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/revenue-contingency-assignment-rules.html#s20033922
+What's a revenue contingency?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-revenue-contingency.html#s20032780
+When do I use a revenue policy with a contingency?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-use-a-revenue-policy-with-a-contingency.html#s20032782
+When do I create revenue contingency assignment rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-create-revenue-contingency-assignment-rules.html#s20032781
+Components of the Credit Profile	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/components-of-the-credit-profile.html#s20062569
+Credit Analysts and Credit Managers	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/credit-analysts-and-credit-managers.html#s20062544
+Create a Scoring Model	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-scoring-model.html#s20062525
+How You Define a Scoring Model Calculation	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-define-a-scoring-model-calculation.html#s20062517
+Create a Credit Case Folder Template	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-credit-case-folder-template.html#s20062501
+How You Maintain the Summary Tables for Data Points	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-maintain-the-summary-tables-for-data-points.html#s20062503
+How You Import Third-Party Credit Data for Data Points	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-import-third-party-credit-data-for-data-points.html#s20062502
+How You Import Credit Management Data Points	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-import-credit-management-data-points.html#s20064436
+Descriptive Flexfields in Credit Case Folders	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/descriptive-flexfields-in-credit-case-folders.html#s20064680
+What's the difference between credit rating and credit classification?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-credit-rating-and-credit.html#s20062476
+What happens if no credit currency is defined?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-no-credit-currency-is-defined.html#s20062474
+Why can't I edit or delete a scoring model?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-edit-or-delete-a-scoring-model.html#s20062486
+Why can't I add data points to a scoring model?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-add-data-points-to-a-scoring-model.html#s20062485
+What's the difference between a null data point value and a zero data point value?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-a-null-data-point-value-and-a-zero.html#s20062484
+What's the difference between the credit currency and the scoring model currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-the-credit-currency-and-the.html#s20062483
+Why do I add a scoring model to a case folder template?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-do-i-add-a-scoring-model-to-a-case-folder-template.html#s20062494
+How can I assign a default case folder template?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-assign-a-default-case-folder-template.html#s20062493
+Can I edit a case folder template?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-edit-a-case-folder-template.html#s20062492
+How Bank, Branch, and Account Components Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-bank-branch-and-account-components-work-together.html#s20029785
+Bulk Maintenance of Banks and Bank Branches in Japan	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/bulk-maintenance-of-banks-and-bank-branches-in-japan.html#u30242103
+Considerations When You Create Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/considerations-when-you-create-accounts.html#s20029797
+Cash Management Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/cash-management-profile-options.html#s20067292
+Overview of Parse Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-parse-rule-sets.html#s20031122
+Overview of Transaction Type Mapping	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-transaction-type-mapping.html#s20031118
+Overview of Tolerance Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-tolerance-rules.html#s20031075
+Reconciliation Matching Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/reconciliation-matching-rules.html#s20056689
+Overview of Reconciliation Rules Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-reconciliation-rules-sets.html#s20031092
+Overview of Bank Statement Transaction Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-bank-statement-transaction-codes.html#s20031134
+How You Map Configurable BAI2 Transaction Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-map-configurable-bai2-transaction-codes.html#s20064467
+How You Set Up Wildcard Support for Bank Statement Processing Using UCM Protocol	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-wildcard-support-for-bank-statement-processing-using-UCM-protocol.html#u30230591
+Overview of Bank Statement Transaction Creation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-bank-statement-transaction-creation-rules.html#s20031132
+Overview of Cash Management Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-cash-management-rapid-implementation.html#s20035087
+How You Set Up Oracle Fusion Payments for Cash Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-oracle-fusion-payments-for-cash-management.html#s20052464
+How You Set Up Cash Positioning and Forecasting	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-cash-positioning-and-forecasting.html#s20052412
+Bank Account Validation by Country: Albania to Guatemala	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/bank-account-validation-by-country-albania-to-guatemala.html#s20041591
+Bank Account Validation by Country: Hungary to Norway	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/bank-account-validation-by-country-hungary-to-norway.html#s20042746
+Bank Account Validation by Country: Pakistan to the United States	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/bank-account-validation-by-country-pakistan-to-the-united-states.html#s20043080
+What are the guidelines for setting up global preferences in Advanced Collections?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-setting-up-collections-preferences.html#s20030243
+Define Collections Preferences	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-collections-preferences.html#s20030251
+What's the difference between Global Preferences and Preferences?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-global-preferences-and-preferences.html#s20030250
+What's the difference between customer, account, and site at the Business Level?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-customer-account-and-site-at-the.html#s20030723
+What's the difference between minimum dunning amount and minimum dunning invoice amount?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-minimum-dunning-amount-and-minimum.html#s20030713
+Aging Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/aging-methods.html#s20028969
+Create an Aging Method	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-an-aging-method.html#s20029032
+How can I modify a predefined aging method?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-modify-a-predefined-aging-method.html#s20029008
+Guidelines for Setting Up a Collector	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-setting-up-a-collector.html#s20030558
+Create Collectors	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-collectors.html#s20030561
+Overview of Collectors Descriptive Flexfield	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-collectors-descriptive-flexfield.html#s20035462
+Set Up the Collectors Descriptive Flexfield	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/set-up-the-collectors-descriptive-flexfield.html#s20035278
+What's the difference between an employee assignment and a group assignment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-an-employee-assignment-and-a-group.html#s20030560
+Aged or Staged Dunning	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/aged-or-staged-dunning.html#s20028680
+Customer Dunning Configuration Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-dunning-configuration-options.html#s20028684
+Post Installation for Dunning Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/post-installation-for-dunning-configuration.html#s20043167
+How You Split Send Dunning Letters Process by Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-split-the-send-dunning-letters-process-by-currency.html#u30242746
+What's the difference between an aged and staged dunning method?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-an-aged-and-staged-dunning-method.html#s20028689
+Scoring Formulas	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/scoring-formulas.html#s20044975
+Create a Scoring Formula	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-scoring-formula.html#s20045029
+Edit a Scoring Formula	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/edit-a-scoring-formula.html#s20045050
+Scoring Formula Data Points	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/scoring-formula-data-points.html#s20044976
+Predefined Data Points for Collections	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/data-points-for-collections.html#u30235177
+What's a scoring formula status?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-scoring-formula-status.html#s20045001
+What's a scoring formula segment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-scoring-formula-segment.html#s20045211
+Processing Strategies	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/processing-strategies.html#s20045075
+Collections Strategies	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/collections-strategies.html#s20045053
+Create a Collections Strategy	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-collections-strategy.html#s20045067
+Create a Task	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-task.html#s20045056
+Enable Collections Strategy for Individual Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/enable-collections-strategy-for-individual-transactions.html#s20068129
+Scoring and Strategy Assignments by Segment	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/scoring-and-strategy-assignments-by-segment.html#s20065710
+Define Scoring Formula and Delinquent Strategy Assignments by Segment	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-scoring-formula-and-delinquent-strategy-assignments-by.html#s20065713
+Define Predelinquent Strategy Assignments by Segment	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-predelinquent-strategy-assignments-by-segment.html#s20065714
+Set Up Bill Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/set-up-bill-management.html#s20060927

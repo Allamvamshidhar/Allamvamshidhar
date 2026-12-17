@@ -1,0 +1,9 @@
+// Cash Management errors library. Only fixes supported by Oracle 26D pages.
+(function () {
+const S = FFA.S;
+FFA.errors.cm = [
+{ id: 'cm-bu-not-available', title: 'Business unit not offered in a bank account\'s Business Unit Access', cause: 'Access can only be given to business units that use the same ledger as the legal entity that owns the bank account.', fix: ['Check the ledger of the BU and of the account\'s legal entity.', 'Open a bank account owned by a legal entity in that BU\'s ledger instead.'], prevention: 'Plan bank account ownership by ledger.', topics: ['cm-1b-2', 'cm-1a-2'], sources: [S('fairp', 'Considerations When You Create Accounts')] },
+{ id: 'cm-bank-account-not-visible', title: 'User can\'t see or manage some internal bank accounts', cause: 'With Legal Entity-Based Data Access for Bank Account Setup enabled, users see only accounts of legal entities in their data access; or the account is secured by users and roles and the user isn\'t named.', fix: ['On Manage Data Access for Users, add the user with role Cash Manager and the legal entity as security context.', 'If the account is secured by users and roles, add the user or role on the account\'s Security tab.'], prevention: 'Grant legal entity data access when you enable the feature.', topics: ['cm-1b-2'], sources: [S('fairp', 'Considerations When You Create Accounts')] },
+{ id: 'cm-import-too-many-records', title: 'Bank address import file rejected for size', cause: 'Import Management accepts at most 50,000 records per import job.', fix: ['Split the CSV into files of fewer than 50,000 records.', 'Or use the External Cloud Data Loader Client.'], prevention: 'Check file sizes before upload.', topics: ['cm-1b-3'], sources: [S('faofc', 'How You Upload Addresses for Existing Banks and Bank Branches')] }
+];
+})();
