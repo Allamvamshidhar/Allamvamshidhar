@@ -283,3 +283,8 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - Lease, Expenses, Receivables and Federal features were left out. They belong to other modules.
 - 27A features are tagged Upcoming.
 - The Payables Agent 26B enablement wording is summarised. Oracle's page says it's enabled by default and also describes a service request step, so readers are pointed to the page.
+
+## AP Q&A bank (191 questions)
+- academy/site/content/ap/qa.js holds 191 standalone questions, separate from the section quizzes. They're tagged support, interview and easy-to-miss.
+- Each question is written from a fact already cited in its topic, and it cites the same 26D source (or What's New page).
+- Questions were paraphrased, and answer positions were shuffled with a fixed seed.
