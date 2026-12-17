@@ -270,3 +270,9 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - ⚠ Unverified, in ap-2g-2: 26D has no complete field table for Create Payment Process Profile. The topic says so instead of listing fields.
 - The Granting Payment Function Access steps use Authorization Policy Manager (/apm), as the 26D page states. They are summarised, not reproduced.
 - Glossary: added "Payment method".
+
+## AP 2H and 2I (ap-2h-1, ap-2h-2, ap-2i-1)
+- Sources: faipp pages Overview of Invoice and Payment Configuration for Rapid Implementation, Guidelines for Common Options for Payables and Procurement, Overview of Public Business Events, Business Events for Payables and Payments, and both Enable … Business Events Profile Option pages. Also oafrm job role pages for Accounts Payable Specialist, Supervisor, Invoice Supervisor, Payment Supervisor and Manager.
+- The role descriptions are paraphrased. The full duty and privilege tables are in oafrm and are not reproduced.
+- The required roles to enable the business events profile options didn't come through in the PDF text extraction, so they are left out.
+- ⚠ Unverified, in ap-2i-1: the segregation-of-duties advice is field knowledge.
