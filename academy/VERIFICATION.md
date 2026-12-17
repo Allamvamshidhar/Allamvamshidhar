@@ -107,3 +107,9 @@ _Phase (e) will record 20 random facts checked against their sources._
 ## 2G Intercompany setup
 - Sources: faigl intercompany chapter (system options, transaction types, period status, organizations, BSV association, customer/supplier assignment, credit memo configuration, receivables assignments, balancing rules and clearing options).
 - Vision Group IC accounts and clearing value 199 are illustrative.
+
+## 2H GL security
+- Sources: faigl security chapter (overview, data access sets, segment value security by business function, spreadsheet rules and assignments, role best practices) and oafrm job role pages.
+- Task name "Manage Data Access Sets" confirmed in the Getting Started with Your Financials Implementation guide text; no indexed link for that guide, so not cited by URL.
+- Skipped (login): Segment Value Security without Business Function Implementation Guide (Doc ID 3054824.1) on My Oracle Support.
+- 2H.3 gotcha "GL job role with no data access set shows no ledger data" tagged ⚠ Unverified — field knowledge.

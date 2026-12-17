@@ -47,5 +47,6 @@ FFA.glossary.push(
   { term: 'Subject area', def: 'An OTBI data set built around a business object, with fact folders (amounts) and dimension folders (attributes), such as General Ledger - Journals Real Time.', source: FFA.S('faugl', 'General Ledger Subject Areas, Folders, and Attributes') },
   { term: 'Balance initialization', def: 'Creating opening balance journals in a reporting currency or secondary ledger added to a ledger already in use, with the Create Opening Balance Journals in Reporting Currency or Secondary Ledger process.', source: FFA.S('faigl', 'Defining Reporting Currencies and Secondary Ledgers for Existing Primary or Secondary Ledgers') },
   { term: 'Data conversion level', def: 'The setting on a secondary ledger (Balance, Journal, Subledger or Adjustment Only) or reporting currency (Balance, Journal or Subledger) that decides what level of data is copied from the source ledger.', source: FFA.S('faigl', 'Primary Ledgers, Secondary Ledgers, and Reporting Currencies') },
+  { term: 'Segment value security', def: 'Chart of accounts security that limits which values of a secured value set a user can view or use; in the business function model, users get all values unless a rule assignment restricts them.', source: FFA.S('faigl', 'Overview of Segment Value Security') },
 );
 })();

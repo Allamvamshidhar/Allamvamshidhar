@@ -244,5 +244,15 @@ FFA.errors.gl.push(
     fix: ['In the ledger\'s Additional Intercompany Balancing and Clearing options, set Clearing Company Condition to use a clearing company for many-to-many (or intracompany) journals.', 'Choose Default clearing balancing segment value and a Clearing Company Value (manual entry doesn\'t work for subledger journals).', 'Check a chart of accounts rule with source and category Other exists, then post or run Create Accounting again.'],
     prevention: 'Oracle recommends always setting clearing company options; keep a COA-level catch-all rule.',
     topics: ['gl-2g-3'], sources: [FFA.S('faigl', 'Intercompany Balancing Rules')] },
+  { id: 'svs-no-business-function', title: 'Manage Segment Value Security by Business Function button is missing',
+    cause: 'The instance doesn\'t qualify: at least one value set was already enabled for security when it was evaluated, so the older model (without business functions) continues. Each instance is evaluated separately.',
+    fix: ['Confirm whether any value set in the instance is secured.', 'Continue with the existing model in that instance, or plan the change with Oracle; the guide for the older model is on My Oracle Support (login required, not used here).'],
+    prevention: 'Decide the security model before securing any value set in a new instance.',
+    topics: ['gl-2h-2'], sources: [FFA.S('faigl', 'Select Business Functions That Enforce Segment Value Security')] },
+  { id: 'svs-not-applied', title: 'Segment value security change not taking effect',
+    cause: 'The accounting flexfield wasn\'t redeployed, account hierarchies weren\'t republished for the balances cube, rules were maintained outside the Manage Segment Value Security Rules spreadsheet, or the user has no matching rule assignment (so gets all values).',
+    fix: ['Deploy All Charts of Accounts on Manage Chart of Accounts Configurations and check the deployment.', 'Run Publish Account Hierarchies for the secured value set.', 'Check the user has the segment value security role and a rule assignment for the business function and data access set used.', 'Maintain rules only through the spreadsheet; Rules sheet first, then Rule Assignments.'],
+    prevention: 'Follow the documented order: business functions → enable → deploy/publish → rules → assignments → roles.',
+    topics: ['gl-2h-2'], sources: [FFA.S('faigl', 'Deploy the Accounting Flexfield and Publish Account Hierarchies'), FFA.S('faigl', 'Assign Segment Value Security Roles to Users'), FFA.S('faigl', 'Open the Manage Segment Value Security Rules Spreadsheet')] },
 );
 })();
