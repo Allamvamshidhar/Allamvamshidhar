@@ -554,3 +554,25 @@ Map approved 2026-12-17 (docs/AR_TOPIC_MAP.md). Excluded by agreement: Collectio
 | Report descriptions and folders | faofc: Overview of the Transaction Register / Transaction Details Report / Invoices Posted to Suspense Report; Document Number Audit Report; Billing History Report | Supported |
 | Errors ar-cant-complete, ar-fx-rate-completed, ar-installment-locked, ar-email-not-sent, ar-xml-no-partner | pages above | Supported |
 | Not covered in depth: OAGIS 10.1 Collaboration Messaging setup steps and France UBL specifics (fairp 3) | — | Deferred; pointer only |
+
+## Receivables 1D (AutoInvoice)
+
+| Claim | Source | Status |
+|---|---|---|
+| Sources of imported data, FBDI, interface tables | faofc: AutoInvoice Import and External Data; How AutoInvoice Processes Data During Import | Supported |
+| Three phases; required AutoAccounting and Item Validation Organization; Receipt Handling for Credits; freight and late charge rules | faofc: How AutoInvoice Processes Data During Import | Supported |
+| Standard validations; Imported sources only; credit memos against paid invoices | faofc: AutoInvoice Validations on Imported Data | Supported |
+| Data checklist; grouping rule hierarchy; random line order without rule; AutoInvoice system options and profile options | fairp: AutoInvoice Data Preparation | Supported |
+| Execution report; workbook columns; Save and Run AutoInvoice | faofc: AutoInvoice Execution Report; How You Correct AutoInvoice Errors | Supported |
+| Exceptions vs unprocessed lines; Update AutoInvoice Interface Lines privilege | faofc: What's the difference between AutoInvoice exceptions and unprocessed lines? | Supported |
+| Invalid tax rate code rejects whole invoice | faofc: Why did AutoInvoice reject the invoice? | Supported |
+| Invalid Line: Reject Invoice vs Create Invoice | fairp: Why did AutoInvoice reject transactions? | Supported |
+| Duplicate numbers after grouping | fairp: Why did AutoInvoice create transactions with duplicate transaction numbers? | Supported |
+| Credit memo selected before invoice stays unprocessed | faofc: Why did AutoInvoice process fewer lines than were selected? | Supported |
+| Purge rules | faofc: When does AutoInvoice purge processed data? | Supported |
+| Credit memo import types, Open Receivable match, LIFO/PRORATE/UNIT, accounting date rule | faofc: AutoInvoice Import and Credit Memos | Supported |
+| Distributions: segments vs IDs, dynamic insertion, salesperson sales credits | faofc: AutoInvoice Import and Transaction Distributions | Supported |
+| Transaction flexfields | faofc: AutoInvoice and Transaction Flexfields | Supported |
+| Accounting date derivation | faofc: Accounting Date Derivation During AutoInvoice Import | Supported |
+| Grouping attributes, SALES_ORDER_DATE with OM-RMCS, undefined class, line ordering | fairp: AutoInvoice Grouping Rule Attributes; Example of an AutoInvoice Grouping Rule; What happens if AutoInvoice processes a transaction class that's not defined for a grouping rule?; AutoInvoice Line Ordering Rule Transaction Attributes; When does a grouping rule need a line ordering rule? | Supported |
+| Errors ar-ai-tax-code, ar-ai-dup-number, ar-ai-cm-paid, ar-ai-cm-open-rec, ar-ai-header-freight, ar-ai-closed-period | pages above | Supported |
