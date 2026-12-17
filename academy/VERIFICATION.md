@@ -576,3 +576,19 @@ Map approved 2026-12-17 (docs/AR_TOPIC_MAP.md). Excluded by agreement: Collectio
 | Accounting date derivation | faofc: Accounting Date Derivation During AutoInvoice Import | Supported |
 | Grouping attributes, SALES_ORDER_DATE with OM-RMCS, undefined class, line ordering | fairp: AutoInvoice Grouping Rule Attributes; Example of an AutoInvoice Grouping Rule; What happens if AutoInvoice processes a transaction class that's not defined for a grouping rule?; AutoInvoice Line Ordering Rule Transaction Attributes; When does a grouping rule need a line ordering rule? | Supported |
 | Errors ar-ai-tax-code, ar-ai-dup-number, ar-ai-cm-paid, ar-ai-cm-open-rec, ar-ai-header-freight, ar-ai-closed-period | pages above | Supported |
+
+## Receivables 1E (adjustments and credit memos)
+
+| Claim | Source | Status |
+|---|---|---|
+| Adjustment types, activity, overapplication, approval limits, three profile options | faofc: How Adjustments to Transactions Are Calculated | Supported |
+| Create Automatic Billing Adjustments, preview, pending vs approved | faofc: Automatic Adjustments to Receivables Transactions | Supported |
+| Adjustment actions and statuses; reversal by opposite sign; approval blocks | faofc: How You Manage Adjustments to Receivables Transactions | Supported |
+| Partial credit proration; tax credit options; paid invoice route; credit and rebill steps; unapply standard credit memo | faofc: How can I credit only part...; How can I credit tax amounts?; How can I credit a transaction that was already paid?; How do I credit and rebill a transaction?; Can I unapply a standard credit memo? | Supported |
+| Sales credits on credit memo lines and AutoAccounting rerun | faofc: How You Update Sales Credits on Credit Memo Lines | Supported |
+| Approval limit document types; per user/type/currency | fairp: Approval Limits Document Types; How can I manage the users that have approval limits? | Supported |
+| AMX approval, approval groups, manual review tasks and privileges, notifications | faofc: What's the credit memo request approval process?; Manual Credit Memo Request Workflow Notifications; fairp: How You Define Approval Groups for the Credit Memo Workflow; Configure Manual Review of Credit Memo Requests | Supported |
+| Unapply receipts during approval: steps and setup | faofc: Unapply Receipts During Credit Memo Request Approval | Supported |
+| Manual entry on failure; accounting date of workflow credit memo | faofc: When do I enter a credit memo manually?; What accounting date is assigned to the credit memo? | Supported |
+| Distribution defaults; revenue reversal rules; split term methods; worked examples (In Advance, In Arrears, installments) | faofc: How Credit Memo Distributions Are Calculated; Revenue Reversal Rules on Credit Memos; Split Term Methods on Credit Memos; Credit Memo Accounting Against the In Advance / In Arrears Invoicing Rule; Examples of Accounting for Credit Memos with Installments | Supported (summarised, Oracle tables not copied) |
+| Errors ar-adj-cant-approve, ar-adj-reject-research, ar-cm-creation-failed, ar-cm-approval-failed, ar-cm-unapply-negative | pages above | Supported |
