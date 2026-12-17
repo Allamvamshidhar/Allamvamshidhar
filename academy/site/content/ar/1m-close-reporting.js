@@ -126,7 +126,7 @@ FFA.topics['ar-1m-4'] = T(['pre', 'sa', 'sync'], c => ({
   concept: `<p>Predefined reports are grouped into Bill Presentment Templates, Accounting, Billing, Receivables Balances, Bills Receivable, Netting Settlement and Reconciliation, and you run them from Scheduled Processes${c('pre')}.</p>
     <p>OTBI analyses start from a [[Subject area|subject area]]. Receivables has fourteen, from Adjustments Real Time to Customer Account Site Tax Profile Real Time. Each has fact folders (measures such as line amounts) and dimension folders (attributes such as bill-to customer)${c('sa')}.</p>`,
   process: `<ol><li>Pick a subject area, for example Receivables - Transactions Real Time${c('sa')}.</li>
-    <li>Add dimension attributes and fact measures; save the analysis${c('sa')}.</li>
+    <li>Add columns: dimension attributes (such as customer class) and fact measures (such as Line Amount)${c('sa')}.</li>
     <li>Schedule the account summary processes so Review Customer Account Details stays current${c('sync')}.</li></ol>`,
   accounting: `<p>Reporting only; nothing is accounted.</p>`,
   config: `<table><tr><th>Process</th><th>When to run${c('sync')}</th></tr>

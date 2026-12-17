@@ -4830,6 +4830,11 @@
     "book": "FAOFC",
     "section": "How You Manually Reconcile a Bank Statement",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-manually-reconcile-a-bank-statement.html#s20031273"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Receivables Accrual Accounting Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-accrual-accounting-entries.html#s20029373"
    }
   ],
   "cm-1e-1": [
@@ -5172,6 +5177,2507 @@
     "book": "WHATSNEW-27A",
     "section": "Partner File Processing Status Assistant",
     "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52561.htm"
+   },
+   {
+    "book": "OTHER",
+    "section": "Current Opt-In Expirations",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html"
+   }
+  ],
+  "ar-1a-1": [
+   {
+    "book": "FAIRP",
+    "section": "Overview of Oracle Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-oracle-receivables.html#s20033038"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Simple Configuration to Operate Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/simple-configuration-to-operate-receivables.html#s20032933"
+   }
+  ],
+  "ar-1a-2": [
+   {
+    "book": "FAIRP",
+    "section": "Reference Data Sets in Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/reference-data-sets-in-receivables.html#u30250723"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What legal entity is assigned to a transaction?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-legal-entity-is-assigned-to-a-transaction.html#s20033497"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What legal entity is assigned to a receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-legal-entity-is-assigned-to-a-receipt.html#s20031150"
+   }
+  ],
+  "ar-1a-3": [
+   {
+    "book": "FAIRP",
+    "section": "Receivables Accounting Event Model",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/receivables-accounting-event-model.html#s20033624"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Predefined Receivables Data in Subledger Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/predefined-receivables-data-in-subledger-accounting.html#s20033724"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Receivables Accrual Accounting Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-accrual-accounting-entries.html#s20029373"
+   }
+  ],
+  "ar-1b-1": [
+   {
+    "book": "FAIRP",
+    "section": "Customer and Party Structure",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-and-party-structure.html#s20033252"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Does a new customer belong to a customer account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/does-a-new-customer-belong-to-a-customer-account.html#s20033422"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Customer Addresses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-customer-addresses.html#s20033648"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Customer Account Information",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-account-information.html#s20033646"
+   }
+  ],
+  "ar-1b-2": [
+   {
+    "book": "FAIRP",
+    "section": "How You Use Customer Profile Classes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-use-customer-profile-classes.html#s20033261"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Update and Version Profile Classes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-update-and-version-profile-classes.html#s20033649"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When are profile class defaults used?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-are-profile-class-defaults-used.html#s20033259"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Set Up a Customer Profile for Credit Checks",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-a-customer-profile-for-credit-checks.html#s20049971"
+   }
+  ],
+  "ar-1b-3": [
+   {
+    "book": "FAIRP",
+    "section": "Customer Account Relationships",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-account-relationships.html#s20033253"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Customer Hierarchies and Paying Relationships",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-hierarchies-and-paying-relationships.html#s20031251"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between an account relationship and a paying relationship?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-an-account-relationship-and-a.html#s20031241"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What happens if a customer hierarchy type is deactivated?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-a-customer-hierarchy-type-is-deactivated.html#s20031242"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Use Party Relationships",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-use-party-relationships.html#s20033425"
+   }
+  ],
+  "ar-1b-4": [
+   {
+    "book": "FAIRP",
+    "section": "How You Import Customer Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-import-customer-data.html#s20064438"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Uploading Customer Data Using a Simplified Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-uploading-customer-data-using-a-simplified.html#s20048928"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Examples of Validations in Customer Spreadsheet Upload Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-validations-in-customer-spreadsheet-upload-data.html#s20048929"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why can't I upload the customer spreadsheet?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-upload-the-customer-spreadsheet.html#s20048926"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why are there errors in the customer upload batch?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-are-there-errors-in-the-customer-upload-batch.html#s20048927"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Merge Customers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-merge-customers.html#s20033644"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What happens if I enter customer information that already exists?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-enter-customer-information-that-already-exists.html#s20033423"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Customer Listing Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-listing-report.html#s20051772"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Does a new customer belong to a customer account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/does-a-new-customer-belong-to-a-customer-account.html#s20033422"
+   }
+  ],
+  "ar-1c-1": [
+   {
+    "book": "FAOFC",
+    "section": "Requirements for Completing a Receivables Transaction",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/requirements-for-completing-a-receivables-transaction.html#s20028420"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Entering Invoice Lines",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-entering-invoice-lines.html#s20028428"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Invoice Distributions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/invoice-distributions.html#s20028427"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Create a Salesperson",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-a-salesperson.html#s20045884"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Automatic Assignment of Third-Party Tax Registration Number During Transaction Creation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-assignment-of-third-party-tax-registration-number-during-transaction-creation.html#u30247822"
+   }
+  ],
+  "ar-1c-2": [
+   {
+    "book": "FAOFC",
+    "section": "How Foreign Currency Transactions Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-foreign-currency-transactions-are-processed.html#s20028422"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How do I create and update installments?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-create-and-update-installments.html#s20028423"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Updating Installments on Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-updating-installments-on-transactions.html#s20057157"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I update an installment on the transaction?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-update-an-installment-on-the-transaction.html#s20057201"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Structured Payment References on Transactions and Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/structured-payment-references-on-transactions-and-receipts.html#s20068748"
+   }
+  ],
+  "ar-1c-3": [
+   {
+    "book": "FAOFC",
+    "section": "Control of Transaction Completion Overview",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/control-of-transaction-completion-overview.html#u30255920"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Control of Transaction Completion Setup",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/control-of-transaction-completion-setup.html#u30256109"
+   },
+   {
+    "book": "FAOFC",
+    "section": "External Control of Transaction Completion",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/external-control-of-transaction-completion.html#u30256139"
+   }
+  ],
+  "ar-1c-4": [
+   {
+    "book": "FAOFC",
+    "section": "Print Receivables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/print-receivables-transactions.html#s20049186"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How Transaction and Statement Delivery Using Email Works",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-transaction-and-statement-delivery-using-email-works.html#s20041879"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why can't I print transactions or statements using email delivery?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-print-transactions-or-statements-using-email.html#s20041852"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Store Printed Transactions as Attachments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-store-printed-transactions-as-attachments.html#s20064825"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How To Print Transaction Attachments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-to-print-transaction-attachments.html#s20067218"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Portal Upload and Custom Delivery Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/portal-upload-and-custom-delivery-methods.html#u30231046"
+   }
+  ],
+  "ar-1c-5": [
+   {
+    "book": "FAIRP",
+    "section": "B2B XML Invoicing in Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/b2b-xml-invoicing-in-receivables.html#s20041804"
+   },
+   {
+    "book": "FAIRP",
+    "section": "XML Transactions in Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/xml-transactions-in-receivables.html#s20041806"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why can't I configure B2B XML on the profile class?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-configure-b2b-xml-on-the-profile-class.html#s20041803"
+   },
+   {
+    "book": "FAIRP",
+    "section": "UBL 2.1 XML Transaction Delivery for Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/ubl-2-1-xml-transaction-delivery-for-receivables.html#s20067260"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Set Up UBL 2.1 XML Transaction Delivery",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/xml-ubl-2-1-transaction-delivery-and-final-printing.html#u30251170"
+   }
+  ],
+  "ar-1c-6": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Transaction Register",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-transaction-register.html#s20049363"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Transaction Details Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-transaction-details-report.html#s20049361"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Invoices Posted to Suspense Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-invoices-posted-to-suspense-report.html#s20049337"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Document Number Audit Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/document-number-audit-report.html#s20049038"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Billing History Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/billing-history-report.html#s20048987"
+   }
+  ],
+  "ar-1d-1": [
+   {
+    "book": "FAOFC",
+    "section": "How AutoInvoice Processes Data During Import",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-autoinvoice-processes-data-during-import.html#s20033501"
+   },
+   {
+    "book": "FAOFC",
+    "section": "AutoInvoice Import and External Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-import-and-external-data.html#s20033500"
+   },
+   {
+    "book": "FAOFC",
+    "section": "AutoInvoice Validations on Imported Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-validations-on-imported-data.html#s20033505"
+   },
+   {
+    "book": "FAIRP",
+    "section": "AutoInvoice Data Preparation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-data-preparation.html#s20031696"
+   }
+  ],
+  "ar-1d-2": [
+   {
+    "book": "FAOFC",
+    "section": "How You Correct AutoInvoice Errors",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-correct-autoinvoice-errors.html#s20028421"
+   },
+   {
+    "book": "FAOFC",
+    "section": "AutoInvoice Execution Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-execution-report.html#s20048978"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between AutoInvoice exceptions and unprocessed lines?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-autoinvoice-exceptions-and.html#s20077918"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why did AutoInvoice reject the invoice?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-autoinvoice-reject-the-invoice.html#s20031002"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why did AutoInvoice reject transactions?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-did-autoinvoice-reject-transactions.html#s20031691"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why did AutoInvoice create transactions with duplicate transaction numbers?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-did-autoinvoice-create-transactions-with-duplicate.html#s20031692"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why did AutoInvoice process fewer lines than were selected?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-autoinvoice-process-fewer-lines-than-were-selected.html#s20033499"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When does AutoInvoice purge processed data?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-autoinvoice-purge-processed-data.html#s20033498"
+   }
+  ],
+  "ar-1d-3": [
+   {
+    "book": "FAOFC",
+    "section": "AutoInvoice Import and Credit Memos",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-import-and-credit-memos.html#s20033504"
+   },
+   {
+    "book": "FAOFC",
+    "section": "AutoInvoice Import and Transaction Distributions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-import-and-transaction-distributions.html#s20033506"
+   },
+   {
+    "book": "FAOFC",
+    "section": "AutoInvoice and Transaction Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/autoinvoice-and-transaction-flexfields.html#s20033507"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Accounting Date Derivation During AutoInvoice Import",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/accounting-date-derivation-during-autoinvoice-import.html#s20033509"
+   }
+  ],
+  "ar-1d-4": [
+   {
+    "book": "FAIRP",
+    "section": "AutoInvoice Grouping Rule Attributes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-grouping-rule-attributes.html#s20031693"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Example of an AutoInvoice Grouping Rule",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-an-autoinvoice-grouping-rule.html#s20032819"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What happens if AutoInvoice processes a transaction class that's not defined for a grouping rule?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-autoinvoice-processes-a-transaction-class-that-s.html#s20031694"
+   },
+   {
+    "book": "FAIRP",
+    "section": "AutoInvoice Line Ordering Rule Transaction Attributes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-line-ordering-rule-transaction-attributes.html#s20031698"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When does a grouping rule need a line ordering rule?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-does-a-grouping-rule-need-a-line-ordering-rule.html#s20031697"
+   },
+   {
+    "book": "FAIRP",
+    "section": "AutoInvoice Data Preparation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-data-preparation.html#s20031696"
+   }
+  ],
+  "ar-1e-1": [
+   {
+    "book": "FAOFC",
+    "section": "How Adjustments to Transactions Are Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-adjustments-to-transactions-are-calculated.html#s20028928"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Automatic Adjustments to Receivables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-adjustments-to-receivables-transactions.html#s20028929"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Manage Adjustments to Receivables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-manage-adjustments-to-receivables-transactions.html#s20028930"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Approval Limits Document Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/approval-limits-document-types.html#s20031707"
+   }
+  ],
+  "ar-1e-2": [
+   {
+    "book": "FAOFC",
+    "section": "How can I credit only part of the balance due on a transaction?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-credit-only-part-of-the-balance-due-on-a-transaction.html#s20028922"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How can I credit tax amounts?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-credit-tax-amounts.html#s20029262"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How can I credit a transaction that was already paid?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-credit-a-transaction-that-was-already-paid.html#s20028919"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How do I credit and rebill a transaction?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-credit-and-rebill-a-transaction.html#s20028923"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can I unapply a standard credit memo?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-unapply-a-standard-credit-memo.html#s20061068"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Update Sales Credits on Credit Memo Lines",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-update-sales-credits-on-credit-memo-lines.html#s20028927"
+   }
+  ],
+  "ar-1e-3": [
+   {
+    "book": "FAIRP",
+    "section": "Approval Limits Document Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/approval-limits-document-types.html#s20031707"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I manage the users that have approval limits?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-manage-the-users-that-have-approval-limits.html#s20031706"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the credit memo request approval process?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-credit-memo-request-approval-process.html#s20029266"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Define Approval Groups for the Credit Memo Workflow",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-define-approval-groups-for-the-credit-memo-workflow.html#s20034918"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Configure Manual Review of Credit Memo Requests",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/configure-manual-review-of-credit-memo-requests.html#s20068741"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Manual Credit Memo Request Workflow Notifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manual-credit-memo-request-workflow-notifications.html#s20068739"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Unapply Receipts During Credit Memo Request Approval",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/unapply-receipts-during-credit-memo-request-approval.html#s20072644"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When do I enter a credit memo manually?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-enter-a-credit-memo-manually.html#s20028931"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What accounting date is assigned to the credit memo?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-accounting-date-is-assigned-to-the-credit-memo.html#s20076004"
+   }
+  ],
+  "ar-1e-4": [
+   {
+    "book": "FAOFC",
+    "section": "How Credit Memo Distributions Are Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-credit-memo-distributions-are-calculated.html#s20028924"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Revenue Reversal Rules on Credit Memos",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/revenue-reversal-rules-on-credit-memos.html#s20028920"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Split Term Methods on Credit Memos",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/split-term-methods-on-credit-memos.html#s20028921"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Credit Memo Accounting Against the In Advance Invoicing Rule",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/credit-memo-accounting-against-the-in-advance-invoicing-rule.html#u30230777"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Credit Memo Accounting Against the In Arrears Invoicing Rule",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/credit-memo-accounting-against-the-in-arrears-invoicing-rule.html#s20028972"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Accounting for Credit Memos with Installments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-accounting-for-credit-memos-with-installments.html#s20028975"
+   }
+  ],
+  "ar-1f-1": [
+   {
+    "book": "FAIRP",
+    "section": "What's the relationship between the receipt class and receipt methods?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-relationship-between-the-receipt-class-and-receipt.html#s20031146"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What creation method should a receipt class have?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-creation-method-should-a-receipt-class-have.html#s20031144"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Remittance Methods and Clearance Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/remittance-methods-and-clearance-methods.html#s20031145"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Remittance Bank Accounts on Receipt Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/remittance-bank-accounts-on-receipt-methods.html#s20031151"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Defining Automatic Receipt Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-defining-automatic-receipt-methods.html#s20031148"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Fund Transfer Error Handling on Automatic Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/fund-transfer-error-handling-on-automatic-receipts.html#s20031149"
+   }
+  ],
+  "ar-1f-2": [
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Applying Receipts and On-Account Credit Memos",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-applying-receipts-and-on-account-credit-memos.html#s20030191"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Recommendations for Receipt Application Are Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-recommendations-for-receipt-application-are-calculated.html#s20030197"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How do I use transaction and customer recommendations?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-use-transaction-and-customer-recommendations.html#s20030195"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How AutoMatch Recommendations Are Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-automatch-recommendations-are-calculated.html#s20031237"
+   },
+   {
+    "book": "FAIRP",
+    "section": "AutoMatch Combined Weighted Thresholds",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/automatch-combined-weighted-thresholds.html#s20031249"
+   },
+   {
+    "book": "FAIRP",
+    "section": "AutoMatch Amount Weight Exceptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/automatch-amount-weight-exceptions.html#s20031250"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How AutoMatch String Handling Works",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-automatch-string-handling-works.html#s20031240"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Application Exception Rule Conditions and Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/application-exception-rule-conditions-and-actions.html#s20031199"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When do I use an application exception rule set?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-use-an-application-exception-rule-set.html#s20031197"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What are exception trends?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-are-exception-trends.html#s20030198"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How can I reapply a receipt applied in error?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-reapply-a-receipt-applied-in-error.html#s20030194"
+   }
+  ],
+  "ar-1f-3": [
+   {
+    "book": "FAIRP",
+    "section": "How is an AutoCash rule set selected and used?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-is-an-autocash-rule-set-selected-and-used.html#s20031155"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Examples of Using Each AutoCash Rule",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-using-each-autocash-rule.html#s20031160"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Example of Using an AutoCash Rule Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-using-an-autocash-rule-set.html#s20031193"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why can't the AutoCash rule apply a receipt to a related customer account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-the-autocash-rule-apply-a-receipt-to-a-related.html#s20079840"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I use partial receipts?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-partial-receipts.html#s20031156"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Rules of the Application Rule Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/rules-of-the-application-rule-set.html#s20031208"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Examples of Using Application Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-using-application-rules.html#s20031200"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Example of Using Application Rules with Transactions with Mixed Sign Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-using-application-rules-with-transactions-with-mixed.html#s20031202"
+   }
+  ],
+  "ar-1f-4": [
+   {
+    "book": "FAOFC",
+    "section": "Receipt-to-Receipt Applications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receipt-to-receipt-applications.html#s20030196"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Write-offs and Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/write-offs-and-receipts.html#s20030202"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Cross-Currency Receipts Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-cross-currency-receipts-are-processed.html#s20030192"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Cross-Currency Receipt Applications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-cross-currency-receipt-applications.html#s20030190"
+   }
+  ],
+  "ar-1f-5": [
+   {
+    "book": "FAOFC",
+    "section": "Miscellaneous Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/miscellaneous-receipts.html#s20031011"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When do I create a chargeback?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-create-a-chargeback.html#s20030200"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between a chargeback and a credit card chargeback?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-a-chargeback-and-a-credit-card.html#s20030199"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Credit Card Chargebacks",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/credit-card-chargebacks.html#s20033545"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Issue Manual Refunds",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-issue-manual-refunds.html#s20030187"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Manual Credit Card Refunds Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-manual-credit-card-refunds-are-processed.html#s20030188"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How AutoInvoice Processes Credited Amounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-autoinvoice-processes-credited-amounts.html#s20030185"
+   }
+  ],
+  "ar-1f-6": [
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between reversing a receipt, unapplying a receipt, and deleting a receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-reversing-a-receipt-unapplying-a.html#s20031015"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Considerations for Reversing Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/considerations-for-reversing-receipts.html#s20031014"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Debit Memo Reversals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/debit-memo-reversals.html#s20031009"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I reverse a receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-reverse-a-receipt.html#s20034941"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Reversed Receipts Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-reversed-receipts-report.html#s20049349"
+   }
+  ],
+  "ar-1g-1": [
+   {
+    "book": "FAOFC",
+    "section": "Lockbox Standard Receipt Import Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/lockbox-standard-receipt-import-process.html#s20031211"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Process Receipts Through Lockbox Execution Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/process-receipts-through-lockbox-execution-report.html#s20049046"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can I process receipts from multiple business units in one lockbox transmission?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-process-receipts-from-multiple-business-units-in-one.html#s20077928"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can one customer pay for another customer's transactions using lockbox?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-one-customer-pay-for-another-customer-s-transactions-using.html#s20031007"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why are there duplicate transactions in a lockbox?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-are-there-duplicate-transactions-in-a-lockbox.html#s20031016"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can lockbox overapply a receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-lockbox-overapply-a-receipt.html#s20031006"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Lockbox and Cross Currency Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/lockbox-and-cross-currency-receipts.html#s20031013"
+   }
+  ],
+  "ar-1g-2": [
+   {
+    "book": "FAIRP",
+    "section": "Lockbox Transmission Formats",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/lockbox-transmission-formats.html#s20031233"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How Lockbox File Transmissions Are Validated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-lockbox-file-transmissions-are-validated.html#s20031230"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Receipt Application Using the Match Receipts By Rule",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/receipt-application-using-the-match-receipts-by-rule.html#s20031215"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Lockbox Underpaid Receipt Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/lockbox-underpaid-receipt-processing.html#u30254778"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why can't I find a receipt source in the lockbox?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-find-a-receipt-source-in-the-lockbox.html#s20031210"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I calculate the lockbox batch size?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-calculate-the-lockbox-batch-size.html#s20031212"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I use the accounting date source?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-the-accounting-date-source.html#s20031213"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Can I reformat the transmission amount?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-reformat-the-transmission-amount.html#s20031234"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's an overflow record?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-an-overflow-record.html#s20031235"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How does AutoApply manage invalid transaction numbers?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-does-autoapply-manage-invalid-transaction-numbers.html#s20031216"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Zengin Format for Japan Lockbox Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/zengin-format-for-japan-lockbox-processing.html#u30235586"
+   }
+  ],
+  "ar-1h-1": [
+   {
+    "book": "FAOFC",
+    "section": "How Automatic Receipts Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-automatic-receipts-are-processed.html#s20031012"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Automatic Receipt Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-automatic-receipt-processing.html#s20031010"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Approve Automatic Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-approve-automatic-receipts.html#s20031003"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Confirm Automatic Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-confirm-automatic-receipts.html#s20031008"
+   },
+   {
+    "book": "FAOFC",
+    "section": "ISO Rejection Code Mapping to Reversal Categories",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/iso-rejection-code-mapping-to-reversal-categories.html#s20045995"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Automatic Receipts Are Reversed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-automatic-receipts-are-reversed.html#s20045991"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can I manually enter an automatic receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-manually-enter-an-automatic-receipt.html#s20031004"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I find a transaction in the automatic receipt batch?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-find-a-transaction-in-the-automatic-receipt-batch.html#s20031018"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can I unconfirm an automatic receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-unconfirm-an-automatic-receipt.html#s20031005"
+   }
+  ],
+  "ar-1h-2": [
+   {
+    "book": "FAOFC",
+    "section": "Considerations for Remitting Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/considerations-for-remitting-receipts.html#s20030283"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Corrective Actions to Funds Transfer Errors",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/corrective-actions-to-funds-transfer-errors.html#s20030282"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Automatic Clearing of Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/automatic-clearing-of-receipts.html#s20030281"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Receivables Accrual Accounting Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-accrual-accounting-entries.html#s20029373"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Bank Risk Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bank-risk-report.html#s20048986"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Receipts Awaiting Bank Clearance Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receipts-awaiting-bank-clearance-report.html#s20049339"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Receipts Awaiting Remittance Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receipts-awaiting-remittance-report.html#s20049340"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I add receipts to a remittance batch?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-add-receipts-to-a-remittance-batch.html#s20030284"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I change the remittance bank on the receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-change-the-remittance-bank-on-the-receipt.html#s20057078"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I override a receipt's remittance bank account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-override-a-receipt-s-remittance-bank-account.html#s20030285"
+   }
+  ],
+  "ar-1h-3": [
+   {
+    "book": "FAOFC",
+    "section": "How Authorizations for Credit Cards Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-authorizations-for-credit-cards-are-processed.html#s20033617"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Create Credit Card Token Using the Correct Merchant Identifier",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-credit-card-token-using-the-correct-merchant-identifier.html#s20080166"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Settlement Batches Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-settlement-batches-are-processed.html#s20033618"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Settlement Grouping Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-settlement-grouping-rules.html#s20033626"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Settlement Transaction Files Are Merged into One Settlement Batch",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-settlement-transaction-files-are-merged-into-one-settlement.html#s20034970"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Create Receipts for Credit Card Transactions with Tokens",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-create-receipts-for-credit-card-transactions-with-tokens.html#s20061065"
+   }
+  ],
+  "ar-1h-4": [
+   {
+    "book": "FAOFC",
+    "section": "What's ISO direct debit?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-iso-direct-debit.html#s20076000"
+   },
+   {
+    "book": "FAOFC",
+    "section": "ISO 20022 Direct Debit Prenotifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/iso-20022-direct-debit-prenotifications.html#s20045863"
+   },
+   {
+    "book": "FAOFC",
+    "section": "ISO 20022 Payment Status Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/iso-20022-payment-status-reports.html#s20045872"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Logical Grouping in ISO 20022 SEPA and CGI Direct Debit Messages",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/logical-grouping-in-iso-20022-sepa-and-cgi-direct-debit-messages.html#s20045891"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Set Up a Customer Bank Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/set-up-a-customer-bank-account.html#s20045899"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Create and Edit a SEPA Debit Authorization",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-create-and-edit-a-sepa-debit-authorization.html#s20045868"
+   }
+  ],
+  "ar-1i-1": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Recurring Billing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-recurring-billing.html#s20057114"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Implement Recurring Billing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-implement-recurring-billing.html#s20057115"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Use the Dates on a Recurring Bill Plan",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-use-the-dates-on-a-recurring-bill-plan.html#s20057147"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Recurring Bill Plans Generate Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-recurring-bill-plans-generate-invoices.html#s20057148"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Updating Recurring Bill Plans",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-updating-recurring-bill-plans.html#s20057149"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Create Invoices for a Recurring Bill Plan",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-create-invoices-for-a-recurring-bill-plan.html#s20057150"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Review Transactions Generated by a Recurring Bill Plan",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/review-transactions-generated-by-a-recurring-bill-plan.html#s20057151"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens if the bill plan isn't in the ledger currency?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-the-bill-plan-isn-t-in-the-ledger-currency.html#s20057153"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can I defer revenue on invoices generated by a bill plan?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-defer-revenue-on-invoices-generated-by-a-bill-plan.html#s20057154"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens if I inactivate a bill plan?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-inactivate-a-bill-plan.html#s20057155"
+   }
+  ],
+  "ar-1i-2": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Consolidated Billing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-consolidated-billing.html#u30266729"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Time-Based Consolidated Billing Terms",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/time-based-consolidated-billing-terms.html#u30266968"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Fulfillment-Based Consolidated Billing Terms",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/fulfillment-based-consolidated-billing-terms.html#u30266969"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Enable Customer Accounts for Consolidated Billing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/enable-customer-accounts-for-consolidated-billing.html#u30266726"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Preparation for Processing Consolidated Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/preparation-for-processing-consolidated-invoices.html#u30266903"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Consolidated Invoice Processing Sequence",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/consolidated-invoice-processing-sequence.html#u30266918"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Manage Draft and Ad Hoc Consolidated Billing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-draft-and-ad-hoc-consolidated-billing.html#u30266728"
+   }
+  ],
+  "ar-1i-3": [
+   {
+    "book": "FAIRP",
+    "section": "Overview of Balance Forward Billing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-balance-forward-billing.html#s20028502"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Balance Forward Billing on Customer Accounts and Sites",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/balance-forward-billing-on-customer-accounts-and-sites.html#s20032821"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Example of Setting Up Balance Forward Billing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-setting-up-balance-forward-billing.html#s20032820"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How Transactions for Balance Forward Billing Are Selected",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-transactions-for-balance-forward-billing-are-selected.html#s20028506"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Example of Creating a Balance Forward Bill",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-creating-a-balance-forward-bill.html#s20028901"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How To Set Up for Email Delivery of Balance Forward Bills",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-to-set-up-for-email-delivery-of-balance-forward-bills.html#s20070476"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's a balance forward billing cycle?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-balance-forward-billing-cycle.html#s20031699"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I change a customer's billing cycle?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-change-a-customer-s-billing-cycle.html#s20028503"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Can I generate balance forward bills in advance of the scheduled billing cycle date?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-generate-balance-forward-bills-in-advance-of-the-scheduled.html#s20078618"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between a statement and a balance forward bill?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-a-statement-and-a-balance-forward.html#s20033588"
+   }
+  ],
+  "ar-1i-4": [
+   {
+    "book": "FAOFC",
+    "section": "Late Charge Interest Calculation Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/late-charge-interest-calculation-methods.html#s20032555"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Late Charge Interest Calculation Formulas",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/late-charge-interest-calculation-formulas.html#s20032556"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Late Charges Are Calculated Using Interest Tiers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-late-charges-are-calculated-using-interest-tiers.html#s20032550"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Late Charges Are Calculated Using Average Daily Balance",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-late-charges-are-calculated-using-average-daily-balance.html#s20032552"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Presenting Late Charges",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-presenting-late-charges.html#s20032557"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Processing Interest Invoice Late Charges by Legal Entity",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-processing-interest-invoice-late-charges-by-legal.html#s20067267"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Using a Minimum Customer Balance with Late Charges",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-using-a-minimum-customer-balance-with-late-charges.html#s20032554"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Example of Setting Up a Late Charge Policy",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/example-of-setting-up-a-late-charge-policy.html#s20032587"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Generate Late Charges Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/generate-late-charges-report.html#s20049039"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why didn't late charges appear on transactions?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-didn-t-late-charges-appear-on-transactions.html#s20032543"
+   }
+  ],
+  "ar-1i-5": [
+   {
+    "book": "FAIRP",
+    "section": "How You Implement Customer Statements",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-implement-customer-statements.html#s20045925"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Use Statement Cycles",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-use-statement-cycles.html#s20033595"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I create a statement site?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-create-a-statement-site.html#s20033591"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How do on-account and unapplied receipts appear on statements?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-do-on-account-and-unapplied-receipts-appear-on-statements.html#s20033590"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How many statements will a customer receive?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-many-statements-will-a-customer-receive.html#s20033589"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Create Customer Statements Execution Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-customer-statements-execution-report.html#s20049003"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between printing a statement and a draft statement?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-printing-a-statement-and-a-draft.html#s20034920"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Example of Cross-Site and Cross-Customer Receipts on Statements",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/example-of-cross-site-and-cross-customer-receipts-on-statements.html#s20033594"
+   }
+  ],
+  "ar-1j-1": [
+   {
+    "book": "FAIRP",
+    "section": "Overview of Prepayments in Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/overview-of-prepayments-in-receivables.html#u30251130"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create Prepayment Receivables Activities",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-prepayment-receivables-activities.html#u30251158"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create Prepayment Transaction Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-prepayment-transaction-types.html#u30251159"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create Prepayment Transaction Sources",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-prepayment-transaction-sources.html#u30251164"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create and Apply Manual Prepayments to Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-and-apply-manual-prepayments-to-transactions.html#u30258921"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Manually Create Prepayment Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/manually-create-prepayment-invoices.html#u30258922"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Manually Apply Prepayment Invoices to Sales Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/manually-apply-prepayment-invoices-to-sales-invoices.html#u30258923"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create and Apply Imported Prepayments to Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-create-and-apply-prepayments-to-transactions.html#u30251165"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create Imported Prepayment Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-create-and-apply-prepayments-to-transactions.html#u30251166"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Apply Imported Prepayment Invoices to Sales Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-create-and-apply-prepayments-to-transactions.html#u30251167"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I use prepayment credit memos?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-prepayment-credit-memos.html#u30251169"
+   }
+  ],
+  "ar-1j-2": [
+   {
+    "book": "FAOFC",
+    "section": "What's a bill receivable?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-bill-receivable.html#s20045999"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's a drawee?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-drawee.html#s20046000"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Applying Transactions to Bills Receivable",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-applying-transactions-to-bills-receivable.html#s20046017"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Batching Transactions for Bills Receivable",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-batching-transactions-for-bills-receivable.html#s20046068"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Bills Receivable Are Numbered in a Batch",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-bills-receivable-are-numbered-in-a-batch.html#s20046066"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Requirements for Completing a Bill Receivable",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/requirements-for-completing-a-bill-receivable.html#s20046015"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Record Drawee Acceptance of a Bill Receivable",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/record-drawee-acceptance-of-a-bill-receivable.html#s20046046"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens if I assign an amount to the bill receivable?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-assign-an-amount-to-the-bill-receivable.html#s20046006"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why doesn't the bill receivable have an accounting date?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-doesn-t-the-bill-receivable-have-an-accounting-date.html#s20046007"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I create bills receivable from transactions?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-create-bills-receivable-from-transactions.html#s20046065"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can I incomplete and delete a bill receivable?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-incomplete-and-delete-a-bill-receivable.html#s20046002"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Automatic Bills Receivable Transactions Batch Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-automatic-bills-receivable-transactions-batch.html#s20049324"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Accounting Entries for Bills Receivable Activities",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-accounting-entries-for-bills-receivable-activities.html#s20046165"
+   }
+  ],
+  "ar-1j-3": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Bills Receivable Remittances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-bills-receivable-remittances.html#s20046018"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Create a Bills Receivable Remittance Batch",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-a-bills-receivable-remittance-batch.html#s20046023"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Create and Clear Receipts for Bills Receivable Remittances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-and-clear-receipts-for-bills-receivable-remittances.html#s20046025"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Close Matured Bills Receivable Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/close-matured-bills-receivable-process.html#s20046031"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When can I approve a bills receivable remittance batch?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-can-i-approve-a-bills-receivable-remittance-batch.html#s20046030"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens if the drawee makes a payment prior to remittance approval?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-the-drawee-makes-a-payment-prior-to-remittance.html#s20046028"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can I reverse or unapply bills receivable receipts?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-reverse-or-unapply-bills-receivable-receipts.html#s20046029"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Bills Receivable Statuses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bills-receivable-statuses.html#s20046001"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Bills Receivable Risk",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bills-receivable-risk.html#s20046026"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Unpaid Bills Receivable",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/unpaid-bills-receivable.html#s20046047"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Recall a Bill Receivable from Remittance",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/recall-a-bill-receivable-from-remittance.html#s20046050"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Accounting Entries for Bills Receivable Activities",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-accounting-entries-for-bills-receivable-activities.html#s20046165"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When do I cancel a bill receivable?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-cancel-a-bill-receivable.html#s20046044"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between holding and protesting a bill receivable?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-holding-and-protesting-a-bill.html#s20046045"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Bills Receivable Remittance Batch Management Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-bills-receivable-remittance-batch-management.html#s20049327"
+   }
+  ],
+  "ar-1k-1": [
+   {
+    "book": "FAOFC",
+    "section": "How Revenue Scheduling Rules Are Used",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-revenue-scheduling-rules-are-used.html#s20028429"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Recognize Revenue on Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-recognize-revenue-on-transactions.html#s20029445"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Deferred and Non-Deferred Revenue Scheduling Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-deferred-and-non-deferred-revenue-scheduling-rules.html#s20029443"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why do transactions require manual scheduling?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-do-transactions-require-manual-scheduling.html#s20029753"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Implementation Settings for Revenue Recognition",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/implementation-settings-for-revenue-recognition.html#s20029760"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between scheduled revenue and unscheduled revenue?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-scheduled-revenue-and-unscheduled.html#s20029764"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens if I change the accounting date?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-change-the-accounting-date.html#s20029762"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Transfer Sales Credits",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-transfer-sales-credits.html#s20029755"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Sales Credits and AutoAccounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/sales-credits-and-autoaccounting.html#s20029761"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between revenue and nonrevenue sales credits?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-revenue-and-nonrevenue-sales.html#s20029763"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Can I update sales credits on the transaction?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-update-sales-credits-on-the-transaction.html#s20029756"
+   }
+  ],
+  "ar-1k-2": [
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Defining Revenue Policies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-defining-revenue-policies.html#s20032777"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How Event-Based Revenue Management Works",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-event-based-revenue-management-works.html#s20032778"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Revenue Contingencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/revenue-contingencies.html#s20032779"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Payment-Based Revenue Contingencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/payment-based-revenue-contingencies.html#s20033796"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Revenue Contingency Removal Events",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/revenue-contingency-removal-events.html#s20033793"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Revenue Contingency Assignment Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/revenue-contingency-assignment-rules.html#s20033922"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's a revenue contingency?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-revenue-contingency.html#s20032780"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When do I create revenue contingency assignment rules?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-create-revenue-contingency-assignment-rules.html#s20032781"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How does my revenue policy affect revenue recognition?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-does-my-revenue-policy-affect-revenue-recognition.html#s20029751"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When do I expire a revenue contingency?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-do-i-expire-a-revenue-contingency.html#s20029752"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How Multiple Contingencies Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-multiple-contingencies-are-processed.html#s20029758"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Revenue Recognition after Receipt Application",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/examples-of-revenue-recognition-after-receipt-application.html#s20029759"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Examples of Accounting for Credit Memos Against Invoices with Revenue Contingencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/accounting-for-credit-memos-revenue-contingencies.html#s20029754"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Modifications to Invoices with Deferred Revenue",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/modifications-to-invoices-with-deferred-revenue.html#s20029757"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why do transactions require manual scheduling?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-do-transactions-require-manual-scheduling.html#s20029753"
+   }
+  ],
+  "ar-1l-1": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Credit Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-credit-management.html#s20062538"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Components of a Credit Case Folder",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/components-of-a-credit-case-folder.html#s20062500"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How the Credit Limit is Derived in a Party Hierarchy",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-the-credit-limit-is-derived-in-a-party-hierarchy.html#s20062542"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Updating Data Points in a Credit Case Folder",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-updating-data-points-in-a-credit-case-folder.html#s20062499"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Entering Recommendations for Customer Credit",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-entering-recommendations-for-customer-credit.html#s20062498"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Credit Case Folder Approvals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/credit-case-folder-approvals.html#s20067350"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Run Periodic Credit Reviews",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-run-periodic-credit-reviews.html#s20062539"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When does a customer exceed the credit limit?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-a-customer-exceed-the-credit-limit.html#s20062475"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How can I review a credit checking failure?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-review-a-credit-checking-failure.html#s20062490"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens when the summary tables are updated?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-when-the-summary-tables-are-updated.html#s20062478"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens when I close a credit case folder?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-when-i-close-a-credit-case-folder.html#s20064679"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between closing, withdrawing and rejecting a case folder?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-closing-withdrawing-and-rejecting.html#s20062473"
+   }
+  ],
+  "ar-1l-2": [
+   {
+    "book": "FAIRP",
+    "section": "Components of the Credit Profile",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/components-of-the-credit-profile.html#s20062569"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Credit Analysts and Credit Managers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/credit-analysts-and-credit-managers.html#s20062544"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of Data Points",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-data-points.html#s20062514"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How can I use additional data points?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-use-additional-data-points.html#s20062482"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create a Scoring Model",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-scoring-model.html#s20062525"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Define a Scoring Model Calculation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-define-a-scoring-model-calculation.html#s20062517"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What are points earned and weighted points earned?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-are-points-earned-and-weighted-points-earned.html#s20062489"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create a Credit Case Folder Template",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-credit-case-folder-template.html#s20062501"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Maintain the Summary Tables for Data Points",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-maintain-the-summary-tables-for-data-points.html#s20062503"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Import Third-Party Credit Data for Data Points",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-import-third-party-credit-data-for-data-points.html#s20062502"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between credit rating and credit classification?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-credit-rating-and-credit.html#s20062476"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What happens if no credit currency is defined?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-no-credit-currency-is-defined.html#s20062474"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why can't I edit or delete a scoring model?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-edit-or-delete-a-scoring-model.html#s20062486"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why can't I add data points to a scoring model?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-add-data-points-to-a-scoring-model.html#s20062485"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between a null data point value and a zero data point value?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-a-null-data-point-value-and-a-zero.html#s20062484"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I assign a default case folder template?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-assign-a-default-case-folder-template.html#s20062493"
+   }
+  ],
+  "ar-1m-1": [
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Receivables to General Ledger Reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-receivables-to-general-ledger-reconciliation.html#s20032938"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Extract Reconciliation Data from Receivables to General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/extract-reconciliation-data-from-receivables-to-general-ledger.html#s20032935"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Receivables to General Ledger Reconciliation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receivables-to-general-ledger-reconciliation.html#s20049347"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Using the Receivables to General Ledger Reconciliation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-using-the-receivables-to-general-ledger.html#s20032937"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Sweep Subledger Transactions to Another Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/transaction-sweep-to-future-accounting-period-process.html#u30242979"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Potential Reconciling Items Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/potential-reconciling-items-report.html#s20049042"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How are accounts reconciled to general ledger?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-are-accounts-reconciled-to-general-ledger.html#s20032936"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens to accounting periods during reconciliation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-to-accounting-periods-during-reconciliation.html#s20032940"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's a variance amount?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-variance-amount.html#s20033658"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I close an accounting period?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-close-an-accounting-period.html#s20035781"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between a closed and close pending accounting period?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-a-closed-and-close-pending.html#s20035782"
+   }
+  ],
+  "ar-1m-2": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Projected Gains and Losses Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-projected-gains-and-losses-report.html#s20049338"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Projected Gains and Losses Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/projected-gains-and-losses-report.html#s20049047"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Receivables Aging by General Ledger Account Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receivables-aging-by-general-ledger-account.html#s20049343"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Receivables Aging by General Ledger Account Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-aging-by-general-ledger-account-report.html#s20049057"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Receivables Open Items Revaluation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-receivables-open-items-revaluation-report.html#s20049346"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Receivables Open Items Revaluation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-open-items-revaluation-report.html#s20049114"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Customer Balance Revaluation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/customer-balance-revaluation-report.html#s20049036"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Using the Receivables to General Ledger Reconciliation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-using-the-receivables-to-general-ledger.html#s20032937"
+   }
+  ],
+  "ar-1m-3": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Bad Debt Provision Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-bad-debt-provision-report.html#s20049326"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Bad Debt Provision Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/bad-debt-provision-report.html#s20048982"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Customer Account Status Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-customer-account-status-report.html#s20049334"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Customer Account Status Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/customer-account-status-report.html#s20049006"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When is a receipt at risk?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-is-a-receipt-at-risk.html#s20033805"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the total open receivables amount?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-total-open-receivables-amount.html#s20033806"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the last transaction and last receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-last-transaction-and-last-receipt.html#s20033807"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How can I review project and contract information by customer account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-review-project-and-contract-information-by-customer-account.html#u30252780"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between account activity and transaction activity?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-account-activity-and-transaction.html#s20033809"
+   }
+  ],
+  "ar-1m-4": [
+   {
+    "book": "FAOFC",
+    "section": "Oracle Receivables Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/oracle-receivables-predefined-reports.html#s20047342"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Receivables Subject Areas, Folders, and Attributes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/receivables-subject-areas-folders-and-attributes.html#s20047353"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Processes for Synchronizing Receivables Transaction Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/processes-for-synchronizing-receivables-transaction-data.html#s20034926"
+   }
+  ],
+  "ar-2a-1": [
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Receivables System Option Settings",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-receivables-system-option-settings.html#s20031599"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Example of Header Level Rounding",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-header-level-rounding.html#s20031601"
+   },
+   {
+    "book": "FAIRP",
+    "section": "AutoInvoice Tuning Segments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-tuning-segments.html#s20031606"
+   },
+   {
+    "book": "FAIRP",
+    "section": "AutoInvoice Log File Message Levels",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-log-file-message-levels.html#s20031607"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the days per posting cycle?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-days-per-posting-cycle.html#s20031602"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What happens if I allow transaction deletion?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-allow-transaction-deletion.html#s20031603"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I determine the memory allocation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-determine-the-memory-allocation.html#s20031605"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When do I use days to AutoApply a receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-use-days-to-autoapply-a-receipt.html#s20031775"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What are the exception rule activities?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-are-the-exception-rule-activities.html#s20031609"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When are receipts required for a bill-to site?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-are-receipts-required-for-a-bill-to-site.html#s20031610"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between the realized gains and losses accounts and the cross currency rounding account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-the-realized-gains-and-losses.html#s20031611"
+   }
+  ],
+  "ar-2a-2": [
+   {
+    "book": "FAIRP",
+    "section": "Ledger and Legal Entity Document Sequencing in Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/ledger-and-legal-entity-document-sequencing-in-receivables.html#s20046556"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How AutoInvoice Processes Transactions with Document Sequencing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-autoinvoice-processes-transactions-with-document-sequencing.html#s20046575"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Can I share document sequences across ledgers or business units?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-share-document-sequences-across-ledgers-or-business-units.html#s20046546"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Receivables Activity Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/receivables-activity-types.html#s20031141"
+   },
+   {
+    "book": "FAIRP",
+    "section": "GL Account Source",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/gl-account-source.html#s20031142"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Tax Rate Code Source",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/tax-rate-code-source.html#s20031143"
+   }
+  ],
+  "ar-2b-1": [
+   {
+    "book": "FAIRP",
+    "section": "Options for Posted and Non-Posted Activities using Transaction Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/options-for-posted-and-non-posted-activities-using-transaction.html#s20031667"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Natural Application and Overapplication",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/natural-application-and-overapplication.html#s20031668"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Transaction Type Reference Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-transaction-type-reference-accounts.html#s20031670"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I arrange the creation of transaction types?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-arrange-the-creation-of-transaction-types.html#s20031664"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I use transaction types to review and update customer balances?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-transaction-types-to-review-and-update-customer.html#s20031665"
+   }
+  ],
+  "ar-2b-2": [
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Transaction Numbering",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-transaction-numbering.html#s20031659"
+   },
+   {
+    "book": "FAIRP",
+    "section": "AutoInvoice and Sales Credit Information",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoinvoice-and-sales-credit-information.html#s20031662"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What do I create before creating transaction sources?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-do-i-create-before-creating-transaction-sources.html#s20031657"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I manage credit memos with transaction sources?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-manage-credit-memos-with-transaction-sources.html#s20031658"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What happens if I don't enter an AutoInvoice grouping rule?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-don-t-enter-an-autoinvoice-grouping-rule.html#s20031660"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What happens if I don't create a clearing account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-don-t-create-a-clearing-account.html#s20031661"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Transaction Type Reference Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-transaction-type-reference-accounts.html#s20031670"
+   }
+  ],
+  "ar-2b-3": [
+   {
+    "book": "FAIRP",
+    "section": "Revenue Accounts and Memo Lines",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/revenue-accounts-and-memo-lines.html#s20031689"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When do I use memo lines?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-do-i-use-memo-lines.html#s20031687"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I use tax memo lines?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-tax-memo-lines.html#s20031688"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Create a Remit-to Address",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-create-a-remit-to-address.html#s20075105"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I use remit-to addresses?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-remit-to-addresses.html#s20031700"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How does AutoInvoice validate remit-to addresses?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-does-autoinvoice-validate-remit-to-addresses.html#s20031702"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I define a default remit-to address?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-define-a-default-remit-to-address.html#s20031703"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why did the country appear?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-did-the-country-appear.html#s20031704"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Why do I verify the address?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-do-i-verify-the-address.html#s20031705"
+   }
+  ],
+  "ar-2c-1": [
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Defining Payment Terms",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-defining-payment-terms.html#s20031674"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Split Payment Terms and Amounts Due",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/split-payment-terms-and-amounts-due.html#s20031675"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Payment Terms Discount Basis",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/payment-terms-discount-basis.html#s20031677"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How Discounts Are Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-discounts-are-calculated.html#s20032815"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Example of Deriving Discount Amounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-deriving-discount-amounts.html#s20032816"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between balance forward payment terms and other payment terms?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-balance-forward-payment-terms-and.html#s20031672"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Receivables Activity Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/receivables-activity-types.html#s20031141"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Receivables System Option Settings",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-receivables-system-option-settings.html#s20031599"
+   }
+  ],
+  "ar-2d-1": [
+   {
+    "book": "FAIRP",
+    "section": "AutoAccounting Account Types and Segment Values",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/autoaccounting-account-types-and-segment-values.html#s20031686"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Creating an AutoAccounting Structure",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-creating-an-autoaccounting-structure.html#s20032818"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Example of Deriving Accounting Flexfield Segments in AutoAccounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/example-of-deriving-accounting-flexfield-segments-in.html#s20032817"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When does AutoAccounting create subledger accounting?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-does-autoaccounting-create-subledger-accounting.html#s20031678"
+   }
+  ],
+  "ar-2e-1": [
+   {
+    "book": "FAIRP",
+    "section": "Create a Shared Service Model in Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-shared-service-model-in-receivables.html#s20048930"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How does automatic batch numbering work?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-does-automatic-batch-numbering-work.html#s20031152"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Where are receipt sources used?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/where-are-receipt-sources-used.html#s20031154"
+   }
+  ],
+  "ar-2f-1": [
+   {
+    "book": "FAIRP",
+    "section": "How You Set Up a Payment System",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-a-payment-system.html#s20031715"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Payment System Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/payment-system-accounts.html#s20031714"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Set Up Payment System Connections for Multiple Business Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-set-up-payment-system-connections-for-multiple-business.html#s20065268"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Can I set up payment system connections for multiple business units?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-set-up-payment-system-connections-for-multiple-business.html#s20065421"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Import and Export Tokenization Setup Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/import-and-export-tokenization-setup-data.html#s20067892"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Import a Security Credential File",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/import-a-security-credential-file.html#s20047643"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Considerations for Environment Cloning",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/considerations-for-environment-cloning.html#u30242706"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Test the Transmission Configuration",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-test-the-transmission-configuration.html#s20057409"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's a format type?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-format-type.html#s20031244"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Funds Capture Process Profiles",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/funds-capture-process-profiles.html#s20032383"
+   }
+  ],
+  "ar-2f-2": [
+   {
+    "book": "FAIRP",
+    "section": "Funds Capture Process Profiles",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/funds-capture-process-profiles.html#s20032383"
+   },
+   {
+    "book": "FAIRP",
+    "section": "External Settlement of Credit Card and Bank Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/external-settlement-of-credit-card-and-bank-accounts.html#s20078642"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I record a credit card or bank account settlement performed outside Oracle Cloud?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-record-a-credit-card-or-bank-account-settlement.html#s20078624"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Examples of Settlement Grouping Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/examples-of-settlement-grouping-rules.html#s20033626"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Routing Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/routing-rules.html#s20032078"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Reevaluate Routing Rules During Receipt Remittance",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/reevaluate-routing-rules-during-receipt-remittance.html#s20080167"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's a payment code?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-payment-code.html#s20031973"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's a bank instruction code?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-bank-instruction-code.html#s20031974"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's a payment reason code?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-payment-reason-code.html#s20031976"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's an online verification?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-an-online-verification.html#s20032009"
+   }
+  ],
+  "ar-2g-1": [
+   {
+    "book": "FAIRP",
+    "section": "Options for System Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/options-for-system-security.html#s20029662"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Enable Encryption of Sensitive Payment Information",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/enable-encryption-of-sensitive-payment-information.html#s20045238"
+   },
+   {
+    "book": "FAIRP",
+    "section": "PCI DSS Credit Card Processing Requirements",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/pci-dss-credit-card-processing-requirements.html#s20079709"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How You Enable Credit Card Tokenization",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-you-enable-credit-card-tokenization.html#s20056304"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How Imported Legacy Credit Cards Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-imported-legacy-credit-cards-are-processed.html#s20065752"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Removal of Personally Identifiable Information",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/removal-of-personally-identifiable-information.html#s20069945"
+   }
+  ],
+  "ar-2h-1": [
+   {
+    "book": "FAIRP",
+    "section": "Enable System Options for Bills Receivable",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/enable-system-options-for-bills-receivable.html#s20046091"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create a Bills Receivable Creation Receipt Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-bills-receivable-creation-receipt-method.html#s20046083"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Prepare Transactions for Bills Receivable Batches",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/prepare-transactions-for-bills-receivable-batches.html#s20046067"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create a Bills Receivable Remittance Receipt Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-bills-receivable-remittance-receipt-method.html#s20046089"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create a Remittance Bank Account for Bills Receivable",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-remittance-bank-account-for-bills-receivable.html#s20046090"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I create a customer drawee?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-create-a-customer-drawee.html#s20046107"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between a signed and unsigned bill receivable?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-a-signed-and-unsigned-bill.html#s20046081"
+   },
+   {
+    "book": "FAIRP",
+    "section": "When is a bill receivable issued by the drawee?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-is-a-bill-receivable-issued-by-the-drawee.html#s20046082"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I present late charges on bills receivable?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-present-late-charges-on-bills-receivable.html#s20046105"
+   }
+  ],
+  "ar-2i-1": [
+   {
+    "book": "OAFRM",
+    "section": "Accounts Receivable Manager (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Accounts_Receivable_Manager_job_roles.html#Accounts_Receivable_Manager_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Accounts Receivable Manager Segregated Role (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Accounts_Receivable_Manager_Segregated_Role_job_roles.html#Accounts_Receivable_Manager_Segregated_Role_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Accounts Receivable Specialist (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Accounts_Receivable_Specialist_job_roles.html#Accounts_Receivable_Specialist_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Accounts Receivable Specialist Segregated Role (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Accounts_Receivable_Specialist_Segregated_Role_job_roles.html#Accounts_Receivable_Specialist_Segregated_Role_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Billing Manager Segregated Role (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Billing_Manager_Segregated_Role_job_roles.html#Billing_Manager_Segregated_Role_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Billing Specialist Segregated Role (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Billing_Specialist_Segregated_Role_job_roles.html#Billing_Specialist_Segregated_Role_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Credit Manager (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Credit_Manager_job_roles.html#Credit_Manager_job_roles"
+   }
+  ],
+  "ar-3-1": [
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Fulfillment-Based Consolidated Invoices with Charges from Multiple Sources",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f41919.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Prevention of Self-Review and Completion of Receivables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f42202.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Cash Basis Accounting Method for Payables and Receivables Subledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f42086.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Automated Revenue Recognition for Sales Invoices with Prepayment Applications",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f43307.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Embedded Receivables E-Invoice Integration with Thomson Reuters",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f46549.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Customer Billing Agent",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f50502.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Original Invoice and Credit Memo References for Rebill Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49248.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Cash Processing Agent for Receipt Processing and Cash Application",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f50544.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Billing Operations Workspace for billing readiness and dispute resolution",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51329.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Exclusion of Receivables transactions from tax partner integration",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50640.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Cash Processing Agent for receipt processing and cash application",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51477.htm"
+   },
+   {
+    "book": "WHATSNEW-27A",
+    "section": "Receivables transaction attribute audit history",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52418.htm"
+   },
+   {
+    "book": "WHATSNEW-27A",
+    "section": "Remittance Batch Approval Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52860.htm"
+   },
+   {
+    "book": "WHATSNEW-27A",
+    "section": "Billing Operations Workspace for resolving missing bill rates",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52870.htm"
    },
    {
     "book": "OTHER",

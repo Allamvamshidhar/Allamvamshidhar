@@ -905,3 +905,30 @@ Notes:
 ## Receivables Q&A bank
 
 185 standalone questions in `site/content/ar/qa.js` (interview 84, easy-to-miss 70, support 31). Each one cites one of its topic's own sources. None repeats a quiz question; this was checked by script against every AR quiz question, and four that matched were reworded as Vision Group scenarios.
+
+## Receivables 20-fact self-check (seeded random sample of cited sentences)
+
+| # | Topic | Claim (short) | Source page | Result |
+|---|---|---|---|---|
+| 1 | ar-1c-1 | No Sales Credit default; reference accounts when AutoAccounting uses salesperson | Create a Salesperson | Supported |
+| 2 | ar-2h-1 | Late charges on bills only as debit memo or invoice | How can I present late charges on bills receivable? | Supported |
+| 3 | ar-1c-3 | Allow Completion and Control Completion Reason columns | External Control of Transaction Completion | Supported |
+| 4 | ar-1b-3 | Party relationship: role between two parties, with a time period | How You Use Party Relationships | Supported |
+| 5 | ar-1j-1 | No Prepayment activity, no prepayment transactions | Create Prepayment Receivables Activities | Supported |
+| 6 | ar-1f-5 | Four conditions that put an automated refund on account | How AutoInvoice Processes Credited Amounts | Supported |
+| 7 | ar-1h-3 | Settlement grouping by business unit, legal entity, date | Examples of Settlement Grouping Rules | Supported |
+| 8 | ar-2d-1 | Each segment gets a table name or a constant | AutoAccounting Account Types and Segment Values | Supported |
+| 9 | ar-1e-3 | Unapplication doesn't reverse adjustments; negative balance ends in error | Unapply Receipts During Credit Memo Request Approval | Supported |
+| 10 | ar-2e-1 | Automatic Receipts source is used by the processes, not entered | Where are receipt sources used? | Supported |
+| 11 | ar-1a-2 | ORA_AR_TRANSLATED lookups; no validation on the text | Reference Data Sets in Receivables | Supported |
+| 12 | ar-1f-6 | Reversal categories such as Reverse Payment, Credit Card Refund Reversal | Considerations for Reversing Receipts | Supported |
+| 13 | ar-2f-2 | Create Settlement Batches groups by the profile's rules | Examples of Settlement Grouping Rules | Supported |
+| 14 | ar-1a-3 | Predefined SLA sources can't be changed; you can add your own | Predefined Receivables Data in Subledger Accounting | Supported |
+| 15 | ar-2c-1 | Four discount basis values | Payment Terms Discount Basis | Supported |
+| 16 | ar-1m-4 | OTBI: add dimension attributes and fact measures; "save the analysis" | Receivables Subject Areas, Folders, and Attributes | Partly supported: the page doesn't mention saving. Step reworded to adding columns only |
+| 17 | ar-1i-5 | Skipped statement date: activity since the last printed statement, plus older open items | How You Use Statement Cycles | Supported |
+| 18 | ar-1h-2 | Factoring entries; short-term debt cleared after the risk elimination days | Receivables Accrual Accounting Entries; Automatic Clearing of Receipts | Supported |
+| 19 | ar-1i-1 | Recurring billing transaction type settings | How You Implement Recurring Billing | Supported |
+| 20 | ar-1g-1 | Duplicate numbers in a lockbox: Unapplied or Unidentified | Why are there duplicate transactions in a lockbox? | Supported |
+
+`sources/index.json` was regenerated (293 topics with sources).
