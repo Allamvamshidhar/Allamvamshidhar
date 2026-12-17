@@ -257,3 +257,9 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - Sources: these faipp pages: Withholding Tax Options, Income Tax Reporting Options, Define Payables Setup for Withholding Tax, Withholding Tax Codes, Withholding Tax Code Rate Types, Withholding Tax Classifications, Withholding Tax Certificates and Exceptions, How can I set thresholds for withholding taxes?, How You Use US 1099 Reporting, Guidelines for Reporting Limit Methods for Income Tax Regions, and Reporting Entities.
 - The India and Gulf examples show only Oracle's generic withholding setup. No country-specific statutory rates are claimed. Localization (for example India TDS) is out of scope for this module.
 - The Oracle source page for the 1099 setup step calls it "Manage Tax Options", while the options page calls it "Manage Tax Reporting and Withholding Tax Options". The topics use the options-page name.
+
+## AP 2F Invoice processing and approval setup (ap-2f-1, ap-2f-2)
+- Sources: faipp pages How Integrated Invoice Imaging Works for Oracle Cloud Implementations, Considerations for Receiving Invoice Images from Email, How Invoices Are Approved, and Attributes for Invoice Approval Rules.
+- The approval attribute list in the topic is a selection. Oracle's page lists every attribute.
+- One gotcha is tagged ⚠ Unverified: the 1000 threshold in the predefined rule is stated without a currency.
+- The imaging limit of 170 characters is Oracle's own worked example for five attributes.
