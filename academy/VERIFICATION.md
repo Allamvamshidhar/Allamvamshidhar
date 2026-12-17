@@ -263,3 +263,10 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - The approval attribute list in the topic is a selection. Oracle's page lists every attribute.
 - One gotcha is tagged ⚠ Unverified: the 1000 threshold in the predefined rule is stated without a currency.
 - The imaging limit of 170 characters is Oracle's own worked example for five attributes.
+
+## AP 2G Disbursements setup (ap-2g-1 to ap-2g-6)
+- Sources: faipp chapters 7–9: Payment Methods, Usage Rules, Payment Method Defaulting, Payment Process Profiles, Payment System Accounts, formats, validations, Analytics Publisher templates, transmission, payment systems, PGP, payment approval setup, Granting Payment Function Access, system security, encryption, and PII removal.
+- **Skipped (login required):** the Payments Wallet Migration note, which Oracle's transmission configuration page links to. It's a My Oracle Support note. The topic only says that Oracle requires the step.
+- ⚠ Unverified, in ap-2g-2: 26D has no complete field table for Create Payment Process Profile. The topic says so instead of listing fields.
+- The Granting Payment Function Access steps use Authorization Policy Manager (/apm), as the 26D page states. They are summarised, not reproduced.
+- Glossary: added "Payment method".

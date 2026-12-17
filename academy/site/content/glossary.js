@@ -57,5 +57,6 @@ FFA.glossary.push(
   { term: 'Prepayment', def: 'An invoice type for an advance paid to a supplier, later applied to an invoice to reduce what is due.', source: FFA.S('fappp', 'Prepayments') },
   { term: 'Payment process request', def: 'A group of installments submitted together for payment, with selection criteria, payment attributes and processing options.', source: FFA.S('fappp', 'Payment Process Request Template') },
   { term: 'Payment process profile', def: 'A setup that holds everything needed to make payments: format, processing type, usage rules, transmission, grouping and reporting.', source: FFA.S('fappp', 'Check Payments') },
+  { term: 'Payment method', def: 'How a payment is made: electronic (such as EFT or wire) or printed (check). Usage rules limit where it is offered.', source: FFA.S('faipp', 'Payment Methods') },
 );
 })();
