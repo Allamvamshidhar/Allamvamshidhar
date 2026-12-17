@@ -35,6 +35,7 @@ FFA.glossary.push(
   { term: 'Conversion rate type', def: 'A family of exchange rates, such as Spot, Corporate, User or Fixed, used to convert foreign currency amounts. User means you type the rate.', source: IS('Guidelines for Creating Conversion Rate Types', 'guidelines-for-creating-conversion-rate-types.html#s20030273') },
   { term: 'GL balances cube', def: 'An Essbase cube that holds preaggregated GL balances, one per chart of accounts and calendar combination. Used by allocations, Smart View, financial reports and account inspection.', source: FFA.S('faugl', 'Overview of Allocations and Periodic Entries') },
   { term: 'Encumbrance', def: 'An amount set aside for a future expense: a requisition (commitment) or purchase order (obligation). Tracked as an encumbrance balance type, separate from actuals.', source: FFA.S('faups', 'Overview of Budgetary Control and Encumbrance Accounting') },
+  { term: 'Ledger set', def: 'A group of ledgers that share a chart of accounts and calendar, processed or reported together (open periods, translation, Close Monitor, reporting-only consolidation).', source: FFA.S('faugl', 'Overview of Close Monitor') },
   { term: 'Accounting method', def: 'The subledger accounting method: the set of rules that turns subledger transactions into journal entries for a ledger, for example standard accrual.', source: IS('How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets', 'how-charts-of-accounts-ledgers-legal-entities-and-business-units.html#s20035557') },
 );
 })();
