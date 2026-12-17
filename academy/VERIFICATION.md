@@ -70,3 +70,9 @@ _Phase (e) will record 20 random facts checked against their sources._
 - ⚠ Unverified — field knowledge: encumbrance journal lines in 1F.7 (Dr Expense / Cr Encumbrance reserve; reversal at invoice).
 - Errors bc-insufficient-funds, bc-pending-lines use the documented status names from "Budgetary Control Validation Failures and Corrective Actions"; bc-period-not-open uses the funds status text from "Budget Period Status Options".
 - Browser check (Playwright) passed for 1B.14–1F.8: no console errors, no raw markers, no missing glossary terms.
+
+## 1G Subledger Accounting for GL users (gl-1g-1 to 1g-4)
+- Sources: fausl (Create Accounting, Post, Manage Accounting Errors, adjustments, review, Analyze Journal Entry), faisl (Accounting Method, Journal Entry Rule Set, Journal Line Rules, Account Rules, Mapping Sets, Subledger Accounting Options), faups (cash basis definition and use).
+- Skipped (login): "How to Achieve Cash Basis Accounting" white paper on Cloud Customer Connect, referenced by faups; not read.
+- "Description Rules" cited only for the component's role; its page detail not used.
+- sla-invalid-account cause wording ("disabled or breaks a cross-validation rule") is ⚠ Unverified — field knowledge; the documented part is end-dated/alternate/invalid account behaviour.

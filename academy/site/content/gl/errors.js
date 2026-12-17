@@ -169,5 +169,15 @@ FFA.errors.gl.push(
     fix: ['Check the budget period status of the control budget.', 'Ask the budget manager to open the period, or change the transaction budget date.', 'For a Closed period the status is Budget period closed; an override can be allowed if the control budget permits closed-period overrides.'],
     prevention: 'Open budget periods ahead of the transaction calendar; use Close pending only during close.',
     topics: ['gl-1f-2', 'gl-1f-4'], sources: [FFA.S('faups', 'Budget Period Status Options'), FFA.S('faups', 'Control Budgets')] },
+  { id: 'sla-invalid-account', title: 'Subledger journal has an invalid GL account',
+    cause: 'The account derived by the account rule, or its alternate account, is end dated, disabled or breaks a cross-validation rule, so Create Accounting leaves the journal in Invalid status.',
+    fix: ['Open Manage Accounting Errors and review the recommended action.', 'Use Analyze Journal Entry to see which rule produced the account.', 'Fix the account (enable it, define an alternate account) or the SLA rule, then activate.', 'Rerun Create Accounting; as a last resort use Create Accounting and Replace Invalid Account and clear suspense later.'],
+    prevention: 'Define alternate accounts before end dating accounts used by SLA rules.',
+    topics: ['gl-1g-1', 'gl-1g-2'], sources: [FFA.S('faisl', 'Account Rules'), FFA.S('fausl', 'Review and Correct Accounting Exceptions')] },
+  { id: 'sla-not-posted', title: 'Subledger journals transferred but not posted',
+    cause: 'Enable Posting from Subledger is off for the ledger, or the user lacks GL_POST_JOURNAL_PRIV, so journals reach GL unposted.',
+    fix: ['Post the journal batches in GL (Manage Journals or AutoPost).', 'If posting from the subledger is wanted, enable Enable Posting from Subledger in Manage Subledger Accounting Options and grant the privilege.'],
+    prevention: 'Decide who posts subledger journals during design; use AutoPost criteria for subledger sources.',
+    topics: ['gl-1g-1'], sources: [FFA.S('faisl', 'Subledger Accounting Options'), FFA.S('fausl', 'Post Subledger Transactions to the General Ledger')] },
 );
 })();

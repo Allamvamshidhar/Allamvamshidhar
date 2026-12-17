@@ -1,0 +1,18 @@
+// Section quiz for 1G Subledger Accounting for GL users.
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: S(book, src) });
+FFA.quizzes['gl/1G'] = [
+  Q('q-1g-001', 'gl-1g-1', 'basic', 'What is the default Accounting Mode of Create Accounting?', ['Draft', 'Final', 'Preview', 'Online'], 1, 'Default is Final; Draft lets you review without transfer.', 'fausl', 'How You Submit Accounting Process'),
+  Q('q-1g-002', 'gl-1g-1', 'intermediate', 'Which Process Events value replaces invalid accounts with the suspense account?', ['All', 'Errors', 'Invalid Accounts', 'Draft'], 2, 'Invalid Accounts reprocesses errored events and replaces invalid accounts with suspense.', 'fausl', 'How You Submit Accounting Process'),
+  Q('q-1g-003', 'gl-1g-1', 'intermediate', 'Which summarization option is the default?', ['Group by GL date', 'Summarize by GL period', 'Group by GL period', 'Summarize by GL date'], 1, 'Summarize by general ledger period is the default.', 'faisl', 'Subledger Accounting Options'),
+  Q('q-1g-004', 'gl-1g-1', 'intermediate', 'GL users want Payables line descriptions in GL. Which option?', ['Summarize by GL period', 'Summarize by GL date', 'Group by GL date', 'Any'], 2, 'Line descriptions are copied only with the Group by options.', 'faisl', 'Subledger Accounting Options', 'Vision US auditors ask to see invoice descriptions on GL journal lines.'),
+  Q('q-1g-005', 'gl-1g-1', 'basic', 'Where do you see and fix accounting errors across a ledger?', ['Manage Journals', 'Manage Accounting Errors', 'Close Monitor', 'Scheduled Processes only'], 1, 'Manage Accounting Errors in the General Ledger Journals work area.', 'fausl', 'Review and Correct Accounting Exceptions'),
+  Q('q-1g-006', 'gl-1g-1', 'intermediate', 'Enable Posting from Subledger is off. What can subledger users do?', ['Nothing', 'Transfer to GL but not post', 'Post only', 'Create no adjustments'], 1, 'They can create and transfer journals but not post them.', 'faisl', 'Subledger Accounting Options'),
+  Q('q-1g-007', 'gl-1g-2', 'intermediate', 'You changed an account rule. Why does accounting still fail?', ['The period is closed', 'The method is Incomplete until rule set assignments are activated', 'Rules take a day', 'Mapping sets need a rebuild'], 1, 'Changing a component makes the method Incomplete; activate the assignments.', 'faisl', 'Accounting Method'),
+  Q('q-1g-008', 'gl-1g-2', 'advanced', 'A segment rule\'s conditions are all false. What value is used for that segment?', ['Suspense', 'The value from the account rule', 'Blank', 'The default mapping set value'], 1, 'No override occurs; the segment comes from the account rule.', 'faisl', 'Account Rules'),
+  Q('q-1g-009', 'gl-1g-2', 'basic', 'How many inputs can a mapping set use?', ['1', 'Up to 3', 'Up to 10', 'Unlimited'], 2, 'Up to 10 transaction or reference attributes.', 'faisl', 'Mapping Sets'),
+  Q('q-1g-010', 'gl-1g-3', 'intermediate', 'Which privilege lets you correct the account on a completed subledger journal?', ['GL_POST_JOURNAL_PRIV', 'Override Subledger Journal Entry', 'Review Budget Impact', 'Budget Entry'], 1, 'XLA_OVERRIDE_SUBLEDGER_JOURNAL_ENTRY_PRIV.', 'fausl', 'Guidelines for Reviewing a Subledger Journal Entry'),
+  Q('q-1g-011', 'gl-1g-4', 'basic', 'Which delivered accounting method supports cash basis in a secondary ledger?', ['Standard Accrual', 'Cash Basis for Secondary Ledger', 'Accrual with Encumbrance', 'Modified Accrual'], 1, 'Cash Basis for Secondary Ledger is delivered.', 'faups', 'Definition of Cash Basis of Accounting'),
+];
+})();
