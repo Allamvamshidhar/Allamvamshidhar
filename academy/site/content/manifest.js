@@ -56,6 +56,8 @@ window.FFA_MANIFEST = [
   'content/ar/quiz-1H.js',
   'content/ar/1i-billing.js',
   'content/ar/quiz-1I.js',
+  'content/ar/1j-prepayments-br.js',
+  'content/ar/quiz-1J.js',
   'content/ar/errors.js',
   'content/cm/errors.js',
 ];

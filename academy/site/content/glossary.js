@@ -70,5 +70,7 @@ FFA.glossary.push(
   { term: 'Application exception rule set', def: 'Rules that decide how to handle over- and underpayments after automatic application: refund, on account, write-off or leave unapplied.', source: FFA.S('fairp', 'When do I use an application exception rule set?') },
   { term:'Balance forward bill', def:'One bill per billing cycle that carries forward the previous balance and lists the period\'s transactions and payments; the cycle is attached to payment terms.', source: FFA.S('fairp','Overview of Balance Forward Billing') },
   { term:'Statement cycle', def:'Interval and dates on which Receivables prints customer statements; assigned on customer account and site profiles.', source: FFA.S('fairp','How You Use Statement Cycles') },
+  { term:'Bill receivable', def:'A document the customer formally agrees to pay at a future maturity date; it replaces the open items applied to it and can be remitted or factored.', source: FFA.S('faofc',"What's a bill receivable?") },
+  { term:'Drawee', def:'The customer who accepts a bill receivable and repays it at maturity; only customer bill-to sites can be drawees.', source: FFA.S('faofc',"What's a drawee?") },
 );
 })();

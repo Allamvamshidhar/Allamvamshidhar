@@ -680,3 +680,22 @@ Billing: recurring billing, consolidated billing, balance forward billing, late 
 | Profile settings, exemption transaction type, site profile option | faofc: Example of Setting Up a Late Charge Policy | Supported |
 | Late charges missing: non-positive balance, no currency charge | faofc: Why didn't late charges appear on transactions? | Supported |
 | Statement setup, cycles, skipped dates, statement site, unapplied receipts, cross-site receipts, execution report | fairp and faofc statement pages | Supported |
+
+## Receivables 1J
+
+Prepayments and bills receivable (ar-1j-1 to 1j-3, quiz-1J with 18 questions, 6 errors, glossary terms Bill receivable and Drawee).
+
+| Claim | Source | Status |
+|---|---|---|
+| Prepayment purpose, ledger currency only, Immediate rule, Prepayment account, accounting reversal on application | fairp: Overview of Prepayments in Receivables | Supported |
+| Prepayment activity, transaction type and source settings | fairp: Create Prepayment Receivables Activities / Transaction Types / Transaction Sources | Supported |
+| Manual creation (one line) and application rules | fairp: Create and Apply Manual Prepayments; Manually Create / Apply pages | Supported |
+| Imported creation (created Complete) and application, DFF matching, different transaction type | fairp: Create and Apply Imported Prepayments; Create Imported Prepayment Invoices; Apply Imported Prepayment Invoices | Supported |
+| Prepayment credit memo rules | fairp: How can I use prepayment credit memos? | Supported |
+| Bill receivable and drawee definitions; eligibility; batching, numbering, dates, grouping rules | faofc bills receivable creation pages and FAQs | Supported |
+| Completion, acceptance, designated amount, incomplete conditions | faofc: Requirements for Completing a Bill Receivable; Record Drawee Acceptance; FAQs | Supported |
+| Remittance types, batch selection, receipt creation and clearing, Close Matured Bills Receivable | faofc remittance pages | Supported |
+| Statuses, risk, unpaid entries, recall, cancel, hold and protest | faofc: Bills Receivable Statuses; Bills Receivable Risk; Unpaid Bills Receivable; Recall; FAQs | Supported |
+| Journal entries for completion, remittance, factoring, risk elimination | faofc: Examples of Accounting Entries for Bills Receivable Activities | Supported |
+| Report locations | faofc report overview pages | Supported |
+| Vision Group amounts and dates | — | Illustrative |
