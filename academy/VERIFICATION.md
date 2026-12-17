@@ -509,3 +509,26 @@ Map approved 2026-12-17 (docs/AR_TOPIC_MAP.md). Excluded by agreement: Collectio
 | Invoice, receipt, unidentified receipt and credit memo entries; No Remittance / Directly assumption | faofc: Receivables Accrual Accounting Entries | Supported |
 | Error ar-no-remit-to | fairp seven setups page | Supported |
 | Glossary: Reference data set, AutoAccounting | fairp pages above | Supported |
+
+## Receivables 1B (customers)
+
+| Claim | Source | Status |
+|---|---|---|
+| Party, customer, account, site, contact definitions | fairp: Customer and Party Structure | Supported |
+| Billing needs account + bill-to site; manual accounts get DEFAULT, imported get no profile | fairp: Does a new customer belong to a customer account? | Supported |
+| Business purposes, update sharing, inactive sites, reference accounts, end-dating purposes | fairp: Guidelines for Customer Addresses | Supported |
+| Payment details, receipt method date ranges, primary bank account per currency | fairp: Customer Account Information | Supported |
+| Profile class assignment and effective dating | fairp: How You Use Customer Profile Classes | Supported |
+| Three save options and Propagate Customer Profile Class Update | fairp: How You Update and Version Profile Classes | Supported |
+| Default search orders (Match Receipts By, AutoMatch, AutoCash, grouping rule, terms, tax printing) | fairp: When are profile class defaults used? | Supported |
+| Credit check fields and expiry derivation (+5 default) | fairp: How You Set Up a Customer Profile for Credit Checks | Supported |
+| One-way/reciprocal relationships; Allow payment of unrelated transactions | fairp: Customer Account Relationships | Supported |
+| Pay Any / Pay Below; predefined hierarchies; deactivation | fairp: Customer Hierarchies and Paying Relationships; What happens if a customer hierarchy type is deactivated? | Supported |
+| Customer Import vs spreadsheet upload, ! to clear, 50,000 records per tab | fairp: How You Import Customer Data; Guidelines for Uploading Customer Data Using a Simplified Spreadsheet | Supported |
+| Uniqueness validations | fairp: Examples of Validations in Customer Spreadsheet Upload Data | Supported |
+| Upload .zip only; error correction routes | fairp: Why can't I upload the customer spreadsheet?; Why are there errors in the customer upload batch? | Supported |
+| Merge Record and Data Quality duplicate control | fairp: How You Merge Customers; What happens if I enter customer information that already exists? | Supported |
+| Customer Listing Report tabs and parameters | fairp: Customer Listing Report | Supported |
+| Errors ar-upload-file-type, ar-upload-duplicate, ar-import-no-profile, ar-hierarchy-deactivated | pages above | Supported |
+| Example customer group in Pay Below example is generic (Oracle's example uses a fictitious corporation; name not reused) | — | Paraphrased |
+| Skipped: legacy credit card token import (vendor-specific steps; covered later in 2G payment data security if needed) | fairp: Import Legacy Customer Credit Card Data | Deferred |

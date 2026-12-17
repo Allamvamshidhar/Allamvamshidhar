@@ -61,5 +61,8 @@ FFA.glossary.push(
   { term: 'Bank statement', def: 'The bank\'s report of balances and transactions on an account, loaded into Cash Management and reconciled with system transactions.', source: FFA.S('faofc', 'Automatic Reconciliation') },
   { term: 'Reference data set', def: 'A group of setup values, such as transaction types or payment terms, that can be shared across business units (the Common set) or kept to one business unit.', source: FFA.S('fairp', 'Reference Data Sets in Receivables') },
   { term: 'AutoAccounting', def: 'Receivables setup that derives the default GL accounts for revenue, receivable, freight, tax, unearned and unbilled revenue, late charges and AutoInvoice clearing.', source: FFA.S('fairp', 'Simple Configuration to Operate Receivables') },
+  { term: 'Customer account', def: 'The record of the terms and conditions of doing business with a party. A party can have several accounts; billing needs an account with a bill-to site.', source: FFA.S('fairp', 'Customer and Party Structure') },
+  { term: 'Customer profile class', def: 'A template of credit, billing and receipt defaults assigned to customer accounts and sites. Site profiles override account profiles.', source: FFA.S('fairp', 'How You Use Customer Profile Classes') },
+  { term: 'Paying relationship', def: 'A rule on a customer hierarchy that lets parties pay each other\'s transactions: Pay Any or Pay Below.', source: FFA.S('fairp', 'Customer Hierarchies and Paying Relationships') },
 );
 })();
