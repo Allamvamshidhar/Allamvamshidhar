@@ -12,6 +12,7 @@ const SRC = {
   rev: P('How can I exclude reversal journal entries from the bank statement reconciliation?'),
   remit: U('Considerations for Remitting Receipts'),
   clr: U('Automatic Clearing of Receipts'),
+  acc: U('Receivables Accrual Accounting Entries'),
 };
 
 FFA.topics['cm-1d-1'] = T(['auto', 'rej'], c => ({
@@ -82,12 +83,12 @@ FFA.topics['cm-1d-4'] = T(['mass', 'rimp'], c => ({
   takeaways: `<ul><li>Export → group → import → review.</li></ul>`,
 }));
 
-FFA.topics['cm-1d-5'] = T(['remit', 'clr', 'auto', 'man'], c => ({
+FFA.topics['cm-1d-5'] = T(['remit', 'clr', 'auto', 'man', 'acc'], c => ({
   learn: `<ul><li>How Receivables receipts and Payables payments become system transactions that Cash Management reconciles.</li><li>Where to read more in the AP module and, later, the Receivables module.</li></ul>`,
   concept: `<p>Cash Management doesn't create receipts or payments. It reconciles the system transactions that Payables, Receivables, Payroll and GL produce against [[Bank statement|bank statement]] lines${c('auto')}.</p>
     <ul><li><b>Receipts</b>: you remit receipts to your bank. Automatic receipts are remitted so the bank can collect from customer accounts on the maturity date. Manual receipts are remitted so the bank credits your account when the check clears${c('remit')}. Clear Receipts Automatically clears remitted receipts for receipt classes with clearance method Automatic${c('clr')}.</li>
     <li><b>Payments</b>: Payables payments are reconciled like any system transaction. Manual reconciliation clears an uncleared transaction before reconciling it${c('man')}. Payables payment statuses include Cleared, meaning reconciled in Cash Management (<a href="#t--ap--ap-1f-10">AP 1F.10</a>). See <a href="#t--ap--ap-1g-3">AP 1G.3, payment accounting at issue or clearing</a>.</li></ul>`,
-  accounting: `<ul><li>Oracle's clearing page says clearing remitted receipts "credits your cash account and debits your remittance or factoring account"${c('clr')}. Its factoring table shows Clear Receipts as DR Cash${c('remit')}. The receipt accounting will be checked in the Receivables module, so treat the direction for standard remittances as unconfirmed for now.</li>
+  accounting: `<ul><li>Receivables accrual entries: standard remittance DR Remittance, CR Confirmation; clearing DR Cash, DR Bank Charges, CR Remittance${c('acc')}. Oracle's clearing page words this the other way round ("credits your cash account")${c('clr')}, but both journal tables debit Cash, so this course follows the tables. Details in <a href="#t--ar--ar-1h-2">AR 1H.2</a>.</li>
     <li>Factored receipt clearing: DR Cash, DR Bank Charges, CR Short Term Debt. Eliminating risk: DR Short Term Debt, CR Factoring${c('remit')}.</li></ul>`,
   flow: [
     ['Receivables', 'Receipt → remittance batch → clearing.'],

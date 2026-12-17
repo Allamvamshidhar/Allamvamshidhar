@@ -52,6 +52,8 @@ window.FFA_MANIFEST = [
   'content/ar/quiz-1F.js',
   'content/ar/1g-lockbox.js',
   'content/ar/quiz-1G.js',
+  'content/ar/1h-automatic-receipts.js',
+  'content/ar/quiz-1H.js',
   'content/ar/errors.js',
   'content/cm/errors.js',
 ];

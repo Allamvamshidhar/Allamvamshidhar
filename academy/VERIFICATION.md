@@ -357,7 +357,7 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | CE_GL_RECON_ENABLED + opt-in Exclude Reversal Journal Entries | fappp: How can I exclude reversal journal entries… | Supported |
 | Standard/factored remittance, factoring entries, Conversion Rate Type not User | faofc: Considerations for Remitting Receipts | Supported |
 | Clear Receipts Automatically, clearance method Automatic | faofc: Automatic Clearing of Receipts | Supported |
-| Direction of the standard remitted-receipt clearing entry | faofc: Automatic Clearing of Receipts says "credits cash, debits remittance"; factoring table shows DR Cash | Open: quoted as stated and flagged in the topic; recheck in the Receivables module |
+| Direction of the standard remitted-receipt clearing entry | faofc: Automatic Clearing of Receipts says "credits cash, debits remittance"; factoring table shows DR Cash | Closed in Receivables 1H: faofc Receivables Accrual Accounting Entries shows clearing as DR Cash, DR Bank Charges, CR Remittance; cm-1d-5 updated |
 | 5 errors (cm-autorecon-nothing … cm-receipts-not-auto-cleared) | Same pages | Supported |
 
 ## Cash Management 1E (transfers, ad hoc payments)
@@ -631,3 +631,26 @@ Map approved 2026-12-17 (docs/AR_TOPIC_MAP.md). Excluded by agreement: Collectio
 | Zengin format summary | fairp: Zengin Format for Japan Lockbox Processing | Supported |
 | Errors ar-lbx-xcur-reject, ar-lbx-no-source, ar-lbx-validation-fail, ar-lbx-unapplied-multi | pages above | Supported |
 | Oracle's sample data file name (contains a bank abbreviation) deliberately not reproduced | — | Privacy rule |
+
+## Receivables 1H
+
+Automatic receipts, remittance and clearing, card authorization and settlement, ISO 20022 direct debit (ar-1h-1 to 1h-4, quiz-1H with 20 questions, 8 errors). Channel Revenue Management pages (faofc 184–190) were skipped because that area is out of scope.
+
+| Claim | Source | Status |
+|---|---|---|
+| Six automatic receipt steps; lead days; larger of two minimum receipt amounts; card authorization at approval | faofc: How Automatic Receipts Are Processed | Supported |
+| Discounts, date ranges, remittance bank update conditions, document categories, Require billing location for receipts, paying customer, Receipt Confirmation Threshold Amount, per-commit options | faofc: Guidelines for Automatic Receipt Processing | Supported |
+| Approval statuses, deleting batches, Number of Receipts Rule, Receipt Maturity Date Rule | faofc: How You Approve Automatic Receipts | Supported |
+| Confirmation updates and closing invoices; no unconfirm | faofc: How You Confirm Automatic Receipts; Can I unconfirm an automatic receipt? | Supported |
+| CKAJST_REASON lookups, reversal category mappings, pain.002.001.03 and CAMT-053, unmapped receipts set to Confirmed, reconciled receipts not reversed, Reversal Status Report | faofc: ISO Rejection Code Mapping to Reversal Categories; How Automatic Receipts Are Reversed | Supported |
+| Standard vs factored remittance, factoring entries, one batch per bank account, Conversion Rate Type not User | faofc: Considerations for Remitting Receipts | Supported |
+| Remittance and clearing entries (Confirmation, Remittance, Cash, Bank Charges, Factor, Short-Term Debt) | faofc: Receivables Accrual Accounting Entries (Remittances) | Supported |
+| Wording conflict: the clearing page says clearing credits cash; both journal tables debit Cash. The course follows the tables and notes the conflict | faofc: Automatic Clearing of Receipts vs Receivables Accrual Accounting Entries | Oracle inconsistency, noted in topic |
+| Corrective actions for funds transfer errors | faofc: Corrective Actions to Funds Transfer Errors | Supported |
+| Report locations (Receivables Balances, BI Publisher); Bank Risk Report scope | faofc report overview pages | Supported |
+| Remittance FAQs (can't add, can't change bank, override settings) | faofc: three FAQ pages | Supported |
+| Authorization steps; settlement parts 1–3; grouping rules; Presenter's and Submitter's IDs merge rule; BU for tokenization | faofc: card authorization and settlement pages | Supported |
+| Tokenized card receipt method settings | faofc: How You Create Receipts for Credit Card Transactions with Tokens | Supported |
+| ISO direct debit rules; prenotification 5 days, CORE 5/2 days, B2B 1 day; payment status codes; mixed grouping only | faofc: What's ISO direct debit?; ISO 20022 pages | Supported |
+| Customer bank account steps; SEPA authorization types, versioning, 35-character creditor ID, 36-month expiry | faofc: Set Up a Customer Bank Account; How You Create and Edit a SEPA Debit Authorization | Supported |
+| Vision Group amounts and dates in examples | — | Illustrative |
