@@ -1,4 +1,6 @@
-# Receivables topic map (DRAFT, awaiting approval)
+# Receivables topic map
+
+Approved 2026-12-17. The topic list lives in `site/content/ar/module.js`.
 
 Sources (26D, public, no login):
 - Using Receivables Credit to Cash (faofc), Receivables chapters: links.tsv lines 3–326.

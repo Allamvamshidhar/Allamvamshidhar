@@ -490,3 +490,22 @@ Bank names in feature descriptions are kept only where they're part of Oracle's 
 Result: 20/20 supported.
 
 Module totals: 35 topics, 33 errors (below the 40 target; the approved scope allows this, because only fixes that Oracle's pages support are included), 71 quiz questions, 169 Q&A.
+
+# Receivables module
+
+Map approved 2026-12-17 (docs/AR_TOPIC_MAP.md). Excluded by agreement: Collections, Revenue Management (ASC 606), Channel Revenue Management, Multifund accounting.
+
+## Receivables 1A (foundations)
+
+| Claim | Source | Status |
+|---|---|---|
+| Four work areas and their tasks | fairp: Overview of Oracle Receivables | Supported |
+| Seven setups in order; remit-to required; AutoInvoice rejects with no remit-to | fairp: Simple Configuration to Operate Receivables | Supported |
+| Reference data objects and sharing; BU-specific only for customer sites and account relationships; translated lookups | fairp: Reference Data Sets in Receivables | Supported |
+| Transaction legal entity hierarchy; editable in Miscellaneous | faofc: What legal entity is assigned to a transaction? | Supported |
+| Receipt legal entity from bank account; refunds; cross-LE applications in the same BU as intercompany | fairp: What legal entity is assigned to a receipt? | Supported |
+| Event entities, classes, types | fairp: Receivables Accounting Event Model | Supported |
+| AutoAccounting defaults accepted by Create Receivables Accounting; journal categories; control account type Customer | fairp: Predefined Receivables Data in Subledger Accounting | Supported |
+| Invoice, receipt, unidentified receipt and credit memo entries; No Remittance / Directly assumption | faofc: Receivables Accrual Accounting Entries | Supported |
+| Error ar-no-remit-to | fairp seven setups page | Supported |
+| Glossary: Reference data set, AutoAccounting | fairp pages above | Supported |

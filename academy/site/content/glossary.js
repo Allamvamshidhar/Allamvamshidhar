@@ -59,5 +59,7 @@ FFA.glossary.push(
   { term: 'Payment process profile', def: 'A setup that holds everything needed to make payments: format, processing type, usage rules, transmission, grouping and reporting.', source: FFA.S('fappp', 'Check Payments') },
   { term: 'Payment method', def: 'How a payment is made: electronic (such as EFT or wire) or printed (check). Usage rules limit where it is offered.', source: FFA.S('faipp', 'Payment Methods') },
   { term: 'Bank statement', def: 'The bank\'s report of balances and transactions on an account, loaded into Cash Management and reconciled with system transactions.', source: FFA.S('faofc', 'Automatic Reconciliation') },
+  { term: 'Reference data set', def: 'A group of setup values, such as transaction types or payment terms, that can be shared across business units (the Common set) or kept to one business unit.', source: FFA.S('fairp', 'Reference Data Sets in Receivables') },
+  { term: 'AutoAccounting', def: 'Receivables setup that derives the default GL accounts for revenue, receivable, freight, tax, unearned and unbilled revenue, late charges and AutoInvoice clearing.', source: FFA.S('fairp', 'Simple Configuration to Operate Receivables') },
 );
 })();
