@@ -592,3 +592,25 @@ Map approved 2026-12-17 (docs/AR_TOPIC_MAP.md). Excluded by agreement: Collectio
 | Manual entry on failure; accounting date of workflow credit memo | faofc: When do I enter a credit memo manually?; What accounting date is assigned to the credit memo? | Supported |
 | Distribution defaults; revenue reversal rules; split term methods; worked examples (In Advance, In Arrears, installments) | faofc: How Credit Memo Distributions Are Calculated; Revenue Reversal Rules on Credit Memos; Split Term Methods on Credit Memos; Credit Memo Accounting Against the In Advance / In Arrears Invoicing Rule; Examples of Accounting for Credit Memos with Installments | Supported (summarised, Oracle tables not copied) |
 | Errors ar-adj-cant-approve, ar-adj-reject-research, ar-cm-creation-failed, ar-cm-approval-failed, ar-cm-unapply-negative | pages above | Supported |
+
+## Receivables 1F (receipts)
+
+| Claim | Source | Status |
+|---|---|---|
+| Receipt class vs method; creation methods | fairp: What's the relationship between the receipt class and receipt methods?; What creation method should a receipt class have? | Supported |
+| Remittance and clearance methods | fairp: Remittance Methods and Clearance Methods | Supported |
+| Primary bank per currency; risk elimination days; cash budget funding accounts | fairp: Remittance Bank Accounts on Receipt Methods | Supported |
+| Automatic receipt method options; grouping by payment instrument | fairp: Guidelines for Defining Automatic Receipt Methods | Supported |
+| Fund transfer error handling actions | fairp: Fund Transfer Error Handling on Automatic Receipts | Supported |
+| Application guidelines, profile option, unidentified receipts, on-account credit memo limits | faofc: Guidelines for Applying Receipts and On-Account Credit Memos | Supported |
+| Match Receipts By order, AutoApply, Exact Match Only, receipts without reference | faofc: How Recommendations for Receipt Application Are Calculated | Supported |
+| AutoMatch scoring, weights, amount weight exceptions, string handling | fairp: How AutoMatch Recommendations Are Calculated; AutoMatch Combined Weighted Thresholds; AutoMatch Amount Weight Exceptions; How AutoMatch String Handling Works | Supported |
+| Exception rules, when used, exception trends, reapply rules | fairp: Application Exception Rule Conditions and Actions; When do I use an application exception rule set?; faofc: What are exception trends?; How can I reapply a receipt applied in error? | Supported |
+| Six AutoCash rules, rule set example, selection, related accounts, partial receipts | fairp: Examples of Using Each AutoCash Rule; Example of Using an AutoCash Rule Set; How is an AutoCash rule set selected and used?; Why can't the AutoCash rule apply...; How can I use partial receipts? | Supported |
+| Application rules, worked numbers, mixed sign | fairp: Rules of the Application Rule Set; Examples of Using Application Rules; Example of Using Application Rules with Transactions with Mixed Sign Balances | Supported |
+| Receipt-to-receipt, write-offs, cross-currency settings, formula and example | faofc: Receipt-to-Receipt Applications; Write-offs and Receipts; How Cross-Currency Receipts Are Processed; Examples of Cross-Currency Receipt Applications | Supported |
+| Misc receipts, chargebacks, card chargebacks, refunds, card refund corrections, automated receipt handling | faofc: Miscellaneous Receipts; When do I create a chargeback?; What's the difference between a chargeback and a credit card chargeback?; Credit Card Chargebacks; How You Issue Manual Refunds; How Manual Credit Card Refunds Are Processed; How AutoInvoice Processes Credited Amounts | Supported |
+| Reverse/unapply/delete; reversal eligibility, categories; debit memo reversal and its accounting; blocks; Reversed Receipts Report | faofc: What's the difference between reversing...; Considerations for Reversing Receipts; Debit Memo Reversals; Why can't I reverse a receipt?; Overview of the Reversed Receipts Report | Supported |
+| Glossary: Receipt class, Receipt method, AutoCash rule set, Application exception rule set | pages above | Supported |
+| Errors ar-rcpt-cant-reverse, ar-rcpt-no-dmr, ar-rcpt-cant-unapply, ar-rcpt-unidentified, ar-refund-blocked, ar-partial-autocash | pages above | Supported |
+| Not used: "What happens if I apply a credit card refund to a receipt in a different currency?" read but only background | faofc | n/a |

@@ -48,6 +48,8 @@ window.FFA_MANIFEST = [
   'content/ar/quiz-1D.js',
   'content/ar/1e-adjustments-credits.js',
   'content/ar/quiz-1E.js',
+  'content/ar/1f-receipts.js',
+  'content/ar/quiz-1F.js',
   'content/ar/errors.js',
   'content/cm/errors.js',
 ];

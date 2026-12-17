@@ -64,5 +64,9 @@ FFA.glossary.push(
   { term: 'Customer account', def: 'The record of the terms and conditions of doing business with a party. A party can have several accounts; billing needs an account with a bill-to site.', source: FFA.S('fairp', 'Customer and Party Structure') },
   { term: 'Customer profile class', def: 'A template of credit, billing and receipt defaults assigned to customer accounts and sites. Site profiles override account profiles.', source: FFA.S('fairp', 'How You Use Customer Profile Classes') },
   { term: 'Paying relationship', def: 'A rule on a customer hierarchy that lets parties pay each other\'s transactions: Pay Any or Pay Below.', source: FFA.S('fairp', 'Customer Hierarchies and Paying Relationships') },
+  { term: 'Receipt class', def: 'Sets how receipts are processed: manual or automatic creation, remittance method, clearance method and confirmation.', source: FFA.S('fairp', "What's the relationship between the receipt class and receipt methods?") },
+  { term: 'Receipt method', def: 'Belongs to a receipt class; sets the remittance bank accounts and accounting for receipts, and automatic receipt rules.', source: FFA.S('fairp', "What's the relationship between the receipt class and receipt methods?") },
+  { term: 'AutoCash rule set', def: 'Ordered rules that apply a receipt with no usable transaction reference to a customer\'s open items.', source: FFA.S('fairp', 'Examples of Using Each AutoCash Rule') },
+  { term: 'Application exception rule set', def: 'Rules that decide how to handle over- and underpayments after automatic application: refund, on account, write-off or leave unapplied.', source: FFA.S('fairp', 'When do I use an application exception rule set?') },
 );
 })();
