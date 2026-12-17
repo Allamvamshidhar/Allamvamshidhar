@@ -26,5 +26,17 @@ FFA.qa.gl = [
   { id: 'qa-gl-008', type: 'mcq', level: 'intermediate', topic: 'gl-1b-5', tags: ['easy-to-miss'], q: 'Which journal attachments can the attachment audit track?',
     options: ['All, including those from import', 'Only those added through the user interface', 'Only URL attachments', 'Only subledger attachments'], answer: 1,
     explain: 'You can audit only GL and Subledger Accounting journal attachments added through the user interface.', source: { label: 'Journal Attachments Audit (26D)', url: D + 'journal-attachments-audit.html#u30246800' } },
+  { id: 'qa-gl-009', type: 'mcq', level: 'intermediate', topic: 'gl-1b-10', tags: ['easy-to-miss'], q: 'AutoReverse is set to Reverse and Post Automatically and journal approval is on. What happens to approval?',
+    options: ['Reversals wait for approval', 'Journals posted by the process bypass approval', 'Reversal is blocked', 'Only the original needs re-approval'], answer: 1,
+    explain: 'With Reverse and Post Automatically, journals posted by the process bypass approval.', source: { label: 'Journal Reversals (26D)', url: D + 'journal-reversals.html#s20067786' } },
+  { id: 'qa-gl-010', type: 'mcq', level: 'intermediate', topic: 'gl-1b-9', tags: ['interview'], q: 'An AutoPost criteria set uses All for ledger. Which ledgers get posted?',
+    options: ['Every ledger in the instance', 'All ledgers in the data access sets of the user who submits AutoPost', 'Only primary ledgers', 'Only the default ledger'], answer: 1,
+    explain: 'The process posts journals for all ledgers in the submitting user\'s assigned data access sets.', source: { label: 'Automatic or Manual Journal Posting (26D)', url: D + 'automatic-or-manual-journal-posting.html#s20026792' } },
+  { id: 'qa-gl-011', type: 'mcq', level: 'advanced', topic: 'gl-1b-9', tags: ['easy-to-miss'], q: 'Which opt-in feature adds Post only and Submit for approval only to the AutoPost Journals process?',
+    options: ['Enhanced Auto Post Submission Options for Journal Approvals', 'Ledger Agent', 'Journal Approval Basic Template', 'Optimized maintenance for account balances'], answer: 0,
+    explain: 'With the opt-in, AutoPost gets a Submission Option parameter: Submit for approval and post (default), Post only, Submit for approval only.', source: { label: 'How can I run the AutoPost process? (26D)', url: D + 'how-can-i-run-the-autopost-process.html#s20026787' } },
+  { id: 'qa-gl-012', type: 'mcq', level: 'intermediate', topic: 'gl-1b-8', tags: ['interview'], q: 'Which list builder routes to a fixed set of named users such as a "Finance Group"?',
+    options: ['Supervisory', 'Job Level', 'Approval Group', 'Position'], answer: 2,
+    explain: 'An approval group is a static predefined set of users configured to act on a task.', source: { label: 'Considerations for Defining Journal Approval Rules (26D)', url: D + 'considerations-for-defining-journal-approval-rules.html#s20030743' } },
 ];
 })();

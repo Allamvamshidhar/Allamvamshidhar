@@ -41,3 +41,11 @@ _Phase (e) will record 20 random facts checked against their sources._
 | Freeze Journals values Yes / Partial - Allow Import Correction Only | Confirmed: FAUGL FAQ "How can I prevent edits to journal entries created from journal import?" |
 | Import error codes (EP, EU, EF, EC, EM, ER families) | Confirmed: FAUGL "Error Codes for Journal Import"; fixes follow the documented Correct Import Errors / Delete Import Data flow |
 | Examples' rates (83.00 INR/USD) and account 62300 Consulting | Illustrative, labelled in the text |
+
+## Section 1B part 3 (gl-1b-8 … gl-1b-13), 26D
+| Item | Status |
+|---|---|
+| Journal source approval checkbox label "Require Journal Approval" | ⚠ Unverified — field knowledge; docs say only that the source must be enabled for approval |
+| "Allocation journals aren't routed through the approval process" vs Sample Template 2 rules for the Allocations source | Ambiguous in FAUGL 26D; both shown in the topic. Re-check at gl-1b-15 |
+| Deleting unposted journals (Delete in Batch Actions) | ⚠ Unverified — field knowledge; docs read cover only "can't delete posted" |
+| Ledger options Enable journal approval, Notify when prior period journal, suspense/rounding/threshold fields | Confirmed: FAIGL 26D Specify Ledger Options example |

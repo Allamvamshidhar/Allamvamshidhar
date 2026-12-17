@@ -78,4 +78,38 @@ FFA.errors.gl.push(
     prevention: 'Freeze subledger sources on purpose so GL and subledger balances stay the same; tell users which sources are frozen.',
     topics: ['gl-1b-7', 'gl-2f-1'], sources: [{ label: 'Using General Ledger 26D › How can I prevent edits to journal entries created from journal import?', url: D + 'how-can-i-prevent-edits-to-journal-entries-created-from-journal.html#s20026786' }] },
 );
+
+const AP = (t, u) => ({ label: 'Using General Ledger 26D › ' + t, url: D + u });
+FFA.errors.gl.push(
+  { id: 'autopost-no-match', title: 'AutoPost Execution report: no batches matched the criteria',
+    cause: 'Either journal import failed so there was nothing to post, or the criteria set does not select the waiting batches.',
+    fix: ['Check whether Import Journals completed. If it failed, correct the import error first.', 'If batches are waiting, compare their ledger, source, category, period and balance type with the criteria set rows and revise the set.', 'Run AutoPost again with Generate or Run AutoPost, and check the AutoPost Execution report.'],
+    prevention: 'Use All for category and period in subledger criteria sets, and schedule AutoPost after Import Journals.',
+    topics: ['gl-1b-9'], sources: [AP('Examples of Manually Running the AutoPost Process', 'examples-of-manually-running-the-autopost-process.html#s20026791'), AP("Why didn't the AutoPost process post journal batches as expected?", 'why-didn-t-the-autopost-process-post-journal-batches-as-expected.html#s20027237')] },
+  { id: 'reverse-not-eligible', title: 'Reverse action not available or journal not reversed',
+    cause: 'The journal does not meet the reversal rules: not posted, already reversed, itself a reversal, reversal period not Open or Future Enterable, frozen subledger source, a replicated reporting currency journal, or the matching secondary ledger journal is not posted.',
+    fix: ['On Manage Journals, read the Reversible Detail column for the reason.', 'Fix that condition (for example open the reversal period or post the secondary ledger journal), then reverse again.', 'For a replicated reporting currency journal, reverse the source journal instead.'],
+    prevention: 'Open next period before running reversals; turn on reversal synchronization for secondary ledgers.',
+    topics: ['gl-1b-10'], sources: [AP('When does a journal become reversible?', 'when-does-a-journal-become-reversible.html#s20068489')] },
+  { id: 'autoreverse-skipped', title: 'AutoReverse did not reverse an accrual',
+    cause: "The journal's category is not set to Reverse Automatically or Reverse and Post Automatically in the reversal criteria set assigned to the ledger, or the journal isn't reversible.",
+    fix: ['Check the criteria set assigned in Specify Ledger Options and the category row.', 'Reverse this journal manually, or fix the category setting and rerun AutoReverse Journals.'],
+    prevention: 'Review the reversal criteria set whenever you add a journal category.',
+    topics: ['gl-1b-10'], sources: [AP('Journal Reversals', 'journal-reversals.html#s20067786')] },
+  { id: 'approval-subledger-stuck', title: 'Subledger journals stuck in approval',
+    cause: 'Journal approval was enabled for a subledger journal source. Oracle cautions that unapproved subledger journals can get stuck in approval.',
+    fix: ['Approve or reject the waiting batches so they move on.', 'Turn approval off for subledger journal sources; approve those transactions in the subledgers.'],
+    prevention: 'Enable approval only for GL-originated sources such as Manual, Spreadsheet and AutoCopy.',
+    topics: ['gl-1b-8'], sources: [AP('Considerations for Defining Journal Approval Rules', 'considerations-for-defining-journal-approval-rules.html#s20030743')] },
+  { id: 'approval-self-approve', title: 'Submitter can approve their own journal',
+    cause: 'The approval list includes the submitter and Skip creator for Approval List is not selected.',
+    fix: ['In the Worklist application configuration for the journal approval task, select Skip creator for Approval List.'],
+    prevention: 'Include self-approval checks in approval rule testing before go-live.',
+    topics: ['gl-1b-8'], sources: [AP('Considerations for Defining Journal Approval Rules', 'considerations-for-defining-journal-approval-rules.html#s20030743')] },
+  { id: 'secondary-period-not-open', title: 'Posting fails: secondary ledger standard period not open',
+    cause: 'The secondary ledger uses a different calendar. Journals copy to its standard period with the same accounting date, and that period is not open (only adjusting periods are).',
+    fix: ['Open the standard period in the secondary ledger.', 'Post again. If the secondary journal must sit in an adjusting period, change its period manually.'],
+    prevention: 'Keep standard periods open in secondary ledgers while year-end adjustments are posted in the primary.',
+    topics: ['gl-1b-12'], sources: [AP('How Journals Are Copied from Primary to Secondary Ledgers When Accounting Calendars Are Different', 'how-journals-are-copied-from-primary-to-secondary-ledgers-when.html#s20079042')] },
+);
 })();
