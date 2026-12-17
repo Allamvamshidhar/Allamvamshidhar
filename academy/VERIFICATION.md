@@ -859,3 +859,15 @@ Payment data security (ar-2g-1, quiz-2G with 8 questions, 2 errors).
 | Encryption, masking, PII removal | fairp: Options for System Security; Enable Encryption...; Removal of PII | Supported (taught in AP 2G.6 from the same Payments content; linked) |
 
 Notes: skipped the My Oracle Support note on certified data centers and gateways (login required). The PCI DSS version number is not stated in the course, as it changes over time.
+
+## Receivables 2H
+
+Bills receivable setup (ar-2h-1, quiz-2H with 8 questions, 2 errors).
+
+| Claim | Source | Status |
+|---|---|---|
+| System options for bills receivable | fairp: Enable System Options for Bills Receivable | Supported |
+| Creation receipt method: grouping rules, maturity rule, inherit numbers, lead days, min/max | fairp: Create a Bills Receivable Creation Receipt Method | Supported (example re-based to AED; Oracle's uses USD 1000/900) |
+| Drawee sites, receipt method assignment, eligibility, drawee bank account inheritance | fairp: Prepare Transactions for Bills Receivable Batches; How can I create a customer drawee? | Supported |
+| Remittance receipt method and remittance bank account fields | fairp remittance pages | Supported |
+| Signed/unsigned, issued by drawee, late charges | fairp FAQs | Supported |
