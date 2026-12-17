@@ -1,0 +1,15 @@
+// Section quiz for FA 1A.
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src });
+FFA.quizzes['fa/1A'] = [
+  Q('q-fa-1a-001', 'fa-1a-1', 'basic', 'Which Payables process sends invoice line distributions to Assets?', ['Create Accounting', 'Create Mass Additions for Assets', 'Interface Assets', 'Post Mass Additions'], 1, 'Project Costing uses Interface Assets instead.', 'faalm', 'Overview of Asset Lifecycle Management'),
+  Q('q-fa-1a-002', 'fa-1a-1', 'basic', 'Can one asset have a different cost in its tax book than in its corporate book?', ['No, cost is shared', 'Yes, books are independent', 'Only for leased assets', 'Only after revaluation'], 1, 'Each book has its own rules, accounts and calendar.', 'faias', 'Guidelines for Creating or Modifying Asset Books'),
+  Q('q-fa-1a-003', 'fa-1a-1', 'intermediate', 'Which statuses does the Additions infotile use for transactions needing action?', ['Draft, Approved, Posted', 'Incomplete, Exceptions, Ready to Post', 'New, Queued, Done', 'Open, Closed, Error'], 1, 'Then click Post All.', 'faalm', 'Overview of Using the Assets Landing Page'),
+  Q('q-fa-1a-004', 'fa-1a-1', 'intermediate', 'Project Costing builds Vision US\'s new warehouse. Where should the CIP asset be created?', ['In Assets as CIP as well', 'In Project Costing only; capitalized lines go to Assets', 'In Payables', 'In General Ledger'], 1, 'Don\'t create the same CIP asset in Assets.', 'faalm', 'Overview of Asset Lifecycle Management', 'Vision US is building a warehouse.'),
+  Q('q-fa-1a-005', 'fa-1a-2', 'basic', 'What does the Assets addition journal credit?', ['Accounts Payable Liability', 'Asset Clearing', 'Asset Cost', 'Accumulated Depreciation'], 1, 'DR Asset Cost, CR Asset Clearing; Payables debited clearing.', 'faalm', 'Review Journal Entries for Addition Transactions'),
+  Q('q-fa-1a-006', 'fa-1a-2', 'intermediate', 'You want estimated retirement gains without sending anything to GL. Which Accounting Mode?', ['Final', 'Draft', 'Final Post', 'Online'], 1, 'Transfer and Post both No.', 'faalm', 'Run the Create Accounting for Assets Process'),
+  Q('q-fa-1a-007', 'fa-1a-2', 'advanced', 'An asset placed in service last year is entered this year. What extra line appears in the Assets journal?', ['A Payables reversal', 'Depreciation Expense (Adjustment) for the missed periods', 'A clearing write-off', 'Nothing extra'], 1, 'Catch-up depreciation is booked in the period of entry.', 'faalm', 'Review Journal Entries for Addition Transactions', 'Vision US entered a server a year late.'),
+  Q('q-fa-1a-008', 'fa-1a-2', 'advanced', 'After running depreciation you adjust one asset. What happens?', ['The adjustment is rejected', 'Depreciation for that asset is rolled back', 'The period closes', 'All assets are rolled back'], 1, 'Run depreciation again, then close.', 'faalm', 'How can I execute additional transactions after processing depreciation?'),
+];
+})();

@@ -79,5 +79,7 @@ FFA.glossary.push(
   { term:'Transaction source', def:'Manual or Imported setup that controls transaction numbering and defaults, and AutoInvoice options for imported lines.', source: FFA.S('fairp','Guidelines for Transaction Numbering') },
   { term:'Memo line', def:'A non-inventory line item, such as a service charge, used on invoices, debit memos, on-account credits and chargebacks.', source: FFA.S('fairp','When do I use memo lines?') },
   { term:'Remit-to address', def:'The address customers send payments to; defaulted to bill-to sites by country, state and postal code.', source: FFA.S('fairp','How can I use remit-to addresses?') },
+  { term: 'Asset book', def: 'A set of assets with its own depreciation rules, accounts and calendar. One asset can sit in a corporate book and a tax book with different cost and rules.', source: FFA.S('faias', 'Guidelines for Creating or Modifying Asset Books') },
+  { term: 'Mass addition', def: 'A source line sent to Assets from Payables, Project Costing or Receiving. It waits outside the main asset tables until you review it and post it as an asset.', source: FFA.S('faalm', 'Mass Additions') },
 );
 })();

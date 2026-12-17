@@ -932,3 +932,12 @@ Notes:
 | 20 | ar-1g-1 | Duplicate numbers in a lockbox: Unapplied or Unidentified | Why are there duplicate transactions in a lockbox? | Supported |
 
 `sources/index.json` was regenerated (293 topics with sources).
+
+## Fixed Assets 1A
+
+Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were added to `sources/fetch.sh` and given links.tsv files.
+
+- The addition journal example uses Oracle's own figures (cost 4,000, straight-line, four years, 250 per quarterly period, 1,250 catch-up). Only the company name was changed to Vision US.
+- Oracle's Create Accounting example shows only Draft mode. Final as the default comes from Using Subledger Accounting (How You Submit Accounting Process).
+- The Using Assets page titled "Subledger Accounting Rules" covers only book-transfer intercompany accounts, so it is used in 1E.2, not here.
+- No 1A errors: neither page documents an error with a fix.

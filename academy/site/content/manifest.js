@@ -87,4 +87,7 @@ window.FFA_MANIFEST = [
   'content/ar/errors.js',
   'content/ar/qa.js',
   'content/cm/errors.js',
+  'content/fa/module.js',
+  'content/fa/1a-foundations.js',
+  'content/fa/quiz-1A.js',
 ];
