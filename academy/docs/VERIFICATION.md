@@ -9,3 +9,9 @@
 - Sources: faalm a76–a80 (26D). Oracle's mass copy example (14,000 + 1,000) is used with Vision US as the company; the figures are Oracle's.
 - The line linking the book-to-tax NBV difference to deferred depreciation ties to 1D.2 ("Deferred Depreciation").
 - No errors added: the pages describe failure output but give no specific Oracle error-and-fix pairs beyond the gotchas.
+
+## Fixed Assets 1G (Retirements)
+- Sources: faalm a178–a194 (26D).
+- "Review Journal Entries for Retirement Transactions": the 26D example is internally inconsistent. The text says accumulated depreciation is debited 2,500 and the table says 2,000, and the gain/loss lines don't match the formula. The page's formula and list of entry components are used. The Vision India figures are an illustration worked from that formula, labelled as such.
+- The reinstatement example (4,000 / 500 / 250 / 2,750 / 2,000) is consistent and is quoted as Oracle's.
+- Error fa-massret-error comes from step 9 of "Perform a Mass Cost Retirement".
