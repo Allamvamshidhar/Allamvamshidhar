@@ -224,3 +224,11 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - The escheatment accounting table is Oracle's, for Offset Segments None and Account for Payment at issue and clearing. The topic says so.
 - The 1F.11 example (automatic void after an L2 rejection) relies on the Disbursement Acknowledgment Automatic Voiding Option. The outcome depends on how that option is set.
 - AP errors: 32. Quiz 1F: 20.
+
+## AP 1G and 1H — Accounting; period close and reconciliation (ap-1g-1 to 1g-3, ap-1h-1 to 1h-3, quizzes 1G and 1H, 4 errors)
+
+- Sources: FAPPP (How Invoices and Payments Are Accounted, Variance Accounts, perpetual vs period-end accrual FAQ, missing conversion rates, cross-currency accounting, Considerations for Closing a Payables Period, cancel unsubmitted invoices, Period Close Exceptions, Unaccounted Transactions and Sweep, Prepare Payables to GL Reconciliation, reconciliation report considerations and overview, Trial Balance, Posted Invoice and Payment Registers, Open Items Revaluation) and FAIPP (Guidelines for Payment Accounting Options).
+- The Oracle sources name the period-end accrual process differently: "Create Period End Accruals" on Variance Accounts and "Create Uninvoiced Receipt Accruals" in the FAQ. The topic uses the FAQ's name, which is the one it cites.
+- The 1G.3 Vision US choice is labelled illustrative.
+- ap-1h-2 links to GL 1C.11 (gl-1c-11) for the GL side of the reconciliation.
+- AP errors: 36.
