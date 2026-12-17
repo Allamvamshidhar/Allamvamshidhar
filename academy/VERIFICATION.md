@@ -196,3 +196,11 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - Payables Agent: FAPPP 26D gives only an overview and points to "Detailed Adoption Guidance: Payables Agent", which isn't in the Help Center books used here. No setup steps are described.
 - The IDR setup page mentions an error that points to a My Oracle Support note. Per the brief (login required), it isn't used.
 - Quiz 1C: 21 questions. Errors: 9 new doc-backed entries (14 for AP so far). Fix steps that go beyond the cited page are kept to direct consequences of it.
+
+## AP 1D — Validation and holds (ap-1d-1 to 1d-5, quiz-1D, 6 errors)
+
+- Sources: FAPPP (validation, tolerances, PO quantity tolerance, price-correction weighted average, Types of Holds, Holds and Releases, How Invoice Holds Work, user-defined holds, tax calculation holds, Fix an Account Hold, hold routing, consolidated notifications, Matching Hold Detail Report) and FAIPP (Setting Up Tolerance Validation for PO Quantity).
+- The Types of Holds tables come out garbled in PDF text extraction. Only hold names, the hold family and the accounting/manual-release flags that read clearly are used; per-hold fix text is generalized.
+- The tolerance example (5% received: 105 passes, 106 holds) is worked out from Oracle's definition, not quoted from it.
+- "Fix an Account Hold" is the TOC title of the page whose URL slug is how-can-i-fix-the-accounting-hold-error.
+- AP errors: 20 so far.
