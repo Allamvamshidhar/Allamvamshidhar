@@ -68,5 +68,7 @@ FFA.glossary.push(
   { term: 'Receipt method', def: 'Belongs to a receipt class; sets the remittance bank accounts and accounting for receipts, and automatic receipt rules.', source: FFA.S('fairp', "What's the relationship between the receipt class and receipt methods?") },
   { term: 'AutoCash rule set', def: 'Ordered rules that apply a receipt with no usable transaction reference to a customer\'s open items.', source: FFA.S('fairp', 'Examples of Using Each AutoCash Rule') },
   { term: 'Application exception rule set', def: 'Rules that decide how to handle over- and underpayments after automatic application: refund, on account, write-off or leave unapplied.', source: FFA.S('fairp', 'When do I use an application exception rule set?') },
+  { term:'Balance forward bill', def:'One bill per billing cycle that carries forward the previous balance and lists the period\'s transactions and payments; the cycle is attached to payment terms.', source: FFA.S('fairp','Overview of Balance Forward Billing') },
+  { term:'Statement cycle', def:'Interval and dates on which Receivables prints customer statements; assigned on customer account and site profiles.', source: FFA.S('fairp','How You Use Statement Cycles') },
 );
 })();

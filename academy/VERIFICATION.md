@@ -654,3 +654,29 @@ Automatic receipts, remittance and clearing, card authorization and settlement, 
 | ISO direct debit rules; prenotification 5 days, CORE 5/2 days, B2B 1 day; payment status codes; mixed grouping only | faofc: What's ISO direct debit?; ISO 20022 pages | Supported |
 | Customer bank account steps; SEPA authorization types, versioning, 35-character creditor ID, 36-month expiry | faofc: Set Up a Customer Bank Account; How You Create and Edit a SEPA Debit Authorization | Supported |
 | Vision Group amounts and dates in examples | — | Illustrative |
+
+## Receivables 1I
+
+Billing: recurring billing, consolidated billing, balance forward billing, late charges, statements (ar-1i-1 to 1i-5, quiz-1I with 20 questions, 5 errors, glossary terms Balance forward bill and Statement cycle).
+
+| Claim | Source | Status |
+|---|---|---|
+| Bill plan contents, generate process, RA_INTERFACE_LINES_ALL, grouping per customer/plan/period | faofc: Overview of Recurring Billing; How Recurring Bill Plans Generate Invoices | Supported |
+| System options, ORA_RecurringBilling source settings, Invoice type settings | faofc: How You Implement Recurring Billing | Supported |
+| Four bill plan dates and partial-period example | faofc: How You Use the Dates on a Recurring Bill Plan | Supported (example adapted to Vision India) |
+| Update rules, price-change rule, inactivation catch-up | faofc: Guidelines for Updating Recurring Bill Plans; What happens if I inactivate a bill plan? | Supported |
+| No revenue deferral on bill plans; foreign-currency rate date | faofc FAQs | Supported |
+| Consolidated billing workbook, time and fulfillment terms, exclusions | faofc: Overview of Consolidated Billing; Time-Based and Fulfillment-Based Consolidated Billing Terms | Supported |
+| Customer enablement methods and draft review caution | faofc: Enable Customer Accounts for Consolidated Billing | Supported |
+| ORA_Consolidated Invoice source, grouping and line ordering rules | faofc: Preparation for Processing Consolidated Invoices | Supported |
+| Four-step sequence, In Advance rule, master process, cycle-date timing, no prepayment or card settlement | faofc: Consolidated Invoice Processing Sequence | Supported |
+| Draft review and ad hoc invoices | faofc: Manage Draft and Ad Hoc Consolidated Billing | Supported |
+| The overview page refers to a My Oracle Support document for RMCS accounting; not used (login required) | — | Skipped per source rule |
+| Balance forward bill contents, cycles, account vs site, numbering | fairp: Overview of Balance Forward Billing; Balance Forward Billing on Customer Accounts and Sites | Supported |
+| Setup steps and Override terms | fairp: Example of Setting Up Balance Forward Billing | Supported (Oracle's sample customer name not reproduced) |
+| Selection rules, draft/accept/reject, cycle change, future drafts, email delivery | fairp balance forward pages | Supported |
+| Late charge methods, formulas, interest tiers, average daily balance | faofc late charge pages | Supported (tier example amounts from Oracle; ADB numbers are our own) |
+| Late charge documents and accounts; per-legal-entity interest invoices | faofc: Guidelines for Presenting Late Charges; Guidelines for Processing Interest Invoice Late Charges by Legal Entity | Supported |
+| Profile settings, exemption transaction type, site profile option | faofc: Example of Setting Up a Late Charge Policy | Supported |
+| Late charges missing: non-positive balance, no currency charge | faofc: Why didn't late charges appear on transactions? | Supported |
+| Statement setup, cycles, skipped dates, statement site, unapplied receipts, cross-site receipts, execution report | fairp and faofc statement pages | Supported |
