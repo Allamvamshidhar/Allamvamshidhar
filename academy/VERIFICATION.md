@@ -76,3 +76,10 @@ _Phase (e) will record 20 random facts checked against their sources._
 - Skipped (login): "How to Achieve Cash Basis Accounting" white paper on Cloud Customer Connect, referenced by faups; not read.
 - "Description Rules" cited only for the component's role; its page detail not used.
 - sla-invalid-account cause wording ("disabled or breaks a cross-validation rule") is ⚠ Unverified — field knowledge; the documented part is end-dated/alternate/invalid account behaviour.
+
+## 1H Inquiry and reporting, 1I Average balances
+- Confirmed (closes open item from 1B.14–17): a GL balances cube is created for each new unique chart of accounts + accounting calendar combination (faigl "Overview of Oracle General Ledger Balances Cubes"). Glossary term already states this.
+- Cited by page purpose only, detail not read: faugl "Add Formulas to a Financial Reporting Report", "Set User and Grid Points of View for a Financial Reporting Report", "Schedule Financial Reporting Reports".
+- Smart View glossary term re-cited to faugl "Overview of Smart View".
+- Not used: the Oracle Smart View for Office user's guide link (EPM docs) referenced by faugl.
+- 1I: all facts from faugl Average Balance Processing chapter; reports from "Oracle General Ledger Predefined Reports".
