@@ -758,3 +758,17 @@ Notes:
 - Oracle inconsistency: the Open Items Revaluation page says Open Revalued Amount is the higher of the before and after values but then says it serves the lower market value; the Customer Balance Revaluation page says lower. The course doesn't state either rule for Open Items Revaluation.
 - Out of scope and skipped: Receivables Aging by General Ledger Account and Multifund Accounting Report; table-level pages (How Transaction/Payment Activities are Stored) are technical.
 - Bad debt example amounts are illustrative arithmetic from the documented rule.
+
+## Receivables 2A
+
+System options, activities and document sequencing (ar-2a-1 to 2a-2, quiz-2A with 14 questions, 4 errors, glossary term Receivables activity).
+
+| Claim | Source | Status |
+|---|---|---|
+| Salesperson, header rounding (irreversible), printed transactions, discount options | fairp: Guidelines for Receivables System Option Settings | Supported |
+| Header rounding example (7.93 vs 7.92) | fairp: Example of Header Level Rounding | Supported (Oracle's figures, sample company name not reproduced) |
+| Log levels, tuning segments, memory, posting cycle, deletion, AutoApply days, exception activities, bill-to for receipts, gain/loss vs rounding accounts | fairp system option FAQs and pages | Supported |
+| Activity types and one-active rules; GL Account Source; Tax Rate Code Source | fairp: Receivables Activity Types; GL Account Source; Tax Rate Code Source | Supported |
+| Sequencing setup, number timing, chronological order, AutoInvoice Reject/Adjust, no sharing across ledgers | fairp sequencing pages | Supported |
+
+Notes: tuning segment guidance refers to database indexes; the course mentions the field only, as technical detail is out of scope.

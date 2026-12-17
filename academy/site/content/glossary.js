@@ -74,5 +74,6 @@ FFA.glossary.push(
   { term:'Drawee', def:'The customer who accepts a bill receivable and repays it at maturity; only customer bill-to sites can be drawees.', source: FFA.S('faofc',"What's a drawee?") },
   { term:'Credit case folder', def:'The record a credit analyst uses for one credit review: customer data, data points, score, recommendations and approval.', source: FFA.S('faofc','Components of a Credit Case Folder') },
   { term:'Scoring model', def:'Credit Management definition of data points, value ranges, scores and weights used to calculate a customer credit score.', source: FFA.S('fairp','Create a Scoring Model') },
+  { term:'Receivables activity', def:'Setup record that supplies default accounting for Receivables events other than transactions and receipts, such as adjustments, write-offs, refunds and discounts.', source: FFA.S('fairp','Receivables Activity Types') },
 );
 })();
