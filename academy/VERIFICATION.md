@@ -827,3 +827,22 @@ Receipt sources, batch numbering and shared service model (ar-2e-1, quiz-2E with
 | Receipt sources only for batches; Automatic Receipts source used by processes | fairp: Where are receipt sources used? | Supported |
 | Batch Number Starts After increments | fairp: How does automatic batch numbering work? | Supported |
 | Servicing/client BUs, business functions, same ledger, supported receipt methods, cross-BU options | fairp: Create a Shared Service Model in Receivables | Supported |
+
+## Receivables 2F
+
+Funds capture setup (ar-2f-1 to 2f-2, quiz-2F with 12 questions, 4 errors).
+
+| Claim | Source | Status |
+|---|---|---|
+| Gateway vs processor, payment system definition, accounts, masking, offline files still need setup | fairp: How You Set Up a Payment System | Supported |
+| Up to three transmission configurations per account | fairp: Payment System Accounts; Funds Capture Process Profiles | Supported |
+| Business-unit connections, payment-system-level default, tokenization prerequisite | fairp: multiple business units page and FAQ | Supported |
+| Credential import, master key, tokenization export/import, transmission test messages | fairp pages | Supported |
+| Cloning: wallet and transmission updates, end date doesn't stop use | fairp: Considerations for Environment Cloning | Supported |
+| Profile sections, grouping, external settlement, routing rules, reevaluation, codes, online verification | fairp define funds capture pages and FAQs | Supported |
+
+Notes:
+- Skipped (login required): the My Oracle Support documents the cloning page refers to for wallet migration steps and environment refresh.
+- Formats, validations, transmission protocols, PGP and Analytics Publisher templates are taught in AP 2G.3–2G.4 (same content in faipp) and linked rather than repeated.
+- The gateway vendor named in the multiple business unit pages is not named in the course; PayPal preconfigured attributes are not reproduced.
+- Settlement grouping example re-dated and re-based on Vision US; grouping logic unchanged.
