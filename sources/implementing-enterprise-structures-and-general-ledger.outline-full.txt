@@ -1,0 +1,642 @@
+ Implementing Enterprise Structures and General Ledger |p 1
+  Get Help |p 9
+  Enterprise Structures Introduction |p 11
+    Overview of Enterprise Structures |p 11
+    Enterprise Structures Business Process Model |p 14
+    Guidelines for Configuring Global Enterprises |p 16
+    Model Your Enterprise Management Structure |p 17
+    Overview of Diagnostic Tests for Enterprise Structures Setup |p 21
+    Enterprise Structures Setup Report |p 21
+    Setup Data Import and Export for Oracle Fusion Financials |p 22
+    Initial Configuration |p 27
+      How You Establish Enterprise Structures Using the Enterprise Structures Configurator |p 27
+      How You Roll Back an Enterprise Structure Configuration |p 29
+      Design an Enterprise Configuration |p 30
+      FAQs for Initial Configuration |p 31
+        What happens if I don't use the Enterprise Structures Configurator to set up my enterprise structures? |p 31
+        What's an ultimate holding company? |p 32
+        What's the default reference data set? |p 32
+        What happens if I override the set assignment? |p 32
+        When do I create or edit ISO languages? |p 32
+        Can I add or edit time zones? |p 32
+  Reference Data Sharing |p 33
+    Reference Data Sharing |p 33
+    Reference Data Sets |p 33
+    Reference Data Sets and Sharing Methods |p 34
+    How Business Units Work with Reference Data Sets |p 36
+    How You Create Reference Data Sets in the Enterprise Structures Configurator |p 39
+    Assignment of Reference Data Sets to Reference Objects |p 39
+    Items and Supplier Site Reference Data Sharing |p 40
+    FAQs for Reference Data Sharing |p 41
+      What reference data objects can be shared across business units? |p 41
+      What reference data objects can be shared across asset books? |p 43
+      What reference data objects can be shared across cost organizations? |p 44
+      What reference data objects can be shared across project units? |p 44
+  Enterprise |p 47
+    Define Enterprises |p 47
+    Enterprise Information for Non-HCM Users |p 47
+    Manage Locations |p 47
+      Locations |p 47
+      FAQs for Locations |p 49
+        Why can't I see my location in the search results? |p 49
+        What happens if I select a geographic hierarchy node when I create or edit a location? |p 49
+        What happens if I select an inventory organization when I am creating or editing a location? |p 49
+        What happens if I inactivate a location? |p 50
+        How can I associate a location with an inventory organization? |p 50
+    Legal Jurisdictions and Authorities |p 50
+      Overview of Legal Jurisdiction and Authorities |p 50
+      Jurisdictions |p 50
+      Legal Authorities |p 51
+      Create Legal Jurisdictions, Addresses and Authorities |p 51
+  Geographies |p 55
+    Overview of Geographies |p 55
+  Legal Entities |p 57
+    Overview |p 57
+    Model Legal Entities |p 58
+    How You Create Legal Entities in the Enterprise Structures Configurator |p 61
+    Create Legal Entities, Registrations, and Reporting Units |p 63
+    How Legal Employers Work with Payroll Statutory Units and Tax Reporting Units |p 65
+    Party Tax Profiles |p 65
+    Considerations for Specifying First-Party Tax Profile Options |p 67
+    Plan Legal Reporting Units |p 69
+    FAQs for Legal Entities |p 69
+      What's a legal employer? |p 69
+      What's a payroll statutory unit? |p 70
+      When does a party tax profile get created for a legal entity? |p 70
+  Financial Structures |p 71
+    Overview |p 71
+    Rapid Implementation |p 71
+      Overview of Enterprise Structures Rapid Implementation |p 71
+      Create Chart of Accounts, Ledger, Legal Entities, and Business Units in Spreadsheets |p 72
+      How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets |p 76
+      Centralized Management of Chart of Accounts Configurations |p 86
+      How to Manage Value Set Values and Hierarchies |p 88
+    Chart of Accounts |p 91
+      Overview of Key Flexfields |p 91
+      Considerations for Planning Key Flexfields |p 96
+      Essbase Character and Word Limitations |p 97
+      Chart of Accounts |p 102
+      Thick Versus Thin General Ledger |p 103
+      Chart of Accounts Components |p 105
+      Segment Rules and Account Rules for Chart of Accounts Mapping |p 108
+      Overview of the Chart of Accounts Mapping Page |p 109
+      Create a Mapping with Multiple Source Segments |p 110
+      How Chart of Accounts Mapping Segment Rules Import Data Is Processed |p 110
+      FAQs for Chart of Accounts |p 114
+        How can I use future accounting segments? |p 114
+        What's the difference between mapping with segment rules and mapping with account rules? |p 114
+        When do account rules override segment rules in a chart of accounts mapping? |p 114
+    Value Sets |p 115
+      Value Sets for Charts of Accounts |p 115
+      Create a Value Set for Your Chart of Accounts |p 117
+      Considerations for Enabling Key Flexfield Segments for Business Intelligence |p 118
+      Configure Chart of Account Segments for Business Intelligence |p 119
+      FAQs for Value Sets |p 121
+        What happens if you use average balances and create a segment value? |p 121
+    Chart of Accounts Structures and Instances |p 121
+      Example of One Chart of Accounts Structure with Many Instances |p 121
+      Create a Chart of Accounts Structure and Instance |p 122
+      Overview of Balancing Segments |p 125
+      Considerations for Multiple Balancing Segments |p 126
+      Example of Using Multiple Balancing Segments |p 127
+    Flexfield Deployment |p 129
+      Overview of Flexfield Deployment |p 129
+      How Flexfield Deployment Status is Calculated |p 131
+      How Deploying a Flexfield-Enabled Sandbox Works with Mainline Metadata |p 132
+      Considerations for Deploying a Descriptive Flexfield to a Sandbox |p 134
+    General Ledger Security |p 134
+      Overview of General Ledger Security |p 134
+      Overview of Data Access Set Security |p 135
+        Examples of Data Access Set Security |p 136
+      Overview of Segment Value Security |p 137
+      Key Steps for Configuring Chart of Accounts Segment Value Security |p 139
+        Select Business Functions That Enforce Segment Value Security |p 139
+        Enable Security for a Value Set |p 140
+        Deploy the Accounting Flexfield and Publish Account Hierarchies |p 141
+        Open the Manage Segment Value Security Rules Spreadsheet |p 142
+      Using the Manage Segment Value Security Rules Spreadsheet |p 143
+        Create Rules |p 143
+        Create Rule Assignments |p 148
+        Edit Rules and Rule Assignments |p 151
+      Best Practices for Creating Segment Value Security Roles |p 151
+      Assign Segment Value Security Roles to Users |p 153
+      Examples of Generic User Rule Assignments for Segment Value Security |p 153
+        Rule Assignments Without a Specified User Name |p 153
+        Rule Assignments Without a Specified Business Function |p 154
+        Rule Assignments Without a Specified Security Context |p 155
+      Using Export and Import Services with Segment Value Security by Business Functions Configurations |p 156
+      Enforcement of Segment Value Security by Business Function |p 156
+        Journal Entry |p 158
+        Standard Reports |p 161
+        Account Monitor Inquiries |p 163
+        Smart View Inquiries |p 164
+      Special Considerations for Segment Value Security |p 166
+        Back-End Processes |p 166
+        Setup Tasks |p 167
+        Oracle Transactional Business Intelligence Reporting |p 167
+        Features Without a Data Security Context |p 168
+        Multiple Secured Chart of Account Segments |p 169
+        Primary Balancing Segment Value Assignments to a Ledger and Its Legal Entities |p 169
+        Switching from Secured to Unsecured Modules |p 170
+      General Ledger-Specific Considerations for Segment Value Security |p 170
+        Data Access Sets |p 170
+          Using Primary Balancing Segment Value-Based Data Access Sets with a Secured Primary Balancing Segment |p 171
+          How Data Security Works When Using Primary Balancing Segment Value-Based Data Access Sets with a Secured Primary Balancing Segment |p 172
+          Example of Primary Balancing Segment Value Access for Features Directly Based on Balances Cubes |p 172
+          Example of Primary Balancing Segment Value Access for Features Not Based on Balances Cubes |p 174
+          Read-Only Data Access Sets with Segment Value Security |p 174
+        Reporting on General Ledger Balances Cubes Reports with Account Hierarchies |p 174
+          Segment Value Security Rules Based on Account Hierarchies |p 175
+          Considerations When Using Parent Account References in Hierarchical Rules for Balances Cubes |p 177
+        Journal Approval |p 177
+        Back-End Processes That Generate Journals or Update Balances |p 178
+        Feature Setups |p 178
+      Assets-Specific Considerations for Segment Value Security |p 179
+        Segment Value Security by Business Function for Oracle Assets |p 179
+        Segment Value Security Enforcement in Assets Transactions |p 180
+        Example of Segment Value Security by Business Function |p 181
+        Example of Accounting in Oracle Assets |p 182
+        Example of Reports in Oracle Assets |p 182
+      Intercompany-Specific Considerations for Segment Value Security |p 182
+      Payables-Specific Considerations for Segment Value Security |p 184
+        Enforcing Segment Value Security by Business Function in Payables |p 185
+        Examples of Enforcing Segment Value Security While Creating or Processing Payables Invoices |p 185
+        Examples of Enforcing Segment Value Security While Viewing Payables Invoice Lines |p 188
+      Receivables-Specific Considerations for Segment Value Security |p 189
+      Subledger Accounting-Specific Considerations for Segment Value Security |p 193
+        Segment Value Security by Business Function Implementation in Subledger Accounting |p 194
+      How You Segregate Import Journals Access from FBDI Import for Journals Access |p 198
+      FAQs for General Ledger Security |p 200
+        What happens when changes are made to an account hierarchy that's referenced in segment value security rules? |p 200
+        When does security take effect on chart of accounts value sets for balances cubes? |p 201
+        How can I secure the data in GL balances cubes? |p 201
+    Cross-Validations |p 201
+      Overview of Cross-Validation Rules and Combination Sets |p 201
+    Cross-Validation Rules |p 202
+      Overview of Cross-Validation Rules in General Ledger |p 202
+      Cross-Validation Rules |p 203
+      Considerations for Cross-Validation Rules |p 205
+      Overview of Rules Tab on Manage Cross-Validations Page |p 206
+      How Cross-Validation Rules Import Data Is Processed |p 207
+      Manage Cross-Validation Rules Import |p 211
+      Cross-Validation Rules Spreadsheet |p 211
+      Create Cross-Validation Rules in a Spreadsheet |p 214
+      View Cross-Validation Rules |p 217
+      Edit a Cross-Validation Rule |p 218
+      How Cross-Validation Rule Violations Are Managed |p 220
+    Cross-Validation Combination Sets |p 222
+      Overview of Cross-Validation Combination Sets in General Ledger |p 222
+      Types of Combination Sets |p 222
+      Statuses of Combination Sets |p 223
+      Create a Combination Set |p 224
+      Examples of How Combination Sets Work |p 224
+      How Cross-Validation Combinations Import Data Is Processed |p 226
+      Using Increment Mode When Uploading Combinations |p 231
+      Using Replace Mode When Uploading Combinations |p 232
+      Download Unprocessed Combinations |p 233
+      View Combinations for a Combination Set |p 233
+      Validate an Account Combination |p 234
+      How Cross-Validation Combination Set Violations Are Managed |p 235
+    Related Value Sets |p 237
+      Chart of Accounts Segments Dependency Management Using Related Value Sets |p 237
+      How to Create Related Value Sets for a Chart of Accounts |p 238
+    Account Hierarchies |p 243
+      Overview of Trees |p 243
+      Account Hierarchy Trees |p 244
+      Considerations for Using Account Hierarchies |p 245
+      How Segment Value and Hierarchy Import Data Is Processed |p 245
+      Segment Values and Hierarchies Interface Tables |p 247
+      Account Hierarchy User-Defined Sort Order Using File-Based Data Import |p 250
+      Considerations for Hierarchy Member Names in Financial Reporting and Allocations |p 255
+      Considerations for Initial Publishing of Account Hierarchies |p 256
+      Create an Initial Configuration of an Account Hierarchy |p 257
+      Overview of Account Hierarchy Maintenance |p 258
+      Maintenance Hierarchies |p 258
+      Example of Hierarchy Maintenance |p 259
+      Hierarchies for Cross Validations, Revaluations, and Chart of Accounts Mapping |p 260
+      Publish an Account Hierarchy |p 260
+      FAQs for Account Hierarchies |p 261
+        How can I manage and review account hierarchies? |p 261
+        When do I manually submit row and column flattening for tree versions? |p 261
+      Manage Tree Structures |p 262
+        Tree Structures |p 262
+        Guidelines for Defining the Tree Structure |p 262
+        Guidelines for Managing Tree Structures |p 262
+        Tree Structure Audit Results |p 263
+        Guidelines for Specifying Data Sources for Tree Structures |p 266
+        Guidelines for Improving the Performance of a Tree Structure |p 267
+      Manage Tree Labels |p 268
+        Tree Labels |p 268
+      Manage Trees and Tree Versions |p 268
+        Guidelines for Managing Trees and Tree Versions |p 268
+        Tree Version Audit Results |p 269
+        How Trees and Data Sources Work Together |p 272
+        Tree Nodes |p 273
+    Account Combinations |p 273
+      Overview of Account Combinations |p 273
+      Create an Account Combination |p 274
+      How Account Combination Import Data Is Processed |p 275
+      Account Aliases |p 277
+      Enter a GL Account Alias |p 278
+      Correct Misclassified Accounts |p 279
+      FAQs for Account Combinations |p 282
+        What happens when I run the Inherit Segment Value Attributes process? |p 282
+    Accounting Calendars |p 283
+      Accounting Calendar Options |p 283
+      How Accounting Calendars Are Validated |p 285
+      FAQs for Accounting Calendars |p 286
+        How can I identify errors in my accounting calendar? |p 286
+        What's the difference between calendar and fiscal period naming? |p 286
+        When do I update an existing calendar? |p 286
+        What happens if I upgrade my calendar from Oracle E-Business Suite Release 12? |p 287
+        Can I change the period format of an existing calendar? |p 287
+    Currencies |p 288
+      Considerations for Defining Currencies |p 288
+      Euro Currency Derivation |p 288
+      FAQs for Currencies |p 289
+        When do I create or enable currencies? |p 289
+        What's the difference between precision, extended precision, and minimum accountable unit for a currency? |p 289
+        What's a statistical unit currency type? |p 289
+    Conversion Rate Types |p 289
+      Guidelines for Creating Conversion Rate Types |p 289
+      Examples of Using Conversion Rate Types in a Journal |p 292
+      FAQs for Conversion Rate Types |p 293
+        What's the difference between spot, corporate, user, and fixed rate types? |p 293
+    Daily Rates |p 293
+      Overview of GL Currency Rates Upload |p 293
+      Enter Daily Rates Using the Daily Rates Spreadsheet |p 293
+      How Daily Rate Import Data Is Processed |p 294
+      Load Daily Rates Automatically Using Web Services |p 296
+      Required Security for Loading GL Currency Rates |p 297
+      Update Currency Rates |p 297
+    Historical Rates |p 298
+      How Historical Rates Import Data Is Processed |p 298
+  Ledgers |p 301
+    Overview |p 301
+      Overview of Accounting Configuration Offerings |p 301
+      Ledgers and Subledgers |p 301
+      Primary Ledgers, Secondary Ledgers, and Reporting Currencies |p 302
+      Ledgers, Legal Entities, Balancing Segments, and Business Units |p 306
+      Create a Primary Ledger |p 309
+    Ledger Options |p 310
+      Specify Ledger Options |p 310
+      How You Require Manual Journals Balance by Entered Currency |p 313
+      How You Limit a Journal to a Single Currency |p 313
+      How You Configure the Language for Subledger Journal Descriptions |p 314
+    Legal Entity and Balancing Segment Assignment |p 314
+      Legal Entities and Primary and Secondary Ledgers |p 314
+      Assign Legal Entities and Balancing Segments |p 315
+    Legal Entity-Specific Secondary Ledgers with Controlled Replication from Primary Ledgers |p 316
+      Considerations for Using Controlled Replication from Primary Balancing Segment Values |p 317
+      Enable Replication by Primary Balancing Segment Values |p 318
+      Define Primary Balancing Segment Value Conversion Rules |p 319
+      How Journals Are Replicated by Primary Balancing Segment Values |p 320
+    Reporting Currency Balances |p 321
+      How Balances for Reporting Currencies Are Calculated |p 321
+    Accounting Configuration Review and Submission |p 324
+      Overview of Oracle General Ledger Balances Cubes |p 324
+      Dimensions for Standard Balance Cubes |p 325
+      Examples of Standard and Average Balances Cubes |p 326
+      Considerations for GL Balance Cube Dimension Values That Are Customer-Specific |p 327
+      Default Values for Standard Balance Cube Dimensions |p 329
+      Currencies and Currency Types for Balances Cubes |p 331
+      Levels and Generations in GL Balances Cubes |p 332
+      Examples of Using Dimension Values in Reporting |p 333
+      Example of Standard Balances |p 334
+      Invalid Combinations of Balance Cube Dimensions |p 339
+      GL Balance Cube Processes Run from User Interface |p 340
+      GL Balance Cube Processes Run from Scheduled Processes Work Area |p 341
+      What to Do After Environment Clone or Copy to Test |p 343
+    First Period |p 344
+      Overview of Opening First Period |p 344
+    Opening Balance Initialization for New Reporting Currencies and Secondary Ledgers |p 344
+      Defining Reporting Currencies and Secondary Ledgers for Existing Primary or Secondary Ledgers |p 344
+      Overview of Balance Initialization Process |p 346
+      Examples of Balance Initialization Conversion |p 346
+      How Initialization Period Affects Balance Initialization Process |p 346
+      How Initialization Period Works for Source and Target Ledgers with EMU Currency Relationship |p 347
+      Initialize Balances in New Reporting Currencies or Secondary Ledgers |p 348
+        Determine the Initialization Period |p 348
+        Set Up Balance Initialization |p 349
+        Assign Data Access Sets |p 350
+        Stop Journal Posting in Source Ledger |p 350
+        Open Periods in New Target Ledgers |p 350
+        Run the Create Opening Balance Journals in Reporting Currency or Secondary Ledger Process |p 350
+      Other Considerations for Balance Initialization |p 351
+        How Encumbrance Balances Are Initialized |p 352
+        How Balance Initialization Affects Retained Earnings |p 352
+        How Backdated Transactions Affect Balance Initialization |p 352
+        How Balance Initialization Works with Subledgers |p 352
+        How Balance Initialization Works with Controlled Replication |p 353
+    Clearing Accounts Reconciliation |p 353
+      Overview of Clearing Accounts Reconciliation |p 353
+      Set Up Clearing Accounts Reconciliation |p 355
+      Reconciliation Types |p 356
+      How Tolerances Work with Manual Clearing Accounts Reconciliation |p 359
+    Average Balance Processing |p 360
+      Set Up Average Balance Processing |p 360
+    FAQs for Ledgers |p 364
+      What happens if I change the cumulative translation adjustment account? |p 364
+      What happens if I change the retained earnings account? |p 365
+      How can I inquire on translated balances? |p 365
+      When do I rebuild the GL balances cubes? |p 365
+      How can I refresh balances in the GL balances cubes? |p 366
+      Why are some setup tasks listed twice in the General Ledger functional area? |p 366
+  Intercompany Setup |p 369
+    System Options |p 369
+      Intercompany System Options |p 369
+      Intercompany Transaction Types |p 370
+      Intercompany Period Status |p 371
+    Define Organizations |p 371
+      Manage Intercompany Organizations |p 371
+      Associate Intercompany Organization with One or More Balancing Segment Values |p 372
+    Invoicing Options |p 373
+      Customer and Supplier Assignment |p 373
+      Configure Credit Memo Processing for Negative Intercompany Transactions |p 373
+      Intercompany Receivables Assignments |p 374
+    Balancing Rules |p 375
+      Intercompany Balancing Rules |p 375
+      Example of Intercompany Balancing Rules |p 377
+      Examples of Using Chart of Accounts Rules for Intercompany Balancing |p 380
+      Example of Additional Intercompany Balancing and Clearing Options |p 389
+    Allocations |p 391
+      How Intercompany Allocations Are Generated |p 391
+      Example of Generating Intercompany Receivables and Intercompany Payables Accounts for Manual Transactions |p 393
+      Cross-Ledger Allocations |p 397
+      Examples of Cross-Ledger Allocations |p 399
+    Multitier Intercompany Operations Setup |p 402
+      Define Transaction Type for Multitier Flow |p 402
+      Define Intercompany Organization and its Association to Balancing Segment Values |p 403
+      Data Security for Multitier Intercompany Operations |p 404
+    Examples to Configure Intercompany Organizations |p 405
+      Example of Intercompany Organization Configuration |p 405
+      Example of Intracompany Organization Configuration |p 409
+  General Ledger Options |p 413
+    Ledger Sets |p 413
+      Examples of Ledger Sets |p 413
+      Ledger Set Classifications |p 413
+    Data Access Sets |p 414
+      Data Access Set Security |p 414
+    Accounting Automation |p 414
+      Accounting Automation |p 414
+      FAQs for Accounting Automation |p 422
+        How can I provide users access to the log and output files for the accounting automation child processes? |p 422
+    Accounting and Reporting Sequences |p 422
+      Overview of Accounting and Reporting Sequences |p 422
+      How to Define Journal Sequences Manually |p 423
+      FAQs for Accounting and Reporting Sequences |p 426
+        What happens when I enable sequencing in the rapid implementation spreadsheet? |p 426
+    Journal Approval Rules |p 427
+      Configure Workflow Approvals and Notifications |p 427
+      Considerations for Defining Journal Approval Rules |p 428
+      Create Journal Approval Rules Using a Spreadsheet |p 430
+        Create Workflow Rules Using a Spreadsheet |p 430
+        Manage Workflow Rules Using a Spreadsheet |p 432
+        Migrate Workflow Rules to Simplified Workflow Rules Configuration Templates |p 440
+        Modify Workflow Rules Using a Spreadsheet |p 442
+        Workflow Rule Templates for Journal Approval |p 442
+        Approval Conditions in Journal Approval Rule Templates |p 445
+      Create Journal Approval Rules Using Oracle Business Process Management |p 446
+      Predefined Journal Approval Participants and Attributes |p 449
+      Examples of Maximum Amount Journal and Maximum Amount Journal Line Objects in Journal Approval Rules |p 462
+    Journal Approval Notifications |p 464
+      Overview of Financials Configurable Workflow Notifications |p 464
+      Reflect Changes from Edited Reports Sooner |p 469
+      Modify Journal Approval Notifications with Analytics Publisher |p 470
+    AutoPost |p 481
+      Create an AutoPost Criteria Set |p 481
+      Examples of Manually Running the AutoPost Process |p 483
+      FAQs for AutoPost |p 484
+        How can I run the AutoPost process? |p 484
+        How can I identify errors that occurred during the AutoPost process? |p 484
+        Why didn't the AutoPost process post journal batches as expected? |p 484
+    Manage Journal Reversals |p 485
+      Journal Reversals |p 485
+      FAQs for Manage Journal Reversals |p 490
+        When does a journal become reversible? |p 490
+    Lookups |p 492
+      Overview of Lookups |p 492
+      Example of a Standard Lookup |p 496
+      Example of a Set-Enabled Lookup |p 498
+      FAQs for Lookups |p 499
+        How can I edit lookups? |p 499
+        Why can't I see my lookup types? |p 499
+        What's the difference between a lookup type and a value set? |p 500
+        What's a lookup tag used for? |p 500
+        How can I access predefined lookups? |p 501
+    Descriptive Flexfields |p 501
+      Overview of Descriptive Flexfields |p 501
+      Considerations for Planning Descriptive Flexfields |p 501
+      Considerations for Managing Descriptive Flexfields |p 503
+      Considerations for Enabling Descriptive Flexfield Segments for Business Intelligence |p 506
+      Financial Descriptive Flexfields |p 508
+      How You Search for Journal Descriptive Flexfields |p 510
+      Example of Additional Journal Information with Descriptive Flexfields Based on Ledger or Account Value |p 510
+      Date and Number Validations for General Ledger Descriptive Flexfields |p 513
+    Profile Options |p 515
+      Overview of Profile Options |p 515
+      Hierarchy in Profile Levels |p 515
+      Set Profile Option Values |p 516
+      Create and Edit Profile Options |p 517
+      Profile Categories |p 518
+      FAQs for Profile Options |p 519
+        How can I access predefined profile options? |p 519
+    Workflow Transaction Console |p 519
+      Overview of Workflow Transaction Console for Financials |p 519
+      Give Users Access to Manage Financials Workflow Transactions |p 520
+      Manage Workflow Transactions |p 521
+      Statuses for Filtering Transactions |p 523
+      Actions for Managing Transactions |p 524
+    Processing Schedules |p 525
+      Create and Use a Processing Schedule That's Based on an Accounting Calendar |p 525
+  Period Close |p 527
+    Overview |p 527
+      Overview of Close Monitor |p 527
+      Period Close Components |p 529
+    Revaluation |p 530
+      Revaluation Process |p 530
+      Overview of Revaluation Unrealized Gains or Losses |p 532
+      How Income Statement Accounts Are Revalued |p 532
+      How to Revalue Account Balances Denominated in Ledger Currency of Reporting Currency |p 533
+      Revalue Across Multiple Balancing Segments |p 534
+      Revaluation Tracking by Multiple Segments |p 536
+        Overview of Revaluation Tracking by Multiple Segments |p 536
+        Set Up Revaluation Tracking by Multiple Segments |p 537
+        Examples of Revaluation Journals When Tracking by Multiple Segments |p 538
+    Translation |p 545
+      Translation and Reporting Currencies |p 545
+      How General Ledger Account Balances Are Translated |p 547
+      How Translated Balances Are Deleted |p 549
+    Foreign Currency Valuation Accounting |p 552
+      Overview of Foreign Currency Valuation Accounting for Financial Services |p 552
+      Set Up FX Transfer and FX Revaluation |p 553
+      How Income Statement Account Balances Are Transferred to FX Position Accounts and Revalued |p 555
+      Example of Income Statement Account Balance Transfer to FX Position Accounts and Revaluation |p 556
+  Allocations and Periodic Entries |p 561
+    Overview |p 561
+      Overview of Allocations and Periodic Entries |p 561
+      Overview of Calculation Manager |p 562
+      Overview of Oracle Essbase Balances Cubes |p 562
+      Allocation Security |p 563
+      How Allocations Are Audited |p 564
+    Recurring Journals |p 565
+      Overview of Recurring Journals |p 565
+      Types of Recurring Journals |p 565
+      Create Recurring Journals |p 566
+      Schedule Recurring Journals |p 570
+    Calculation Manager |p 571
+      Calculation Manager Toolbar |p 571
+      Calculation Manager Menus |p 572
+      How You Use Flow Charts in Rule Designer |p 574
+      Calculation Manager Views |p 574
+      Filter Objects in the List View |p 576
+    Allocation Rules |p 577
+      Overview of Allocation Rules |p 577
+      Create an Allocation Rule |p 578
+      Design an Allocation Rule |p 578
+      Date Effective Allocation Rules and Rule Sets |p 580
+      Start Calculation Manager |p 582
+      Create an Allocation Rule with an Allocation Component |p 583
+      Create an Allocation Rule with a Formula Component |p 585
+      Edit an Allocation Rule |p 587
+      Print an Allocation Rule |p 589
+      Generate Allocations and Periodic Entries Manually |p 590
+      Create an Allocation Rule and Generate Allocations |p 591
+    Allocation Rule Sets |p 595
+      Overview of Allocation Rule Sets |p 595
+      Create an Allocation Rule Set |p 595
+      Design an Allocation Rule Set |p 596
+      Create and Deploy an Allocation Rule Set |p 597
+      Add an Allocation Rule to an Allocation Rule Set |p 598
+      Edit an Allocation Rule Set |p 598
+      Copy an Allocation Rule Set to Another Application |p 599
+      Save an Allocation Rule Set |p 600
+      Save an Allocation Rule Set with a Different Name |p 600
+      Delete an Allocation Rule Set |p 601
+      Refresh Allocation Rules or Rule Sets |p 601
+      Change Owner of an Allocation Rule or Rule Set |p 602
+    Allocation Components |p 602
+      Overview of Point of View Components |p 602
+      Create a Point of View Component |p 603
+      Edit a Point of View Component |p 604
+      Create an Allocation Component |p 605
+      Edit an Allocation Component |p 607
+      Remove Members and Functions from an Allocation Component |p 608
+      Create a Formula Component |p 608
+      Open a Formula Component |p 610
+      Copy and Paste a Formula Component |p 610
+      Delete a Formula Component |p 611
+      Edit a Formula Component |p 611
+      Searching for Members |p 612
+      Search for Members by Name, Alias, or Property |p 613
+      Work with Allocation Formula Components |p 613
+    Allocation Variables |p 617
+      Overview of Allocation Variables |p 617
+      Create a Variable from the System View |p 618
+      Enter Values for a Member Range Variable |p 618
+      Enter Variable Values for a Member Variable |p 619
+      Display the Uses of a Variable |p 619
+      Copy a Variable |p 620
+      Refresh Variables |p 620
+      Overview of Editing a Variable |p 621
+      Delete a Variable |p 621
+      Select a Variable |p 621
+    FAQs for Allocations and Periodic Entries |p 622
+      How can I access the Calculation Manager? |p 622
+      How can I create a folder in the Custom View? |p 622
+      How can I rename a folder in the Custom View? |p 623
+      How can I open an allocation rule? |p 623
+      How can I save an allocation rule? |p 623
+      How can I save an allocation rule with a different name? |p 623
+      How can I delete an allocation rule? |p 624
+      How can I open an allocation rule set? |p 624
+      How can I open an allocation rule within an allocation rule set? |p 624
+      How can I remove an allocation rule from an allocation rule set? |p 625
+      How can I open a point of view or allocation component? |p 625
+      How can I save a point of view or allocation component ? |p 626
+      How can I copy and paste a point of view or allocation component? |p 626
+      How can I delete a point of view or allocation component? |p 626
+      How can I migrate allocation rules from one environment to another? |p 627
+      Why can't I find average daily balances cubes in Calculation Manager? |p 627
+  Business Units |p 629
+    Business Units |p 629
+    Business Functions |p 630
+    Considerations for Creating Business Units in the Enterprise Structures Configurator |p 632
+    Copy Business Unit Configurations |p 635
+    Examples of Override Business Unit Account Segment Values |p 637
+    Service Provider Models |p 639
+    Shared Service Centers |p 640
+    Guidelines for Shared Service Centers |p 641
+  Workforce Structures and Facilities |p 643
+    Divisions and Departments |p 643
+      Divisions |p 643
+      Example of Adding a New Division After Acquiring a Company |p 644
+      Cost Centers and Departments |p 646
+      Department Classifications |p 647
+    Jobs and Positions |p 649
+      Jobs |p 649
+      Job and Position Structures |p 650
+      Examples of Jobs |p 651
+      Examples of Positions |p 652
+    Facility Shifts, Workday Patterns, and Schedules |p 654
+      Schedule Components |p 654
+      Examples of Managing Shifts |p 656
+      Examples of Managing Workday Patterns |p 657
+    Inventory Organizations and Item Organizations |p 658
+      Inventory Organizations |p 658
+      Guidelines for Using Inventory Organization |p 658
+      Considerations for Inventory Organizations |p 660
+      How Rounding the Reorder Quantity Affects Min-Max Planning Reorder Calculations |p 662
+      Considerations for Selecting Lot Number Uniqueness Control |p 662
+      Item Organizations |p 664
+      Item Master Organizations |p 664
+      FAQs for Inventory Organizations and Item Organizations |p 665
+        What happens if I create an inventory organization as a logistics services organization? |p 665
+        What happens if I select the supplier item sourcing type for replenishment? |p 666
+  Budgets |p 667
+    Overview of Budget Uploads |p 667
+    How General Ledger Budget Balance Import Data Is Processed |p 669
+    Import Budget Data from a Flat File |p 670
+    Import Budget Data from a Spreadsheet |p 672
+    Correct Budget Import Errors Using a Spreadsheet |p 672
+    Overview of Oracle Hyperion Planning |p 673
+    Overview of Integration with Oracle Enterprise Planning and Budgeting Cloud Service |p 673
+  Financial Reporting |p 675
+    Overview of Financial Reporting Center |p 675
+    Set Up Financial Reporting Center and Smart View |p 677
+    How to Access EPM Narrative Reporting Reports in Financial Reporting Center |p 680
+    Considerations for Implementing Financial Reporting Center |p 680
+    Overview of Financial Reporting Web Studio |p 681
+    Overview of Reporting Web Studio |p 682
+    How Financial Reporting Reports and Account Groups Are Generated |p 683
+    Create a Financial Report |p 684
+      Define a Basic Financial Report Using the Reporting Web Studio |p 684
+      Add Formulas to a Financial Reporting Report |p 686
+      Define Range Functions for a Financial Reporting Report |p 687
+      Set User and Grid Points of View for a Financial Reporting Report |p 688
+      Work with Grid Point of View Setup and Page Axis for a Financial Reporting Report |p 689
+      Add Formats and Graphs to a Financial Reporting Report |p 690
+    Configure an Account Group |p 691
+    General Ledger Subject Areas, Folders, and Attributes |p 693
+    Schedule Financial Reporting Reports |p 695
+    Display Only Segment Value Descriptions in Reports |p 696
+    FAQs for Financial Reporting |p 697
+      How can I apply permissions to objects from Financial Reporting in Workspace? |p 697
+      How can I store and edit Financial Reporting objects? |p 697
+      How can I migrate Financial Reports from one environment to another? |p 697
+  Accounting Data Archive and Purge |p 699
+    Overview of Accounting Data Archive and Purge |p 699
+      Managing Archive and Purge Policies |p 699
+      Enabling Business Object for Archive |p 699
+      Validating Accounting Data |p 700
+      Archiving Accounting Data |p 700
+      Purging Accounting Data |p 701
+    How You Archive and Purge Accounting Data |p 701
+      Before You Archive and Purge Accounting Data |p 701
+      Set Up the Archive and Purge Policies |p 702
+      Enable the Business Object for Archive |p 702
+      Validate the Accounting Data |p 703
+      Archive the Accounting Data |p 704
+      (Optional) Extract the Archived Accounting Data |p 704
+      Purge the Archived Accounting Data |p 704
+      (Optional) Enable Archiving for a New Fiscal Year |p 705

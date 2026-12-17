@@ -1,0 +1,18 @@
+ Implementing Enterprise Structures and General Ledger |p 1
+  Get Help |p 9
+  Enterprise Structures Introduction |p 11
+  Reference Data Sharing |p 33
+  Enterprise |p 47
+  Geographies |p 55
+  Legal Entities |p 57
+  Financial Structures |p 71
+  Ledgers |p 301
+  Intercompany Setup |p 369
+  General Ledger Options |p 413
+  Period Close |p 527
+  Allocations and Periodic Entries |p 561
+  Business Units |p 629
+  Workforce Structures and Facilities |p 643
+  Budgets |p 667
+  Financial Reporting |p 675
+  Accounting Data Archive and Purge |p 699

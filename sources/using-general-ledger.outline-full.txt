@@ -1,0 +1,364 @@
+Using General Ledger |p 1
+  Get Help |p 7
+  Introduction |p 9
+    Introduction to Using General Ledger Guide |p 9
+  Journals |p 11
+    Accounting Cycle |p 11
+      Example of an Accounting Cycle |p 11
+      How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist |p 12
+    Journal Capture |p 16
+      Journal Capture Options |p 16
+    Create Standard Journals |p 18
+      Overview of Journal Entry and Actions |p 18
+      Journal Entry Components |p 19
+      Single or Multiple Journal Batches |p 21
+      Example of Statistical Journal Entry |p 22
+      Enter Foreign Currency Journals |p 23
+      How You Require Manual Journals Balance by Entered Currency |p 24
+      How You Limit a Journal to a Single Currency |p 25
+      How Journal Import Data Is Processed |p 25
+      Financial Descriptive Flexfields |p 27
+      How You Search for Journal Descriptive Flexfields |p 28
+      Example of Additional Journal Information with Descriptive Flexfields Based on Ledger or Account Value |p 29
+      How Journals Are Copied from Primary to Secondary Ledgers When Accounting Calendars Are Different |p 32
+      How Names for Batches and Journals Are Derived |p 34
+      Journal Attachments Audit |p 34
+    Create Journals in Spreadsheets |p 35
+      How You Create Journals in Workbooks |p 35
+      Configure Import Submission Options for Journal Creation Spreadsheet |p 37
+      Examples of Balancing Validations in Journal Workbook Upload |p 41
+      How Journals Are Imported |p 43
+      Error Codes for Journal Import |p 45
+      Group ID in Journal Spreadsheet |p 51
+      Attachment URLs in Journal Spreadsheet |p 52
+    Reverse Journals |p 52
+      Journal Reversals |p 52
+    Post Journals |p 58
+      Overview of Journal Posting |p 58
+      Overview of the Journals Region |p 59
+      Automatic or Manual Journal Posting |p 60
+      Statuses for Unposted Journal Batches |p 61
+      How Account Balances Are Calculated |p 61
+      How Single Currency Journals Are Balanced |p 62
+      How MultiCurrency Journals Are Balanced |p 71
+      Create an AutoPost Criteria Set |p 78
+      Examples of Manually Running the AutoPost Process |p 80
+      Journal Batch Summary Report |p 81
+    Approve Journals |p 82
+      Considerations for Defining Journal Approval Rules |p 82
+      Create Journal Approval Rules Using a Spreadsheet |p 85
+        Create Workflow Rules Using a Spreadsheet |p 85
+        Manage Workflow Rules Using a Spreadsheet |p 86
+        Migrate Workflow Rules to Simplified Workflow Rules Configuration Templates |p 95
+        Modify Workflow Rules Using a Spreadsheet |p 96
+        Workflow Rule Templates for Journal Approval |p 97
+        Approval Conditions in Journal Approval Rule Templates |p 99
+      Create Journal Approval Rules Using Oracle Business Process Management |p 100
+      Predefined Journal Approval Participants and Attributes |p 103
+      Examples of Maximum Amount Journal and Maximum Amount Journal Line Objects in Journal Approval Rules |p 116
+      Workflow Transaction Console |p 118
+        Overview of Workflow Transaction Console for Financials |p 118
+        Give Users Access to Manage Financials Workflow Transactions |p 119
+        Manage Workflow Transactions |p 120
+        Statuses for Filtering Transactions |p 122
+        Actions for Managing Transactions |p 122
+    Search Journals |p 123
+      How to Keep the Search on the Manage Journals Page Expanded |p 123
+    FAQs for Journals |p 125
+      How can I copy a journal entry? |p 125
+      What happens if I change the currency on a journal entry? |p 125
+      How can I add the Inverse Conversion Rate field to the Journal pages? |p 126
+      How can I prevent edits to journal entries created from journal import? |p 126
+      What's the maximum number of journal lines that can be exported to an integrated Excel workbook? |p 126
+      What happens if an error occurs with the Journal Import service? |p 126
+      What's the difference between incomplete and unposted batch statuses? |p 126
+      What happens if I use suspense posting or other options to post an unbalanced journal entry? |p 127
+      Why didn't my journal batch post? |p 127
+      How can I correct errors that occur during the posting process? |p 128
+      How can I run the AutoPost process? |p 128
+      How can I confirm that my journal entries were automatically posted? |p 129
+      Why didn't the AutoPost process post journal batches as expected? |p 129
+      How can I identify errors that occurred during the AutoPost process? |p 129
+      When does a journal become reversible? |p 129
+      Can I edit a journal that's approved and not yet posted? |p 131
+      What happens when I set the option to exclude a category from manual journal entry? |p 131
+      Why do I still see journal import errors after running the Purge Interface Tables process? |p 131
+      What happens when multiple journals with the same batch name and different ledgers are uploaded into General Ledger? |p 132
+  Allocations and Periodic Entries |p 133
+    Overview |p 133
+      Overview of Allocations and Periodic Entries |p 133
+      Overview of Calculation Manager |p 134
+      Overview of Oracle Essbase Balances Cubes |p 134
+      Allocation Security |p 135
+      How Allocations Are Audited |p 136
+    Recurring Journals |p 137
+      Overview of Recurring Journals |p 137
+      Types of Recurring Journals |p 137
+      Create Recurring Journals |p 138
+      Schedule Recurring Journals |p 142
+    Calculation Manager |p 143
+      Calculation Manager Toolbar |p 143
+      Calculation Manager Menus |p 144
+      How You Use Flow Charts in Rule Designer |p 146
+      Calculation Manager Views |p 146
+      Filter Objects in the List View |p 148
+    Allocation Rules |p 149
+      Overview of Allocation Rules |p 149
+      Create an Allocation Rule |p 150
+      Design an Allocation Rule |p 150
+      Date Effective Allocation Rules and Rule Sets |p 152
+      Start Calculation Manager |p 154
+      Create an Allocation Rule with an Allocation Component |p 155
+      Create an Allocation Rule with a Formula Component |p 157
+      Edit an Allocation Rule |p 159
+      Print an Allocation Rule |p 161
+      Generate Allocations and Periodic Entries Manually |p 162
+      Create an Allocation Rule and Generate Allocations |p 163
+    Allocation Rule Sets |p 167
+      Overview of Allocation Rule Sets |p 167
+      Create an Allocation Rule Set |p 167
+      Design an Allocation Rule Set |p 168
+      Create and Deploy an Allocation Rule Set |p 169
+      Add an Allocation Rule to an Allocation Rule Set |p 170
+      Edit an Allocation Rule Set |p 170
+      Copy an Allocation Rule Set to Another Application |p 171
+      Save an Allocation Rule Set |p 172
+      Save an Allocation Rule Set with a Different Name |p 172
+      Delete an Allocation Rule Set |p 173
+      Refresh Allocation Rules or Rule Sets |p 173
+      Change Owner of an Allocation Rule or Rule Set |p 174
+    Allocation Components |p 174
+      Overview of Point of View Components |p 174
+      Create a Point of View Component |p 175
+      Edit a Point of View Component |p 176
+      Create an Allocation Component |p 177
+      Edit an Allocation Component |p 179
+      Remove Members and Functions from an Allocation Component |p 180
+      Create a Formula Component |p 180
+      Open a Formula Component |p 182
+      Copy and Paste a Formula Component |p 182
+      Delete a Formula Component |p 183
+      Edit a Formula Component |p 183
+      Searching for Members |p 184
+      Search for Members by Name, Alias, or Property |p 185
+    Allocation Variables |p 185
+      Overview of Allocation Variables |p 185
+      Create a Variable from the System View |p 186
+      Enter Values for a Member Range Variable |p 187
+      Enter Variable Values for a Member Variable |p 187
+      Display the Uses of a Variable |p 188
+      Copy a Variable |p 188
+      Refresh Variables |p 189
+      Overview of Editing a Variable |p 189
+      Delete a Variable |p 189
+      Select a Variable |p 190
+    FAQs for Allocations and Periodic Entries |p 190
+      How can I access the Calculation Manager? |p 190
+      How can I create a folder in the Custom View? |p 191
+      How can I rename a folder in the Custom View? |p 191
+      How can I open an allocation rule? |p 191
+      How can I save an allocation rule? |p 192
+      How can I save an allocation rule with a different name? |p 192
+      How can I delete an allocation rule? |p 192
+      How can I open an allocation rule set? |p 193
+      How can I open an allocation rule within an allocation rule set? |p 193
+      How can I remove an allocation rule from an allocation rule set? |p 193
+      How can I open a point of view or allocation component? |p 194
+      How can I save a point of view or allocation component ? |p 194
+      How can I copy and paste a point of view or allocation component? |p 194
+      How can I delete a point of view or allocation component? |p 195
+  Intercompany Transactions |p 197
+    Intercompany Descriptive Flexfields |p 197
+    Import Intercompany Transactions |p 197
+    Manage Intercompany Outbound Transactions |p 199
+    Manage Intercompany Inbound Transactions |p 199
+    Withdraw Intercompany Outbound Transactions |p 199
+    Transaction and Batch Status |p 200
+    Intercompany Reversals and Credit Memo Processing |p 203
+    Example of Setting Up TAD Using Receivables Transaction Type for Creation of Credit Memo or Invoice for Intercompany |p 203
+    Example of Generating Intercompany Receivables and Intercompany Payables Accounts for Manual Transactions |p 208
+    Example of Setting Up Transaction Account Definition for Intercompany |p 213
+    Intercompany Reconciliation |p 222
+    Prepare Intercompany Reconciliation Reporting Information |p 223
+    Cross-Ledger Allocations |p 224
+    Examples of Cross-Ledger Allocations |p 225
+    Multitier Intercompany Operations |p 229
+      Overview |p 229
+      How Multitier Intercompany Operations Process Intercompany Transactions |p 229
+        Intercompany Agreement |p 229
+        Transfer Authorization |p 231
+        Intercompany Transactions |p 231
+        Preview Accounting |p 232
+      Create Multitier Flow |p 232
+        Create an Intercompany Agreement |p 232
+        Create an Intercompany Transfer Authorization |p 234
+          How to Create an Intercompany Transfer Authorization |p 234
+          How do I edit a transfer authorization? |p 235
+          How to Withdraw a Transfer Authorization |p 235
+          How to Reverse a Transfer Authorization |p 235
+          How do I enable automatic creation of a Payables invoice after a transfer authorization is approved |p 235
+        Multitier Intercompany Transactions |p 236
+          How Transaction Numbers are Generated |p 236
+          How to Edit Intercompany Transactions |p 237
+        Accounting Preview |p 238
+          Transfer Intercompany Transactions for Onward Flow |p 240
+        Different Settlement Currency Example |p 241
+      Automated Intercompany Cross Charge of Payables Invoices |p 244
+        Overview |p 244
+        Prerequisites and Dependencies |p 245
+        Business Scenario |p 245
+        Steps to Automate Intercompany Cross Charge of Payables Invoices |p 245
+          Create Intercompany Cross Charge Invoices in Payables |p 245
+          Assign Beneficiary in Intercompany Document Preparation |p 246
+          Complete Intercompany Transaction in Multitier Intercompany Operations |p 249
+        Lifecycle of Processing Status |p 249
+        FAQs |p 250
+          How do I delete transactions from Document Preparation? |p 250
+          How do I edit a transfer authorization? |p 250
+          Why are existing agreements associated with the paying entity not visible on the Document Preparation page? |p 250
+          How do I update an agreement number for transactions that are in the Completed status? |p 250
+          Does this feature process PO matched invoice lines? |p 250
+          What's the Intercompany checkbox on the AP invoice page and how's it different from the Intercompany Cross Charge checkbox? |p 250
+          Are there APIs available to automate the creation of cross charge invoice and the Intercompany transaction to the beneficiary? |p 251
+    FAQs for Intercompany Transactions |p 251
+      How do I enter provider and receiver distributions for intercompany transactions? |p 251
+      How can I resubmit rejected intercompany transactions? |p 252
+  Accounting Period Close |p 253
+    Overview |p 253
+      Overview of Opening First Period |p 253
+      Overview of Close Monitor |p 253
+      Period Close Components |p 255
+    Currency Rates |p 257
+      Enter Daily Rates Using the Daily Rates Spreadsheet |p 257
+      Update Currency Rates |p 258
+    Revaluation |p 258
+      Revaluation Process |p 258
+      Overview of Revaluation Unrealized Gains or Losses |p 260
+      How Income Statement Accounts Are Revalued |p 261
+      How to Revalue Account Balances Denominated in Ledger Currency of Reporting Currency |p 261
+      Revalue Across Multiple Balancing Segments |p 262
+      Revaluation Tracking by Multiple Segments |p 264
+        Overview of Revaluation Tracking by Multiple Segments |p 264
+        Set Up Revaluation Tracking by Multiple Segments |p 265
+        Examples of Revaluation Journals When Tracking by Multiple Segments |p 266
+    Translation |p 273
+      Translation and Reporting Currencies |p 273
+      How General Ledger Account Balances Are Translated |p 275
+      How Translated Balances Are Deleted |p 277
+    Foreign Currency Valuation Accounting |p 280
+      Overview of Foreign Currency Valuation Accounting for Financial Services |p 280
+      Set Up FX Transfer and FX Revaluation |p 281
+      How Income Statement Account Balances Are Transferred to FX Position Accounts and Revalued |p 283
+      Example of Income Statement Account Balance Transfer to FX Position Accounts and Revaluation |p 284
+    General Accounting Infolets |p 288
+      General Accounting Dashboard |p 288
+      General Accounting Infolets |p 289
+      Journals Infolet |p 290
+      Account Groups |p 292
+      Configure an Account Group |p 298
+      View an Account Group from the Financial Reporting Center |p 301
+    Account Reconciliation |p 301
+      Account Reconciliation and Subledgers |p 301
+      Overview of Clearing Accounts Reconciliation |p 304
+      Set Up Clearing Accounts Reconciliation |p 306
+      Reconciliation Types |p 307
+      How Tolerances Work with Manual Clearing Accounts Reconciliation |p 310
+      Reconciliation References and Journal Lines |p 311
+      How Clearing Accounts Are Reconciled Automatically |p 312
+      Reconcile Clearing Accounts Manually |p 315
+      Reverse Reconciliation for Clearing Accounts |p 316
+      Commands on Reconciliation and Reverse Reconciliation Spreadsheets |p 317
+      Reconcile Clearing Accounts |p 318
+      How Journal Lines Are Enabled for Clearing Accounts Reconciliation |p 319
+      Clearing Accounts Reconciliation Reports |p 320
+    Consolidation |p 322
+      Overview of Consolidation Methods |p 322
+      Example of Reporting Only Consolidation Method |p 322
+      Example of Balance Transfer Consolidation Method |p 324
+      Overview of Balance Transfers |p 325
+      Reporting Only or Balance Transfer Consolidation Methods |p 326
+      Example of Multiple Levels of Reporting Consolidation |p 327
+      Examples of Elimination Entries |p 328
+    Ledger Close |p 333
+      Closing Journals |p 333
+        Overview of Closing Journals |p 333
+        How Closing Journals for Balance Sheet Accounts Are Created |p 334
+        How Closing Journals for Income Statement Accounts Are Created |p 335
+        Create Closing Journals for Balance Sheet and Income Statement Accounts |p 336
+        Examples of Year-End Closing Journals |p 339
+        Closing Journals for Average Balance Ledgers |p 341
+      Overview of Common EMEA Year-End Close Business Reporting |p 342
+    Optimized Maintenance for Account Balances |p 342
+      Overview of Optimized Maintenance for Account Balances |p 342
+      Account Balances Maintenance With and Without Optimization |p 343
+      Considerations for Optimized Maintenance for Account Balances |p 344
+      Example of Optimized Maintenance for Account Balances |p 345
+    FAQs for Accounting Period Close |p 347
+      When do I run the Closing Journals process for each ledger? |p 347
+      What's the difference between reconciling clearing accounts manually and automatically? |p 347
+      When do I use historical rates? |p 348
+      How can I drill from transferred balances to the source ledger? |p 348
+      How can I secure balance transfer drill down? |p 348
+  Financial Reporting and Analysis |p 349
+    Considerations for General Ledger Balances Cubes |p 349
+    Financial Reporting |p 349
+      Financial Reporting Solutions |p 349
+      Overview of Financial Reporting Center |p 350
+      Overview of Financial Reporting Web Studio |p 353
+      Overview of Reporting Web Studio |p 353
+      How Financial Reporting Reports and Account Groups Are Generated |p 355
+      Overview of Smart View |p 356
+      Define a Report in Smart View with the Query Designer |p 357
+      Creating an Ad Hoc Analysis in Smart View |p 360
+      Schedule Financial Reporting Reports |p 362
+    Create a Financial Report |p 363
+      Define a Basic Financial Report Using the Reporting Web Studio |p 363
+      Add Formulas to a Financial Reporting Report |p 364
+      Define Range Functions for a Financial Reporting Report |p 365
+      Set User and Grid Points of View for a Financial Reporting Report |p 366
+      Work with Grid Point of View Setup and Page Axis for a Financial Reporting Report |p 367
+      Add Formats and Graphs to a Financial Reporting Report |p 368
+    General Ledger Reports |p 369
+      Oracle General Ledger Predefined Reports |p 369
+      General Ledger Account Analysis Reports |p 373
+        GL Account Details Report Data Model and CSV Output |p 376
+      General Ledger Journal Reports |p 378
+        Journals Report Data Model and CSV Output |p 381
+      Journal and Transaction Details Report |p 384
+      General Ledger Journal and Balances Reports |p 387
+      General Ledger Trial Balance Reports |p 390
+      General Ledger Trial Balance Report |p 392
+      General Ledger Reconciliation Reports |p 395
+      General Ledger Chart of Accounts Reports |p 397
+      General Ledger and Subledger Accounting Reports |p 399
+      Workflow Rules Report |p 401
+      Approval Groups Report |p 402
+    Balance Analysis |p 403
+      Overview of Oracle Fusion Financials Reports and Analytics Work Area |p 403
+      General Ledger Subject Areas, Folders, and Attributes |p 404
+    Balance Inquiry |p 405
+      Inquire on GL Balances |p 405
+      How You Inquire on Detail Balances |p 406
+    FAQs for Financial Reporting and Analysis |p 408
+      What's the difference between Financial Reporting Center and Workspace? |p 408
+      How can I store and edit Financial Reporting objects? |p 408
+  Budgets |p 409
+    Overview of Budget Uploads |p 409
+    How General Ledger Budget Balance Import Data Is Processed |p 411
+    Import Budget Data from a Flat File |p 412
+    Import Budget Data from a Spreadsheet |p 414
+    Correct Budget Import Errors Using a Spreadsheet |p 414
+    How You Change Budget Amounts to Zero |p 415
+  Average Balance Processing |p 417
+    Overview of Average Balance Processing |p 417
+    Examples of Average Balances |p 418
+    Amount Types for Average Balance Processing |p 419
+    Examples of Average-to-Date Balances |p 420
+    Key Aspects of Average Balance Processing |p 422
+    Effective Date Handling |p 424
+    Backdated Transactions and Average Balances |p 424
+    Set Up Average Balance Processing |p 426
+    Processing Options for Nonbusiness Days |p 430
+    Opening a Period |p 431
+    FAQs for Average Balance Processing |p 432
+      Why can't I find average daily balances cubes in Calculation Manager? |p 432
