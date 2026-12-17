@@ -1,0 +1,39 @@
+// Content checks: run `node academy/tests/check-content.cjs`. Exits non-zero on any problem.
+const fs = require('fs'), path = require('path'), vm = require('vm');
+const site = path.join(__dirname, '../site');
+const ctx = { window: {}, console }; ctx.window.FFA = ctx.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [] };
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(path.join(site, 'content/manifest.js'), 'utf8'), ctx);
+for (const f of ctx.window.FFA_MANIFEST) vm.runInContext(fs.readFileSync(path.join(site, f), 'utf8'), ctx, { filename: f });
+const F = ctx.FFA, problems = [];
+const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const terms = new Set(F.glossary.map(g => slug(g.term)));
+const topicIds = new Set(F.modules.flatMap(m => m.sections.flatMap(s => s.topics.map(t => t[0]))));
+const dupTerms = F.glossary.map(g => slug(g.term)).filter((t, i, a) => a.indexOf(t) !== i);
+if (dupTerms.length) problems.push('duplicate glossary terms: ' + dupTerms.join(', '));
+const scan = (where, text) => { for (const m of String(text).matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)) if (!terms.has(slug(m[1]))) problems.push(`${where}: glossary term missing: ${m[1]}`); };
+for (const [id, t] of Object.entries(F.topics)) {
+  if (!topicIds.has(id)) problems.push(`topic ${id} not listed in any module.json`);
+  for (const k of ['learn', 'takeaways']) if (!t[k]) problems.push(`topic ${id}: missing ${k}`);
+  for (const [k, v] of Object.entries(t)) scan(`topic ${id}.${k}`, Array.isArray(v) ? JSON.stringify(v) : v);
+  const html = Object.values(t).filter(v => typeof v === 'string').join(' ');
+  const n = Math.max(0, ...[...html.matchAll(/class="cite"[^>]*>\[(\d+)\]/g)].map(m => +m[1]));
+  if (n > (t.sources || []).length) problems.push(`topic ${id}: cites [${n}] but has ${(t.sources || []).length} sources`);
+}
+for (const g of F.glossary) scan(`glossary ${g.term}`, g.def);
+const qids = new Set();
+for (const [key, qs] of [...Object.entries(F.quizzes), ...Object.entries(F.qa)]) for (const q of qs) {
+  if (qids.has(q.id)) problems.push(`duplicate question id ${q.id}`); qids.add(q.id);
+  if (!(q.answer >= 0 && q.answer < q.options.length)) problems.push(`${q.id}: answer index out of range`);
+  if (q.topic && !topicIds.has(q.topic)) problems.push(`${q.id}: unknown topic ${q.topic}`);
+  if (!q.source || !q.source.url) problems.push(`${q.id}: no source`);
+  scan(q.id, q.q + q.explain + (q.scenario || '') + q.options.join(' '));
+}
+for (const [mod, list] of Object.entries(F.errors)) for (const e of list) {
+  for (const t of e.topics) if (!topicIds.has(t)) problems.push(`error ${e.id}: unknown topic ${t}`);
+  if (!e.sources.length) problems.push(`error ${e.id}: no source`);
+}
+const written = Object.keys(F.topics).length, total = topicIds.size;
+console.log(`${written}/${total} topics written · ${F.glossary.length} glossary terms · ${qids.size} questions · ${Object.values(F.errors).flat().length} errors`);
+if (problems.length) { console.error(problems.map(p => ' ✗ ' + p).join('\n')); process.exit(1); }
+console.log('content check passed');

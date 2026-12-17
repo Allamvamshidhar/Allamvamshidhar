@@ -6,6 +6,7 @@ const OVER = { label: 'Overview of Journal Entry and Actions (26D)', url: D + 'o
 const BAT = { label: 'Single or Multiple Journal Batches (26D)', url: D + 'single-or-multiple-journal-batches.html#s20026807' };
 const STAT = { label: 'Statuses for Unposted Journal Batches (26D)', url: D + 'statuses-for-unposted-journal-batches.html#s20034182' };
 const EDIT = { label: "Can I edit a journal that's approved and not yet posted? (26D)", url: D + 'can-i-edit-a-journal-that-s-approved-and-not-yet-posted.html#s20073807' };
+const L = (t, u) => ({ label: t + ' (26D)', url: D + u });
 FFA.quizzes['gl/1B'] = [
   { id: 'q-1b-001', type: 'mcq', level: 'basic', topic: 'gl-1b-1', q: 'Which three components make up every journal entry in Fusion General Ledger?',
     options: ['Ledger, period and account', 'Batch, journal and lines', 'Header, distribution and schedule', 'Source, category and currency'], answer: 1,
@@ -31,5 +32,35 @@ FFA.quizzes['gl/1B'] = [
   { id: 'q-1b-008', type: 'scenario', level: 'basic', topic: 'gl-1b-1', scenario: 'You saved a journal but are waiting for the final electricity bill. AutoPost runs every hour.',
     q: 'How do you stop AutoPost from posting it?', options: ['Leave it Incomplete', 'Mark it Complete', 'Request approval', 'Close the period'], answer: 0,
     explain: 'The Incomplete status prevents the batch from being selected for posting by AutoPost.', source: STAT },
+  { id: 'q-1b-009', type: 'mcq', level: 'basic', topic: 'gl-1b-2', q: 'Which journal is the best fit for manual entry?',
+    options: ['Monthly payroll from an external system', 'A one-time reclassification of a wrongly coded expense', 'Daily sales invoices', 'Monthly rent split by headcount'], answer: 1,
+    explain: 'Manual entry suits journals that occur once or rarely: corrections, reclassifications, unusual accruals.', source: L('Journal Capture Options', 'journal-capture-options.html#s20026797') },
+  { id: 'q-1b-010', type: 'mcq', level: 'intermediate', topic: 'gl-1b-2', q: 'You copy a journal batch. What journal source does the copy have?',
+    options: ['Manual', 'Spreadsheet', 'AutoCopy', 'The same source as the original'], answer: 2,
+    explain: 'The copied journal has a source of AutoCopy instead of Manual.', source: L('How can I copy a journal entry?', 'how-can-i-copy-a-journal-entry.html#s20027223') },
+  { id: 'q-1b-011', type: 'scenario', level: 'intermediate', topic: 'gl-1b-3', scenario: 'Vision India books a one-off USD bill. It keeps no daily rates for this deal and the bank gave a specific rate.',
+    q: 'Which conversion rate type should the accountant use?', options: ['Spot', 'Corporate', 'User', 'Fixed'], answer: 2,
+    explain: 'User lets you type the rate; Spot and Corporate look it up from daily rates.', source: L('Enter Foreign Currency Journals', 'enter-foreign-currency-journals.html#s20027269') },
+  { id: 'q-1b-012', type: 'mcq', level: 'intermediate', topic: 'gl-1b-3', q: 'A journal is dated 15-Dec in period Dec-26. Which conversion date is allowed?',
+    options: ['Any date', 'Only 15-Dec', 'Any date within Dec-26', 'Only the period end date'], answer: 2,
+    explain: 'The conversion date defaults to the accounting date and can be changed, but must be within the journal accounting period.', source: L('What happens if I change the currency on a journal entry?', 'what-happens-if-i-change-the-currency-on-a-journal-entry.html#s20027221') },
+  { id: 'q-1b-013', type: 'mcq', level: 'advanced', topic: 'gl-1b-3', q: 'For which journal source can you NOT enable Limit Journal to Single Currency?',
+    options: ['Manual', 'Spreadsheet', 'Revaluation', 'Payables'], answer: 2,
+    explain: 'It cannot be enabled for Allocations, AutoCopy, Balance Transfer, Closing Journal and Revaluation.', source: L('How You Limit a Journal to a Single Currency', 'how-you-limit-a-journal-to-a-single-currency.html#s20076422') },
+  { id: 'q-1b-014', type: 'mcq', level: 'basic', topic: 'gl-1b-4', q: 'Which currency do statistical journals use?',
+    options: ['The ledger currency', 'USD', 'STAT', 'Any foreign currency'], answer: 2,
+    explain: 'Statistical journals use the STAT currency, and debits need not equal credits.', source: L('Example of Statistical Journal Entry', 'example-of-statistical-journal-entry.html#s20026808') },
+  { id: 'q-1b-015', type: 'scenario', level: 'intermediate', topic: 'gl-1b-6', scenario: 'A Multiple Journals worksheet holds 10 journals. One is unbalanced, suspense is off and balance-by-currency is on.',
+    q: 'What uploads?', options: ['The 9 balanced journals', 'All 10, with a suspense line', 'Nothing from that worksheet', 'Only the first journal'], answer: 2,
+    explain: 'If any journal on the worksheet is unbalanced, none of the journals on the worksheet are uploaded.', source: L('Examples of Balancing Validations in Journal Workbook Upload', 'examples-of-balancing-validations-in-journal-workbook-upload.html#s20048474') },
+  { id: 'q-1b-016', type: 'mcq', level: 'intermediate', topic: 'gl-1b-6', q: 'What is the default submission option in the Create Journals workbook?',
+    options: ['Save to Interface', 'Submit Journal Import', 'Submit Journal Import and Posting', 'Validate Only'], answer: 2,
+    explain: 'Submit Journal Import and Posting is the default; Save to Interface and Submit Journal Import are the alternatives.', source: L('How You Create Journals in Workbooks', 'how-you-create-journals-in-workbooks.html#s20065194') },
+  { id: 'q-1b-017', type: 'scenario', level: 'intermediate', topic: 'gl-1b-7', scenario: 'Payroll imports into a Future Enterable period overnight.',
+    q: 'What happens?', options: ['Import fails', 'Journals are created but cannot post until the period is opened', 'Journals post immediately', 'They go to suspense'], answer: 1,
+    explain: 'Journal import can create journals in a future enterable period, but posting requires an open period.', source: L('How Journals Are Imported', 'how-journals-are-imported.html#s20028345') },
+  { id: 'q-1b-018', type: 'mcq', level: 'advanced', topic: 'gl-1b-7', q: 'Import creates a NEW account combination that breaks a cross-validation rule. What happens?',
+    options: ['It is created anyway', 'Cross-validation is enforced and the row errors', 'It goes to suspense', 'Import ignores the line'], answer: 1,
+    explain: 'If the combination already exists no check happens; if import creates it, cross-validation rules are enforced.', source: L('How Journals Are Imported', 'how-journals-are-imported.html#s20028345') },
 ];
 })();

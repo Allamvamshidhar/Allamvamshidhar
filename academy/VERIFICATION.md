@@ -30,3 +30,14 @@ Release used: **Oracle Fusion Cloud Financials 26D** (checked 2026-12-17; 26D, 2
 
 ## Fact checks
 _Phase (e) will record 20 random facts checked against their sources._
+
+## Section 1B part 2 (gl-1b-2 … gl-1b-7), 26D
+| Item | Status |
+|---|---|
+| Create Journal defaults: batch period = latest open period, currency = ledger currency | ⚠ Unverified — field knowledge; not stated in the docs read |
+| Default values of "Require manually entered journals balance by currency" and "Limit a journal to a single currency" (Off) | ⚠ Unverified — field knowledge |
+| AutoCopy source and approval rules interaction | ⚠ Unverified — field knowledge |
+| "Allow mixed statistical and monetary journals" | Confirmed: FAIGL 26D Specify Ledger Options (option text: same line) |
+| Freeze Journals values Yes / Partial - Allow Import Correction Only | Confirmed: FAUGL FAQ "How can I prevent edits to journal entries created from journal import?" |
+| Import error codes (EP, EU, EF, EC, EM, ER families) | Confirmed: FAUGL "Error Codes for Journal Import"; fixes follow the documented Correct Import Errors / Delete Import Data flow |
+| Examples' rates (83.00 INR/USD) and account 62300 Consulting | Illustrative, labelled in the text |

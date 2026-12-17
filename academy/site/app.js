@@ -13,10 +13,42 @@ const BLOCKS = [['learn', "What you'll learn"], ['concept', 'Concept'], ['proces
   ['config', 'Configuration'], ['flow', 'Process flow'], ['example', 'Real-life example'], ['usecases', 'Use cases'], ['gotchas', 'Gotchas and easy-to-miss rules'],
   ['errors', 'Common errors and fixes'], ['reports', 'Reports and spreadsheets'], ['security', 'Security'], ['whatsnew', "What's New"], ['takeaways', 'Key takeaways'], ['sources', 'Sources']];
 
-// ---------- progress (localStorage only) ----------
-let P = { done: {}, quiz: {}, wrong: {} };
+// ---------- progress: localStorage, synced to the viewer's claude.ai account when available ----------
+let P = { done: {}, quiz: {}, wrong: {}, at: 0 };
 try { const s = JSON.parse(LS.get('ffa-progress') || 'null'); if (s) P = Object.assign(P, s); } catch (e) { /* ignore corrupt progress */ }
-const save = () => LS.set('ffa-progress', JSON.stringify(P));
+let remote = null, syncTimer = null, syncState = 'local';
+function save() {
+  P.at = Date.now(); LS.set('ffa-progress', JSON.stringify(P));
+  if (!remote) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(() => remote.set(JSON.parse(JSON.stringify(P))).then(() => setSync('synced'), () => setSync('local')), 1200);
+}
+function setSync(s) { syncState = s; const el = $('#syncNote'); if (el) el.textContent = syncNote(); }
+const syncNote = () => syncState === 'synced' ? 'Progress syncs to your claude.ai account.' : 'Progress is saved in this browser.';
+// Merge another device's progress: completions and best scores never shrink; the newer state wins for wrong answers.
+// shortcut: an "undo complete" on one device is re-added by another device that still has it; add per-topic timestamps if that matters.
+function merge(o) {
+  if (!o) return false;
+  const before = JSON.stringify(P);
+  Object.keys(o.done || {}).forEach(id => { if (!P.done[id]) P.done[id] = o.done[id]; });
+  Object.keys(o.quiz || {}).forEach(k => { const a = P.quiz[k], b = o.quiz[k]; if (!a || b.best > a.best) P.quiz[k] = b; });
+  if ((o.at || 0) > (P.at || 0)) { P.wrong = Object.assign({}, o.wrong || {}); P.at = o.at; }
+  return JSON.stringify(P) !== before;
+}
+async function initSync() {
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const [user, db] = await Promise.all([window.claude.use('user'), window.claude.use('db')]);
+    const id = user && db && await user.id();
+    if (!id) return;
+    remote = db.collection('data/users/' + id).doc('progress');
+    const snap = await remote.get();
+    const had = snap.exists ? snap.data() : null;
+    if (merge(had)) { LS.set('ffa-progress', JSON.stringify(P)); render(); }
+    setSync('synced');
+    if (!had || JSON.stringify(had) !== JSON.stringify(P)) save();
+  } catch (e) { setSync('local'); }
+}
 
 // ---------- content helpers ----------
 const mods = () => F.modules.slice().sort((a, b) => a.order - b.order);
@@ -93,7 +125,7 @@ function dashboard() {
   h += '</div>';
   const wrong = Object.keys(P.wrong).length;
   h += `<div class="status info">${wrong ? `You have <b>${wrong}</b> question${wrong === 1 ? '' : 's'} to revise. <a href="#revise">Revise weak areas →</a>` : 'Wrong quiz answers collect in <a href="#revise">Revise weak areas</a> so you can retry them.'}</div>`;
-  h += '<p class="lede" style="margin-top:20px">Progress is saved in this browser only.</p>';
+  h += `<p class="lede" style="margin-top:20px" id="syncNote">${syncNote()}</p>`;
   return h;
 }
 
@@ -300,6 +332,6 @@ $('#searchForm').onsubmit = e => { e.preventDefault(); const q = $('#q').value.t
 $('#menuBtn').onclick = () => document.body.classList.toggle('nav-open');
 $('#themeBtn').onclick = () => { const dark = document.documentElement.dataset.theme !== 'dark'; document.documentElement.dataset.theme = dark ? 'dark' : 'light'; LS.set('ffa-theme', dark ? 'dark' : 'light'); };
 window.addEventListener('hashchange', render);
-loadAll(window.FFA_MANIFEST || []).then(render);
+loadAll(window.FFA_MANIFEST || []).then(() => { render(); initSync(); });
 window.FFA_render = render;
 })();
