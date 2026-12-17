@@ -1,0 +1,66 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/get-help-FA.html#PREFACE_FA
+Overview of Assets Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-assets-rapid-implementation.html#s20046647
+Implement Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/implement-assets.html#s20044469
+Asset Category Key Flexfield	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-category-key-flexfield.html#s20032385
+Asset Key Flexfield	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-key-flexfield.html#s20032146
+Location Flexfield	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/location-flexfield.html#s20032151
+Assets Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/assets-descriptive-flexfields.html#s20032681
+Configurable Attributes for Asset Assignment Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/configurable-attributes-for-asset-assignment-information.html#u30253712
+Set Up Descriptive Flexfields for Asset Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/set-up-descriptive-flexfields-for-asset-assignments.html#u30253716
+Asset Locations	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-locations.html#u30249107
+Create an Asset Location	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-locations.html#u30249108
+Derive the Assets Location from the Payables Invoice Ship-to Location	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/derive-the-assets-location-from-the-payables-invoice-ship-to.html#s20082022
+Create a Location Mapping	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-a-location-mapping.html#s20082023
+Asset Category Descriptive Flexfield	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-category-descriptive-flexfield.html#s20032157
+System Controls	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/system-controls.html#s20031998
+Guidelines for Creating or Modifying Asset Books	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/guidelines-for-creating-or-modifying-asset-books.html#s20030771
+Create a Corporate Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-a-corporate-book.html#s20035599
+Create a Tax Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-a-tax-book.html#s20035727
+Guidelines for Transferring Asset Invoices Using Rule-Based Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/guidelines-for-transferring-asset-invoices-using-rule-based-accounting.html#u30226866
+Example of an Asset Book Using the Primary Balancing and Natural Account Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/example-of-an-asset-book-using-the-primary-balancing-and-natural-account-segments.html#u30226869
+Enable the Allow Group Asset Lookup for Your Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-group-asset-lookup-for-your-book.html#u30249008
+Guidelines for Defining Group Asset Rules in Your Corporate Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/guidelines-for-defining-group-asset-rules-in-your-corporate-book.html#u30249009
+Set Up Group Assets in the Corporate Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/set-up-group-assets-in-the-corporate-book.html#s20074925
+Fiscal Years	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/fiscal-years.html#s20031560
+Considerations for Creating Calendars	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/considerations-for-creating-calendars.html#s20030668
+Create an Asset Calendar	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-an-asset-calendar.html#s20035612
+Prorate and Retirement Conventions	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/prorate-and-retirement-conventions.html#s20031447
+Overview of Capitalization Threshold Amounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-capitalization-threshold-amounts.html#s20068227
+Enable Capitalization Thresholds	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-capitalization-thresholds.html#s20069219
+Set Capitalization and Low Value Thresholds	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/set-capitalization-and-low-value-thresholds.html#s20069220
+Validate Capitalization Threshold Results	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/validate-capitalization-threshold-results.html#s20070305
+How to Default Asset Status to Post for Payables Invoice Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/how-to-default-asset-status-to-post-for-payables-invoice-lines.html#u30263999
+Depreciation Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/depreciation-methods.html#s20031628
+Set Up a Life in Periods Depreciation Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/set-up-a-life-in-periods-depreciation-method.html#s20035814
+Use a Life in Periods Depreciation Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/use-a-life-in-periods-depreciation-method.html#s20035813
+Overview of Annuity Depreciation Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-annuity-depreciation-methods.html#u30253082
+Enable Annuity Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-annuity-depreciation.html#u30253083
+Create an Annuity Depreciation Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-an-annuity-depreciation-method.html#u30253084
+Assign Annuity Depreciation Attributes to Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/assign-annuity-depreciation-attributes-to-categories.html#u30253085
+How You Add Assets With an Annuity Depreciation Method and Interest Rate	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/how-you-add-assets-with-an-annuity-depreciation-method-and-interest-rate.html#u30253086
+Example of Annuity Depreciation and Interest Calculation	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/example-of-annuity-depreciation-and-interest-calculation.html#u30253087
+5 Asset Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/Chunk315586859.html#Chunk315586859
+Overview of Asset Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-asset-categories.html#s20031546
+Group Asset Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-asset-categories.html#u30249010
+Create an Asset Category	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/Chunk315586859.html#s20035581
+Create a Lease Category	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/Chunk315586859.html#s20067214
+Define Cash-Generating Units	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/define-cash-generating-units.html#s20034638
+Use a Cash-Generating Unit	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/use-a-cash-generating-unit.html#s20034773
+Price Indexes	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/price-indexes.html#s20046349
+Create a Price Index	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-a-price-index.html#s20046350
+Assets Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/assets-profile-options.html#s20032107
+Segregation of Transaction Entry and Posting Duties	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30244505
+Define Roles for Transaction Preparers	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30244506
+Define Roles for Transaction Reviewers	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30244507
+Create and Enable the Asset Impairment Preparer Profile Option	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30247775
+Enable the Allow Depreciation Override Lookup	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-depreciation-override-lookup.html#u30248784
+Enable Depreciation Override for Your Asset Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-depreciation-override-lookup.html#u30248785
+Enable the Allow Asset Revaluation Lookup	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-asset-revaluation-lookup.html#u30249113
+Enable Revaluation for Your Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-asset-revaluation-lookup.html#u30249114
+Enable Aliases for Asset Key Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-aliases-for-asset-key-flexfields.html#u30249109
+Create an Asset Key Alias	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-aliases-for-asset-key-flexfields.html#u30249110
+Create a Category Alias	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-aliases-for-asset-key-flexfields.html#u30249111
+Create a Location Alias	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-aliases-for-asset-key-flexfields.html#u30249112
+What's a cash-generating unit?	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/what-s-a-cash-generating-unit.html#s20034525
+Why can't I change a cash-generating unit's assignments?	https://docs.oracle.com/en/cloud/saas/financials/26d/faias/why-can-t-i-change-a-cash-generating-unit-s-assignments.html#s20034775

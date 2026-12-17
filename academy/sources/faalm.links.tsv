@@ -1,0 +1,202 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/get-help-FA.html#PREFACE_FA
+Overview of Asset Lifecycle Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-asset-lifecycle-management.html#s20032908
+Overview of Using the Assets Landing Page	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-using-the-assets-landing-page.html#s20062238
+Considerations for Adding Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/considerations-for-adding-assets.html#s20028878
+Review Journal Entries for Addition Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/review-journal-entries-for-addition-transactions.html#s20031805
+Assets Watchlist	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-watchlist.html#s20032240
+Mass Additions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/mass-additions.html#s20027355
+How Fixed Asset Mass Additions Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-mass-additions-import-data-is-processed.html#s20034962
+How Mass Additions Queues Are Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-additions-queues-are-set.html#s20027369
+Split Mass Additions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/split-mass-additions.html#s20027367
+How You Merge Mass Additions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-merge-mass-additions.html#u30247772
+Merge Mass Additions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/merge-mass-additions.html#s20027368
+How Posted Mass Additions Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-posted-mass-additions-are-processed.html#s20029360
+How Payables Source Lines Are Imported	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-payables-source-lines-are-imported.html#s20029336
+How to Default Asset Status to Post for Payables Invoice Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-to-default-asset-status-to-post-for-payables-invoice-lines.html#u30263999
+How Assets Added Through Oracle Payables Are Cleared in Secondary Ledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-assets-added-through-oracle-payables-are-cleared-in-secondary-ledgers.html#u30241493
+Example of Primary and Secondary Clearing Accounts Reconciliation for Oracle Payables Asset Additions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/example-of-primary-and-secondary-clearing-accounts-reconciliation-for-oracle-payables-asset-additions.html#u30241494
+How You Initialize Balances for New Reporting Currencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-initialize-balances-for-new-reporting-currencies.html#u30253717
+Guidelines for Initializing Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-initialize-balances-for-new-reporting-currencies.html#u30253718
+Overview of Assets Added Upon Receipt	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-assets-added-upon-receipt.html#u30241710
+How Oracle Receiving Source Lines Are Imported	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-oracle-receiving-source-lines-are-imported.html#u30241711
+Example of Creating an Expense Asset at Receipt	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/example-of-creating-an-expense-asset-at-receipt.html#u30241713
+Example of Creating an Inventory Asset at Receipt	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/example-of-creating-an-inventory-asset-at-receipt.html#u30242939
+How Project Costing Source Lines Are Imported	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-project-costing-source-lines-are-imported.html#s20029349
+Guidelines for Allowing an Expense Type Account as the Asset Clearing Account for GASB 34	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-allowing-an-expense-type-account-as-the-asset.html#s20082039
+Convert Assets from a Legacy System	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/convert-assets-from-a-legacy-system.html#s20032726
+Prepare Source Lines in an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/prepare-source-lines-in-an-integrated-workbook.html#s20036040
+Guidelines for Changing an Asset Book During Source Line Preparation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-changing-the-asset-book-during-source-line-preparation.html#u30226591
+Change the Asset Book During Source Line Preparation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-the-asset-book-during-source-line-preparation.html#u30226676
+Manually Add Assets Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/manually-add-assets-using-an-integrated-workbook.html#s20036093
+How to Perform Direct Asset Transactions in Secondary Ledger Tax Books with a Different Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-to-perform-direct-asset-transactions-in-secondary-ledger-tax-books-with-a-different-currency.html#u30264965
+Fix Posting Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/fix-posting-errors.html#s20047160
+Overview of Asset Leases	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-asset-leases.html#s20065470
+Create a Leased Asset	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-a-leased-asset.html#s20065647
+Guidelines for Classifying Leases	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-classifying-leases.html#s20066221
+Guidelines for Calculating Monthly Lease Interest for Nonmonthly Lease Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-calculating-monthly-lease-interest-for-nonmonthly.html#s20073367
+Reporting Currency Conversion for Asset Leases	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/reporting-currency-conversion-for-asset-leases.html#u30249106
+How Fixed Asset Lease Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-lease-import-data-is-processed.html#s20065657
+Generate Lease Payment Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/generate-lease-payment-invoices.html#u30231095
+Lease Termination	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/lease-termination.html#s20067585
+Terminate a Lease	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/terminate-a-lease.html#s20067586
+How Lease Liability on Terminated Leases Is Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-lease-liability-on-terminated-leases-is-calculated.html#s20067598
+Group Asset Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/group-asset-depreciation.html#s20074734
+Group Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/group-assets.html#s20074875
+Guidelines for Creating Group and Member Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-creating-group-and-member-assets.html#s20074876
+Create a Group Asset	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-a-group-asset.html#u30255256
+Specify Group Asset Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/specify-group-asset-rules.html#u30255336
+Add a Member Asset to a Group Asset	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/add-a-member-asset-to-a-group-asset.html#u30255337
+Add a Standalone Asset to a Group Asset	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/add-a-standalone-asset-to-a-group-asset.html#u30255338
+Guidelines for Copying Group Assets to the Tax Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-copying-group-assets-to-the-tax-book.html#s20074930
+Adjust Retirements for Group Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/adjust-retirements-for-group-assets.html#s20074931
+What's a CIP asset?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-s-a-cip-asset.html#s20029318
+How can I save an addition or retirement transaction in draft mode?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-save-an-addition-or-retirement-transaction-in-draft.html#s20032850
+How can I add an expensed asset?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-add-an-expensed-asset.html#s20035712
+How can I enable the Calculate monthly accrued interest option?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-enable-the-calculate-monthly-accrued-interest-option.html#s20073369
+Adjustments	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/adjustments.html#s20030090
+Guidelines for Changing Financial and Depreciation Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-changing-financial-and-depreciation-information.html#s20030092
+Change Financial Details of an Asset	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-financial-details-of-an-asset.html#s20030349
+Change Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-categories.html#s20031359
+Source Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/source-lines.html#s20030454
+Source Line Transfers	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/source-line-transfers.html#s20030455
+Transfer Source Lines from CIP Assets to Capitalized Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-source-lines-from-cip-assets-to-capitalized-assets.html#s20041601
+Create a Mass Source Line Transfer	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-a-mass-source-line-transfer.html#s20035669
+Update Source Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/update-source-lines.html#s20041551
+Guidelines for Suspending and Resuming Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-suspending-and-resuming-depreciation.html#s20030770
+Suspend Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-suspending-and-resuming-depreciation.html#u30249115
+Resume Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-suspending-and-resuming-depreciation.html#u30249116
+Suspend or Resume Depreciation Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-suspending-and-resuming-depreciation.html#s20036106
+How Fixed Asset Mass Adjustments Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-mass-adjustments-import-data-is-processed.html#s20035008
+Unplanned Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/unplanned-depreciation.html#s20032470
+Enter Unplanned Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enter-unplanned-depreciation.html#s20032488
+Enter Unplanned Depreciation Amortized Beginning in the Following Period	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enter-unplanned-depreciation-amortized-beginning-in-the.html#s20032508
+Units of Production Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/units-of-production-depreciation.html#s20034587
+How Units of Production Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-units-of-production-import-data-is-processed.html#s20035012
+Overview of the Perform Periodic Mass Copy Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-the-perform-periodic-mass-copy-process.html#s20030407
+Guidelines for Running the Perform Periodic Mass Copy Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-running-the-perform-periodic-mass-copy-process.html#s20030448
+Run the Perform Periodic Mass Copy Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/run-the-perform-periodic-mass-copy-process.html#s20041574
+Guidelines for Running the Perform Initial Mass Copy Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-running-the-perform-initial-mass-copy-process.html#s20030450
+How Previous Year Tax Report Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-previous-year-tax-report-import-data-is-processed.html#s20065979
+Guidelines for Creating Mass Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-creating-mass-transactions.html#s20031563
+Enter Mass Depreciation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enter-mass-depreciation-rules.html#s20034551
+Run the Create Accounting for Assets Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/run-the-create-accounting-for-assets-process.html#s20032845
+Create and Update Depreciation Rules in an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-and-update-depreciation-rules-in-an-integrated-workbook.html#s20036098
+Perform a Mass Category Change	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-category-change.html#s20035452
+Perform a Mass Category Change Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-category-change-using-an-integrated-workbook.html#s20036104
+Change Group Assets Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-group-assets-using-an-integrated-workbook.html#s20036108
+Perform Unplanned Depreciation Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-unplanned-depreciation-using-an-integrated-workbook.html#s20036110
+Transfer Source Lines Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-source-lines-using-an-integrated-workbook.html#s20036112
+How can I view unplanned depreciation amounts?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-view-unplanned-depreciation-amounts.html#s20032482
+How can I change the asset category?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-change-the-asset-category.html#s20030340
+What happens when I run the Create Accounting for Assets process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-happens-when-i-run-the-create-accounting-for-assets-process.html#s20032847
+How can I execute additional transactions after processing depreciation?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-execute-additional-transactions-after-processing.html#s20032848
+How can I delete an asset?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-delete-an-asset.html#s20041552
+Overview of Oracle Assets Approvals	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-oracle-assets-approvals.html#u30253053
+How Oracle Assets Transactions Are Approved	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-oracle-assets-transactions-are-approved.html#u30253054
+Enable Approvals	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enable-approvals.html#u30253055
+Create a Workflow in a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-a-workflow-in-a-spreadsheet.html#u30253056
+Download the Rules Template for the First Time	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/download-the-rules-template-for-the-first-time.html#u30253057
+Download the Template to Modify Your Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/download-the-template-to-modify-your-rules.html#u30253058
+How You Initiate Approvals for Individual Asset Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-initiate-approvals-for-individual-asset-transactions.html#u30253059
+Initiate Approvals for Mass Additions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/initiate-approvals-for-mass-additions.html#u30253061
+How You Initiate Approvals for Mass Adjustments, Transfers, and Retirements	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-initiate-approvals-for-mass-adjustments-transfers-and-retirements.html#u30253062
+Overview of the Asset Transactions Approval Rule Creation Template	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-the-asset-transactions-approval-rule-creation-template.html#u30253063
+Define Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/define-approval-rules.html#u30253074
+Supported Operators for Approval Conditions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/supported-operators-for-approval-conditions.html#u30253075
+Examples of Rules in the Asset Transactions Approval Rule Creation Template	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/examples-of-rules-in-the-asset-transactions-approval-rule-creation-template.html#u30253076
+Data Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/data-sets.html#u30253077
+How You Correct Errors Caused During the Approval Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-correct-errors-caused-during-the-approval-process.html#u30253078
+Enable the Transaction Console	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enable-the-transaction-console.html#u30253079
+How You Find Transactions in the Transaction Console	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-find-transactions-in-the-transaction-console.html#u30253080
+Actions for Managing Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/actions-for-managing-transactions.html#u30253081
+Transfer Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-assets.html#s20030669
+Perform a Mass Transfer	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-transfer.html#s20034577
+Change Asset Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-asset-assignments.html#s20031021
+How Mass Transfers Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-transfers-import-data-is-processed.html#s20035011
+Perform a Mass Transfer or Unit Adjustment Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-transfer-or-unit-adjustment-using-an-integrated.html#s20036118
+Asset Descriptive Details	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/asset-descriptive-details.html#s20041274
+How Mass Update Descriptive Details Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-update-descriptive-details-import-data-is-processed.html#s20058534
+How You Transfer Assets to Another Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-transfer-assets-to-another-book.html#u30258140
+Subledger Accounting Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-transfer-assets-to-another-book.html#u30258141
+Accounting for Transfers Between Books	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-transfer-assets-to-another-book.html#u30258143
+Access Requirements for Transferring Assets to Another Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/access-requirements-for-transferring-assets-to-another-book.html#u30258142
+Prerequisites for Transferring Assets to Another Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/prerequisites-for-transferring-assets-to-another-book.html#u30261179
+Guidelines for Transferring Assets from One Book to Another	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-transferring-assets-from-one-book-to-another.html#u30258144
+Guidelines for Transferring Project Assets to Another Book	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-transferring-project-assets-to-another-book.html#u30258145
+Transfer Assets to Another Book Within the Same Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-assets-to-another-book-within-the-same-ledger.html#u30258146
+Transfer Assets to Another Book in a Different Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-assets-to-another-book-in-a-different-ledger.html#u30261178
+How can I adjust the number of units in an asset?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-adjust-the-number-of-units-in-an-asset.html#s20041543
+How can I change the descriptive details of an asset?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-change-the-descriptive-details-of-an-asset.html#s20041544
+Construction-in-Process Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/construction-in-process-assets.html#s20031431
+How can I capitalize a CIP asset?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-capitalize-a-cip-asset.html#s20031796
+How can I reverse capitalize an asset that should not have been capitalized?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-reverse-capitalize-an-asset-that-should-not-have-been.html#s20031798
+How Depreciation Is Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-is-calculated.html#s20030091
+Default Subcomponent Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/default-subcomponent-rules.html#s20032407
+Deferred Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/deferred-depreciation.html#s20032408
+How You Override Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-override-depreciation.html#u30248786
+Override Depreciation	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-override-depreciation.html#u30248788
+Override Depreciation Using an Adjustment	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-override-depreciation.html#u30248789
+What-if Depreciation Analysis	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-if-depreciation-analysis.html#s20032702
+Perform What-if Depreciation Analysis on Existing Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-what-if-depreciation-analysis-on-existing-assets.html#u30231096
+Perform What-if Depreciation Analysis on Hypothetical Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-what-if-depreciation-analysis-on-hypothetical-assets.html#u30231098
+Guidelines for Using the Capital Cost Allowance	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-using-the-capital-cost-allowance.html#s20046759
+What's a subcomponent asset?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-s-a-subcomponent-asset.html#s20032428
+How is an asset with a 1 month life depreciated?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-is-an-asset-with-a-1-month-life-depreciated.html#u30263995
+Search for Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/search-for-assets.html#s20031556
+View Transaction Accounting Information for an Asset	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/view-transaction-accounting-information-for-an-asset.html#s20031766
+How can I review journal entries in Oracle Subledger Accounting?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-review-journal-entries-in-oracle-subledger.html#s20032913
+How can I view asset information in another currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-view-asset-information-in-another-currency.html#s20032390
+How can I view accounting information in another currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-view-accounting-information-in-another-currency.html#s20032392
+How can I review the depreciation calculated for each period?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-review-the-depreciation-calculated-for-each-period.html#s20031711
+When does Oracle Assets convert transactions into the reporting currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/when-does-oracle-assets-convert-transactions-into-the.html#s20032389
+Overview of Physical Inventory	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-physical-inventory.html#s20058839
+How Physical Inventory Interface Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-physical-inventory-interface-import-data-is-processed.html#s20058527
+How Physical Inventory Posting Statuses Are Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-physical-inventory-posting-statuses-are-set.html#s20064418
+Process Physical Inventory Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/process-physical-inventory-data.html#s20058531
+How Physical Inventory Comparison Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-physical-inventory-comparison-data-is-processed.html#s20058919
+Physical Inventory Corrective Actions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/physical-inventory-corrective-actions.html#s20058935
+Asset Impairments	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/asset-impairments.html#s20034529
+How Impairment Status Is Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-impairment-status-is-set.html#s20034533
+View an Impairment Accounting Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/view-an-impairment-accounting-entry.html#s20034874
+Impairment Loss Reversals	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/impairment-loss-reversals.html#s20067034
+Create an Impairment Reversal	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-an-impairment-reversal.html#s20067046
+How can I update a cash-generating unit impairment allocation?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-update-a-cash-generating-unit-impairment-allocation.html#s20034639
+How can I post an impairment transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-post-an-impairment-transaction.html#s20034885
+How can I roll back an impairment transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-roll-back-an-impairment-transaction.html#s20034887
+How can I delete an impairment transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-delete-an-impairment-transaction.html#s20034886
+Can I enter a backdated transaction for an asset on which an impairment transaction was performed?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/can-i-enter-a-backdated-transaction-for-an-asset-on-which-an-impairment-transaction-was-performed.html#u30226597
+Overview of Revaluing Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-revaluing-assets.html#s20046104
+How Fixed Asset Mass Revaluations Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-mass-revaluations-import-data-is-processed.html#u30242944
+Asset Revaluation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/asset-revaluation-rules.html#s20046115
+Asset Revaluation Value Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/asset-revaluation-value-types.html#s20046173
+Enter Revaluation in an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enter-revaluation-in-an-integrated-workbook.html#s20046284
+Create an Asset Cost Revaluation Transaction	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-an-asset-cost-revaluation-transaction.html#s20046159
+Guidelines for Revaluing Fully Reserved Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-revaluing-fully-reserved-assets.html#s20046355
+Fund-Based Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/fund-based-accounting.html#s20046652
+How can I enable asset revaluation for an existing asset book?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-enable-asset-revaluation-for-an-existing-asset-book.html#s20046266
+Considerations for Retiring Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/considerations-for-retiring-assets.html#s20029691
+How Depreciation for Retirements Is Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-for-retirements-is-calculated.html#s20029731
+Review Journal Entries for Retirement Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/review-journal-entries-for-retirement-transactions.html#s20031835
+Partially Retire an Asset	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/partially-retire-an-asset.html#s20035714
+Reinstate Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/reinstate-assets.html#s20041553
+How Depreciation for Reinstatements Is Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-for-reinstatements-is-calculated.html#s20029690
+Review Journal Entries for Reinstatement Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/review-journal-entries-for-reinstatement-transactions.html#s20031845
+How Mass Retirements Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-retirements-import-data-is-processed.html#s20035007
+How Mass Retirements Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-retirements-are-processed.html#s20029689
+Perform a Mass Cost Retirement	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-cost-retirement.html#s20034561
+Perform a Mass Retirement Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-retirement-using-an-integrated-workbook.html#s20035875
+Perform a Source Line Retirement Using an Integrated Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-source-line-retirement-using-an-integrated-workbook.html#s20036117
+Perform a Mass Reinstatement	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-reinstatement.html#s20035575
+How Asset Retirements Are Synchronized Between Installed Base and Oracle Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-asset-retirements-are-synchronized-between-installed-base-and-oracle-assets.html#u30252097
+Synchronize Asset Retirements Between Installed Base and Oracle Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/synchronize-asset-retirements-between-installed-base-and-oracle-assets.html#u30252098
+What's a reinstatement?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-s-a-reinstatement.html#s20031282
+What happens to subcomponent assets if I retire a parent asset?	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-happens-to-subcomponent-assets-if-i-retire-a-parent-asset.html#s20032399
+Oracle Assets Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/oracle-assets-predefined-reports.html#s20047291
+Assets Transaction Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-transaction-reports.html#s20049547
+Assets Mass Additions Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-mass-additions-reports.html#s20049375
+Assets Reconciliation Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-reconciliation-reports.html#s20049404
+Assets Group Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-group-reports.html#s20049352
+Reports for the United States	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/reports-for-the-united-states.html#s20049581
+Other Assets Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/other-assets-reports.html#s20049578
+Assets Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-subject-areas-folders-and-attributes.html#s20047430
