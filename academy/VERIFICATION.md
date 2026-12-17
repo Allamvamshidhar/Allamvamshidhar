@@ -718,3 +718,22 @@ Revenue in Receivables (ar-1k-1 to 1k-2, quiz-1K with 14 questions, 4 errors). O
 | Assignment rule parameters; when rules aren't needed | fairp: Revenue Contingency Assignment Rules; FAQ | Supported |
 | Multiple contingencies; weighted average receipt allocation (350 example) | faofc: How Multiple Contingencies Are Processed; Examples of Revenue Recognition after Receipt Application | Supported |
 | Credit memo and receipt reversal effects | faofc: Modifications to Invoices with Deferred Revenue; Examples of Accounting for Credit Memos Against Invoices with Revenue Contingencies | Supported. The credit memo example's fourth entry credits Accounts Receivable where Earned Revenue would be expected; that entry isn't reproduced |
+
+## Receivables 1L
+
+Credit Management (ar-1l-1 to 1l-2, quiz-1L with 14 questions, 5 errors, glossary terms Credit case folder and Scoring model).
+
+| Claim | Source | Status |
+|---|---|---|
+| Credit review triggers, work area, tools | faofc: Overview of Credit Management | Supported |
+| Case folder contents, review types, template selection, one folder per failed request | faofc: Components of a Credit Case Folder | Supported |
+| Party hierarchy limits and profile option | faofc: How the Credit Limit is Derived in a Party Hierarchy | Supported (example re-based; Oracle's uses other amounts) |
+| Data point updating, save vs approve rule, recommendations and hierarchy limit rules | faofc guideline pages | Supported |
+| Approval flow and statuses; close/withdraw/reject | faofc: Credit Case Folder Approvals; FAQs | Supported |
+| Periodic review eligibility and report | faofc: How You Run Periodic Credit Reviews | Supported |
+| Available credit formula | faofc: When does a customer exceed the credit limit? | Supported |
+| Credit profile fields including tolerance and credit hold effects | fairp: Components of the Credit Profile | Supported |
+| Roles: ORA_AR_CREDIT_MANAGER_JOB, analyst role derived from it | fairp: Credit Analysts and Credit Managers | Supported |
+| Scoring model creation rules and score calculation (52.5 example) | fairp: Create a Scoring Model; How You Define a Scoring Model Calculation | Supported |
+| Templates, default template, summary data refresh, third-party import, currency fallback, FAQs | fairp pages | Supported |
+| Summary table names differ between Oracle pages (AR_TRX_BALANCES_SUMMARY vs AR_TRX_BAL_SUMMARY); the course names the process only | faofc FAQ vs fairp summary page | Oracle inconsistency, avoided |
