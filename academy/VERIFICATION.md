@@ -435,3 +435,25 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | Cash Manager description, duty roles and descriptions, inherited SLA roles | oafrm: Cash Manager (Job Role) | Supported |
 | Bank account security defaults and privilege, legal entity data access | fairp: Considerations When You Create Accounts | Supported |
 | 2 errors (cm-transaction-grouping-access, cm-embedded-banking-unavailable) | Same pages | Supported |
+
+## Cash Management 3 (What's New 26A–27A)
+
+Fetched live from the Financials What's New readiness pages (public, no login).
+
+| Feature | Release page | Status |
+|---|---|---|
+| SEPA payment processing with a participating bank (service request) | 26A f42542 | Supported |
+| Parallel approval for transfers/ad hoc payments (nothing to enable, BPM) | 26A f42530 | Supported |
+| Cash processing from bank statements and remittance advices (early adoption, service request) | 26B f44411 | Supported |
+| Additional governance (from-currency transfers controlled release) | 26B f43608 | Supported |
+| Predictive Cash Forecasting traceability | 26B f44369 | Supported |
+| Cash Processing Agent receipts / positioning (enabled by default, security) | 26C f50544, f50616 | Supported |
+| Cash Processing Agent reconciliation (3-day condition, ORA_AR_CASH_PROCESSING_INSIGHTS_DUTY) | 26D f51246 | Supported |
+| Cash Processing Agent positioning: transfer recommendations | 26D f51245 | Supported |
+| Cash Processing Agent receipts: application actions | 26D f51477 | Supported |
+| Embedded Banking intraday CAMT.052, no autoreconciliation | 26D f51247 | Supported |
+| Automated Zengin upload | 26D f51248 | Supported |
+| 27A Remittance Batch Approval Assistant, Partner File Processing Status Assistant (marked Upcoming) | 27A f52860, f52561 | Supported |
+| Opt-in expirations: none listed for Cash Management | Current Opt-In Expirations page | Supported (checked 2026-12-17) |
+
+Bank names in feature descriptions are kept only where they're part of Oracle's official feature title (in the source label).
