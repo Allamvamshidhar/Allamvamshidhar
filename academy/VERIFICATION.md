@@ -188,3 +188,11 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - Oracle's quantity-correction example table (Invoice Corrections) shows a billed quantity of 150 after a -10 debit memo on 200. That looks like a typo in the source, so the topic doesn't repeat the number.
 - The prepayment accounting line in ap-1c-8 (asset on payment, offset against the liability on application) isn't stated on the cited pages. It is tagged ⚠ Unverified — field knowledge.
 - Day of Month example dates (10 and 12 March) apply Oracle's own January rule (cutoff 11, day 15, months ahead 0) to a different month.
+
+## AP 1C part 3, quiz-1C and errors (ap-1c-13 to 1c-17)
+
+- Deferred expenses: entries and amounts come from Oracle's own 12,000 USD lease example. Vision India's INR example applies the default proration by periods.
+- Assets, Projects, Cost Management and Landed Cost: each flag and transfer process is quoted from its own FAPPP page.
+- Payables Agent: FAPPP 26D gives only an overview and points to "Detailed Adoption Guidance: Payables Agent", which isn't in the Help Center books used here. No setup steps are described.
+- The IDR setup page mentions an error that points to a My Oracle Support note. Per the brief (login required), it isn't used.
+- Quiz 1C: 21 questions. Errors: 9 new doc-backed entries (14 for AP so far). Fix steps that go beyond the cited page are kept to direct consequences of it.
