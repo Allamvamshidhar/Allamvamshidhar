@@ -288,3 +288,33 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - academy/site/content/ap/qa.js holds 191 standalone questions, separate from the section quizzes. They're tagged support, interview and easy-to-miss.
 - Each question is written from a fact already cited in its topic, and it cites the same 26D source (or What's New page).
 - Questions were paraphrased, and answer positions were shuffled with a fixed seed.
+
+## AP self-check: 20 random cited facts (seed 27)
+I picked 20 cited sentences at random from rendered AP topics. Each was checked against the 26D source text in academy/sources/txt. All 20 are supported by the cited page. The results:
+
+| # | Topic | Cited page | Result |
+|---|---|---|---|
+| 1 | ap-1c-13 | deferred-expenses.html | Supported |
+| 2 | ap-2a-1 | default-distributions.html | Supported |
+| 3 | ap-2d-4 | setting-up-tolerance-validation-for-po-quantity.html | Supported |
+| 4 | ap-1i-3 | oracle-fusion-payables-predefined-reports.html | Supported |
+| 5 | ap-1i-1 | oracle-fusion-payables-predefined-reports.html | Supported |
+| 6 | ap-1d-1 | how-invoices-are-validated.html | Supported |
+| 7 | ap-2d-2 | payment-terms-and-reference-data-sharing.html | Supported |
+| 8 | ap-2g-6 | enable-encryption-of-sensitive-payment-information.html | Supported |
+| 9 | ap-1a-4 | payables-security.html | Supported |
+| 10 | ap-1c-9 | invoice-corrections.html | Supported |
+| 11 | ap-1e-3 | exclude-approval-for-invoices-imported-from-a-specific-source.html | Supported |
+| 12 | ap-2h-1 | guidelines-for-common-options-for-payables-and-procurement.html | Supported |
+| 13 | ap-1c-17 | overview-of-payables-agent.html | Supported |
+| 14 | ap-1e-1 | considerations-for-approval-actions.html | Supported |
+| 15 | ap-2d-3 | distribution-sets.html | Supported |
+| 16 | ap-1f-2 | how-you-can-apply-credits-up-to-zero-amount-payments.html | Supported |
+| 17 | ap-1d-4 | how-can-i-fix-the-accounting-hold-error.html | Supported |
+| 18 | ap-1g-2 | how-cross-currency-payments-are-accounted.html | Supported |
+| 19 | ap-1f-3 | payment-actions-types-and-statuses.html | Supported |
+| 20 | ap-2b-2 | document-sequencing-in-payables.html | Supported |
+
+Notes:
+- #16: the source phrases the condition as "the sum of the selected installments is negative after grouping". The topic's "credits exceed the invoices" matches that.
+- #11: the source also says auto approval doesn't work for invoices created by REST API.
