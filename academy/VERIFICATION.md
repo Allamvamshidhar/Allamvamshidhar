@@ -883,3 +883,21 @@ Receivables security roles (ar-2i-1, quiz-2I with 6 questions, no errors).
 | Using segregated roles to split billing and cash | — | ⚠ Unverified — field knowledge (marked in topic) |
 
 Scope: Revenue Management roles are excluded with Revenue Management; topic title changed from "...Credit and Revenue roles" to "...Billing and Credit roles".
+
+## Receivables 3
+
+What's New 26A–27A (ar-3-1, quiz-3 with 6 questions).
+
+| Claim | Source | Status |
+|---|---|---|
+| 26A fulfillment-based consolidation, self-approval prevention, cash basis method | Financials What's New 26A pages | Supported |
+| 26B prepayment revenue rule, embedded e-invoicing | Financials What's New 26B pages | Supported |
+| 26C Customer Billing Agent, rebill source transaction, Cash Processing Agent | Financials What's New 26C pages | Supported |
+| 26D Billing Operations Workspace, tax partner exclusion, Cash Processing Agent | Financials What's New 26D pages | Supported |
+| 27A audit history, remittance batch approval, missing bill rates | Financials What's New 27A pages | Supported (Upcoming) |
+| No Receivables/billing/Credit Management opt-in expirations | Current Opt-In Expirations (also checked 26D and 27A pages) | Supported |
+
+Notes:
+- The e-invoicing partner is named only in Oracle's feature title (kept in the citation); the course text says "partner network". Partner contact details are not reproduced.
+- Oracle's sample user names in the self-approval page are not reproduced.
+- Not included: REST-only features (26A review and complete via REST, 26B installment creation via REST), Bill Management, Joint Venture, US Federal, regional fiscal documents, Collections and Revenue Management items (out of scope).

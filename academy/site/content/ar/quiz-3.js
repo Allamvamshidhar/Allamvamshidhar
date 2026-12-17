@@ -1,0 +1,13 @@
+// Section quiz for AR 3.
+(function () {
+const Q = (id, topic, level, q, options, answer, explain, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: src });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+FFA.quizzes['ar/3'] = [
+  Q('q-ar-3-001', 'ar-3-1', 'intermediate', 'How do you stop users approving their own Receivables transactions (26A)?', ['Opt-in', 'Set ORA_AR_ALLOW_SELF_APPROVAL to No at site level', 'Service request', 'Remove the approver role'], 1, 'Applies even to force-approve roles.', W('26a', 'f42202', 'Prevention of Self-Review and Completion of Receivables Transactions')),
+  Q('q-ar-3-002', 'ar-3-1', 'basic', 'Which transactions can be picked in Rebill Source Transaction (26C)?', ['Any class', 'Completed Invoice-class transactions', 'Credit memos', 'Drafts'], 1, 'It becomes read-only after the rebill is completed.', W('26c', 'f49248', 'Original Invoice and Credit Memo References for Rebill Invoices')),
+  Q('q-ar-3-003', 'ar-3-1', 'intermediate', 'Which revenue scheduling rule do prepayment application lines default to (26B)?', ['Daily', 'Immediate', 'Monthly', 'None'], 1, 'The Immediate Fixed schedule rule must be active.', W('26b', 'f43307', 'Automated Revenue Recognition for Sales Invoices with Prepayment Applications')),
+  Q('q-ar-3-004', 'ar-3-1', 'advanced', 'Which transactions can be excluded from tax partner calculation (26D)?', ['Any', 'Those that already have tax lines and match a configured criterion', 'Credit memos only', 'Receipts'], 1, 'Criteria: type, source, fiscal classification, customer class.', W('26d', 'f50640', 'Exclusion of Receivables transactions from tax partner integration')),
+  Q('q-ar-3-005', 'ar-3-1', 'intermediate', 'What must you do first to capture Receivables audit history (27A)?', ['Nothing', 'Set Audit Level to Auditing in Manage Audit Policies, then pick objects and attributes', 'Run a report', 'Enable an opt-in'], 1, 'Changes before enabling aren\'t captured.', W('27a', 'f52418', 'Receivables transaction attribute audit history')),
+  Q('q-ar-3-006', 'ar-3-1', 'intermediate', 'What does fulfillment-based consolidation (26A) depend on?', ['Nothing', 'The 25D multi-source consolidated invoices feature, activated through a service request', 'Bill Management', 'Revenue Management'], 1, 'Then configure Manage Consolidated Billing Terms.', W('26a', 'f41919', 'Fulfillment-Based Consolidated Invoices with Charges from Multiple Sources'), 'Vision US bills on shipment.'),
+];
+})();
