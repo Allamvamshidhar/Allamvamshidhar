@@ -344,3 +344,18 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | External transaction sources, difference accounts by matching type, conversion rate type, opt-in Assign User Exchange Rate | faofc: Overview of External Cash Transactions | Supported |
 | External transactions import and Correct Import Errors | faofc: How External Transactions Import Data is Processed | Supported |
 | 8 errors (cm-stmt-duplicate … cm-ext-trx-import-errors) | Same pages | Supported |
+
+## Cash Management 1D (reconciliation, receipts/payments bridge)
+
+| Claim | Source | Status |
+|---|---|---|
+| Autoreconciliation prerequisites, parameters, Mark Reviewed | faofc: Automatic Reconciliation | Supported |
+| Manual reconciliation: clears first, all matching types, 10,000 limit, reversal vs adjustment example | faofc: How You Manually Reconcile a Bank Statement | Supported |
+| Exception types and order Ambiguous → Date → Amount | faofc: Overview of Reconciliation Exceptions | Supported |
+| Mass reconciliation steps, 180-day default, tolerance applied; source codes BS/AP/AR/PR/XT/ORA_GL | faofc: How Mass Reconciliation…; How Bank Statement Reconciliation Data is Imported | Supported |
+| Rejected payments opt-in, 6-month look-back | fappp: Overview of Reconciling Rejected Payments | Supported |
+| CE_GL_RECON_ENABLED + opt-in Exclude Reversal Journal Entries | fappp: How can I exclude reversal journal entries… | Supported |
+| Standard/factored remittance, factoring entries, Conversion Rate Type not User | faofc: Considerations for Remitting Receipts | Supported |
+| Clear Receipts Automatically, clearance method Automatic | faofc: Automatic Clearing of Receipts | Supported |
+| Direction of the standard remitted-receipt clearing entry | faofc: Automatic Clearing of Receipts says "credits cash, debits remittance"; factoring table shows DR Cash | Open: quoted as stated and flagged in the topic; recheck in the Receivables module |
+| 5 errors (cm-autorecon-nothing … cm-receipts-not-auto-cleared) | Same pages | Supported |

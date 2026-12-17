@@ -18,5 +18,7 @@ window.FFA_MANIFEST = [
   'content/cm/quiz-1A-1B.js',
   'content/cm/1c-statements.js',
   'content/cm/quiz-1C.js',
+  'content/cm/1d-reconciliation.js',
+  'content/cm/quiz-1D.js',
   'content/cm/errors.js',
 ];
