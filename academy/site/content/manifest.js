@@ -10,7 +10,7 @@ window.FFA_MANIFEST = [
   'content/gl/errors.js',
   'content/gl/qa.js',
   'content/ap/module.js',
-  'content/ap/1a-foundations.js', 'content/ap/1b-suppliers.js',
+  'content/ap/1a-foundations.js', 'content/ap/1b-suppliers.js', 'content/ap/1c-invoices.js',
   'content/ap/quiz-1B.js',
   'content/ap/errors.js',
 ];
