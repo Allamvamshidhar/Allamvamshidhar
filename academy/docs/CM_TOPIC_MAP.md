@@ -2,7 +2,7 @@
 
 Approved 2026-12-17. Receipts are left for the Receivables module. The topic list lives in `site/content/cm/module.js`.
 
-Sources: Using Receivables Credit to Cash (faofc, the Cash Management chapters), Implementing Receivables Credit to Cash (fairp, the Cash Management setup chapters), Security Reference for Financials (oafrm), Configure Embedded Banking Services (faiib), and the Financials What's New pages for 26A–27A. All are 26D.
+Sources: Using Receivables Credit to Cash (faofc, the Cash Management chapters), Implementing Receivables Credit to Cash (fairp, the Cash Management setup chapters), Security Reference for Financials (oafrm), Getting Started with Your Financials Implementation (facsf, Embedded Banking Services), and the Financials What's New pages for 26A–27A. All are 26D.
 
 Sections:
 - **Process:** 1A Foundations, 1B Banks, branches and accounts, 1C Bank statements, 1D Reconciliation (with the receipts and payments bridge, 1D.5), 1E Transfers and ad hoc payments, 1F Cash positioning and forecasting, 1G Reports.
