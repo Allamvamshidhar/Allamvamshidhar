@@ -53,5 +53,7 @@ FFA.glossary.push(
   { term: 'Installment', def: 'Part of a Payables invoice with a due date, due amount, discount dates and payment method; payments are made against installments.', source: FFA.S('fappp', 'How Invoice Components Fit Together') },
   { term: 'Supplier site', def: 'The relationship between a procurement business unit and a supplier address; holds the purchasing, receiving, invoicing and payment controls for that supplier.', source: FFA.S('oaprc', 'Supplier Sites and Supplier Site Assignments') },
   { term: 'Site assignment', def: 'Links a supplier site to a client business unit (and bill-to BU) so that BU can create purchase orders and invoices for the site; holds default liability and prepayment distributions.', source: FFA.S('oaprc', 'Supplier Sites and Supplier Site Assignments') },
+  { term: 'Payment terms', def: 'Rules that create invoice installments, each with a due date and up to three discounts.', source: FFA.S('fappp', 'Payment Terms') },
+  { term: 'Prepayment', def: 'An invoice type for an advance paid to a supplier, later applied to an invoice to reduce what is due.', source: FFA.S('fappp', 'Prepayments') },
 );
 })();

@@ -180,3 +180,11 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - "Merge Suppliers" is in the OAPRC PDF (chapter Supplier Profiles, p. 65) but not in the HTML table of contents. It is cited to the public PDF.
 - No navigation paths were invented: Create Supplier, Manage Suppliers, the Sites and Site Assignments subtabs, Autocreate Assignments, Purge Supplier Interface Records, Inactivate Suppliers and Configure Procurement Business Function are all taken from the pages cited.
 - Errors library started (FFA.errors.ap) with 5 doc-backed entries: no site assignment, international payment flag, blank View Invoice, no BU data access, prospective supplier.
+
+## AP 1C — Invoices, parts 1–2 (ap-1c-1 to 1c-12)
+
+- Sources: FAPPP (invoice types, landing page, lines, distributions, matching, Match in Full, freight allocation, taxes, payment terms, installments, prepayments, corrections, recurring invoices, import, interface tables, electronic invoices, IDR, incomplete invoice routing, Supplier Portal) and FAIPP (distribution sets, withholding setup, Example of Creating Payment Terms Based on Days).
+- "Considerations for Creating Invoices in a Spreadsheet" isn't in the HTML table of contents. It is cited to the public FAPPP PDF.
+- Oracle's quantity-correction example table (Invoice Corrections) shows a billed quantity of 150 after a -10 debit memo on 200. That looks like a typo in the source, so the topic doesn't repeat the number.
+- The prepayment accounting line in ap-1c-8 (asset on payment, offset against the liability on application) isn't stated on the cited pages. It is tagged ⚠ Unverified — field knowledge.
+- Day of Month example dates (10 and 12 March) apply Oracle's own January rule (cutoff 11, day 15, months ahead 0) to a different month.
