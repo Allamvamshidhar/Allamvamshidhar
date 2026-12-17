@@ -413,3 +413,14 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | Cash Management payee and bank account fields, usage rules (Enable for use in Cash Management; Bank Account Transfer, Ad Hoc Payment), defaulting rules | fairp: How You Set Up Oracle Fusion Payments for Cash Management | Supported |
 | Error cm-bai2-wrong-flow | fairp BAI2 page | Supported |
 | Error cm-payment-method-not-for-cm: fix supported; cause is inferred | fairp Payments setup page | Cause tagged ⚠ Unverified — field knowledge |
+
+## Cash Management 2C/2D (reconciliation setup, transaction creation rules)
+
+| Claim | Source | Status |
+|---|---|---|
+| Transaction type mapping to AP/AR payment methods and Payroll payment types | fairp: Overview of Transaction Type Mapping | Supported |
+| Tolerance behaviour manual vs automatic, one-to-one amount tolerance, conservative tolerance example, auto external transaction | fairp: Overview of Tolerance Rules | Supported |
+| Matching rule sources, types, grouping, criteria, advanced criteria, mixed-source grouping, zero amount, disabled check boxes | fairp: Reconciliation Matching Rules | Supported |
+| Rule set sequencing, opt-in Automatic Reconciliation of Reject Payments with Reversal transaction type | fairp: Overview of Reconciliation Rules Sets | Supported |
+| Transaction creation rules: assign to bank account, sequence, reconcile first | fairp: Overview of Bank Statement Transaction Creation Rules | Supported |
+| 4 errors (cm-amount-tolerance-ignored … cm-duplicate-external-trx) | Same pages | Supported |
