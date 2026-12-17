@@ -254,5 +254,10 @@ FFA.errors.gl.push(
     fix: ['Deploy All Charts of Accounts on Manage Chart of Accounts Configurations and check the deployment.', 'Run Publish Account Hierarchies for the secured value set.', 'Check the user has the segment value security role and a rule assignment for the business function and data access set used.', 'Maintain rules only through the spreadsheet; Rules sheet first, then Rule Assignments.'],
     prevention: 'Follow the documented order: business functions → enable → deploy/publish → rules → assignments → roles.',
     topics: ['gl-2h-2'], sources: [FFA.S('faigl', 'Deploy the Accounting Flexfield and Publish Account Hierarchies'), FFA.S('faigl', 'Assign Segment Value Security Roles to Users'), FFA.S('faigl', 'Open the Manage Segment Value Security Rules Spreadsheet')] },
+  { id: 'archive-validation-error', title: 'Accounting data archive validation ends in error',
+    cause: 'The calendar and fiscal year aren\'t eligible: retention not met, a prior year not archived, a period not Never Opened or Permanently Closed, or unposted journals, pending imports, unaccounted or untransferred transactions, outstanding SLA reversals or incomplete multiperiod entries exist.',
+    fix: ['Click the Error link in the Status column to open View Exceptions.', 'Resolve each exception (post, import, account or transfer; permanently close periods).', 'Select Validate again from the Actions menu until the stage becomes Ready to archive.'],
+    prevention: 'Permanently close old periods and clear interface and unposted items as part of year-end close.',
+    topics: ['gl-2j-3'], sources: [FFA.S('faigl', 'Validate the Accounting Data'), FFA.S('faigl', 'Overview of Accounting Data Archive and Purge')] },
 );
 })();

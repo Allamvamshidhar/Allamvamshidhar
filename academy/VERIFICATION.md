@@ -116,3 +116,7 @@ _Phase (e) will record 20 random facts checked against their sources._
 
 ## 2I Budgetary control setup
 - Sources: faups enterprise options, Enable Budgetary Control, control budget filter example, journal exceptions, COA/budget mapping, diagnostics, invoice encumbrance setup, cash controls. Usage remains in 1F.
+
+## 2J Setup administration
+- Sources: oafsm (offerings, functional areas, implementation projects, setup export/import, CSV packages) and faigl archive and purge chapter.
+- Retention years in the example are illustrative.
