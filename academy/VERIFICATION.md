@@ -392,3 +392,12 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | Cash in Transit exclusions, parameters, type Oracle BI | faofc: Cash in Transit Report | Supported |
 | Cash to GL comparison, From/To Accounting Period, unique GL cash account advice | faofc: Cash to General Ledger Reconciliation Report (the overview table lists one Accounting Period; the report page's From/To is used) | Supported |
 | Four real-time subject areas, folder structure, Bank Statement Balance Detail attributes | faofc: Cash Management Subject Areas, Folders, and Attributes | Supported |
+
+## Cash Management 2A (rapid implementation, profile options)
+
+| Claim | Source | Status |
+|---|---|---|
+| Rapid implementation tasks, data needed, XML file, best practices (primary ledger, use, Cash and Cash Clearing account) | fairp: Overview of Cash Management Rapid Implementation | Supported |
+| Four profile options, defaults, levels, effects, CE_EMP_UNSPECIFIED_BANK/BRANCH, No only if no reconciled journals | fairp: Cash Management Profile Options | Supported |
+| 2 errors (cm-journal-recon-cannot-disable, cm-duplicate-employee-banks) | Same page | Supported |
+| A legal-entity upload error was drafted and removed: Oracle gives this only as a best practice, not an error | — | Dropped |
