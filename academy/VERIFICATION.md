@@ -216,3 +216,11 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - Sources: FAPPP chapter Payments (PPR processing and template, pay through dates, maximize credits, credits up to zero, installment not selected, payment types and actions, Electronic Payments, Check Payments, positive pay, separate remittance advice, skipped and spoiled documents, transmission and validation errors, terminate, locked documents, reprint numbering).
 - The Electronic and Check Payments walkthroughs use Oracle demo data (BofA-204, 129Group, check numbers 373001–373100). Only the setup steps and field names are reused; Vision US borrows the check number range for illustration.
 - AP errors: 28.
+
+## AP 1F part 2 — Payments (ap-1f-6 to 1f-11, quiz-1F, 4 errors)
+
+- Sources: FAPPP (cross-currency payments and user rates, missing cross-currency rates, third-party payments, centralized processing, bank account and profile assignment, company-code bank lookup, payment approval, interest invoices and calculation, payment statuses, void, stop payment, escheatment, ISO 20022 grouping, validations, acknowledgments, 2019 templates) and FAIPP (How You Set Up Payment Approval).
+- "Automatic Population of Payment Process Profiles by Company Codes" is in the TOC, but its PDF text couldn't be isolated, so it isn't cited. Only the bank account lookup page is used.
+- The escheatment accounting table is Oracle's, for Offset Segments None and Account for Payment at issue and clearing. The topic says so.
+- The 1F.11 example (automatic void after an L2 rejection) relies on the Disbursement Acknowledgment Automatic Voiding Option. The outcome depends on how that option is set.
+- AP errors: 32. Quiz 1F: 20.
