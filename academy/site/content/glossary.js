@@ -39,5 +39,8 @@ FFA.glossary.push(
   { term: 'Accounting method', def: 'The subledger accounting method: the set of rules that turns subledger transactions into journal entries for a ledger, for example standard accrual.', source: IS('How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets', 'how-charts-of-accounts-ledgers-legal-entities-and-business-units.html#s20035557') },
   { term: 'Accounting Scenario', def: 'The predefined value set that holds budget names such as Budget 2027 or Forecast. Each value becomes a member of the Scenario dimension in the GL balances cubes.', source: FFA.S('faigl', 'Considerations for GL Balance Cube Dimension Values That Are Customer-Specific') },
   { term: 'Smart View', def: 'The Excel add-in used to query GL balances cubes ad hoc, for example budget vs actual by account and period.', source: FFA.S('faugl', 'Overview of Budget Uploads') },
+  { term: 'Control budget', def: 'A Budgetary Control budget that holds budget by budget account and period and validates spending against it with a control level (Absolute, Advisory, Track, None) and tolerance.', source: FFA.S('faups', 'Control Budget Options') },
+  { term: 'Funds available', def: 'Budget minus commitments, obligations, expenditures and other anticipated spending. Kept only in Budgetary Control, not in GL.', source: FFA.S('faups', 'Budgetary Control Results') },
+  { term: 'Funds reservation', def: 'The Budgetary Control step that consumes funds when a transaction is approved, validated or posted. A funds check only previews.', source: FFA.S('faups', 'Budgetary Control Implementation: Vision City') },
 );
 })();

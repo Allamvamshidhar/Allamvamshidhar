@@ -63,3 +63,10 @@ _Phase (e) will record 20 random facts checked against their sources._
 - Not stated: BUDGET_AMOUNT doc text reads "for account types, expense and assets" (ambiguous); course says only "the amount".
 - Errors budget-period-closed and budget-scenario-missing are written from documented rules, not from a quoted error message.
 - Glossary: Smart View definition ("Excel add-in") to re-cite from the Smart View topic in 1H.
+
+## 1F Budgetary Control and encumbrance (gl-1f-1 to 1f-8)
+- Source: Using Financials for the Public Sector (faups), 26D. Several section titles wrap in the PDF text; read by line number from sources/txt/using-financials-for-the-public-sector.txt and cited by their TOC titles.
+- Funds check vs funds reservation definition comes from the "Budgetary Control Implementation: Vision City" example (faups), the only 26D passage found that states it.
+- ⚠ Unverified — field knowledge: encumbrance journal lines in 1F.7 (Dr Expense / Cr Encumbrance reserve; reversal at invoice).
+- Errors bc-insufficient-funds, bc-pending-lines use the documented status names from "Budgetary Control Validation Failures and Corrective Actions"; bc-period-not-open uses the funds status text from "Budget Period Status Options".
+- Browser check (Playwright) passed for 1B.14–1F.8: no console errors, no raw markers, no missing glossary terms.
