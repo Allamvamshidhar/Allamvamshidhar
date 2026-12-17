@@ -97,3 +97,9 @@ _Phase (e) will record 20 random facts checked against their sources._
 - Sources: faigl ledgers chapter (primary/secondary/reporting currencies, create primary ledger, Specify Ledger Options, LE and BSV assignment, controlled replication, reporting currency balances, opening first period, balance initialization), "GL Balance Cube Processes Run from User Interface" for Review and Submit, ledger set examples and classifications.
 - Skipped (login): Cloud ERP Enterprise Structures White Paper (Doc ID 2415848.1) on My Oracle Support, referenced by the controlled replication pages; not read.
 - Vision India ledger option values (accounts, first period Apr-24) are illustrative.
+
+## 2F General Ledger options
+- Sources: faugl (journal import FAQs: Freeze Journals, exclude category, Import Using Key), faigl (Specify Ledger Options, journal approval setup, Simplified Workflow Rules Configuration, Journal Reversals, sequences, Accounting Automation, lookups, descriptive flexfields, profile options, processing schedules), oafrm (Financial Application Administrator role privileges).
+- No GL-specific profile option names are given: the faigl pages used describe profile options generically, and none were invented.
+- Journal source approval checkbox label remains ⚠ Unverified (see 1B note); 2F.1 refers to it generically.
+- Cited by page purpose only: "Overview of Financials Configurable Workflow Notifications", "Modify Journal Approval Notifications with Analytics Publisher".

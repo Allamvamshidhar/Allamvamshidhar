@@ -224,5 +224,15 @@ FFA.errors.gl.push(
     fix: ['Identify the affected balances by comparing source and target ledgers.', 'Enter manual journals in the secondary ledger or reporting currency to adjust.', 'Initialize balances with Create Opening Balance Journals in Reporting Currency or Secondary Ledger where not yet done.'],
     prevention: 'Consider journal-level secondary ledgers or reporting currencies when adding them mid-stream, unless subledger level is required.',
     topics: ['gl-2e-4', 'gl-2e-6'], sources: [FFA.S('faigl', 'Primary Ledgers, Secondary Ledgers, and Reporting Currencies')] },
+  { id: 'approval-rules-replaced', title: 'Journal approval rules disappeared after a spreadsheet upload',
+    cause: 'Every successful upload of a workflow rule file overrides all existing rules for that workflow; rules not in the new file are gone.',
+    fix: ['Download the current template or retrieve your last rule file.', 'Add back every rule you need in one file, generate the rule file and upload again.', 'To return to the predefined behaviour, upload the Journal Approval Basic Template rule.'],
+    prevention: 'Keep a master rule file under version control and always upload the complete set; maintain rules only by spreadsheet once you start.',
+    topics: ['gl-2f-2'], sources: [FFA.S('faigl', 'Create Workflow Rules Using a Spreadsheet'), FFA.S('faigl', 'Workflow Rule Templates for Journal Approval')] },
+  { id: 'automation-skips-old', title: 'Accounting automation doesn\'t pick up some transactions or batches',
+    cause: 'Transactions created before automation was enabled are processed only if their accounting date is on or after the enable date; incomplete batches aren\'t posted; sources, ledgers or ledger sets may be listed in Accounting Automation Exclusions.',
+    fix: ['Check the Exclusions section on Manage Accounting Automation.', 'Complete incomplete batches.', 'Account and post older transactions with the normal processes (Create Accounting, Import Journals, Post Journals).'],
+    prevention: 'Clear backlogs before enabling automation and review exclusions after each change.',
+    topics: ['gl-2f-5'], sources: [FFA.S('faigl', 'Accounting Automation')] },
 );
 })();
