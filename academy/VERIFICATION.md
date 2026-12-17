@@ -232,3 +232,9 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - The 1G.3 Vision US choice is labelled illustrative.
 - ap-1h-2 links to GL 1C.11 (gl-1c-11) for the GL side of the reconciliation.
 - AP errors: 36.
+
+## AP 1I — Reports and analytics (ap-1i-1 to 1i-4, quiz-1I)
+
+- Sources: FAPPP (Oracle Fusion Payables Predefined Reports, PPR Status reports, Payment File Register reports, US 1099 Report overview, single 1099 return, US 1099 Invoice Exceptions overview, Payables Subject Areas).
+- The report descriptions paraphrase the predefined reports table. The aging buckets and the discount terms in the examples are illustrative.
+- Process part (sections 1A–1I) is complete: 56 topics.
