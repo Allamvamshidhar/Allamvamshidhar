@@ -32,5 +32,7 @@ window.FFA_MANIFEST = [
   'content/cm/quiz-2B.js',
   'content/cm/2c-2d-recon-setup.js',
   'content/cm/quiz-2C-2D.js',
+  'content/cm/2e-2g-setup-security.js',
+  'content/cm/quiz-2E-2G.js',
   'content/cm/errors.js',
 ];

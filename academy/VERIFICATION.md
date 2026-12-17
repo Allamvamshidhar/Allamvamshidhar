@@ -424,3 +424,14 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | Rule set sequencing, opt-in Automatic Reconciliation of Reject Payments with Reversal transaction type | fairp: Overview of Reconciliation Rules Sets | Supported |
 | Transaction creation rules: assign to bank account, sequence, reconcile first | fairp: Overview of Bank Statement Transaction Creation Rules | Supported |
 | 4 errors (cm-amount-tolerance-ignored … cm-duplicate-external-trx) | Same pages | Supported |
+
+## Cash Management 2E/2F/2G (cash positioning setup, Embedded Banking, security)
+
+| Claim | Source | Status |
+|---|---|---|
+| Options fields, values, defaults (Last 2 years, USD, Closing booked, 2 days); transaction grouping fields; privilege; lock until deletion | fairp: How You Set Up Cash Positioning and Forecasting | Supported |
+| Embedded Banking scope (US and Canada), controlled availability with promotion code via service request, business flows, real-time balances need prior-day statements | facsf: Embedded Banking Services | Supported (the service request itself needs My Oracle Support, so that step is only named, never followed) |
+| Features vary by participating bank | facsf: Which embedded banking features are offered by the participating banks? | Supported. Bank names from the table are deliberately not reproduced |
+| Cash Manager description, duty roles and descriptions, inherited SLA roles | oafrm: Cash Manager (Job Role) | Supported |
+| Bank account security defaults and privilege, legal entity data access | fairp: Considerations When You Create Accounts | Supported |
+| 2 errors (cm-transaction-grouping-access, cm-embedded-banking-unavailable) | Same pages | Supported |
