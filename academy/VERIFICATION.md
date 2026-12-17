@@ -157,3 +157,9 @@ Picked by a seeded random script: 20 topics, one cited sentence each. Each was c
 | 20 | gl-2h-3 | FAA maintains financial setup, rules and access | ✓ |
 
 Result: 19 of 20 confirmed. The one failure was fixed; the same wording elsewhere was searched for and none remains.
+
+## GL Q&A bank (qa.js): 197 new items, 209 in total
+
+- Written separately from the section quizzes; none repeats a quiz question. The Q&A bank and flashcards show only qa.js again (the earlier merge with quiz questions was removed).
+- Each item is based on a sentence already cited in its topic, and its source is that topic's citation (looked up by number, so a wrong number would fail the build script). No new facts were added. No item uses a fact tagged ⚠ Unverified.
+- Spot-check: 8 random items checked against the live 26D pages (qa-gl-025, 031, 037, 051, 095, 114, 150, 179). All confirmed.

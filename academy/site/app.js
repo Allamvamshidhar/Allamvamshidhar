@@ -60,8 +60,7 @@ function modStats(m) {
   const w = written(m), d = w.filter(t => P.done[t.id]).length;
   return { total: topicRefs(m).length, written: w.length, done: d, pct: w.length ? Math.round(d / w.length * 100) : 0 };
 }
-// Q&A bank = hand-written Q&A plus every section-quiz question of the module, tagged by section.
-const bank = m => [...(F.qa[m.id] || []), ...Object.entries(F.quizzes).filter(([k]) => k.startsWith(m.id + '/')).flatMap(([k, v]) => v.map(q => ({ ...q, tags: [...(q.tags || []), 'quiz ' + k.slice(m.id.length + 1)] })))];
+const bank = m => F.qa[m.id] || [];
 const allQuestions = () => [...Object.values(F.quizzes).flat(), ...Object.values(F.qa).flat()];
 const termIndex = () => Object.fromEntries(F.glossary.map(g => [slug(g.term), g]));
 
