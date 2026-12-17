@@ -82,5 +82,6 @@ FFA.glossary.push(
   { term: 'Asset book', def: 'A set of assets with its own depreciation rules, accounts and calendar. One asset can sit in a corporate book and a tax book with different cost and rules.', source: FFA.S('faias', 'Guidelines for Creating or Modifying Asset Books') },
   { term: 'Mass addition', def: 'A source line sent to Assets from Payables, Project Costing or Receiving. It waits outside the main asset tables until you review it and post it as an asset.', source: FFA.S('faalm', 'Mass Additions') },
   { term: 'CIP asset', def: 'A construction-in-process asset that collects costs while you build it. It does not depreciate until you place it in service.', source: FFA.S('faalm', "What's a CIP asset?") },
+  { term:'Group asset', def:'An asset that pools member assets so depreciation is set and calculated at group level; cost is tracked per member and accumulated depreciation only for the group.', source: FFA.S('faalm','Guidelines for Creating Group and Member Assets') },
 );
 })();
