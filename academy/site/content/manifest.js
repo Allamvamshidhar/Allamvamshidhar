@@ -28,5 +28,7 @@ window.FFA_MANIFEST = [
   'content/cm/quiz-1G.js',
   'content/cm/2a-rapid-profiles.js',
   'content/cm/quiz-2A.js',
+  'content/cm/2b-statement-setup.js',
+  'content/cm/quiz-2B.js',
   'content/cm/errors.js',
 ];

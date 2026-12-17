@@ -48,7 +48,7 @@ FFA.modules.push({
     { id: '2B', title: 'Statement processing setup', path: 'config', topics: [
       ['cm-2b-1', 'Parse rule sets', 'advanced'],
       ['cm-2b-2', 'Bank statement transaction codes and BAI2 mapping', 'intermediate'],
-      ['cm-2b-3', 'Statement retrieval: Payments setup for Cash Management and UCM wildcards', 'advanced'],
+      ['cm-2b-3', 'Payments setup for Cash Management and UCM wildcard statement retrieval', 'advanced'],
     ] },
     { id: '2C', title: 'Reconciliation setup', path: 'config', topics: [
       ['cm-2c-1', 'Transaction type mapping and tolerance rules', 'intermediate'],

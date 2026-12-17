@@ -401,3 +401,15 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | Four profile options, defaults, levels, effects, CE_EMP_UNSPECIFIED_BANK/BRANCH, No only if no reconciled journals | fairp: Cash Management Profile Options | Supported |
 | 2 errors (cm-journal-recon-cannot-disable, cm-duplicate-employee-banks) | Same page | Supported |
 | A legal-entity upload error was drafted and removed: Oracle gives this only as a best practice, not an error | — | Dropped |
+
+## Cash Management 2B (statement processing setup)
+
+| Claim | Source | Status |
+|---|---|---|
+| Parse rule fields, syntax, tokens, Oracle examples | fairp: Overview of Parse Rule Sets | Supported |
+| Transaction codes, single normalized set, code map groups | fairp: Overview of Bank Statement Transaction Codes | Supported |
+| BAI2 configurable code mapping steps, 856→275 / 868→575 | fairp: How You Map Configurable BAI2 Transaction Codes | Supported |
+| UCM wildcard transmission configuration steps | fairp: How You Set Up Wildcard Support for Bank Statement Processing Using UCM Protocol | Supported |
+| Cash Management payee and bank account fields, usage rules (Enable for use in Cash Management; Bank Account Transfer, Ad Hoc Payment), defaulting rules | fairp: How You Set Up Oracle Fusion Payments for Cash Management | Supported |
+| Error cm-bai2-wrong-flow | fairp BAI2 page | Supported |
+| Error cm-payment-method-not-for-cm: fix supported; cause is inferred | fairp Payments setup page | Cause tagged ⚠ Unverified — field knowledge |
