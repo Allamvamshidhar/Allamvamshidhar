@@ -370,3 +370,15 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | Attachments, parallel approval (BankAcctTransferRequestForAction, Parallel assignment), From-currency transfers controlled release, payment attributes, memo | faofc: Additional Governance for Bank Account Transfers and Ad Hoc Payments | Supported |
 | Accounting through Create Accounting; two vs one external transactions; reconcile before accounting; FX by SLA | faofc: When does the accounting for bank transfers / ad hoc payments take place? | Supported |
 | 3 errors (cm-transfer-cancel-blocked, cm-transfer-not-accounted, cm-adhoc-validation-error) | Same pages | Supported |
+
+## Cash Management 1F (cash positioning and forecasting)
+
+| Claim | Source | Status |
+|---|---|---|
+| Cash position dimensions, Essbase/Smart View, balance types, Smart View version | faofc: Cash Positioning | Supported |
+| Extraction/Transfer/Deletion programs, page locks, four currencies, conversion rate rules and 1-year look-back, cube dimensions, setup pages | faofc: Overview of Cash Positioning and Forecasting | Supported |
+| Cash Position Data Import template tabs, NO_*_VALUE defaults, Correct … Import Errors spreadsheets | faofc: How Cash Position Import Data is Processed | Supported |
+| Forecast sources, overdue invoices in current date columns | faofc: Considerations for Cash Forecasting | Supported |
+| Four Cash Balances FAQs (cube creation, prior-day closing balance, reporting currency change, missing rates) | faofc FAQ pages (titles as cited) | Supported |
+| Predictive Cash Forecasting horizons and integration | faofc: Overview of Predictive Cash Forecasting | Supported |
+| 4 errors (cm-cube-missing-accounts … cm-cash-position-import-errors) | Same pages | Supported |
