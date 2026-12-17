@@ -772,3 +772,22 @@ System options, activities and document sequencing (ar-2a-1 to 2a-2, quiz-2A wit
 | Sequencing setup, number timing, chronological order, AutoInvoice Reject/Adjust, no sharing across ledgers | fairp sequencing pages | Supported |
 
 Notes: tuning segment guidance refers to database indexes; the course mentions the field only, as technical detail is out of scope.
+
+## Receivables 2B
+
+Transaction types, sources and numbering, memo lines and remit-to addresses (ar-2b-1 to 2b-3, quiz-2B with 14 questions, 5 errors, glossary terms Transaction type, Transaction source, Memo line, Remit-to address).
+
+| Claim | Source | Status |
+|---|---|---|
+| Open Receivable / Post to GL combinations, Void type rules | fairp: Options for Posted and Non-Posted Activities using Transaction Types | Supported |
+| Natural application and overapplication; paid-invoice credits | fairp: Natural Application and Overapplication | Supported |
+| Reference accounts by class; creation order; preliminary/final pattern | fairp transaction type pages and FAQs | Supported |
+| Numbering options, approximate last number, gapless guidance, credit memo source | fairp: Guidelines for Transaction Numbering | Supported |
+| Sales credit requirement matrix | fairp: AutoInvoice and Sales Credit Information | Supported |
+| Prerequisites, credit memo sources, grouping rule hierarchy, clearing rejection | fairp source FAQs | Supported |
+| Memo line accounting and use; tax memo lines | fairp memo line pages | Supported |
+| Remit-to setup, defaults, AutoInvoice rejection, verify address | fairp remit-to pages | Supported |
+
+Not covered: How AutoInvoice Validates Imported Transactions (covered in 1D) and CPQ Cloud integration (out of scope).
+
+Fix: the 2A commit shipped an errors.js syntax error (unescaped quotes in ar-seq-cant-delete, edited after the checks ran); fixed here and checks rerun.

@@ -75,5 +75,9 @@ FFA.glossary.push(
   { term:'Credit case folder', def:'The record a credit analyst uses for one credit review: customer data, data points, score, recommendations and approval.', source: FFA.S('faofc','Components of a Credit Case Folder') },
   { term:'Scoring model', def:'Credit Management definition of data points, value ranges, scores and weights used to calculate a customer credit score.', source: FFA.S('fairp','Create a Scoring Model') },
   { term:'Receivables activity', def:'Setup record that supplies default accounting for Receivables events other than transactions and receipts, such as adjustments, write-offs, refunds and discounts.', source: FFA.S('fairp','Receivables Activity Types') },
+  { term:'Transaction type', def:'Setup that sets a transaction\'s class and whether it updates customer balances (Open Receivable), creates accounting (Post to GL) and how it can be applied.', source: FFA.S('fairp','Options for Posted and Non-Posted Activities using Transaction Types') },
+  { term:'Transaction source', def:'Manual or Imported setup that controls transaction numbering and defaults, and AutoInvoice options for imported lines.', source: FFA.S('fairp','Guidelines for Transaction Numbering') },
+  { term:'Memo line', def:'A non-inventory line item, such as a service charge, used on invoices, debit memos, on-account credits and chargebacks.', source: FFA.S('fairp','When do I use memo lines?') },
+  { term:'Remit-to address', def:'The address customers send payments to; defaulted to bill-to sites by country, state and postal code.', source: FFA.S('fairp','How can I use remit-to addresses?') },
 );
 })();
