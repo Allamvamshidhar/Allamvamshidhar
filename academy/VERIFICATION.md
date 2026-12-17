@@ -846,3 +846,16 @@ Notes:
 - Formats, validations, transmission protocols, PGP and Analytics Publisher templates are taught in AP 2G.3–2G.4 (same content in faipp) and linked rather than repeated.
 - The gateway vendor named in the multiple business unit pages is not named in the course; PayPal preconfigured attributes are not reproduced.
 - Settlement grouping example re-dated and re-based on Vision US; grouping logic unchanged.
+
+## Receivables 2G
+
+Payment data security (ar-2g-1, quiz-2G with 8 questions, 2 errors).
+
+| Claim | Source | Status |
+|---|---|---|
+| PCI DSS scope, certified data centers, organization responsibilities (truncation, data movement, gateway agreements) | fairp: PCI DSS Credit Card Processing Requirements | Supported |
+| Tokenization setup pages and steps | fairp: How You Enable Credit Card Tokenization | Supported |
+| Legacy card import prerequisites, template rules, owner levels, error correction | fairp: How Imported Legacy Credit Cards Are Processed | Supported |
+| Encryption, masking, PII removal | fairp: Options for System Security; Enable Encryption...; Removal of PII | Supported (taught in AP 2G.6 from the same Payments content; linked) |
+
+Notes: skipped the My Oracle Support note on certified data centers and gateways (login required). The PCI DSS version number is not stated in the course, as it changes over time.
