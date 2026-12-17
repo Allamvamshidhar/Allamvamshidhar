@@ -791,3 +791,17 @@ Transaction types, sources and numbering, memo lines and remit-to addresses (ar-
 Not covered: How AutoInvoice Validates Imported Transactions (covered in 1D) and CPQ Cloud integration (out of scope).
 
 Fix: the 2A commit shipped an errors.js syntax error (unescaped quotes in ar-seq-cant-delete, edited after the checks ran); fixed here and checks rerun.
+
+## Receivables 2C
+
+Payment terms and discounts (ar-2c-1, quiz-2C with 12 questions, 2 errors).
+
+| Claim | Source | Status |
+|---|---|---|
+| Default order, Override terms, discount basis date and formula, print lead days, installment option, prepayment terms | fairp: Guidelines for Defining Payment Terms | Supported |
+| Installment amount formulas | fairp: Split Payment Terms and Amounts Due | Supported |
+| Discount basis choices | fairp: Payment Terms Discount Basis | Supported |
+| Discount formulas | fairp: How Discounts Are Calculated | Supported |
+| Balance forward terms | fairp FAQ | Supported |
+
+Notes: the USD 980 / USD 20 and 40/60 installment examples are course arithmetic applying Oracle's formulas; Oracle's own worked example (10/10, 5/15, Net 30) isn't reproduced.
