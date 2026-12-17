@@ -1,0 +1,32 @@
+# Verification log
+
+Release used: **Oracle Fusion Cloud Financials 26D** (checked 2026-12-17; 26D, 26C, 26B all load).
+
+## Source access issues
+| Date | Source | Issue | Action |
+|---|---|---|---|
+| 2026-12-17 | community.oracle.com/customerconnect | Returns Oracle firewall error page (`fw_error_www`, HTTP 403) to automated requests, even with host allowed | No posts read. User decided: build errors from Oracle docs |
+| 2026-12-17 | fafaq/financials-questions-and-answers.pdf | Downloaded file is empty | Use HTML pages instead |
+| 2026-12-17 | readiness/erp/<rel>/fin<rel>/ | URL in brief redirects; correct path is `fins<rel>` | Used `fins26a`…`fins27a` |
+
+## Not found in docs (26D)
+| Item | Searched | Result |
+|---|---|---|
+| GL "mass changes" | FAIGL, FAUGL, FAUPS | 0 hits |
+| GL "mass approval" | FAIGL, FAUGL, FAUPS | 0 hits |
+| "Auto-accounting rules" in GL | FAIGL, FAUGL | GL documents "Accounting Automation"; AutoAccounting is a Receivables term |
+| "Establishments" | FAIGL | 1 passing mention only |
+| "Permanently Closed" period status | FAIGL, FAUGL | 1 mention in FAIGL; full status matrix still to confirm |
+
+## Ambiguous doc passages
+| Topic | Source | Passage | How we wrote it |
+|---|---|---|---|
+| gl-1b-1 | FAUGL 26D › Journal Entry Components | "If you use reporting currencies or secondary ledgers with a journal or subledger conversion level, select a reporting currencies or secondary ledger for your journal. Creating manual journals is an exception…because their journals propagate directly from their primary ledger." The two sentences pull in opposite directions. | Gotcha says journals for these ledgers flow from the primary, flagged ⚠ ambiguous. Re-check when writing gl-2e-4 (conversion levels). |
+
+## Unverified items (field knowledge)
+| Topic | Item | Note |
+|---|---|---|
+| glossary › Ledger | "4 C's" nickname | Oracle docs say a primary ledger combines chart of accounts, calendar and currency plus a subledger accounting method (FAIGL › How Charts of Accounts, Ledgers… Are Created Using Spreadsheets). The "4 C's" label is practitioner shorthand; the glossary says so. |
+
+## Fact checks
+_Phase (e) will record 20 random facts checked against their sources._

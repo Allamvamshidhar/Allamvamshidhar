@@ -1,0 +1,68 @@
+{
+ "release": "26D",
+ "books": {
+  "FAIGL": {
+   "title": "Implementing Enterprise Structures and General Ledger",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/index.html",
+   "links": "faigl.links.tsv"
+  },
+  "FAUGL": {
+   "title": "Using General Ledger",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/index.html",
+   "links": "faugl.links.tsv"
+  },
+  "FAUPS": {
+   "title": "Using Financials for the Public Sector (Budgetary Control, Encumbrance)",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/index.html"
+  },
+  "FAISL": {
+   "title": "Implementing Subledger Accounting",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/index.html"
+  },
+  "FAUSL": {
+   "title": "Using Subledger Accounting",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/index.html"
+  },
+  "FAIAC": {
+   "title": "Implementing Accounting Hub",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/index.html"
+  },
+  "OAFRM": {
+   "title": "Security Reference for Financials",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/index.html"
+  },
+  "OEFBF": {
+   "title": "File-Based Data Import (FBDI) for Financials",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oefbf/index.html"
+  }
+ },
+ "topics": {
+  "gl-1b-1": [
+   {
+    "book": "FAUGL",
+    "section": "Journal Entry Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-entry-components.html#s20026806"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Journal Entry and Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-entry-and-actions.html#s20026789"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Single or Multiple Journal Batches",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/single-or-multiple-journal-batches.html#s20026807"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Names for Batches and Journals Are Derived",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-names-for-batches-and-journals-are-derived.html#u30229406"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Statuses for Unposted Journal Batches",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/statuses-for-unposted-journal-batches.html#s20034182"
+   }
+  ]
+ }
+}

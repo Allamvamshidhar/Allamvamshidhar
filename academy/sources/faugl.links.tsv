@@ -1,0 +1,313 @@
+	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/index.html
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/get-help-FA.html#PREFACE_FA
+Introduction to Using General Ledger Guide	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/introduction-to-using-general-ledger-guide.html#s20047682
+Example of an Accounting Cycle	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-an-accounting-cycle.html#s20029725
+How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-prevent-a-general-ledger-period-from-closing-when-open.html#s20072027
+Journal Capture Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-capture-options.html#s20026797
+Overview of Journal Entry and Actions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-entry-and-actions.html#s20026789
+Journal Entry Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-entry-components.html#s20026806
+Single or Multiple Journal Batches	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/single-or-multiple-journal-batches.html#s20026807
+Example of Statistical Journal Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-statistical-journal-entry.html#s20026808
+Enter Foreign Currency Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/enter-foreign-currency-journals.html#s20027269
+How You Require Manual Journals Balance by Entered Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-require-manual-journals-balance-by-entered-currency.html#s20076394
+How You Limit a Journal to a Single Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-limit-a-journal-to-a-single-currency.html#s20076422
+How Journal Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journal-import-data-is-processed.html#s20064369
+Financial Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/financial-descriptive-flexfields.html#s20034968
+How You Search for Journal Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-search-for-journal-descriptive-flexfields.html#s20035103
+Example of Additional Journal Information with Descriptive Flexfields Based on Ledger or Account Value	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-additional-journal-information-with-descriptive.html#s20067374
+How Journals Are Copied from Primary to Secondary Ledgers When Accounting Calendars Are Different	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journals-are-copied-from-primary-to-secondary-ledgers-when.html#s20079042
+How Names for Batches and Journals Are Derived	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-names-for-batches-and-journals-are-derived.html#u30229406
+Journal Attachments Audit	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-attachments-audit.html#u30246800
+How You Create Journals in Workbooks	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-create-journals-in-workbooks.html#s20065194
+Configure Import Submission Options for Journal Creation Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/configure-import-submission-options-for-journal-creation.html#s20081708
+Examples of Balancing Validations in Journal Workbook Upload	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-balancing-validations-in-journal-workbook-upload.html#s20048474
+How Journals Are Imported	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journals-are-imported.html#s20028345
+Error Codes for Journal Import	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/error-codes-for-journal-import.html#s20051243
+Group ID in Journal Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/group-id-in-journal-spreadsheet.html#u30227820
+Attachment URLs in Journal Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/attachment-urls-in-journal-spreadsheet.html#u30243336
+Journal Reversals	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-reversals.html#s20067786
+Overview of Journal Posting	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-posting.html#s20026790
+Overview of the Journals Region	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-the-journals-region.html#s20078579
+Automatic or Manual Journal Posting	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/automatic-or-manual-journal-posting.html#s20026792
+Statuses for Unposted Journal Batches	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/statuses-for-unposted-journal-batches.html#s20034182
+How Account Balances Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-account-balances-are-calculated.html#s20027226
+How Single Currency Journals Are Balanced	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-single-currency-journals-are-balanced.html#s20056298
+How MultiCurrency Journals Are Balanced	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-multicurrency-journals-are-balanced.html#s20056256
+Create an AutoPost Criteria Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-autopost-criteria-set.html#s20026799
+Examples of Manually Running the AutoPost Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-manually-running-the-autopost-process.html#s20026791
+Journal Batch Summary Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-batch-summary-report.html#s20031047
+Considerations for Defining Journal Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/considerations-for-defining-journal-approval-rules.html#s20030743
+Create Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-workflow-rules-using-a-spreadsheet.html#s20067008
+Manage Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/manage-workflow-rules-using-a-spreadsheet.html#s20067017
+Migrate Workflow Rules to Simplified Workflow Rules Configuration Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/migrate-workflow-rules-to-simplified-workflow-rules.html#s20076259
+Modify Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/modify-workflow-rules-using-a-spreadsheet.html#s20067018
+Workflow Rule Templates for Journal Approval	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/workflow-rule-templates-for-journal-approval.html#s20066712
+Approval Conditions in Journal Approval Rule Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/approval-conditions-in-journal-approval-rule-templates.html#s20066764
+Create Journal Approval Rules Using Oracle Business Process Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-creating-journal-approval-rules.html#s20062164
+Predefined Journal Approval Participants and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/predefined-journal-approval-participants-and-attributes.html#s20055521
+Examples of Maximum Amount Journal and Maximum Amount Journal Line Objects in Journal Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-maximum-amount-journal-and-maximum-amount-journal.html#s20064812
+Overview of Workflow Transaction Console for Financials	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-workflow-transaction-console-for-financials.html#s20071752
+Give Users Access to Manage Financials Workflow Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/give-users-access-to-manage-financials-workflow-transactions.html#s20071691
+Manage Workflow Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/manage-workflow-transactions.html#s20070145
+Statuses for Filtering Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/statuses-for-filtering-transactions.html#s20070146
+Actions for Managing Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/actions-for-managing-transactions.html#s20070147
+How to Keep the Search on the Manage Journals Page Expanded	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-keep-the-search-on-the-manage-journals-page-expanded.html#s20079433
+How can I copy a journal entry?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-copy-a-journal-entry.html#s20027223
+What happens if I change the currency on a journal entry?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-change-the-currency-on-a-journal-entry.html#s20027221
+How can I add the Inverse Conversion Rate field to the Journal pages?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-add-the-inverse-conversion-rate-field-to-the-journal.html#s20029323
+How can I prevent edits to journal entries created from journal import?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-prevent-edits-to-journal-entries-created-from-journal.html#s20026786
+What's the maximum number of journal lines that can be exported to an integrated Excel workbook?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-maximum-number-of-journal-lines-that-can-be-exported.html#s20035993
+What happens if an error occurs with the Journal Import service?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-an-error-occurs-with-the-journal-import-service.html#s20051351
+What's the difference between incomplete and unposted batch statuses?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-difference-between-incomplete-and-unposted-batch.html#s20029022
+What happens if I use suspense posting or other options to post an unbalanced journal entry?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-use-suspense-posting-or-other-options-to-post.html#s20029025
+Why didn't my journal batch post?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-didn-t-my-journal-batch-post.html#s20026794
+How can I correct errors that occur during the posting process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-correct-errors-that-occur-during-the-posting-process.html#s20029027
+How can I run the AutoPost process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-run-the-autopost-process.html#s20026787
+How can I confirm that my journal entries were automatically posted?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-confirm-that-my-journal-entries-were-automatically.html#s20027238
+Why didn't the AutoPost process post journal batches as expected?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-didn-t-the-autopost-process-post-journal-batches-as-expected.html#s20027237
+How can I identify errors that occurred during the AutoPost process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-identify-errors-that-occurred-during-the-autopost.html#s20026785
+When does a journal become reversible?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-does-a-journal-become-reversible.html#s20068489
+Can I edit a journal that's approved and not yet posted?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/can-i-edit-a-journal-that-s-approved-and-not-yet-posted.html#s20073807
+What happens when I set the option to exclude a category from manual journal entry?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-when-i-set-the-option-to-exclude-a-category-from.html#s20079611
+Why do I still see journal import errors after running the Purge Interface Tables process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-do-i-still-see-journal-import-errors-after-running-the-purge-interface-tables-process.html#u30254553
+What happens when multiple journals with the same batch name and different ledgers are uploaded into General Ledger?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-when-multiple-journals-with-the-same-batch-name-and-different-ledgers-are-uploaded-into-general-ledger.html#u30261235
+Overview of Allocations and Periodic Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-allocations-and-periodic-entries.html#s20029924
+Overview of Calculation Manager	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-calculation-manager.html#s20033476
+Overview of Oracle Essbase Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-oracle-essbase-balances-cubes.html#s20035601
+Allocation Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/allocation-security.html#s20033479
+How Allocations Are Audited	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-allocations-are-audited.html#u30236750
+Overview of Recurring Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-recurring-journals.html#s20035602
+Types of Recurring Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/types-of-recurring-journals.html#s20035603
+Create Recurring Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-recurring-journals.html#s20042844
+Schedule Recurring Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/schedule-recurring-journals.html#s20043120
+Calculation Manager Toolbar	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/calculation-manager-toolbar.html#s20033478
+Calculation Manager Menus	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/calculation-manager-menus.html#s20033477
+How You Use Flow Charts in Rule Designer	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-use-flow-charts-in-rule-designer.html#s20033483
+Calculation Manager Views	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/calculation-manager-views.html#s20033484
+Filter Objects in the List View	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/filter-objects-in-the-list-view.html#s20033481
+Overview of Allocation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-allocation-rules.html#s20036063
+Create an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-allocation-rule.html#s20036065
+Design an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/design-an-allocation-rule.html#s20036068
+Date Effective Allocation Rules and Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/date-effective-allocation-rules-and-rule-sets.html#s20070367
+Start Calculation Manager	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/start-calculation-manager.html#s20044723
+Create an Allocation Rule with an Allocation Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-allocation-rule-with-an-allocation-component.html#s20044970
+Create an Allocation Rule with a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-allocation-rule-with-a-formula-component.html#s20044755
+Edit an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/edit-an-allocation-rule.html#s20036072
+Print an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/print-an-allocation-rule.html#s20036076
+Generate Allocations and Periodic Entries Manually	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/generate-allocations-and-periodic-entries-manually.html#s20030740
+Create an Allocation Rule and Generate Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-creating-an-allocation-rule-and-generating.html#s20062165
+Overview of Allocation Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-allocation-rule-sets.html#s20036064
+Create an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-allocation-rule-set.html#s20036066
+Design an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/design-an-allocation-rule-set.html#s20036067
+Create and Deploy an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-and-deploy-an-allocation-rule-set.html#s20044943
+Add an Allocation Rule to an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/add-an-allocation-rule-to-an-allocation-rule-set.html#s20036078
+Edit an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/edit-an-allocation-rule-set.html#s20036080
+Copy an Allocation Rule Set to Another Application	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/copy-an-allocation-rule-set-to-another-application.html#s20041653
+Save an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/save-an-allocation-rule-set.html#s20041654
+Save an Allocation Rule Set with a Different Name	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/save-an-allocation-rule-set-with-a-different-name.html#s20041657
+Delete an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/delete-an-allocation-rule-set.html#s20041658
+Refresh Allocation Rules or Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/refresh-allocation-rules-or-rule-sets.html#s20041659
+Change Owner of an Allocation Rule or Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/change-owner-of-an-allocation-rule-or-rule-set.html#s20041668
+Overview of Point of View Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-point-of-view-components.html#s20042097
+Create a Point of View Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-a-point-of-view-component.html#s20042098
+Edit a Point of View Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/edit-a-point-of-view-component.html#s20042100
+Create an Allocation Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-allocation-component.html#s20042103
+Edit an Allocation Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/edit-an-allocation-component.html#s20042109
+Remove Members and Functions from an Allocation Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/remove-members-and-functions-from-an-allocation-component.html#s20043648
+Create a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-a-formula-component.html#s20043710
+Open a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/open-a-formula-component.html#s20043711
+Copy and Paste a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/copy-and-paste-a-formula-component.html#s20043716
+Delete a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/delete-a-formula-component.html#s20043715
+Edit a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/edit-a-formula-component.html#s20043712
+Searching for Members	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/searching-for-members.html#s20043649
+Search for Members by Name, Alias, or Property	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/search-for-members-by-name-alias-or-property.html#s20043651
+Overview of Allocation Variables	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-allocation-variables.html#s20043653
+Create a Variable from the System View	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-a-variable-from-the-system-view.html#s20043654
+Enter Values for a Member Range Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/enter-values-for-a-member-range-variable.html#s20043658
+Enter Variable Values for a Member Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/enter-variable-values-for-a-member-variable.html#s20043663
+Display the Uses of a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/display-the-uses-of-a-variable.html#s20043665
+Copy a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/copy-a-variable.html#s20043666
+Refresh Variables	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/refresh-variables.html#s20043667
+Overview of Editing a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-editing-a-variable.html#s20043668
+Delete a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/delete-a-variable.html#s20043732
+Select a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/select-a-variable.html#s20043733
+How can I access the Calculation Manager?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-access-the-calculation-manager.html#s20033475
+How can I create a folder in the Custom View?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-create-a-folder-in-the-custom-view.html#s20033480
+How can I rename a folder in the Custom View?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-rename-a-folder-in-the-custom-view.html#s20033482
+How can I open an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-open-an-allocation-rule.html#s20036071
+How can I save an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-save-an-allocation-rule.html#s20036075
+How can I save an allocation rule with a different name?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-save-an-allocation-rule-with-a-different-name.html#s20036074
+How can I delete an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-delete-an-allocation-rule.html#s20036069
+How can I open an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-open-an-allocation-rule-set.html#s20036073
+How can I open an allocation rule within an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-open-an-allocation-rule-within-an-allocation-rule-set.html#s20036077
+How can I remove an allocation rule from an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-remove-an-allocation-rule-from-an-allocation-rule-set.html#s20036079
+How can I open a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-open-a-point-of-view-or-allocation-component.html#s20043676
+How can I save a point of view or allocation component ?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-save-a-point-of-view-or-allocation-component.html#s20043708
+How can I copy and paste a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-copy-and-paste-a-point-of-view-or-allocation-component.html#s20043707
+How can I delete a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-delete-a-point-of-view-or-allocation-component.html#s20043675
+Intercompany Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-descriptive-flexfields.html#s20035106
+Import Intercompany Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/import-intercompany-transactions.html#s20035018
+Manage Intercompany Outbound Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/manage-intercompany-outbound-transactions.html#u30010733
+Manage Intercompany Inbound Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/manage-intercompany-inbound-transactions.html#u30010734
+Withdraw Intercompany Outbound Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/withdraw-intercompany-outbound-transactions.html#s20034679
+Transaction and Batch Status	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/transaction-and-batch-status.html#s20057336
+Intercompany Reversals and Credit Memo Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-reversals-and-credit-memo-processing.html#u30267585
+Example of Setting Up TAD Using Receivables Transaction Type for Creation of Credit Memo or Invoice for Intercompany	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-setting-up-tad-using-receivables-transaction-type-for-creation-of-credit-memo-or-invoice-for-intercompany.html#u30010735
+Example of Generating Intercompany Receivables and Intercompany Payables Accounts for Manual Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-generating-intercompany-receivables-and-intercompany.html#s20034037
+Example of Setting Up Transaction Account Definition for Intercompany	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-setting-up-transaction-account-definition-for.html#s20064439
+Intercompany Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-reconciliation.html#s20032130
+Prepare Intercompany Reconciliation Reporting Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/prepare-intercompany-reconciliation-reporting-information.html#s20032231
+Cross-Ledger Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/cross-ledger-allocations.html#s20043069
+Examples of Cross-Ledger Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-cross-ledger-allocations.html#s20043103
+Overview	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/multitier-introduction.html#u30249806
+How Multitier Intercompany Operations Process Intercompany Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-multitier-intercompany-operations-process-intercompany-transactions.html#u30249807
+Intercompany Agreement	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-agreement.html#u30249808
+Transfer Authorization	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/transfer-authorization.html#u30249809
+Intercompany Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-transactions.html#u30249810
+Preview Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/preview-accounting.html#u30249811
+Create an Intercompany Agreement	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-intercompany-agreement.html#u30249812
+Create an Intercompany Transfer Authorization	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-intercompany-transfer-authorization.html#u30249881
+How to Create an Intercompany Transfer Authorization	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/creating-an-intercompany-transfer-authorization.html#u30249815
+How do I edit a transfer authorization?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-edit-a-transfer-authorization.html#u30249818
+How to Withdraw a Transfer Authorization	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-withdraw-a-transfer-authorization.html#u30249819
+How to Reverse a Transfer Authorization	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-reverse-a-transfer-authorization.html#u30249820
+How do I enable automatic creation of a Payables invoice after a transfer authorization is approved	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-do-i-enable-automatic-creation-of-a-payables-invoice-after-a-transfer-authorization-is-approved.html#u30267827
+Multitier Intercompany Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/multitier-intercompany-transactions.html#u30249821
+How Transaction Numbers are Generated	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-transaction-numbers-are-generated.html#u30249822
+How to Edit Intercompany Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-edit-intercompany-transactions.html#u30249824
+Accounting Preview	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/accounting-preview.html#u30249825
+Transfer Intercompany Transactions for Onward Flow	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/transfer-intercompany-transactions-for-onward-flow.html#u30249826
+Different Settlement Currency Example	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/different-settlement-currency-example.html#u30249827
+Overview	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/Overview-crosscharge.html#u30258931
+Prerequisites and Dependencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/prerequisites-and-dependencies.html#u30258933
+Business Scenario	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/business-scenario.html#u30258935
+Steps to Automate Intercompany Cross Charge of Payables Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/steps-to-automate-intercompany-cross-charge-of-payables-invoices.html#u30258936
+Create Intercompany Cross Charge Invoices in Payables	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-intercompany-cross-charge-invoices-in-payables.html#u30258937
+Assign Beneficiary in Intercompany Document Preparation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/assign-beneficiary-in-intercompany-document-preparation.html#u30258939
+Complete Intercompany Transaction in Multitier Intercompany Operations	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/complete-intercompany-transaction-in-multitier-intercompany-transaction.html#u30258940
+Lifecycle of Processing Status	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/lifecycle-of-processing-status.html#u30258942
+How do I delete transactions from Document Preparation?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-delete-transactions-from-document-preparation.html#u30258943
+How do I edit a transfer authorization?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/Chunk704995314.html#u30249818
+Why are existing agreements associated with the paying entity not visible on the Document Preparation page?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-are-existing-agreements-associated-with-the-paying-entity-not-visible-on-the-document-preparation-page.html#u30258945
+How do I update an agreement number for transactions that are in the Completed status?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-update-the-agreement-number-for-transactions-that-are-in-the-completed-status.html#u30258946
+Does this feature process PO matched invoice lines?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/does-this-feature-process-po-matched-invoice-lines.html#u30258947
+What's the Intercompany checkbox on the AP invoice page and how's it different from the Intercompany Cross Charge checkbox?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-is-the-intercompany-checkbox-on-the-ap-invoice-page-and-how-is-it-different-from-the-intercompany-cross-charge-checkbox.html#u30258949
+Are there APIs available to automate the creation of cross charge invoice and the Intercompany transaction to the beneficiary?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/are-there-apis-available-to-automate-the-creation-of-cross-charge-invoice-and-the-intercompany-transaction-to-the-beneficiary.html#u30258950
+How do I enter provider and receiver distributions for intercompany transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-do-i-enter-provider-and-receiver-distributions-for.html#s20057753
+How can I resubmit rejected intercompany transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-resubmit-rejected-intercompany-transactions.html#s20051896
+Overview of Opening First Period	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-opening-first-period.html#s20032679
+Overview of Close Monitor	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-close-monitor.html#s20035013
+Period Close Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/period-close-components.html#s20032678
+Enter Daily Rates Using the Daily Rates Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/enter-daily-rates-using-the-daily-rates-spreadsheet.html#s20034193
+Update Currency Rates	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/update-currency-rates.html#s20034196
+Revaluation Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/revaluation-process.html#s20030873
+Overview of Revaluation Unrealized Gains or Losses	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-revaluation-unrealized-gains-or-losses.html#s20029880
+How Income Statement Accounts Are Revalued	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-income-statement-accounts-are-revalued.html#s20029877
+How to Revalue Account Balances Denominated in Ledger Currency of Reporting Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-revalue-account-balances-denominated-in-ledger-currency-of-reporting-currency.html#u30241082
+Revalue Across Multiple Balancing Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/revalue-across-multiple-balancing-segments.html#s20029878
+Overview of Revaluation Tracking by Multiple Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-revaluation-tracking-by-multiple-segments.html#s20068601
+Set Up Revaluation Tracking by Multiple Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-up-revaluation-tracking-by-multiple-segments.html#s20068599
+Examples of Revaluation Journals When Tracking by Multiple Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-revaluation-journals-when-tracking-by-multiple.html#s20068602
+Translation and Reporting Currencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/translation-and-reporting-currencies.html#s20043961
+How General Ledger Account Balances Are Translated	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-general-ledger-account-balances-are-translated.html#s20062598
+How Translated Balances Are Deleted	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-translated-balances-are-deleted.html#s20062605
+Overview of Foreign Currency Valuation Accounting for Financial Services	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-foreign-currency-valuation-accounting-for-financial-services.html#u30250887
+Set Up FX Transfer and FX Revaluation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-up-fx-transfer-and-fx-revaluation.html#u30250888
+How Income Statement Account Balances Are Transferred to FX Position Accounts and Revalued	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-income-statement-account-balances-are-transferred-to-fx-position-accounts-and-revalued.html#u30250889
+Example of Income Statement Account Balance Transfer to FX Position Accounts and Revaluation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-income-statement-account-balance-transfer-to-fx-position-accounts-and-revaluation.html#u30250890
+General Accounting Dashboard	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-accounting-dashboard.html#s20054071
+General Accounting Infolets	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-accounting-infolets.html#s20051390
+Journals Infolet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journals-infolet.html#s20051782
+Account Groups	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/account-groups.html#s20051796
+Configure an Account Group	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/configure-an-account-group.html#s20033556
+View an Account Group from the Financial Reporting Center	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/view-an-account-group-from-the-financial-reporting-center.html#s20057885
+Account Reconciliation and Subledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/account-reconciliation-and-subledgers.html#s20030857
+Overview of Clearing Accounts Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-clearing-accounts-reconciliation.html#s20060374
+Set Up Clearing Accounts Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-up-clearing-accounts-reconciliation.html#s20060424
+Reconciliation Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/reconciliation-types.html#s20060427
+How Tolerances Work with Manual Clearing Accounts Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-tolerances-work-with-manual-clearing-accounts-reconciliation.html#s20060436
+Reconciliation References and Journal Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/reconciliation-references-and-journal-lines.html#s20060438
+How Clearing Accounts Are Reconciled Automatically	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-clearing-accounts-are-reconciled-automatically.html#s20060445
+Reconcile Clearing Accounts Manually	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/reconcile-clearing-accounts-manually.html#s20060446
+Reverse Reconciliation for Clearing Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/reverse-reconciliation-for-clearing-accounts.html#s20060452
+Commands on Reconciliation and Reverse Reconciliation Spreadsheets	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/commands-on-reconciliation-and-reverse-reconciliation.html#s20069950
+Reconcile Clearing Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/reconcile-clearing-accounts.html#s20060893
+How Journal Lines Are Enabled for Clearing Accounts Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journal-lines-are-enabled-for-clearing-accounts.html#s20060484
+Clearing Accounts Reconciliation Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/clearing-accounts-reconciliation-reports.html#s20060488
+Overview of Consolidation Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-consolidation-methods.html#s20035627
+Example of Reporting Only Consolidation Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-reporting-only-consolidation-method.html#s20035629
+Example of Balance Transfer Consolidation Method	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-balance-transfer-consolidation-method.html#s20035700
+Overview of Balance Transfers	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-balance-transfers.html#s20042840
+Reporting Only or Balance Transfer Consolidation Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/reporting-only-or-balance-transfer-consolidation-methods.html#s20036030
+Example of Multiple Levels of Reporting Consolidation	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-multiple-levels-of-reporting-consolidation.html#s20035765
+Examples of Elimination Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-elimination-entries.html#s20035839
+Overview of Closing Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-closing-journals.html#s20044514
+How Closing Journals for Balance Sheet Accounts Are Created	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-closing-journals-for-balance-sheet-accounts-are-created.html#s20044544
+How Closing Journals for Income Statement Accounts Are Created	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-closing-journals-for-income-statement-accounts-are-created.html#s20044574
+Create Closing Journals for Balance Sheet and Income Statement Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-closing-journals-for-balance-sheet-and-income-statement.html#s20044576
+Examples of Year-End Closing Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-year-end-closing-journals.html#s20045858
+Closing Journals for Average Balance Ledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/closing-journals-for-average-balance-ledgers.html#s20045854
+Overview of Common EMEA Year-End Close Business Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-common-emea-year-end-close-business-reporting.html#s20045856
+Overview of Optimized Maintenance for Account Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-optimized-maintenance-for-account-balances.html#u30265669
+Account Balances Maintenance With and Without Optimization	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/account-balances-maintenance-with-and-without-optimization.html#u30265670
+Considerations for Optimized Maintenance for Account Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/considerations-for-optimized-maintenance-for-account-balances.html#u30265671
+Example of Optimized Maintenance for Account Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-optimized-maintenance-for-account-balances.html#u30265672
+When do I run the Closing Journals process for each ledger?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-do-i-run-the-closing-journals-process-for-each-ledger.html#s20045855
+What's the difference between reconciling clearing accounts manually and automatically?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-difference-between-reconciling-clearing-accounts.html#s20060493
+When do I use historical rates?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-do-i-use-historical-rates.html#s20044249
+How can I drill from transferred balances to the source ledger?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-drill-from-transferred-balances-to-the-source-ledger.html#s20045259
+How can I secure balance transfer drill down?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-secure-balance-transfer-drill-down.html#s20042843
+Considerations for General Ledger Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/considerations-for-general-ledger-balances-cubes.html#s20066844
+Financial Reporting Solutions	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/financial-reporting-solutions.html#s20030934
+Overview of Financial Reporting Center	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-financial-reporting-center.html#s20033201
+Overview of Financial Reporting Web Studio	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-financial-reporting-web-studio.html#s20034761
+Overview of Reporting Web Studio	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-reporting-web-studio.html#s20071603
+How Financial Reporting Reports and Account Groups Are Generated	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-financial-reporting-reports-and-account-groups-are-generated.html#s20063513
+Overview of Smart View	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-smart-view.html#s20032666
+Define a Report in Smart View with the Query Designer	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/define-a-report-in-smart-view-with-the-query-designer.html#s20057896
+Creating an Ad Hoc Analysis in Smart View	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/creating-an-ad-hoc-analysis-in-smart-view.html#s20057887
+Schedule Financial Reporting Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/schedule-financial-reporting-reports.html#u30238453
+Define a Basic Financial Report Using the Reporting Web Studio	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/define-a-basic-financial-report-using-the-reporting-web-studio.html#s20035409
+Add Formulas to a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/add-formulas-to-a-financial-reporting-report.html#s20071127
+Define Range Functions for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/define-range-functions-for-a-financial-reporting-report.html#s20071128
+Set User and Grid Points of View for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-user-and-grid-points-of-view-for-a-financial-reporting.html#s20071131
+Work with Grid Point of View Setup and Page Axis for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/work-with-grid-point-of-view-setup-and-page-axis-for-a-financial.html#s20071132
+Add Formats and Graphs to a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/add-formats-and-graphs-to-a-financial-reporting-report.html#s20071133
+Oracle General Ledger Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/oracle-general-ledger-predefined-reports.html#s20034326
+General Ledger Account Analysis Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-account-analysis-reports.html#s20048874
+GL Account Details Report Data Model and CSV Output	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-account-analysis-reports.html#u30227660
+General Ledger Journal Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-journal-reports.html#s20048911
+Journals Report Data Model and CSV Output	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journals-report-data-model-and-csv-output.html#u30227692
+Journal and Transaction Details Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-and-transaction-details-report.html#u30250677
+General Ledger Journal and Balances Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-journal-and-balances-reports.html#s20046631
+General Ledger Trial Balance Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-trial-balance-reports.html#s20048920
+General Ledger Trial Balance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-trial-balance-report.html#s20046620
+General Ledger Reconciliation Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-reconciliation-reports.html#s20049425
+General Ledger Chart of Accounts Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-chart-of-accounts-reports.html#s20049432
+General Ledger and Subledger Accounting Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-and-subledger-accounting-reports.html#s20046618
+Workflow Rules Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/workflow-rules-report.html#s20067011
+Approval Groups Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/approval-groups-report.html#s20067013
+Overview of Oracle Fusion Financials Reports and Analytics Work Area	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-oracle-fusion-financials-reports-and-analytics-work.html#s20033101
+General Ledger Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-subject-areas-folders-and-attributes.html#s20047282
+Inquire on GL Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/inquire-on-gl-balances.html#s20043962
+How You Inquire on Detail Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-inquire-on-detail-balances.html#s20035121
+What's the difference between Financial Reporting Center and Workspace?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-difference-between-financial-reporting-center-and.html#s20043960
+How can I store and edit Financial Reporting objects?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-store-and-edit-financial-reporting-objects.html#s20043881
+Overview of Budget Uploads	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-budget-uploads.html#s20034857
+How General Ledger Budget Balance Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-general-ledger-budget-balance-import-data-is-processed.html#s20064332
+Import Budget Data from a Flat File	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/import-budget-data-from-a-flat-file.html#s20034684
+Import Budget Data from a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/import-budget-data-from-a-spreadsheet.html#s20034860
+Correct Budget Import Errors Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/correct-budget-import-errors-using-a-spreadsheet.html#s20034948
+How You Change Budget Amounts to Zero	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-change-budget-amounts-to-zero.html#u30227559
+Overview of Average Balance Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-average-balance-processing.html#s20074577
+Examples of Average Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-average-balances.html#s20074578
+Amount Types for Average Balance Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/amount-types-for-average-balance-processing.html#s20074580
+Examples of Average-to-Date Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-average-to-date-balances.html#s20074605
+Key Aspects of Average Balance Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/key-aspects-of-average-balance-processing.html#s20074954
+Effective Date Handling	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/effective-date-handling.html#s20075046
+Backdated Transactions and Average Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/backdated-transactions-and-average-balances.html#s20075047
+Set Up Average Balance Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-up-average-balance-processing.html#s20075075
+Processing Options for Nonbusiness Days	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/processing-options-for-nonbusiness-days.html#s20075076
+Opening a Period	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/opening-a-period.html#s20075077
+Why can't I find average daily balances cubes in Calculation Manager?	https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-can-t-i-find-average-daily-balances-cubes-in-calculation.html#s20077854

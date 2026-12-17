@@ -1,0 +1,535 @@
+	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/index.html
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/get-help-FA.html#PREFACE_FA
+Overview of Enterprise Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview.html#s20029802
+Enterprise Structures Business Process Model	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enterprise-structures-business-process-model.html#s20029833
+Guidelines for Configuring Global Enterprises	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-configuring-global-enterprises.html#s20029875
+Model Your Enterprise Management Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/model-your-enterprise-management-structure.html#s20030693
+Overview of Diagnostic Tests for Enterprise Structures Setup	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-diagnostic-tests-for-enterprise-structures-setup.html#s20045260
+Enterprise Structures Setup Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enterprise-structures-setup-report.html#s20052837
+Setup Data Import and Export for Oracle Fusion Financials	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/setup-data-import-and-export-for-oracle-fusion-financials.html#s20035952
+How You Establish Enterprise Structures Using the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-establish-enterprise-structures-using-the-enterprise.html#s20032493
+How You Roll Back an Enterprise Structure Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-roll-back-an-enterprise-structure-configuration.html#s20035820
+Design an Enterprise Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/design-an-enterprise-configuration.html#s20029065
+What happens if I don't use the Enterprise Structures Configurator to set up my enterprise structures?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-don-t-use-the-enterprise-structures.html#s20032844
+What's an ultimate holding company?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-an-ultimate-holding-company.html#s20032083
+What's the default reference data set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-default-reference-data-set.html#s20032294
+What happens if I override the set assignment?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-override-the-set-assignment.html#s20032357
+When do I create or edit ISO languages?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-create-or-edit-iso-languages.html#s20029411
+Can I add or edit time zones?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/can-i-add-or-edit-time-zones.html#s20029415
+Reference Data Sharing	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reference-data-sharing.html#s20030264
+Reference Data Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reference-data-sets.html#s20030374
+Reference Data Sets and Sharing Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reference-data-sets-and-sharing-methods.html#s20028701
+How Business Units Work with Reference Data Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-business-units-work-with-reference-data-sets.html#s20033034
+How You Create Reference Data Sets in the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-create-reference-data-sets-in-the-enterprise-structures.html#s20032545
+Assignment of Reference Data Sets to Reference Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assignment-of-reference-data-sets-to-reference-objects.html#s20030439
+Items and Supplier Site Reference Data Sharing	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/items-and-supplier-site-reference-data-sharing.html#s20029230
+What reference data objects can be shared across business units?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-reference-data-objects-can-be-shared-across-business-units.html#s20029259
+What reference data objects can be shared across asset books?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-reference-data-objects-can-be-shared-across-asset-books.html#s20029261
+What reference data objects can be shared across cost organizations?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-reference-data-objects-can-be-shared-across-cost.html#s20029263
+What reference data objects can be shared across project units?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-reference-data-objects-can-be-shared-across-project-units.html#s20029264
+Define Enterprises	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/define-enterprises.html#s20029876
+Enterprise Information for Non-HCM Users	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enterprise-information-for-non-hcm-users.html#s20032753
+Locations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/locations.html#s20029267
+Why can't I see my location in the search results?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/why-can-t-i-see-my-location-in-the-search-results.html#s20029269
+What happens if I select a geographic hierarchy node when I create or edit a location?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-select-a-geographic-hierarchy-node-when-i.html#s20029195
+What happens if I select an inventory organization when I am creating or editing a location?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-select-an-inventory-organization-when-i-am.html#s20029271
+What happens if I inactivate a location?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-inactivate-a-location.html#s20029270
+How can I associate a location with an inventory organization?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-associate-a-location-with-an-inventory-organization.html#s20029362
+Overview of Legal Jurisdiction and Authorities	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-jurisdiction-and-authorities.html#s20028649
+Jurisdictions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/jurisdictions.html#s20028626
+Legal Authorities	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/legal-authorities.html#s20028651
+Create Legal Jurisdictions, Addresses and Authorities	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-legal-jurisdictions-addresses-and-authorities.html#s20034240
+Overview of Geographies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-geographies.html#s20058178
+Overview	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/Chunk643398546.html#s20028656
+Model Legal Entities	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/model-legal-entities.html#s20028682
+How You Create Legal Entities in the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-create-legal-entities-in-the-enterprise-structures.html#s20032250
+Create Legal Entities, Registrations, and Reporting Units	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-legal-entities-registrations-and-reporting-units.html#s20034241
+How Legal Employers Work with Payroll Statutory Units and Tax Reporting Units	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-legal-employers-work-with-payroll-statutory-units-and-tax.html#s20030259
+Party Tax Profiles	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/party-tax-profiles.html#s20029805
+Considerations for Specifying First-Party Tax Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-specifying-first-party-tax-profile-options.html#s20030444
+Plan Legal Reporting Units	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/plan-legal-reporting-units.html#s20028683
+What's a legal employer?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-a-legal-employer.html#s20028982
+What's a payroll statutory unit?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-a-payroll-statutory-unit.html#s20028983
+When does a party tax profile get created for a legal entity?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-does-a-party-tax-profile-get-created-for-a-legal-entity.html#s20030423
+Overview	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/Chunk651068042.html#s20079862
+Overview of Enterprise Structures Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-enterprise-structures-rapid-implementation.html#s20034978
+Create Chart of Accounts, Ledger, Legal Entities, and Business Units in Spreadsheets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-chart-of-accounts-ledger-legal-entities-and-business.html#s20035556
+How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-charts-of-accounts-ledgers-legal-entities-and-business-units.html#s20035557
+Centralized Management of Chart of Accounts Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/centralized-management-of-chart-of-accounts-configurations.html#s20077923
+How to Manage Value Set Values and Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-to-manage-value-set-values-and-hierarchies.html#s20078877
+Overview of Key Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-key-flexfields.html#s20030921
+Considerations for Planning Key Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-planning-key-flexfields.html#s20043519
+Essbase Character and Word Limitations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/essbase-character-and-word-limitations.html#s20035445
+Chart of Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts.html#s20027886
+Thick Versus Thin General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/thick-versus-thin-general-ledger.html#s20030207
+Chart of Accounts Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts-components.html#s20030163
+Segment Rules and Account Rules for Chart of Accounts Mapping	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/segment-rules-and-account-rules-for-chart-of-accounts-mapping.html#s20034181
+Overview of the Chart of Accounts Mapping Page	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-the-chart-of-accounts-mapping-page.html#u30011110
+Create a Mapping with Multiple Source Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-mapping-with-multiple-source-segments.html#u30011112
+How Chart of Accounts Mapping Segment Rules Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-chart-of-accounts-mapping-segment-rules-import-data-is-processed.html#u30011114
+How can I use future accounting segments?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-use-future-accounting-segments.html#s20032053
+What's the difference between mapping with segment rules and mapping with account rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-mapping-with-segment-rules-and.html#s20032050
+When do account rules override segment rules in a chart of accounts mapping?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-account-rules-override-segment-rules-in-a-chart-of.html#s20032148
+Value Sets for Charts of Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/value-sets-for-charts-of-accounts.html#s20032627
+Create a Value Set for Your Chart of Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-value-set-for-your-chart-of-accounts.html#s20034214
+Considerations for Enabling Key Flexfield Segments for Business Intelligence	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-enabling-key-flexfield-segments-for-business.html#s20035020
+Configure Chart of Account Segments for Business Intelligence	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/configure-chart-of-account-segments-for-business-intelligence.html#s20034696
+What happens if you use average balances and create a segment value?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-you-use-average-balances-and-create-a-segment.html#s20051352
+Example of One Chart of Accounts Structure with Many Instances	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-one-chart-of-accounts-structure-with-many-instances.html#s20032054
+Create a Chart of Accounts Structure and Instance	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-chart-of-accounts-structure-and-instance.html#s20034215
+Overview of Balancing Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-balancing-segments.html#s20034183
+Considerations for Multiple Balancing Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-multiple-balancing-segments.html#s20032028
+Example of Using Multiple Balancing Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-using-multiple-balancing-segments.html#s20034184
+Overview of Flexfield Deployment	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-flexfield-deployment.html#s20030917
+How Flexfield Deployment Status is Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-flexfield-deployment-status-is-calculated.html#s20030919
+How Deploying a Flexfield-Enabled Sandbox Works with Mainline Metadata	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-deploying-a-flexfield-enabled-sandbox-works-with-mainline.html#s20030863
+Considerations for Deploying a Descriptive Flexfield to a Sandbox	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-deploying-a-descriptive-flexfield-to-a.html#s20030645
+Overview of General Ledger Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-general-ledger-security.html#s20044500
+Overview of Data Access Set Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-data-access-set-security.html#s20035219
+Examples of Data Access Set Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-data-access-set-security.html#s20035565
+Overview of Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-segment-value-security.html#u30251546
+Key Steps for Configuring Chart of Accounts Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251547
+Select Business Functions That Enforce Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251549
+Enable Security for a Value Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251550
+Deploy the Accounting Flexfield and Publish Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251448
+Open the Manage Segment Value Security Rules Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251447
+Using the Manage Segment Value Security Rules Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251443
+Create Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251552
+Create Rule Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251442
+Edit Rules and Rule Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251426
+Best Practices for Creating Segment Value Security Roles	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/best-practices-for-creating-segment-value-security-roles.html#u30251425
+Assign Segment Value Security Roles to Users	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assign-segment-value-security-roles-to-users.html#u30251424
+Examples of Generic User Rule Assignments for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251420
+Rule Assignments Without a Specified User Name	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251421
+Rule Assignments Without a Specified Business Function	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251422
+Rule Assignments Without a Specified Security Context	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-generic-user-rule-assignments-for-segment-value-security.html#u30251423
+Using Export and Import Services with Segment Value Security by Business Functions Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-export-and-import-services-with-segment-value-security-by-business-functions-configurations.html#u30251553
+Enforcement of Segment Value Security by Business Function	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enforcement-of-segment-value-security-by-business-function.html#u30251554
+Journal Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enforcement-of-segment-value-security-by-business-function.html#u30251599
+Standard Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enforcement-of-segment-value-security-by-business-function.html#u30251600
+Account Monitor Inquiries	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enforcement-of-segment-value-security-by-business-function.html#u30251603
+Smart View Inquiries	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enforcement-of-segment-value-security-by-business-function.html#u30251604
+Special Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/special-considerations-for-segment-value-security.html#u30251605
+Back-End Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/special-considerations-for-segment-value-security.html#u30251606
+Setup Tasks	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/special-considerations-for-segment-value-security.html#u30251607
+Oracle Transactional Business Intelligence Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/special-considerations-for-segment-value-security.html#u30251929
+Features Without a Data Security Context	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/special-considerations-for-segment-value-security.html#u30251608
+Multiple Secured Chart of Account Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/special-considerations-for-segment-value-security.html#u30251609
+Primary Balancing Segment Value Assignments to a Ledger and Its Legal Entities	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/special-considerations-for-segment-value-security.html#u30251610
+Switching from Secured to Unsecured Modules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/special-considerations-for-segment-value-security.html#u30251611
+General Ledger-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/general-ledger-specific-considerations-for-general-ledger-security.html#u30251614
+Data Access Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-sets.html#u30251615
+Using Primary Balancing Segment Value-Based Data Access Sets with a Secured Primary Balancing Segment	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-sets.html#u30251616
+How Data Security Works When Using Primary Balancing Segment Value-Based Data Access Sets with a Secured Primary Balancing Segment	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-sets.html#u30251617
+Example of Primary Balancing Segment Value Access for Features Directly Based on Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-sets.html#u30251618
+Example of Primary Balancing Segment Value Access for Features Not Based on Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-sets.html#u30251619
+Read-Only Data Access Sets with Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-sets.html#u30251620
+Reporting on General Ledger Balances Cubes Reports with Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251621
+Segment Value Security Rules Based on Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251622
+Considerations When Using Parent Account References in Hierarchical Rules for Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251623
+Journal Approval	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/journal-approval.html#u30251625
+Back-End Processes That Generate Journals or Update Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/back-end-processes-that-generate-journals-or-update-balances.html#u30251626
+Feature Setups	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/feature-setups.html#u30251647
+Assets-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assets-specific-considerations-for-segment-value-security.html#u30251867
+Segment Value Security by Business Function for Oracle Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assets-specific-considerations-for-segment-value-security.html#u30251868
+Segment Value Security Enforcement in Assets Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assets-specific-considerations-for-segment-value-security.html#u30251903
+Example of Segment Value Security by Business Function	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assets-specific-considerations-for-segment-value-security.html#u30251907
+Example of Accounting in Oracle Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assets-specific-considerations-for-segment-value-security.html#u30251908
+Example of Reports in Oracle Assets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assets-specific-considerations-for-segment-value-security.html#u30251909
+Intercompany-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-specific-considerations-for-segment-value-security.html#u30252016
+Payables-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/segment-value-security-by-business-function-for-payables.html#u30251874
+Enforcing Segment Value Security by Business Function in Payables	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/segment-value-security-by-business-function-for-payables.html#u30251875
+Examples of Enforcing Segment Value Security While Creating or Processing Payables Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/segment-value-security-by-business-function-for-payables.html#u30252085
+Examples of Enforcing Segment Value Security While Viewing Payables Invoice Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/segment-value-security-by-business-function-for-payables.html#u30251877
+Receivables-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/receivables-specific-considerations-for-segment-value-security.html#u30252087
+Subledger Accounting-Specific Considerations for Segment Value Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-subledger-accounting-security.html#u30251915
+Segment Value Security by Business Function Implementation in Subledger Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-subledger-accounting-security.html#u30251917
+How You Segregate Import Journals Access from FBDI Import for Journals Access	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-segregate-import-journals-access-from-fbdi-import-for-journals-access.html#u30241069
+What happens when changes are made to an account hierarchy that's referenced in segment value security rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-when-changes-are-made-to-an-account-hierarchy-that.html#s20049890
+When does security take effect on chart of accounts value sets for balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-does-security-take-effect-on-chart-of-accounts-value-sets.html#s20035994
+How can I secure the data in GL balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-secure-the-data-in-gl-balances-cubes.html#s20034913
+Overview of Cross-Validation Rules and Combination Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-cross-validation-rules-and-combination-sets.html#u30236531
+Overview of Cross-Validation Rules in General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-cross-validation-rules-in-general-ledger.html#s20032658
+Cross-Validation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/cross-validation-rules.html#s20043536
+Considerations for Cross-Validation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-cross-validation-rules.html#s20043538
+Overview of Rules Tab on Manage Cross-Validations Page	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-rules-tab-on-manage-cross-validations-page.html#u30011097
+How Cross-Validation Rules Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-cross-validation-rules-import-data-is-processed.html#u30011082
+Manage Cross-Validation Rules Import	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/manage-cross-validation-rules-import.html#u30011100
+Cross-Validation Rules Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/cross-validation-rules-spreadsheet.html#s20048684
+Create Cross-Validation Rules in a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-cross-validation-rules-in-a-spreadsheet.html#s20057682
+View Cross-Validation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/view-cross-validation-rules.html#u30011106
+Edit a Cross-Validation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/edit-a-cross-validation-rule.html#s20034217
+How Cross-Validation Rule Violations Are Managed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-cross-validation-rule-violations-are-managed.html#s20062575
+Overview of Cross-Validation Combination Sets in General Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-cross-validation-combination-sets-in-general-ledger.html#u30236545
+Types of Combination Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/types-of-combination-sets.html#u30236547
+Statuses of Combination Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/statuses-of-combination-sets.html#u30236549
+Create a Combination Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-combination-set.html#u30236551
+Examples of How Combination Sets Work	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-how-combination-sets-work.html#u30236562
+How Cross-Validation Combinations Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-cross-validation-combinations-import-data-is-processed.html#u30236585
+Using Increment Mode When Uploading Combinations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-increment-mode-when-uploading-combinations.html#u30236588
+Using Replace Mode When Uploading Combinations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-replace-mode-when-uploading-combinations.html#u30236589
+Download Unprocessed Combinations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/download-unprocessed-combinations.html#u30236590
+View Combinations for a Combination Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/view-combinations-for-a-combination-set.html#u30236591
+Validate an Account Combination	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/validate-an-account-combination.html#u30236592
+How Cross-Validation Combination Set Violations Are Managed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-cross-validation-combination-set-violations-are-managed.html#u30236596
+Chart of Accounts Segments Dependency Management Using Related Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts-segments-dependency-management-using-related.html#s20065884
+How to Create Related Value Sets for a Chart of Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-to-create-related-value-sets-for-a-chart-of-accounts.html#s20065938
+Overview of Trees	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-trees.html#s20030937
+Account Hierarchy Trees	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/account-hierarchy-trees.html#s20034494
+Considerations for Using Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-using-account-hierarchies.html#s20034736
+How Segment Value and Hierarchy Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-segment-value-and-hierarchy-import-data-is-processed.html#s20064347
+Segment Values and Hierarchies Interface Tables	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/segment-values-and-hierarchies-interface-tables.html#s20034689
+Account Hierarchy User-Defined Sort Order Using File-Based Data Import	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/account-hierarchy-user-defined-sort-order-using-file-based-data-import.html#u30250720
+Considerations for Hierarchy Member Names in Financial Reporting and Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-hierarchy-member-names-in-financial-reporting.html#s20034510
+Considerations for Initial Publishing of Account Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-initial-publishing-of-account-hierarchies.html#s20034508
+Create an Initial Configuration of an Account Hierarchy	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-initial-configuration-of-an-account-hierarchy.html#s20034507
+Overview of Account Hierarchy Maintenance	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-account-hierarchy-maintenance.html#s20034478
+Maintenance Hierarchies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/maintenance-hierarchies.html#s20034511
+Example of Hierarchy Maintenance	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-hierarchy-maintenance.html#s20034523
+Hierarchies for Cross Validations, Revaluations, and Chart of Accounts Mapping	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/hierarchies-for-cross-validations-revaluations-and-chart-of.html#s20034528
+Publish an Account Hierarchy	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/publish-an-account-hierarchy.html#s20034244
+How can I manage and review account hierarchies?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-manage-and-review-account-hierarchies.html#s20045257
+When do I manually submit row and column flattening for tree versions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-manually-submit-row-and-column-flattening-for-tree.html#s20047639
+Tree Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/tree-structures.html#s20030939
+Guidelines for Defining the Tree Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-defining-the-tree-structure.html#s20030942
+Guidelines for Managing Tree Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-managing-tree-structures.html#s20030940
+Tree Structure Audit Results	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/tree-structure-audit-results.html#s20033957
+Guidelines for Specifying Data Sources for Tree Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-specifying-data-sources-for-tree-structures.html#s20030943
+Guidelines for Improving the Performance of a Tree Structure	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-improving-the-performance-of-a-tree-structure.html#s20030955
+Tree Labels	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/tree-labels.html#s20030938
+Guidelines for Managing Trees and Tree Versions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-managing-trees-and-tree-versions.html#s20030956
+Tree Version Audit Results	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/tree-version-audit-results.html#s20033974
+How Trees and Data Sources Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-trees-and-data-sources-work-together.html#s20030965
+Tree Nodes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/tree-nodes.html#s20030961
+Overview of Account Combinations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-account-combinations.html#s20044278
+Create an Account Combination	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-account-combination.html#s20044279
+How Account Combination Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-account-combination-import-data-is-processed.html#s20065337
+Account Aliases	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/account-aliases.html#s20051397
+Enter a GL Account Alias	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enter-a-gl-account-alias.html#s20051424
+Correct Misclassified Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/correct-misclassified-accounts.html#s20062867
+What happens when I run the Inherit Segment Value Attributes process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-when-i-run-the-inherit-segment-value-attributes.html#s20044280
+Accounting Calendar Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/accounting-calendar-options.html#s20030088
+How Accounting Calendars Are Validated	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-accounting-calendars-are-validated.html#s20030148
+How can I identify errors in my accounting calendar?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-identify-errors-in-my-accounting-calendar.html#s20030142
+What's the difference between calendar and fiscal period naming?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-calendar-and-fiscal-period-naming.html#s20030125
+When do I update an existing calendar?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-update-an-existing-calendar.html#s20030150
+What happens if I upgrade my calendar from Oracle E-Business Suite Release 12?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-upgrade-my-calendar-from-oracle-e-business.html#s20034179
+Can I change the period format of an existing calendar?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/can-i-change-the-period-format-of-an-existing-calendar.html#s20070974
+Considerations for Defining Currencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-defining-currencies.html#s20033496
+Euro Currency Derivation	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/euro-currency-derivation.html#s20033495
+When do I create or enable currencies?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-create-or-enable-currencies.html#s20029408
+What's the difference between precision, extended precision, and minimum accountable unit for a currency?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-precision-extended-precision-and.html#s20029407
+What's a statistical unit currency type?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-a-statistical-unit-currency-type.html#s20033494
+Guidelines for Creating Conversion Rate Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-creating-conversion-rate-types.html#s20030273
+Examples of Using Conversion Rate Types in a Journal	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-using-conversion-rate-types-in-a-journal.html#s20030654
+What's the difference between spot, corporate, user, and fixed rate types?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-spot-corporate-user-and-fixed-rate.html#s20030643
+Overview of GL Currency Rates Upload	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-gl-currency-rates-upload.html#s20049931
+Enter Daily Rates Using the Daily Rates Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enter-daily-rates-using-the-daily-rates-spreadsheet.html#s20034193
+How Daily Rate Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-daily-rate-import-data-is-processed.html#s20064168
+Load Daily Rates Automatically Using Web Services	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/load-daily-rates-automatically-using-web-services.html#s20049947
+Required Security for Loading GL Currency Rates	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/required-security-for-loading-gl-currency-rates.html#s20049958
+Update Currency Rates	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/update-currency-rates.html#s20034196
+How Historical Rates Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-historical-rates-import-data-is-processed.html#u30009660
+Overview of Accounting Configuration Offerings	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-configuration-offerings.html#s20032645
+Ledgers and Subledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-and-subledgers.html#s20027934
+Primary Ledgers, Secondary Ledgers, and Reporting Currencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/primary-ledgers-secondary-ledgers-and-reporting-currencies.html#s20031971
+Ledgers, Legal Entities, Balancing Segments, and Business Units	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-legal-entities-balancing-segments-and-business-units.html#s20027872
+Create a Primary Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-primary-ledger.html#s20034219
+Specify Ledger Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251
+How You Require Manual Journals Balance by Entered Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-require-manual-journals-balance-by-entered-currency.html#s20076394
+How You Limit a Journal to a Single Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-limit-a-journal-to-a-single-currency.html#s20076422
+How You Configure the Language for Subledger Journal Descriptions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-configure-the-language-for-subledger-journal-descriptions.html#u30240260
+Legal Entities and Primary and Secondary Ledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/legal-entities-and-primary-and-secondary-ledgers.html#s20079866
+Assign Legal Entities and Balancing Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assign-legal-entities-and-balancing-segments.html#s20034225
+Legal Entity-Specific Secondary Ledgers with Controlled Replication from Primary Ledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246928
+Considerations for Using Controlled Replication from Primary Balancing Segment Values	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246929
+Enable Replication by Primary Balancing Segment Values	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246933
+Define Primary Balancing Segment Value Conversion Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246934
+How Journals Are Replicated by Primary Balancing Segment Values	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246935
+How Balances for Reporting Currencies Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-balances-for-reporting-currencies-are-calculated.html#s20030211
+Overview of Oracle General Ledger Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-oracle-general-ledger-balances-cubes.html#s20034799
+Dimensions for Standard Balance Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/dimensions-for-standard-balance-cubes.html#s20034802
+Examples of Standard and Average Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-standard-and-average-balances-cubes.html#s20034803
+Considerations for GL Balance Cube Dimension Values That Are Customer-Specific	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-gl-balance-cube-dimension-values-that-are.html#s20034821
+Default Values for Standard Balance Cube Dimensions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/default-values-for-standard-balance-cube-dimensions.html#s20034861
+Currencies and Currency Types for Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/currencies-and-currency-types-for-balances-cubes.html#s20066046
+Levels and Generations in GL Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/levels-and-generations-in-gl-balances-cubes.html#s20034911
+Examples of Using Dimension Values in Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-using-dimension-values-in-reporting.html#s20034914
+Example of Standard Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-standard-balances.html#s20034927
+Invalid Combinations of Balance Cube Dimensions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/invalid-combinations-of-balance-cube-dimensions.html#s20034940
+GL Balance Cube Processes Run from User Interface	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/gl-balance-cube-processes-run-from-user-interface.html#s20034925
+GL Balance Cube Processes Run from Scheduled Processes Work Area	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/gl-balance-cube-processes-run-from-scheduled-processes-work-area.html#s20034922
+What to Do After Environment Clone or Copy to Test	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-to-do-after-environment-clone-or-copy-to-test.html#u30241183
+Overview of Opening First Period	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-opening-first-period.html#s20032679
+Defining Reporting Currencies and Secondary Ledgers for Existing Primary or Secondary Ledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/defining-reporting-currencies-and-secondary-ledgers-for-existing-primary-or-secondary-ledgers.html#u30247570
+Overview of Balance Initialization Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-balance-initialization-process.html#u30247571
+Examples of Balance Initialization Conversion	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-balance-initialization-conversion.html#u30247584
+How Initialization Period Affects Balance Initialization Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-initialization-period-affects-balance-initialization-process.html#u30247572
+How Initialization Period Works for Source and Target Ledgers with EMU Currency Relationship	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-initialization-period-works-for-source-and-target-ledgers-with-emu-currency-relationship.html#u30247573
+Initialize Balances in New Reporting Currencies or Secondary Ledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247576
+Determine the Initialization Period	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247577
+Set Up Balance Initialization	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247578
+Assign Data Access Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247579
+Stop Journal Posting in Source Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247580
+Open Periods in New Target Ledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247581
+Run the Create Opening Balance Journals in Reporting Currency or Secondary Ledger Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247582
+Other Considerations for Balance Initialization	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/other-considerations-for-balance-initialization.html#u30247702
+How Encumbrance Balances Are Initialized	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/other-considerations-for-balance-initialization.html#u30247575
+How Balance Initialization Affects Retained Earnings	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/other-considerations-for-balance-initialization.html#u30247574
+How Backdated Transactions Affect Balance Initialization	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/other-considerations-for-balance-initialization.html#u30247593
+How Balance Initialization Works with Subledgers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/other-considerations-for-balance-initialization.html#u30247586
+How Balance Initialization Works with Controlled Replication	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/other-considerations-for-balance-initialization.html#u30247594
+Overview of Clearing Accounts Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-clearing-accounts-reconciliation.html#s20060374
+Set Up Clearing Accounts Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/set-up-clearing-accounts-reconciliation.html#s20060424
+Reconciliation Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reconciliation-types.html#s20060427
+How Tolerances Work with Manual Clearing Accounts Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-tolerances-work-with-manual-clearing-accounts-reconciliation.html#s20060436
+Set Up Average Balance Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/set-up-average-balance-processing.html#s20075075
+What happens if I change the cumulative translation adjustment account?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-change-the-cumulative-translation-adjustment.html#s20032355
+What happens if I change the retained earnings account?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-change-the-retained-earnings-account.html#s20032350
+How can I inquire on translated balances?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-inquire-on-translated-balances.html#s20034915
+When do I rebuild the GL balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-rebuild-the-gl-balances-cubes.html#s20034919
+How can I refresh balances in the GL balances cubes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-refresh-balances-in-the-gl-balances-cubes.html#s20034916
+Why are some setup tasks listed twice in the General Ledger functional area?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/why-are-some-setup-tasks-listed-twice-in-the-general-ledger.html#s20077773
+Intercompany System Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-system-options.html#s20034011
+Intercompany Transaction Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-transaction-types.html#s20050745
+Intercompany Period Status	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-period-status.html#s20057020
+Manage Intercompany Organizations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/manage-intercompany-organizations.html#s20057670
+Associate Intercompany Organization with One or More Balancing Segment Values	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/associating-intercompany-organization-with-one-or-more-balancing-segment-values.html#u30249833
+Customer and Supplier Assignment	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/customer-and-supplier-assignment.html#s20057671
+Configure Credit Memo Processing for Negative Intercompany Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/configure-credit-memo-processing-for-negative-intercompany-transactions.html#u30267787
+Intercompany Receivables Assignments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-receivables-assignments.html#s20034026
+Intercompany Balancing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-balancing-rules.html#s20032116
+Example of Intercompany Balancing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-intercompany-balancing-rules.html#s20032143
+Examples of Using Chart of Accounts Rules for Intercompany Balancing	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-using-chart-of-accounts-rules-for-intercompany.html#s20034039
+Example of Additional Intercompany Balancing and Clearing Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-additional-intercompany-balancing-and-clearing.html#s20032134
+How Intercompany Allocations Are Generated	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-intercompany-allocations-are-generated.html#s20042040
+Example of Generating Intercompany Receivables and Intercompany Payables Accounts for Manual Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-generating-intercompany-receivables-and-intercompany.html#s20034037
+Cross-Ledger Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/cross-ledger-allocations.html#s20043069
+Examples of Cross-Ledger Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-cross-ledger-allocations.html#s20043103
+Define Transaction Type for Multitier Flow	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/defining-transaction-type-for-multitier-flow.html#u30249831
+Define Intercompany Organization and its Association to Balancing Segment Values	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/defining-intercompany-organization-and-its-association-to-balancing-segment-values.html#u30249832
+Data Security for Multitier Intercompany Operations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/securing-multitier-operations.html#u30249835
+Example of Intercompany Organization Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-intercompany-organization-configuration.html#s20056764
+Example of Intracompany Organization Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-intracompany-organization-configuration.html#s20056777
+Examples of Ledger Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-ledger-sets.html#s20027937
+Ledger Set Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledger-set-classifications.html#u30251816
+Data Access Set Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-set-security.html#s20071107
+Accounting Automation	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/accounting-automation.html#s20064042
+How can I provide users access to the log and output files for the accounting automation child processes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-provide-users-access-to-the-log-and-output-files-for.html#s20064460
+Overview of Accounting and Reporting Sequences	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-and-reporting-sequences.html#s20046649
+How to Define Journal Sequences Manually	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-to-define-journal-sequences-manually.html#s20046655
+What happens when I enable sequencing in the rapid implementation spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-when-i-enable-sequencing-in-the-rapid.html#s20046683
+Configure Workflow Approvals and Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/configure-workflow-approvals-and-notifications.html#s20078349
+Considerations for Defining Journal Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-defining-journal-approval-rules.html#s20030743
+Create Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-workflow-rules-using-a-spreadsheet.html#s20067008
+Manage Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/manage-workflow-rules-using-a-spreadsheet.html#s20067017
+Migrate Workflow Rules to Simplified Workflow Rules Configuration Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/migrate-workflow-rules-to-simplified-workflow-rules.html#s20076259
+Modify Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/modify-workflow-rules-using-a-spreadsheet.html#s20067018
+Workflow Rule Templates for Journal Approval	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/workflow-rule-templates-for-journal-approval.html#s20066712
+Approval Conditions in Journal Approval Rule Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/approval-conditions-in-journal-approval-rule-templates.html#s20066764
+Create Journal Approval Rules Using Oracle Business Process Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-creating-journal-approval-rules.html#s20062164
+Predefined Journal Approval Participants and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/predefined-journal-approval-participants-and-attributes.html#s20055521
+Examples of Maximum Amount Journal and Maximum Amount Journal Line Objects in Journal Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-maximum-amount-journal-and-maximum-amount-journal.html#s20064812
+Overview of Financials Configurable Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-financials-configurable-workflow-notifications.html#s20062795
+Reflect Changes from Edited Reports Sooner	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reflect-changes-from-edited-reports-sooner.html#s20072794
+Modify Journal Approval Notifications with Analytics Publisher	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/modify-journal-approval-notifications-with-analytics-publisher.html#s20062760
+Create an AutoPost Criteria Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-autopost-criteria-set.html#s20026799
+Examples of Manually Running the AutoPost Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-manually-running-the-autopost-process.html#s20026791
+How can I run the AutoPost process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-run-the-autopost-process.html#s20026787
+How can I identify errors that occurred during the AutoPost process?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-identify-errors-that-occurred-during-the-autopost.html#s20026785
+Why didn't the AutoPost process post journal batches as expected?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/why-didn-t-the-autopost-process-post-journal-batches-as-expected.html#s20027237
+Journal Reversals	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/journal-reversals.html#s20067786
+When does a journal become reversible?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-does-a-journal-become-reversible.html#s20068489
+Overview of Lookups	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-lookups.html#s20030035
+Example of a Standard Lookup	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-a-standard-lookup.html#s20030151
+Example of a Set-Enabled Lookup	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-a-set-enabled-lookup.html#s20030046
+How can I edit lookups?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-edit-lookups.html#s20030037
+Why can't I see my lookup types?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/why-can-t-i-see-my-lookup-types.html#s20030040
+What's the difference between a lookup type and a value set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-a-lookup-type-and-a-value-set.html#s20030041
+What's a lookup tag used for?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-a-lookup-tag-used-for.html#s20030042
+How can I access predefined lookups?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-access-predefined-lookups.html#s20054290
+Overview of Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-descriptive-flexfields.html#s20030935
+Considerations for Planning Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-planning-descriptive-flexfields.html#s20043508
+Considerations for Managing Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-managing-descriptive-flexfields.html#s20030923
+Considerations for Enabling Descriptive Flexfield Segments for Business Intelligence	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-enabling-descriptive-flexfield-segments-for.html#s20035021
+Financial Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/financial-descriptive-flexfields.html#s20034968
+How You Search for Journal Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-search-for-journal-descriptive-flexfields.html#s20035103
+Example of Additional Journal Information with Descriptive Flexfields Based on Ledger or Account Value	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-additional-journal-information-with-descriptive.html#s20067374
+Date and Number Validations for General Ledger Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/date-and-number-validations-for-general-ledger-descriptive.html#s20077792
+Overview of Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-profile-options.html#s20052785
+Hierarchy in Profile Levels	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/hierarchy-in-profile-levels.html#s20030156
+Set Profile Option Values	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/set-profile-option-values.html#s20052787
+Create and Edit Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-and-edit-profile-options.html#s20052786
+Profile Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/profile-categories.html#s20031828
+How can I access predefined profile options?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-access-predefined-profile-options.html#s20054296
+Overview of Workflow Transaction Console for Financials	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-workflow-transaction-console-for-financials.html#s20071752
+Give Users Access to Manage Financials Workflow Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/give-users-access-to-manage-financials-workflow-transactions.html#s20071691
+Manage Workflow Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/manage-workflow-transactions.html#s20070145
+Statuses for Filtering Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/statuses-for-filtering-transactions.html#s20070146
+Actions for Managing Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/actions-for-managing-transactions.html#s20070147
+Create and Use a Processing Schedule That's Based on an Accounting Calendar	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-and-use-a-processing-schedule-that-s-based-on-an.html#s20075681
+Overview of Close Monitor	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-close-monitor.html#s20035013
+Period Close Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/period-close-components.html#s20032678
+Revaluation Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/revaluation-process.html#s20030873
+Overview of Revaluation Unrealized Gains or Losses	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-revaluation-unrealized-gains-or-losses.html#s20029880
+How Income Statement Accounts Are Revalued	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-income-statement-accounts-are-revalued.html#s20029877
+How to Revalue Account Balances Denominated in Ledger Currency of Reporting Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-to-revalue-account-balances-denominated-in-ledger-currency-of-reporting-currency.html#u30241082
+Revalue Across Multiple Balancing Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/revalue-across-multiple-balancing-segments.html#s20029878
+Overview of Revaluation Tracking by Multiple Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-revaluation-tracking-by-multiple-segments.html#s20068601
+Set Up Revaluation Tracking by Multiple Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/set-up-revaluation-tracking-by-multiple-segments.html#s20068599
+Examples of Revaluation Journals When Tracking by Multiple Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-revaluation-journals-when-tracking-by-multiple.html#s20068602
+Translation and Reporting Currencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/translation-and-reporting-currencies.html#s20043961
+How General Ledger Account Balances Are Translated	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-general-ledger-account-balances-are-translated.html#s20062598
+How Translated Balances Are Deleted	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-translated-balances-are-deleted.html#s20062605
+Overview of Foreign Currency Valuation Accounting for Financial Services	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-foreign-currency-valuation-accounting-for-financial-services.html#u30250887
+Set Up FX Transfer and FX Revaluation	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/set-up-fx-transfer-and-fx-revaluation.html#u30250888
+How Income Statement Account Balances Are Transferred to FX Position Accounts and Revalued	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-income-statement-account-balances-are-transferred-to-fx-position-accounts-and-revalued.html#u30250889
+Example of Income Statement Account Balance Transfer to FX Position Accounts and Revaluation	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-income-statement-account-balance-transfer-to-fx-position-accounts-and-revaluation.html#u30250890
+Overview of Allocations and Periodic Entries	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-allocations-and-periodic-entries.html#s20029924
+Overview of Calculation Manager	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-calculation-manager.html#s20033476
+Overview of Oracle Essbase Balances Cubes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-oracle-essbase-balances-cubes.html#s20035601
+Allocation Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/allocation-security.html#s20033479
+How Allocations Are Audited	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-allocations-are-audited.html#u30236750
+Overview of Recurring Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-recurring-journals.html#s20035602
+Types of Recurring Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/types-of-recurring-journals.html#s20035603
+Create Recurring Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-recurring-journals.html#s20042844
+Schedule Recurring Journals	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/schedule-recurring-journals.html#s20043120
+Calculation Manager Toolbar	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/calculation-manager-toolbar.html#s20033478
+Calculation Manager Menus	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/calculation-manager-menus.html#s20033477
+How You Use Flow Charts in Rule Designer	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-use-flow-charts-in-rule-designer.html#s20033483
+Calculation Manager Views	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/calculation-manager-views.html#s20033484
+Filter Objects in the List View	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/filter-objects-in-the-list-view.html#s20033481
+Overview of Allocation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-allocation-rules.html#s20036063
+Create an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-allocation-rule.html#s20036065
+Design an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/design-an-allocation-rule.html#s20036068
+Date Effective Allocation Rules and Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/date-effective-allocation-rules-and-rule-sets.html#s20070367
+Start Calculation Manager	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/start-calculation-manager.html#s20044723
+Create an Allocation Rule with an Allocation Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-allocation-rule-with-an-allocation-component.html#s20044970
+Create an Allocation Rule with a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-allocation-rule-with-a-formula-component.html#s20044755
+Edit an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/edit-an-allocation-rule.html#s20036072
+Print an Allocation Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/print-an-allocation-rule.html#s20036076
+Generate Allocations and Periodic Entries Manually	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/generate-allocations-and-periodic-entries-manually.html#s20030740
+Create an Allocation Rule and Generate Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-creating-an-allocation-rule-and-generating.html#s20062165
+Overview of Allocation Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-allocation-rule-sets.html#s20036064
+Create an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-allocation-rule-set.html#s20036066
+Design an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/design-an-allocation-rule-set.html#s20036067
+Create and Deploy an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-and-deploy-an-allocation-rule-set.html#s20044943
+Add an Allocation Rule to an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/add-an-allocation-rule-to-an-allocation-rule-set.html#s20036078
+Edit an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/edit-an-allocation-rule-set.html#s20036080
+Copy an Allocation Rule Set to Another Application	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/copy-an-allocation-rule-set-to-another-application.html#s20041653
+Save an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/save-an-allocation-rule-set.html#s20041654
+Save an Allocation Rule Set with a Different Name	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/save-an-allocation-rule-set-with-a-different-name.html#s20041657
+Delete an Allocation Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/delete-an-allocation-rule-set.html#s20041658
+Refresh Allocation Rules or Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/refresh-allocation-rules-or-rule-sets.html#s20041659
+Change Owner of an Allocation Rule or Rule Set	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/change-owner-of-an-allocation-rule-or-rule-set.html#s20041668
+Overview of Point of View Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-point-of-view-components.html#s20042097
+Create a Point of View Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-point-of-view-component.html#s20042098
+Edit a Point of View Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/edit-a-point-of-view-component.html#s20042100
+Create an Allocation Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-allocation-component.html#s20042103
+Edit an Allocation Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/edit-an-allocation-component.html#s20042109
+Remove Members and Functions from an Allocation Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/remove-members-and-functions-from-an-allocation-component.html#s20043648
+Create a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-formula-component.html#s20043710
+Open a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/open-a-formula-component.html#s20043711
+Copy and Paste a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/copy-and-paste-a-formula-component.html#s20043716
+Delete a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/delete-a-formula-component.html#s20043715
+Edit a Formula Component	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/edit-a-formula-component.html#s20043712
+Searching for Members	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/searching-for-members.html#s20043649
+Search for Members by Name, Alias, or Property	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/search-for-members-by-name-alias-or-property.html#s20043651
+Work with Allocation Formula Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/work-with-allocation-formula-components.html#s20036144
+Overview of Allocation Variables	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-allocation-variables.html#s20043653
+Create a Variable from the System View	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-variable-from-the-system-view.html#s20043654
+Enter Values for a Member Range Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enter-values-for-a-member-range-variable.html#s20043658
+Enter Variable Values for a Member Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enter-variable-values-for-a-member-variable.html#s20043663
+Display the Uses of a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/display-the-uses-of-a-variable.html#s20043665
+Copy a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/copy-a-variable.html#s20043666
+Refresh Variables	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/refresh-variables.html#s20043667
+Overview of Editing a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-editing-a-variable.html#s20043668
+Delete a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/delete-a-variable.html#s20043732
+Select a Variable	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/select-a-variable.html#s20043733
+How can I access the Calculation Manager?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-access-the-calculation-manager.html#s20033475
+How can I create a folder in the Custom View?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-create-a-folder-in-the-custom-view.html#s20033480
+How can I rename a folder in the Custom View?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-rename-a-folder-in-the-custom-view.html#s20033482
+How can I open an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-open-an-allocation-rule.html#s20036071
+How can I save an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-save-an-allocation-rule.html#s20036075
+How can I save an allocation rule with a different name?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-save-an-allocation-rule-with-a-different-name.html#s20036074
+How can I delete an allocation rule?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-delete-an-allocation-rule.html#s20036069
+How can I open an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-open-an-allocation-rule-set.html#s20036073
+How can I open an allocation rule within an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-open-an-allocation-rule-within-an-allocation-rule-set.html#s20036077
+How can I remove an allocation rule from an allocation rule set?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-remove-an-allocation-rule-from-an-allocation-rule-set.html#s20036079
+How can I open a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-open-a-point-of-view-or-allocation-component.html#s20043676
+How can I save a point of view or allocation component ?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-save-a-point-of-view-or-allocation-component.html#s20043708
+How can I copy and paste a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-copy-and-paste-a-point-of-view-or-allocation-component.html#s20043707
+How can I delete a point of view or allocation component?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-delete-a-point-of-view-or-allocation-component.html#s20043675
+How can I migrate allocation rules from one environment to another?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-migrate-allocation-rules-from-one-environment-to.html#s20066504
+Why can't I find average daily balances cubes in Calculation Manager?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/why-can-t-i-find-average-daily-balances-cubes-in-calculation.html#s20077854
+Business Units	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/business-units.html#s20028820
+Business Functions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/business-functions.html#s20029092
+Considerations for Creating Business Units in the Enterprise Structures Configurator	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-creating-business-units-in-the-enterprise.html#s20032252
+Copy Business Unit Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/copy-business-unit-configurations.html#s20046313
+Examples of Override Business Unit Account Segment Values	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-override-business-unit-account-segment-values.html#s20046522
+Service Provider Models	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/service-provider-models.html#s20029108
+Shared Service Centers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/shared-service-centers.html#s20029918
+Guidelines for Shared Service Centers	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-shared-service-centers.html#s20029106
+Divisions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/divisions.html#s20029789
+Example of Adding a New Division After Acquiring a Company	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-adding-a-new-division-after-acquiring-a-company.html#s20033987
+Cost Centers and Departments	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/cost-centers-and-departments.html#s20030018
+Department Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/department-classifications.html#s20030016
+Jobs	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/jobs.html#s20034520
+Job and Position Structures	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/job-and-position-structures.html#s20032358
+Examples of Jobs	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-jobs.html#s20031576
+Examples of Positions	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-positions.html#s20031580
+Schedule Components	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/schedule-components.html#s20027187
+Examples of Managing Shifts	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-managing-shifts.html#s20027188
+Examples of Managing Workday Patterns	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-managing-workday-patterns.html#s20027186
+Inventory Organizations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/inventory-organizations.html#s20028607
+Guidelines for Using Inventory Organization	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-using-inventory-organization.html#s20030038
+Considerations for Inventory Organizations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-inventory-organization-prerequisites.html#s20029082
+How Rounding the Reorder Quantity Affects Min-Max Planning Reorder Calculations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-rounding-the-reorder-quantity-affects-min-max-planning.html#s20028589
+Considerations for Selecting Lot Number Uniqueness Control	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-selecting-lot-number-uniqueness-control.html#s20028659
+Item Organizations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/item-organizations.html#s20030009
+Item Master Organizations	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/item-master-organizations.html#s20030010
+What happens if I create an inventory organization as a logistics services organization?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-create-an-inventory-organization-as-a.html#s20028976
+What happens if I select the supplier item sourcing type for replenishment?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-select-the-supplier-item-sourcing-type-for.html#s20029123
+Overview of Budget Uploads	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-budget-uploads.html#s20034857
+How General Ledger Budget Balance Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-general-ledger-budget-balance-import-data-is-processed.html#s20064332
+Import Budget Data from a Flat File	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/import-budget-data-from-a-flat-file.html#s20034684
+Import Budget Data from a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/import-budget-data-from-a-spreadsheet.html#s20034860
+Correct Budget Import Errors Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/correct-budget-import-errors-using-a-spreadsheet.html#s20034948
+Overview of Oracle Hyperion Planning	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-oracle-hyperion-planning.html#s20033245
+Overview of Integration with Oracle Enterprise Planning and Budgeting Cloud Service	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-integration-with-oracle-enterprise-planning-and.html#s20058504
+Overview of Financial Reporting Center	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-financial-reporting-center.html#s20033201
+Set Up Financial Reporting Center and Smart View	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/set-up-financial-reporting-center-and-smart-view.html#s20033440
+How to Access EPM Narrative Reporting Reports in Financial Reporting Center	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-to-access-epm-narrative-reporting-reports-in-financial-reporting-center.html#u30248431
+Considerations for Implementing Financial Reporting Center	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-implementing-financial-reporting-center.html#s20047699
+Overview of Financial Reporting Web Studio	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-financial-reporting-web-studio.html#s20034761
+Overview of Reporting Web Studio	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-reporting-web-studio.html#s20071603
+How Financial Reporting Reports and Account Groups Are Generated	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-financial-reporting-reports-and-account-groups-are-generated.html#s20063513
+Define a Basic Financial Report Using the Reporting Web Studio	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/define-a-basic-financial-report-using-the-reporting-web-studio.html#s20035409
+Add Formulas to a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/add-formulas-to-a-financial-reporting-report.html#s20071127
+Define Range Functions for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/define-range-functions-for-a-financial-reporting-report.html#s20071128
+Set User and Grid Points of View for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/set-user-and-grid-points-of-view-for-a-financial-reporting.html#s20071131
+Work with Grid Point of View Setup and Page Axis for a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/work-with-grid-point-of-view-setup-and-page-axis-for-a-financial.html#s20071132
+Add Formats and Graphs to a Financial Reporting Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/add-formats-and-graphs-to-a-financial-reporting-report.html#s20071133
+Configure an Account Group	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/configure-an-account-group.html#s20033556
+General Ledger Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/general-ledger-subject-areas-folders-and-attributes.html#s20047282
+Schedule Financial Reporting Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/schedule-financial-reporting-reports.html#u30238453
+Display Only Segment Value Descriptions in Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/display-only-segment-value-descriptions-in-reports.html#u30238514
+How can I apply permissions to objects from Financial Reporting in Workspace?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-apply-permissions-to-objects-from-financial-reporting.html#s20043880
+How can I store and edit Financial Reporting objects?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-store-and-edit-financial-reporting-objects.html#s20043881
+How can I migrate Financial Reports from one environment to another?	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-migrate-financial-reports-from-one-environment-to.html#s20066491
+Overview of Accounting Data Archive and Purge	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-data-archive-and-purge.html#u30248003
+Managing Archive and Purge Policies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-data-archive-and-purge.html#u30248004
+Enabling Business Object for Archive	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-data-archive-and-purge.html#u30248005
+Validating Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-data-archive-and-purge.html#u30248006
+Archiving Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-data-archive-and-purge.html#u30248007
+Purging Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-data-archive-and-purge.html#u30248008
+How You Archive and Purge Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248009
+Before You Archive and Purge Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248047
+Set Up the Archive and Purge Policies	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248048
+Enable the Business Object for Archive	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248049
+Validate the Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248050
+Archive the Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248051
+(Optional) Extract the Archived Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248052
+Purge the Archived Accounting Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248053
+(Optional) Enable Archiving for a New Fiscal Year	https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248054
