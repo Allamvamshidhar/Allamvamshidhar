@@ -45,5 +45,7 @@ FFA.glossary.push(
   { term: 'Account group', def: 'A saved list of key accounts monitored in the Account Monitor, Account Inspector and Sunburst. Generated groups include Revenues and Expenses.', source: FFA.S('faugl', 'Overview of Financial Reporting Center') },
   { term: 'Financial Reporting Center', def: 'The main work area for running financial reports, account groups, Smart View files, OTBI analyses and dashboards, Analytics Publisher reports and BI mobile apps.', source: FFA.S('faugl', 'Overview of Financial Reporting Center') },
   { term: 'Subject area', def: 'An OTBI data set built around a business object, with fact folders (amounts) and dimension folders (attributes), such as General Ledger - Journals Real Time.', source: FFA.S('faugl', 'General Ledger Subject Areas, Folders, and Attributes') },
+  { term: 'Balance initialization', def: 'Creating opening balance journals in a reporting currency or secondary ledger added to a ledger already in use, with the Create Opening Balance Journals in Reporting Currency or Secondary Ledger process.', source: FFA.S('faigl', 'Defining Reporting Currencies and Secondary Ledgers for Existing Primary or Secondary Ledgers') },
+  { term: 'Data conversion level', def: 'The setting on a secondary ledger (Balance, Journal, Subledger or Adjustment Only) or reporting currency (Balance, Journal or Subledger) that decides what level of data is copied from the source ledger.', source: FFA.S('faigl', 'Primary Ledgers, Secondary Ledgers, and Reporting Currencies') },
 );
 })();

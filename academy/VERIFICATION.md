@@ -75,7 +75,7 @@ _Phase (e) will record 20 random facts checked against their sources._
 - Sources: fausl (Create Accounting, Post, Manage Accounting Errors, adjustments, review, Analyze Journal Entry), faisl (Accounting Method, Journal Entry Rule Set, Journal Line Rules, Account Rules, Mapping Sets, Subledger Accounting Options), faups (cash basis definition and use).
 - Skipped (login): "How to Achieve Cash Basis Accounting" white paper on Cloud Customer Connect, referenced by faups; not read.
 - "Description Rules" cited only for the component's role; its page detail not used.
-- sla-invalid-account cause wording ("disabled or breaks a cross-validation rule") is ⚠ Unverified — field knowledge; the documented part is end-dated/alternate/invalid account behaviour.
+- sla-invalid-account cause was reworded to the documented wording only ("is invalid, or end dated with an invalid alternate account"); no unverified wording remains.
 
 ## 1H Inquiry and reporting, 1I Average balances
 - Confirmed (closes open item from 1B.14–17): a GL balances cube is created for each new unique chart of accounts + accounting calendar combination (faigl "Overview of Oracle General Ledger Balances Cubes"). Glossary term already states this.
@@ -83,3 +83,17 @@ _Phase (e) will record 20 random facts checked against their sources._
 - Smart View glossary term re-cited to faugl "Overview of Smart View".
 - Not used: the Oracle Smart View for Office user's guide link (EPM docs) referenced by faugl.
 - 1I: all facts from faugl Average Balance Processing chapter; reports from "Oracle General Ledger Predefined Reports".
+
+## 2A–2C Enterprise structures, rapid implementation, chart of accounts
+- Sources: faigl (enterprise structures, rapid implementation workbook, key flexfields, value sets, structure/instance, balancing segments, deployment, related value sets, hierarchies, cross-validation rules and combination sets, COA mapping) and faesc.
+- All account values in Vision Group examples are illustrative.
+
+## 2D Calendars, currencies and rates
+- Sources: faigl calendar chapter (options, validation, naming, Add Year, format change, EBS upgrade) and currencies/rate types/daily rates pages.
+- Checked live on docs.oracle.com (26D): "Accounting Calendar Options" URL holds the calendar options content (Budgetary Control Only, Period Frequency); "Specify Ledger Options" holds the ledger options fields.
+- Rate figures (e.g. CAD 0.73) are illustrative.
+
+## 2E Ledgers and accounting configuration
+- Sources: faigl ledgers chapter (primary/secondary/reporting currencies, create primary ledger, Specify Ledger Options, LE and BSV assignment, controlled replication, reporting currency balances, opening first period, balance initialization), "GL Balance Cube Processes Run from User Interface" for Review and Submit, ledger set examples and classifications.
+- Skipped (login): Cloud ERP Enterprise Structures White Paper (Doc ID 2415848.1) on My Oracle Support, referenced by the controlled replication pages; not read.
+- Vision India ledger option values (accounts, first period Apr-24) are illustrative.
