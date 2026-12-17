@@ -614,3 +614,20 @@ Map approved 2026-12-17 (docs/AR_TOPIC_MAP.md). Excluded by agreement: Collectio
 | Glossary: Receipt class, Receipt method, AutoCash rule set, Application exception rule set | pages above | Supported |
 | Errors ar-rcpt-cant-reverse, ar-rcpt-no-dmr, ar-rcpt-cant-unapply, ar-rcpt-unidentified, ar-refund-blocked, ar-partial-autocash | pages above | Supported |
 | Not used: "What happens if I apply a credit card refund to a receipt in a different currency?" read but only background | faofc | n/a |
+
+## Receivables 1G (lockbox)
+
+| Claim | Source | Status |
+|---|---|---|
+| Import, validate, post steps; interim review; Manage Lockbox Transmission corrections | faofc: Lockbox Standard Receipt Import Process; Process Receipts Through Lockbox Execution Report | Supported |
+| Process parameters (Complete Batches Only, invalid reference as unapplied, etc.) | faofc: Process Receipts Through Lockbox Execution Report | Supported |
+| One BU per run; one bank origination number | faofc: Can I process receipts from multiple business units in one lockbox transmission? | Supported |
+| Paying other customers; duplicate transaction numbers; overapplication profile option | faofc: Can one customer pay...; Why are there duplicate transactions in a lockbox?; Can lockbox overapply a receipt? | Supported |
+| Cross-currency rules and rounding discrepancy | faofc: Lockbox and Cross Currency Receipts | Supported |
+| Transmission formats; validation levels; overflow records | fairp: Lockbox Transmission Formats; How Lockbox File Transmissions Are Validated; What's an overflow record? | Supported |
+| Match Receipts By document types and rule locations | fairp: Receipt Application Using the Match Receipts By Rule | Supported |
+| Underpaid receipt processing setup and scope | fairp: Lockbox Underpaid Receipt Processing | Supported |
+| Receipt source, batch size, accounting date source, Format Amount, invalid transaction numbers | fairp FAQs (five pages) | Supported |
+| Zengin format summary | fairp: Zengin Format for Japan Lockbox Processing | Supported |
+| Errors ar-lbx-xcur-reject, ar-lbx-no-source, ar-lbx-validation-fail, ar-lbx-unapplied-multi | pages above | Supported |
+| Oracle's sample data file name (contains a bank abbreviation) deliberately not reproduced | — | Privacy rule |
