@@ -252,3 +252,8 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - The 26D docs don't give a full field table for Manage Payables Calendars. Only the generation inputs Oracle names are listed.
 - The Vision Group examples (calendar start dates, set names, hold names, tolerance names) are illustrations, not Oracle data.
 - Two errors were added: ap-term-not-available and ap-tad-no-account. Their causes are taken from Oracle's documented conditions. The fixes are conservative.
+
+## AP 2E Tax reporting and withholding (ap-2e-1 to ap-2e-3)
+- Sources: these faipp pages: Withholding Tax Options, Income Tax Reporting Options, Define Payables Setup for Withholding Tax, Withholding Tax Codes, Withholding Tax Code Rate Types, Withholding Tax Classifications, Withholding Tax Certificates and Exceptions, How can I set thresholds for withholding taxes?, How You Use US 1099 Reporting, Guidelines for Reporting Limit Methods for Income Tax Regions, and Reporting Entities.
+- The India and Gulf examples show only Oracle's generic withholding setup. No country-specific statutory rates are claimed. Localization (for example India TDS) is out of scope for this module.
+- The Oracle source page for the 1099 setup step calls it "Manage Tax Options", while the options page calls it "Manage Tax Reporting and Withholding Tax Options". The topics use the options-page name.
