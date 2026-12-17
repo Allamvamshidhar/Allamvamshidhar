@@ -246,3 +246,9 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - The document sequencing table repeats only the rows that read clearly in the source.
 - The account numbers in the ap-2a-1 example are illustrative.
 - AP errors: 38.
+
+## AP 2D Payables configuration (ap-2d-1 to ap-2d-8)
+- Sources: faipp (Payables calendars, Payment Terms and Reference Data Sharing, Distribution Sets, Invoice Tolerances, Setting Up Tolerance Validation for PO Quantity, Invoice Holds and Releases, TAD configuration/activation, auditing objects, lease accounting sources); fappp (Overview of Transaction Account Definition, holds routing).
+- The 26D docs don't give a full field table for Manage Payables Calendars. Only the generation inputs Oracle names are listed.
+- The Vision Group examples (calendar start dates, set names, hold names, tolerance names) are illustrations, not Oracle data.
+- Two errors were added: ap-term-not-available and ap-tad-no-account. Their causes are taken from Oracle's documented conditions. The fixes are conservative.
