@@ -107,7 +107,7 @@ FFA.modules.push({
       ['ar-2h-1', 'Bills receivable setup', 'advanced'],
     ] },
     { id: '2I', title: 'Security', path: 'config', topics: [
-      ['ar-2i-1', 'Receivables security: AR Manager, AR Specialist, Billing, Credit and Revenue roles', 'intermediate'],
+      ['ar-2i-1', 'Receivables security: AR Manager, AR Specialist, Billing and Credit roles', 'intermediate'],
     ] },
     { id: '3', title: "What's New 26A–27A", path: 'whatsnew', topics: [
       ['ar-3-1', 'Receivables, billing and credit: 26A–26D, 27A upcoming', 'intermediate'],

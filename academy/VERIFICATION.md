@@ -871,3 +871,15 @@ Bills receivable setup (ar-2h-1, quiz-2H with 8 questions, 2 errors).
 | Drawee sites, receipt method assignment, eligibility, drawee bank account inheritance | fairp: Prepare Transactions for Bills Receivable Batches; How can I create a customer drawee? | Supported |
 | Remittance receipt method and remittance bank account fields | fairp remittance pages | Supported |
 | Signed/unsigned, issued by drawee, late charges | fairp FAQs | Supported |
+
+## Receivables 2I
+
+Receivables security roles (ar-2i-1, quiz-2I with 6 questions, no errors).
+
+| Claim | Source | Status |
+|---|---|---|
+| Role descriptions (AR Manager, AR Specialist, both segregated roles, Billing Manager and Specialist segregated roles, Credit Manager) | oafrm role pages | Supported (paraphrased) |
+| Selected inherited roles per job role | oafrm role hierarchies | Supported |
+| Using segregated roles to split billing and cash | — | ⚠ Unverified — field knowledge (marked in topic) |
+
+Scope: Revenue Management roles are excluded with Revenue Management; topic title changed from "...Credit and Revenue roles" to "...Billing and Credit roles".

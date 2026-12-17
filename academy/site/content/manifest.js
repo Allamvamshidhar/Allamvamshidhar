@@ -80,6 +80,8 @@ window.FFA_MANIFEST = [
   'content/ar/quiz-2G.js',
   'content/ar/2h-br-setup.js',
   'content/ar/quiz-2H.js',
+  'content/ar/2i-security.js',
+  'content/ar/quiz-2I.js',
   'content/ar/errors.js',
   'content/cm/errors.js',
 ];
