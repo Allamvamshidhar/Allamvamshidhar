@@ -210,3 +210,9 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - Sources: FAPPP (How Invoices Are Approved, Considerations for Approval Actions, force-approve FAQ, One Time Payments approvals FAQ, approval rules spreadsheet, Payables workflow notifications, Financials configurable notifications, Exclude Approval for Invoices Imported from a Specific Source) and FAIPP (Attributes for Invoice Approval Rules).
 - The predefined thresholds (1000) carry no currency in the source, so none is added.
 - AP errors: 23.
+
+## AP 1F part 1 — Payments (ap-1f-1 to 1f-5, 5 errors)
+
+- Sources: FAPPP chapter Payments (PPR processing and template, pay through dates, maximize credits, credits up to zero, installment not selected, payment types and actions, Electronic Payments, Check Payments, positive pay, separate remittance advice, skipped and spoiled documents, transmission and validation errors, terminate, locked documents, reprint numbering).
+- The Electronic and Check Payments walkthroughs use Oracle demo data (BofA-204, 129Group, check numbers 373001–373100). Only the setup steps and field names are reused; Vision US borrows the check number range for illustration.
+- AP errors: 28.

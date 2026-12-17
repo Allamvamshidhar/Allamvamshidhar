@@ -55,5 +55,7 @@ FFA.glossary.push(
   { term: 'Site assignment', def: 'Links a supplier site to a client business unit (and bill-to BU) so that BU can create purchase orders and invoices for the site; holds default liability and prepayment distributions.', source: FFA.S('oaprc', 'Supplier Sites and Supplier Site Assignments') },
   { term: 'Payment terms', def: 'Rules that create invoice installments, each with a due date and up to three discounts.', source: FFA.S('fappp', 'Payment Terms') },
   { term: 'Prepayment', def: 'An invoice type for an advance paid to a supplier, later applied to an invoice to reduce what is due.', source: FFA.S('fappp', 'Prepayments') },
+  { term: 'Payment process request', def: 'A group of installments submitted together for payment, with selection criteria, payment attributes and processing options.', source: FFA.S('fappp', 'Payment Process Request Template') },
+  { term: 'Payment process profile', def: 'A setup that holds everything needed to make payments: format, processing type, usage rules, transmission, grouping and reporting.', source: FFA.S('fappp', 'Check Payments') },
 );
 })();
