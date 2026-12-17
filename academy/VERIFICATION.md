@@ -359,3 +359,14 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | Clear Receipts Automatically, clearance method Automatic | faofc: Automatic Clearing of Receipts | Supported |
 | Direction of the standard remitted-receipt clearing entry | faofc: Automatic Clearing of Receipts says "credits cash, debits remittance"; factoring table shows DR Cash | Open: quoted as stated and flagged in the topic; recheck in the Receivables module |
 | 5 errors (cm-autorecon-nothing … cm-receipts-not-auto-cleared) | Same pages | Supported |
+
+## Cash Management 1E (transfers, ad hoc payments)
+
+| Claim | Source | Status |
+|---|---|---|
+| Manage Bank Account Transfers fields, statuses, Settle transaction through Payments fields, actionable/nonactionable payment statuses | faofc: How You Transfer Funds Between Bank Accounts | Supported |
+| Cancel conditions and steps; external transactions voided | faofc: Cancel Bank Account Transfers | Supported |
+| Ad hoc payment fields, statuses, Resolve Document Validation Errors | faofc: How Ad Hoc Payments Are Made | Supported |
+| Attachments, parallel approval (BankAcctTransferRequestForAction, Parallel assignment), From-currency transfers controlled release, payment attributes, memo | faofc: Additional Governance for Bank Account Transfers and Ad Hoc Payments | Supported |
+| Accounting through Create Accounting; two vs one external transactions; reconcile before accounting; FX by SLA | faofc: When does the accounting for bank transfers / ad hoc payments take place? | Supported |
+| 3 errors (cm-transfer-cancel-blocked, cm-transfer-not-accounted, cm-adhoc-validation-error) | Same pages | Supported |
