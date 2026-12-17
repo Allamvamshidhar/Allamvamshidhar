@@ -48,5 +48,8 @@ FFA.glossary.push(
   { term: 'Balance initialization', def: 'Creating opening balance journals in a reporting currency or secondary ledger added to a ledger already in use, with the Create Opening Balance Journals in Reporting Currency or Secondary Ledger process.', source: FFA.S('faigl', 'Defining Reporting Currencies and Secondary Ledgers for Existing Primary or Secondary Ledgers') },
   { term: 'Data conversion level', def: 'The setting on a secondary ledger (Balance, Journal, Subledger or Adjustment Only) or reporting currency (Balance, Journal or Subledger) that decides what level of data is copied from the source ledger.', source: FFA.S('faigl', 'Primary Ledgers, Secondary Ledgers, and Reporting Currencies') },
   { term: 'Segment value security', def: 'Chart of accounts security that limits which values of a secured value set a user can view or use; in the business function model, users get all values unless a rule assignment restricts them.', source: FFA.S('faigl', 'Overview of Segment Value Security') },
+  { term: 'Invoice line', def: 'Part of a Payables invoice recording goods, services, tax, freight or miscellaneous charges; created manually or by matching to a purchase order or receipt.', source: FFA.S('fappp', 'How Invoice Components Fit Together') },
+  { term: 'Invoice distribution', def: 'Part of an invoice line that holds the accounting date and account combination; distributions create the accounting entries.', source: FFA.S('fappp', 'How Invoice Components Fit Together') },
+  { term: 'Installment', def: 'Part of a Payables invoice with a due date, due amount, discount dates and payment method; payments are made against installments.', source: FFA.S('fappp', 'How Invoice Components Fit Together') },
 );
 })();

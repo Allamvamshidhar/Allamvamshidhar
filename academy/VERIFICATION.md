@@ -163,3 +163,13 @@ Result: 19 of 20 confirmed. The one failure was fixed; the same wording elsewher
 - Written separately from the section quizzes; none repeats a quiz question. The Q&A bank and flashcards show only qa.js again (the earlier merge with quiz questions was removed).
 - Each item is based on a sentence already cited in its topic, and its source is that topic's citation (looked up by number, so a wrong number would fail the build script). No new facts were added. No item uses a fact tagged ⚠ Unverified.
 - Spot-check: 8 random items checked against the live 26D pages (qa-gl-025, 031, 037, 051, 095, 114, 150, 179). All confirmed.
+
+# Payables (AP) module
+
+Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables Invoice to Pay, OAPRC Using Procurement (26D). Their tables of contents are in sources/fappp|faipp|oaprc.links.tsv, and doclinks.js was regenerated from them.
+
+## AP 1A — Foundations (ap-1a-1 to 1a-4)
+
+- Every statement is cited to FAPPP, FAESC or OAFRM pages, read from the 26D PDFs.
+- Not cited, and marked as such in the text: the debit/credit pattern in ap-1a-1 Accounting is general accounting ("typically… exact accounts come from your setup"). Business unit names, the INV-7781 invoice and supplier names are illustrative.
+- Role descriptions are paraphrased from the OAFRM role pages.

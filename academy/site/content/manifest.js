@@ -9,4 +9,6 @@ window.FFA_MANIFEST = [
   'content/gl/quiz-1B.js', 'content/gl/quiz-1C.js', 'content/gl/quiz-1D.js', 'content/gl/quiz-1E.js', 'content/gl/quiz-1F.js', 'content/gl/quiz-1G.js', 'content/gl/quiz-1H.js', 'content/gl/quiz-1I.js', 'content/gl/quiz-2A.js', 'content/gl/quiz-2B.js', 'content/gl/quiz-2C.js', 'content/gl/quiz-2D.js', 'content/gl/quiz-2E.js', 'content/gl/quiz-2F.js', 'content/gl/quiz-2G.js', 'content/gl/quiz-2H.js', 'content/gl/quiz-2I.js', 'content/gl/quiz-2J.js', 'content/gl/quiz-3.js',
   'content/gl/errors.js',
   'content/gl/qa.js',
+  'content/ap/module.js',
+  'content/ap/1a-foundations.js',
 ];

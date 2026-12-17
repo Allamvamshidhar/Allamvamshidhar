@@ -1,0 +1,593 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/get-help-FA.html#PREFACE_FA
+Overview of Procurement Business Process Model	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-procurement-business-process-model.html#s20041833
+Procurement Business Process Models	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/procurement-business-process-models.html#s20041837
+How You Use and Personalize Infolets in Oracle Fusion Cloud SCM and Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-and-personalize-infolets-in-oracle-scm-and.html#s20056172
+Source to Settle Infolets	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/source-to-settle-infolets.html#u30227675
+Procurement Favorites	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/procurement-favorites.html#s20059766
+How Can I Mark a Purchasing Document, Supplier Definition, or Negotiation as a Favorite?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-mark-a-favorite-purchasing-document-or-a-supplier.html#s20060351
+Overview of Suppliers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-suppliers.html#s20031479
+Approved Supplier List	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/approved-supplier-list.html#s20031440
+Considerations for Creating Approved Supplier List Entry	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-creating-approved-supplier-list-entry.html#s20031456
+Create an Approved Supplier List Entry for a Category	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-an-approved-supplier-list-entry-for-a-category.html#s20031551
+Create an Approved Supplier List Entry for an Item	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-an-approved-supplier-list-entry-for-an-item.html#s20031495
+Supplier Registration Process	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-registration-process.html#s20030351
+Supplier Registration Approval Actions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-registration-approval-actions.html#u30252119
+Edit Registration Request	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/edit-registration-request.html#u30252120
+Supplier Registration Approval History	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-registration-approval-history.html#u30252121
+Supplier Creation Post Registration Request Approval	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-creation-post-registration-request-approval.html#u30252122
+Error in Supplier Creation Process	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/error-in-supplier-creation-process.html#u30252124
+Duplicate Supplier Registration Request	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/duplicate-supplier-registration-request.html#u30252125
+How to Display the External Supplier Registration Pages in Different Languages	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-to-display-the-external-supplier-registration-pages-in-different-languages.html#u30226601
+Tax Identifiers Validation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/tax-identifiers-validation.html#u30252126
+How can I restart approval process for a registration request that is pending approval?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-restart-approval-process-for-a-registration-request-that-is-pending-approval.html#u30252127
+Summarize Supplier Registration Attachments With Generative AI	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/summarize-supplier-registration-attachments-with-generative-ai.html#u30252128
+Overview of Supplier Work Area	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-supplier-work-area.html#s20046654
+Oracle Supplier Model	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/oracle-supplier-model.html#s20031478
+Search for Suppliers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/search-for-suppliers.html#s20058939
+Manage Supplier User Roles	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/manage-supplier-user-roles.html#s20035416
+Set Up Supplier Related Privileges	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/set-up-supplier-roles.html#s20030226
+Options to Configure Supplier Registration	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/options-to-configure-supplier-registration.html#s20030224
+Security for Individual Supplier Information	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/security-for-individual-supplier-information.html#s20031238
+Supplier Taxpayer ID Sharing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-taxpayer-id-sharing.html#s20063165
+About Header and Regime Level Tax Registration Numbers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/about-header-and-regime-level-tax-registration-numbers.html#u30010050
+How can I configure suppliers to share the same taxpayer ID?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-configure-suppliers-to-share-the-same-taxpayer-id.html#s20063166
+How You Mask Taxpayer ID	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-mask-taxpayer-id.html#u30227816
+How You Configure Sender Name and Email in Supplier Management Notifications	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-configure-sender-name-and-email-in-supplier-management-notifications.html#u30231125
+How You Work with Administrative Contacts of Suppliers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-work-with-administrative-contacts-of-suppliers.html#u30239898
+How can I view and update a supplier contact's mobile phone?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-view-and-update-a-supplier-contact-s-mobile-phone.html#s20061262
+Overview of Supplier Audit History	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-supplier-audit-history.html#s20043443
+Outbound Supplier Profile Integration Using Oracle Integration Cloud	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/outbound-supplier-profile-integration-using-oracle-integration.html#s20073360
+Create a Supplier and Supplier Site	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-supplier-and-supplier-site.html#s20035442
+Smart Data Service for Supplier Addresses	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/smart-data-service-for-supplier-addresses.html#s20073365
+Supplier Numbering	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-numbering.html#s20030223
+Duplicate Supplier Check	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/duplicate-supplier-check.html#s20046678
+Attachments	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/attachments.html#s20030376
+Business Classifications	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/business-classifications.html#s20030280
+Supplier Products and Services Category Hierarchy	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-products-and-services-category-hierarchy.html#s20031914
+Manage Supplier Products and Services Category Hierarchy	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/manage-supplier-products-and-services-category-hierarchy.html#s20035381
+Supplier Sites and Supplier Site Assignments	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-sites-and-supplier-site-assignments.html#s20030286
+Supplier Address Default Country	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-address-default-country.html#s20066005
+Set Up a Supplier's Bank Account	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/set-up-a-supplier-s-bank-account.html#s20043134
+When can I derive a bank account number from IBAN?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/when-can-i-derive-a-bank-account-number-from-iban.html#s20068149
+How can I enter supplier addresses suited to specific country formats ?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-enter-supplier-addresses-suited-to-specific-country.html#s20046674
+Can I edit bank accounts?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/can-i-edit-bank-accounts.html#s20069172
+B2B Document Sharing with Intelligent Oracle Business Network Connectivity	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/b2b-document-sharing-with-intelligent-oracle-business-network.html#s20081979
+How You Capture Supplier Bank Accounts at Different Supplier Profile Levels	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-capture-supplier-bank-accounts-at-different-supplier-profile-levels.html#u30238008
+Supplier Profile Change Requests	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-profile-change-requests.html#s20030267
+Supplier-Initiated Profile Change Requests	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-initiated-profile-change-requests.html#s20059219
+Set Up Supplier Profile Change Request Approvals	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/set-up-supplier-profile-change-request-approvals.html#s20060078
+Choices Available for Internal Supplier Profile Change Request Approvals Task	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/choices-available-for-internal-supplier-profile-change-request.html#s20065641
+Supplier Profile Change Request Approval	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-profile-change-request-approval.html#s20031038
+Review Internal Profile Changes	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/internal-supplier-profile-change-request-approvals.html#s20065642
+How You Approve Changes Made to Sites in a Supplier Profile	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-approve-changes-Made-to-sites-in-a-supplier-profile.html#u30249927
+Internal Supplier Profile Bank Account Change	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/internal-supplier-profile-bank-account-change.html#s20065643
+Options to Merge Supplier Sites	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/options-to-merge-supplier-sites.html#s20030288
+How can I view a merged suppliers report?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-view-a-merged-suppliers-report.html#s20030289
+How You Purge Supplier Interface Records	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-purge-supplier-interface-records.html#s20055340
+How You Maintain Multiple Supplier Emails for Communicating Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-maintain-multiple-supplier-emails-for-communicating-purchase-orders.html#u30231141
+Create Suppliers with the Import Suppliers Process	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-suppliers-with-the-import-suppliers-process.html#s20030290
+How Supplier Bank Account Import Data is Processed	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-supplier-bank-account-import-data-is-processed.html#s20034661
+Supplier Tax Details Import	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-tax-details-import.html#s20074766
+Import Regional Information	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/import-regional-information.html#s20073749
+Supplier Profile Audit History Setup and Reporting	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-profile-audit-history-setup-and-reporting.html#s20043445
+How You Automatically Inactivate Suppliers Based on Activity	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-automatically-inactivate-suppliers-based-on-activity.html#u30010699
+How Supplier User Provisioning Works	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-supplier-user-provisioning-works.html#s20030225
+Supplier User Account Request	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-user-account-request.html#s20030377
+Supplier User Account Administration	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-user-account-administration.html#s20031032
+Redwood Oracle Supplier Portal Home Page	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/oracle-supplier-portal.html#s20030447
+How can I find information about my suppliers and their qualifications?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-find-information-about-my-suppliers-and-their.html#s20060266
+How You Identify Changes to Questions, Qualification Areas, or Qualification Models	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-identify-changes-to-questions-qualification-areas-or.html#s20060267
+How Questions Are Used	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-questions-are-used.html#s20044526
+Create a Question	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-question.html#s20044623
+How to Use Question Branching	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-to-use-question-branching.html#s20044524
+Examples of Question Branching	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-question-branching.html#s20044636
+Products and Services and Business Classifications in Questions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/products-and-services-and-business-classifications-in-questions.html#s20046543
+Use Products and Services and Business Classifications in Questions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/use-products-and-services-and-business-classifications-in.html#s20046580
+Qualification Areas	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/qualification-areas.html#s20044530
+How You Use Questionnaires in Internal Supplier Registration	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-questionnaires-in-internal-supplier-registration.html#u30252089
+How You Use Qualification Models	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-qualification-models.html#s20044529
+Create a Qualification Area	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-qualification-area.html#s20044531
+Create a Qualification Model	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-qualification-model.html#s20044528
+How Qualifications Are Evaluated	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-qualifications-are-evaluated.html#s20049744
+How Assessments Are Evaluated	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-assessments-are-evaluated.html#s20049743
+How You Exclude Not Applicable Questions from Scoring	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-exclude-not-applicable-questions-from-scoring.html#u30236947
+Multiple Assessments	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/multiple-assessments.html#s20073364
+How You Share Qualifications and Assessments	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-share-qualifications-and-assessments.html#s20061506
+How You View Qualifications and Assessments	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-view-qualifications-and-assessments.html#s20061772
+How You Automatically Requalify Qualifications	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-automatically-requalify-qualifications.html#s20065130
+Initiatives	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/initiatives.html#s20044536
+Examples of Searching for Suppliers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-searching-for-suppliers.html#s20045096
+Add Suppliers to an Initiative	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/add-suppliers-to-an-initiative.html#s20044521
+Creating an Initiative: Worked Example	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-an-initiative-for-a-new-line-of-lighting-fixtures.html#s20064256
+How You Manage Initiatives	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-manage-initiatives.html#s20051738
+Internal Surveys on Suppliers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/internal-surveys-on-suppliers.html#s20080502
+How You Automatically Send Questionnaire Reminders and Close Response Period	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-automatically-send-questionnaire-reminders-and-close-response-period.html#u30010695
+How can I determine where a question or area is used?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-determine-where-a-question-or-area-is-used.html#s20049549
+Supplier Eligibility for Sourcing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-eligibility-for-sourcing.html#s20072279
+How You Configure Sender Name and Email in Supplier Qualification Notifications	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-configure-sender-name-and-email-in-supplier-qualification-notifications.html#u30231142
+How Qualifications and Assessments Are Evaluated	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-qualifications-and-assessments-are-evaluated.html#s20044519
+Monitoring Supplier Qualifications and Assessments: Worked Example	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/monitor-supplier-qualifications-and-assessments.html#s20064264
+Automatic Processing of Supplier Responses	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/automatic-processing-of-supplier-responses.html#s20058941
+Oracle Supplier Qualification Rule Sets	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-qualification-rule-sets.html#s20053224
+Create Registration Rule Sets	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-registration-rule-sets.html#s20058964
+Use Rule Sets for Approved Registration Requests	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/use-rule-sets-for-approved-registration-requests.html#s20058966
+Supplier Promotion Rule Sets	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-promotion-rule-sets.html#s20058969
+Create Default information Rule Sets	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-default-information-rule-sets.html#s20058971
+Automation Errors	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/automation-errors.html#s20061502
+Respond to a Questionnaire	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/respond-to-a-questionnaire.html#s20044520
+Examples of Requalification	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-requalification.html#s20044842
+How You View Oracle Transactional Business Intelligence Reports	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-view-oracle-transactional-business-intelligence-reports.html#s20066152
+Introduction to the Self Service Procurement Application	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/introduction-to-the-self-service-procurement-application.html#u30227742
+Get Started with the Self Service Procurement Application	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/get-started-with-the-self-service-procurement-application.html#u30227743
+How You Secure Connections	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-secure-connections.html#u30227744
+Install the Self Service Procurement Application on Your Devices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/install-the-self-service-procurement-application-on-your-devices.html#u30227745
+How You Set Your Preferences to Enable Requisition Creation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-set-your-preferences-to-enable-requisition-creation.html#s20029311
+Shopping Catalog Search	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/shopping-catalog-search.html#u30229283
+Requisition Search	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/requisition-search.html#u30242282
+How to Refine Requisition Search Using Filters	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-to-refine-requisition-search-using-filters.html#u30258768
+What's the difference between an order and a requisition?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-an-order-and-a-requisition.html#s20029495
+Create a Requisition	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-requisition.html#u30251984
+Shopping Lists	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/shopping-lists.html#s20029399
+What's the difference between a Public Shopping List and Personal Shopping List?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-a-public-shopping-list-and-personal-shopping-list.html#s20028258
+Create a Requisition Using a Shopping List	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-requisition-using-a-shopping-list.html#u30251986
+How You Search, Select, and Add Items to the Cart from a Shopping List	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-search-select-and-add-items-to-the-cart-from-a-shopping-list.html#u30249902
+How can I quickly reorder an item?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-quickly-reorder-an-item.html#s20028251
+How You Display Master Items in Search Results	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-display-master-items-in-search-results.html#s20077008
+How You Procure Goods from Preferred Supply Sources During Catalog Shopping	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-procure-goods-from-preferred-supply-sources-during-catalog-shopping.html#u30248389
+How You Change Description and Pricing for Catalog Items During Shopping	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-change-description-and-pricing-for-catalog-items-during-shopping.html#u30246851
+What's a Noncatalog Request?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-a-noncatalog-request.html#s20029379
+What's the difference between a catalog request and a noncatalog request?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-a-catalog-request-and-a-noncatalog.html#s20028270
+Create a Noncatalog Request	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-noncatalog-request.html#u30251988
+How You Use Noncatalog Requests to Order Rate-Based Services	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-noncatalog-requests-to-order-rate-based-services.html#s20076210
+How You Use Different Item Types in Noncatalog Requests	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-different-item-types-in-noncatalog-requests.html#s20076211
+What's a smart form?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-a-smart-form.html#s20030539
+What's an information template?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-an-information-template.html#s20030537
+Create a Requisition Using a Smart Form	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-requisition-using-a-smart-form.html#u30251989
+Internal Material Transfer Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/internal-material-transfer-requisitions.html#s20060229
+Project Costing for Internal Material Transfers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/project-costing-for-internal-material-transfers.html#s20070275
+Budgetary Control and Encumbrance Accounting for Expense Destination Internal Material Transfers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/budgetary-control-and-encumbrance-accounting-for-expense.html#s20060260
+Transfer Pricing for Internal Material Transfers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/transfer-pricing-for-internal-material-transfers.html#s20060209
+How to Set the Unit of Measure and the Rounding Factor for Internal Material Transfers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-to-set-the-unit-of-measure-and-the-rounding-factor-for-internal-material-transfers.html#u30230260
+How You Create Special Handling Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-special-handling-requisitions.html#u30248385
+Overview of Oracle Healthcare Marketplace	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-oracle-healthcare-marketplace.html#u30253611
+Considerations for Searching Items in Oracle Healthcare Marketplace	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-searching-items-in-oracle-healthcare-marketplace.html#u30253613
+How You Change Segments of the Charge Account after the Charge Account Is Generated	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-change-segments-of-the-charge-account-after-the-charge.html#s20079307
+How You Deliver to a Structured One-Time Address from a Requisition	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-deliver-to-a-structured-one-time-address-from-a.html#s20065426
+Purchase Requisitions for Outside Processing in Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-requisitions-for-outside-processing-in-procurement.html#s20059628
+How Funds Are Reserved for Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-funds-are-reserved-for-requisitions.html#s20060579
+Funds Override for Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/funds-override-for-requisitions.html#s20060583
+Source Documents and Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/source-documents-and-requisitions.html#u30010281
+How You Disable Automatic Sourcing of Requisition Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-disable-automatic-sourcing-of-requisition-lines.html#u30227741
+How You Purchase Goods and Services for Work Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-purchase-goods-and-services-for-work-orders.html#s20068675
+How You Request Items That Are Priced in Their Secondary UOM	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-request-items-that-are-priced-in-their-secondary-uom.html#s20081780
+Considerations for Requesting Items That Are Priced in Their Secondary UOM	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-requesting-items-that-are-priced-in-their.html#s20081781
+Inventory Transfers in Self Service Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/inventory-transfers-in-self-service-procurement.html#s20060254
+Supply Source Selection for Internal Transfer Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supply-source-selection-for-internal-transfer-requisitions.html#s20060256
+Import Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/import-requisitions.html#s20031186
+When can you edit a requisition?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/when-can-you-edit-a-requisition.html#u30253015
+Edit a Requisition	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/edit-a-requisition.html#u30253013
+When can you edit a requisition line?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/when-can-you-edit-a-requisition-line.html#u30253016
+When can you withdraw a requisition line?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/when-can-you-withdraw-a-requisition-line.html#u30253017
+Edit a Requisition Line	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/edit-a-requisition-line.html#u30253014
+How You Resolve Pending Approval Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-resolve-pending-approval-requisitions.html#s20075660
+How You Update Preparer and Requester	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-update-preparer-and-requester.html#u30253019
+How you reassign a requisition	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-reassign-a-requisition.html#u30253020
+Requisition Life Cycle	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/requisition-life-cycle.html#u30253006
+Review a Requisition Life Cycle	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/review-a-requisition-life-cycle.html#u30253007
+Cancel a Requisition	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/cancel-a-requisition.html#s20064630
+How can I track or change my change or cancellation request?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-track-or-change-my-change-or-cancellation-request.html#s20029502
+What happens if I delete a requisition line after it's approved?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-i-delete-a-requisition-line-after-it-s-approved.html#s20046582
+Cancel Requisition Lines Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/cancel-requisition-lines-using-a-spreadsheet.html#s20059124
+Document History	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/document-history.html#u30253065
+Requisition Status	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/requisition-status.html#u30253064
+How You Can Attach Documents during the Approval Process	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-can-attach-documents-during-the-approval-process.html#s20079306
+How Requisition Approvals Based on Budgetary Control Are Routed	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-requisition-approvals-based-on-budgetary-control-are-routed.html#s20060589
+How can I reject individual items on a multi-item requisition?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-reject-individual-items-on-a-multi-item-requisition.html#s20028076
+What happens if I need more information about the requisition before I approve it?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-i-need-more-information-about-the-requisition.html#s20030753
+How can I edit a requisition pending my approval?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-edit-a-requisition-pending-my-approval.html#s20030752
+What happens if I begin modifying the requisition as an approver?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-i-begin-modifying-the-requisition-as-an-approver.html#s20030757
+What happens to the approval routing of the requisition after I submit changes as an approver?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-to-the-approval-routing-of-the-requisition-after-i.html#s20030755
+When do I approve a requisition after I submit changes as the approver?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/when-do-i-approve-a-requisition-after-i-submit-changes-as-the.html#s20030754
+What can I do if my requisition remains in pending approval status for a long time?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-can-i-do-if-my-requisition-remains-in-pending-approval-status-for-a-long-time.html#u30010701
+How You Use Different Approval Statuses	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-different-approval-statuses.html#u30229281
+How You Resolve Requisition Lines with Invoice Holds	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-resolve-requisition-lines-with-invoice-holds-in-the-responsive-self-service-procurement-application.html#u30230961
+Can I browse a catalog using browsing and purchasing categories?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/can-i-browse-a-catalog-using-browsing-and-purchasing-categories.html#u30229278
+How search results are sorted and what attributes can I use to sort the results?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-search-results-are-sorted-and-what-attributes-can-i-use-to-sort-the-results.html#u30229279
+Why is the charge account not displayed on the Cart Requisition Summary page?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/why-is-the-charge-account-not-displayed-on-the-cart-requisition-summary-page.html#u30229280
+Create Procurement Documents from Requisitions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-procurement-documents-from-requisitions.html#s20028951
+How You Use Document Builder to Create Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-document-builder-to-create-purchasing-documents.html#s20031085
+What's the difference between return and reassign?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-return-and-reassign.html#s20028967
+Requisition Saved Searches Options	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/requisition-saved-searches-options.html#s20028959
+Split a Requisition Line	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/split-a-requisition-line.html#s20028968
+Budgetary Control Restrictions on Split or Update Actions for Requisition Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/budgetary-control-restrictions-on-split-or-update-actions-for.html#s20062124
+Disabled Requisition Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/disabled-requisition-lines.html#s20046581
+How can I update a requisition line from the catalog?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-update-a-requisition-line-from-the-catalog.html#s20031087
+What's the difference between view requisition lines and process requisitions?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-view-requisition-lines-and-process.html#s20031269
+What does lines being processed mean?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-does-lines-being-processed-mean.html#s20046589
+Purchase Order Infolets	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-order-infolets.html#s20080156
+Orders Requiring Attention Infolet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/orders-requiring-attention-infolet.html#s20059769
+What's the difference between a purchase order, a purchase agreement, and a contract agreement?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-a-purchase-order-a-purchase.html#s20029024
+How Purchasing Document Header Defaults Work	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-purchasing-document-header-defaults-work.html#s20029089
+How Purchasing Document Line Defaults Work	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-purchasing-document-line-defaults-work.html#s20029093
+How Purchase Order Schedule Defaults Work	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-purchase-order-schedule-defaults-work.html#s20029094
+How Purchase Order Distribution Defaults Work	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-purchase-order-distribution-defaults-work.html#s20029096
+How does the conversion rate type value default for purchase orders with a backing requisition?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-does-the-conversion-rate-type-value-default-for-purchase-orders-with-a-backing-requisition.html#u30246679
+How is currency derived on a purchase order when it's autocreated from a requisition?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-is-currency-derived-on-a-purchase-order-when-it-s-autocreated-from-a-requisition.html#u30246678
+When does Transaction Account Builder trigger for a purchase order?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/when-does-transaction-account-builder-trigger-for-a-purchase-order.html#u30246677
+Purchasing Document Validation Checks	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchasing-document-validation-checks.html#s20030526
+How You Prevent Purchase Order Releases if Agreement Lines Would be Over Released	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-prevent-purchase-order-releases-if-agreement-lines-would-be-over-released.html#u30227740
+How can I check the reason why my purchasing document is in the Rejected or Incomplete status?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-check-the-reason-why-my-purchasing-document-is-in-the.html#s20077685
+How You Use Keyword Searches in Oracle Purchasing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-keyword-searches-in-oracle-purchasing.html#s20059559
+How the Procurement Keyword Search Index Is Processed	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-the-procurement-keyword-search-index-is-processed.html#s20058740
+How You Use the Perform Purchasing Processes Schedule Job	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-the-perform-purchasing-processes-schedule-job.html#s20081455
+How You Search for Master Items Using Multiple Item Attributes When Creating Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-search-for-master-items-using-multiple-item-attributes.html#s20080420
+Set Up Descriptive Flexfield Copying from Requisitions to Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/set-up-descriptive-flexfield-copying-from-requisitions-to.html#s20062114
+How You Can Derive and Validate Descriptive Flexfield Values Using Purchasing Document Header Attributes	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-can-derive-and-validate-descriptive-flexfield-values.html#s20080445
+Purchase Order Pricing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-order-pricing.html#s20030536
+Project Information in Requisitions and Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/project-information-in-requisitions-and-purchase-orders.html#s20053873
+Structured One-Time Delivery Address in Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/structured-one-time-delivery-address-in-purchase-orders.html#s20065062
+Unstructured One-Time Delivery Address in Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/unstructured-one-time-delivery-address-in-purchase-orders.html#s20065266
+How Price Precision Works in Purchasing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-price-precision-works-in-purchasing.html#s20081466
+How You Firm a Schedule	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-firm-a-schedule.html#u30266236
+What happens if a purchasing document is canceled?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-a-purchasing-document-is-canceled.html#s20029827
+How You Populate the Purchase Order Description from the Requisition Description	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-populate-the-purchase-order-description-from-the.html#s20080404
+How You Copy Requisition Header Attachments to the Purchase Order Header	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-copy-requisition-header-attachments-to-the-purchase-order-header.html#u30239867
+How You Search for Requisition Lines Using Requisition Lines Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-search-for-requisition-lines-using-requisition-lines-descriptive-flexfields.html#u30240513
+How You Generate Purchase Orders from Requisitions in the Invoice Currency of the Supplier Site	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-generate-purchase-orders-from-requisitions-in-the-invoice-currency-of-the-supplier-site.html#u30242220
+How can I update the price on purchase orders for items requested from punchout marketplaces?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-update-the-price-on-purchase-orders-for-items.html#s20076235
+How Purchase Orders Are Automatically Created	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-purchase-orders-are-automatically-created.html#s20030778
+How Multiple Requisitions Are Displayed on Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-multiple-requisitions-are-displayed-on-purchase-orders.html#u30243522
+Why my requisition wasn't automatically converted into a purchase order?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/why-my-requisition-wasn-t-automatically-converted-into-a.html#s20075608
+Automate Order Creation for Requisitions Without Previously Negotiated Agreements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/automate-order-creation-for-requisitions-without-previously.html#s20062027
+How can I automatically generate an order from a requisition, without a previously negotiated agreement?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-automatically-generate-an-order-from-a-requisition.html#s20062040
+What's the difference between negotiated and negotiation required?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-negotiated-and-negotiation.html#s20062065
+Example of How to Create a Purchase Order for Another Legal Entity	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-how-to-create-a-purchase-order-for-another-legal.html#s20046101
+Example of Intercompany Purchase Order With Formal Documentation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-intercompany-purchase-order-with-formal-documentation.html#s20046701
+Considerations for Purchase Order Creation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-purchase-order-creation.html#s20029110
+Considerations for Purchase Order Terms	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-purchase-order-terms.html#s20029281
+Purchase Order Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-order-lines.html#s20029294
+How You Create Special Handling Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-special-handling-purchase-orders.html#u30248380
+How You Create Purchase Order Lines with Negative Amounts	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-purchase-order-lines-with-negative-amounts.html#u30238206
+Examples of Purchase Order Line Types	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-purchase-order-line-types.html#s20029351
+How You Purchase Items That Are Priced in Their Secondary UOM	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-purchase-items-that-are-priced-in-their-secondary-uom.html#s20081783
+Considerations for Purchasing Items That Are Priced in Their Secondary UOM	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-purchasing-items-that-are-priced-in-their.html#s20081784
+How You Can Track Purchase Order Schedules in Primary and Secondary UOMs	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-can-track-purchase-order-schedules-in-primary-and-secondary-uoms.html#u30227739
+How You Capture Supplier Discounts on Purchase Order Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-capture-supplier-discounts-on-purchase-order-lines.html#s20071354
+Considerations for Purchase Order Schedules	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-purchase-order-schedules.html#s20029368
+Examples of Purchase Order Schedules	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-purchase-order-schedules.html#s20029393
+Considerations for Purchase Order Distributions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-purchase-order-distributions.html#s20029381
+Examples of Purchase Order Distributions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-purchase-order-distributions.html#s20029395
+How the Sold-To Legal Entity Is Determined	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-the-sold-to-legal-entity-is-determined.html#s20046079
+How can I add or edit contract terms for purchasing documents?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-add-or-edit-contract-terms-for-purchasing-documents.html#s20031077
+Add Contract and Supporting Documents to a Purchasing Document	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/add-contract-and-supporting-documents-to-a-purchasing-document.html#s20066586
+How You Associate a Master Contract with a Purchasing Document	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-associate-a-master-contract-with-a-purchasing-document.html#s20073353
+What master contract variables can I use while authoring purchasing documents?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-master-contract-variables-can-i-use-while-authoring.html#s20079266
+Funds Reservation for a Purchase Order	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/funds-reservation-for-a-purchase-order.html#s20059424
+Funds Override for Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/funds-override-for-purchase-orders.html#s20059448
+How You Override B2B Communication of Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-override-b2b-communication-of-purchase-orders.html#u30240433
+How You View Inclusive and Exclusive Tax Information in Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-view-inclusive-and-exclusive-tax-information-in-purchase.html#s20066698
+Buyer Managed Transportation in Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/buyer-managed-transportation-in-procurement.html#s20054798
+Contract Manufacturing Integration in Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/contract-manufacturing-integration-in-procurement.html#s20054549
+Back-to-Back Order Fulfillment Integration in Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/back-to-back-order-fulfillment-integration-in-procurement.html#s20054633
+Drop Shipment Order Fulfillment Integration in Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/drop-shipment-order-fulfillment-integration-in-procurement.html#s20054734
+Configured Item Order Fulfillment Integration in Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/configured-item-order-fulfillment-integration-in-procurement.html#s20054748
+Purchase Orders for Outside Processing in Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-orders-for-outside-processing-in-procurement.html#s20059629
+Supplier Managed Purchasing Documents for Outside Processing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-managed-purchasing-documents-for-outside-processing.html#s20059650
+How You Use the Deliver-to Inventory Organization Time Zone When Fulfilling Supply Chain Demand	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-the-deliver-to-inventory-organization-time-zone-when-fulfilling-supply-chain-demand.html#u30230983
+How You Apply Ship-to Organization and Ship-to Location Specific Pricing When Available	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-apply-ship-to-organization-and-ship-to-location-specific-pricing-when-available.html#u30246835
+Where do the purchase order defaults come from?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/where-do-the-purchase-order-defaults-come-from.html#s20029026
+What's a document layout?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-a-document-layout.html#s20027931
+How can I disable automatic communication of purchase order changes to suppliers?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-disable-automatic-communication-of-purchase-order.html#s20079265
+How can I add line items from existing blanket purchase agreements to my order?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-add-line-items-from-existing-blanket-purchase.html#s20030545
+How are master item purchases classified with the most current purchasing category association?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-are-master-item-purchases-classified-with-the-most-current-purchasing-category-association.html#u30238633
+What's a consignment order?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-a-consignment-order.html#s20046412
+How can I create a purchase order for consignment inventory items?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-create-a-purchase-order-for-consignment-inventory.html#s20045563
+What's a financial route?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-a-financial-route.html#s20045774
+What's a legal entity's role in global procurement?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-a-legal-entity-s-role-in-global-procurement.html#s20045758
+Overview of Complex Work Procurement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-complex-work-procurement.html#s20080440
+How You Create Purchase Orders with Retainage Terms	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-purchase-orders-with-retainage-terms.html#s20077575
+Considerations for Creating Purchase Orders with Retainage Terms	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-creating-purchase-orders-with-retainage-terms.html#s20077578
+How You Create Purchase Orders for Complex Services with Progress Payment Schedules	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-purchase-orders-for-complex-services-with-progress.html#s20080442
+Considerations for Creating Purchase Orders for Complex Services with Progress Payment Schedules	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-creating-purchase-orders-for-complex-services.html#s20080443
+How You Create Work Confirmations for Purchase Orders with Progress Payments Schedule	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-work-confirmations-for-purchase-orders-with-progress-payments-schedule.html#u30227737
+Considerations for Creating Work Confirmations for Purchase Orders with Progress Payment Schedule	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-creating-work-confirmations-for-purchase-orders-with-progress-payment-schedule.html#u30227738
+How You Import Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-import-purchasing-documents.html#s20034935
+What status options are available to purge purchasing document interface records?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-status-options-are-available-to-purge-purchasing-document.html#s20080421
+Create a Compliance Checklist	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-compliance-checklist.html#u30247006
+How You Associate a Checklist with Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-associate-a-checklist-with-purchasing-documents.html#u30246837
+How You Approve Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-approve-purchasing-documents.html#s20030670
+Configure Bypass Approval Processing for Automatically Generated Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/configure-bypass-approval-processing-for-automatically-generated.html#s20062526
+How You Bypass Approvals for Automatically Submitted Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-bypass-approvals-for-automatically-submitted-purchase.html#s20062537
+How You Approve a Funds Override for a Requisition or Purchase Order	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-approve-a-funds-override-for-a-requisition-or-purchase.html#s20059449
+How can I insert additional approvers and viewers?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-insert-additional-approvers-and-viewers.html#s20030672
+How can I view the approval actions performed on a document?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-view-the-approval-actions-performed-on-a-document.html#s20030673
+How can I route a purchase order for approval to a project manager's reporting hierarchy?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-route-a-purchase-order-for-approval-to-a-project.html#s20061667
+How can I route a purchasing document for approval based on the requester's supervisory hierarchy?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-route-a-purchasing-document-for-approval-based-on-the.html#s20061673
+How can I clear purchasing documents that are stuck in the Pending Approval status?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-clear-purchasing-documents-that-are-stuck-in-the.html#s20077686
+How can I bypass approvals when importing purchasing documents using file-based data import?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-bypass-approvals-when-importing-purchasing-documents.html#s20062563
+How can I bypass approvals when creating purchase orders using the Purchase Order web service?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-bypass-approvals-when-creating-purchase-orders-using.html#s20062567
+How Purchase Order Approval Is Processed	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-purchase-order-approval-is-processed.html#s20029539
+How can I find the approver with whom the document or an active change order is pending for approval?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-find-the-approver-with-whom-the-document-or-an-active.html#s20030674
+How You Manage Purchasing Documents Requiring Supplier Acknowledgment	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-manage-purchasing-documents-requiring-supplier.html#s20060265
+How can I record a supplier acknowledgment for a purchasing document?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-record-a-supplier-acknowledgment-for-a-purchasing.html#s20029290
+Supplier Acknowledgment of Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-acknowledgment-of-purchasing-documents.html#s20060290
+How You Allow Delivery on Purchase Orders That Are Pending Supplier Acknowledgment	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-allow-delivery-on-purchase-orders-that-are-pending-supplier-acknowledgment.html#u30243455
+Acknowledge Purchase Order Schedules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/acknowledge-purchase-order-schedules-using-a-spreadsheet.html#s20060006
+Prepare Purchasing Documents for Electronic Signatures	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/prepare-purchasing-documents-for-electronic-signatures.html#s20059675
+How You Manage Refresh Document Signature Status	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-manage-refresh-document-signature-status.html#s20059762
+How can I electronically sign a purchasing document?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-electronically-sign-a-purchasing-document.html#s20059810
+Purchasing Document Report	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchasing-document-report.html#s20031194
+Set Up the Purchasing Document Email Sender	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/set-up-the-purchasing-document-email-sender.html#s20057774
+How You Send Purchasing Document Attachments as Separate Files in Supplier Emails	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-send-purchasing-document-attachments-as-separate-files.html#s20062521
+How You Modify a Delivered Email Template to Communicate Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-modify-a-delivered-email-template-to-communicate.html#s20061632
+How can I suppress supplier communication when importing purchasing documents?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-suppress-supplier-communication-when-importing.html#s20061643
+Control Supplier Communications	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/control-supplier-communications.html#s20061655
+How can I enable delivery of purchase order attachments using electronic messaging?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-enable-delivery-of-purchase-order-attachments-using.html#s20061121
+What happens if the size limit exceeds in a supplier communication email?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-the-size-limit-exceeds-in-a-supplier.html#s20077004
+How can I send attachments as separate files in a supplier communication email?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-send-attachments-as-separate-files-in-a-supplier.html#s20077005
+How can I include attachments in electronic communication?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-include-attachments-in-electronic-communication.html#s20077006
+Change Order Life Cycle	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/change-order-life-cycle.html#s20030586
+Change Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/change-orders.html#s20030579
+Internal and External Change Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/internal-and-external-change-orders.html#s20030588
+How You Ensure Buyers Process Requester-Initiated Changes	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-ensure-buyers-process-requester-initiated-changes.html#u30243462
+How can I create a change order?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-create-a-change-order.html#s20030595
+How can I view the change history of a document?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-view-the-change-history-of-a-document.html#s20030613
+How can I process multiple change orders on the same document concurrently?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-process-multiple-change-orders-on-the-same-document.html#s20030634
+How can I set up an approval rule to route a requester-initiated change order to the requisition's overriding approver?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-set-up-an-approval-rule-to-route-a-requester-initiated.html#s20062104
+How can I route a requester-initiated change order for approval to the requisition's overriding approver?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-route-a-requester-initiated-change-order-for-approval.html#s20062105
+How You Can Automate Invoice Validation to Release Purchase Orders with Invoice Holds	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-can-automate-invoice-validation-to-release-purchase-orders-with-invoice-holds.html#u30236902
+How You Correct the Supplier Item Number on Purchase Orders Sourced from Blanket Agreements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-correct-the-supplier-item-number-on-purchase-orders-sourced-from-blanket-agreements.html#u30238634
+What happens if the change order I submitted is no longer needed?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-the-change-order-i-submitted-is-no-longer-needed.html#s20030644
+How can I view the changes proposed on a change order?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-view-the-changes-proposed-on-a-change-order.html#s20030606
+Attributes You Can't Update after the Purchasing Document Is Implemented	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/attributes-you-can-t-update-after-the-purchasing-document-is.html#s20078694
+How can I apply my agreement pricing changes to existing open orders?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-apply-my-agreement-pricing-changes-to-existing-open.html#s20030646
+How Retroactive Price Updates Are Processed	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-retroactive-price-updates-are-processed.html#s20052749
+Purchase Order Life Cycle	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-order-life-cycle.html#s20029809
+Purchase Order Statuses	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-order-statuses.html#u30238027
+Effects of Control Actions on Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/effects-of-control-actions-on-purchasing-documents.html#s20030975
+Document History for Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/document-history-for-purchasing-documents.html#s20060315
+How You Reassign Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-reassign-purchasing-documents.html#s20061658
+Centralized Procurement Billing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/centralized-procurement-billing.html#s20046343
+How can I check order fulfillment status?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-check-order-fulfillment-status.html#s20030990
+How can I find the history of an order or agreement?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-find-the-history-of-an-order-or-agreement.html#s20031042
+How can I view tracking or life cycle information on a consignment order?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-view-tracking-or-life-cycle-information-on-a.html#s20046426
+What happens if a purchase order is closed?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-a-purchase-order-is-closed.html#s20029819
+What's an invoice close tolerance percent?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-an-invoice-close-tolerance-percent.html#s20029822
+What's a receipt close tolerance percent?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-a-receipt-close-tolerance-percent.html#s20027920
+Close Purchase Order Schedules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/close-purchase-order-schedules-using-a-spreadsheet.html#s20059092
+What happens if I freeze a purchasing document?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-i-freeze-a-purchasing-document.html#s20029825
+What happens if a purchasing document is put on hold?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-a-purchasing-document-is-put-on-hold.html#s20029826
+What happens if a purchasing document status is finally closed?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-a-purchasing-document-status-is-finally-closed.html#s20029823
+Purchase Agreement Infolets	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-agreement-infolets.html#s20080157
+Consumption at Risk Infolet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/consumption-at-risk-infolet.html#s20059767
+Set Up an Agreement to Monitor Consumption Risk	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/set-up-an-agreement-to-monitor-consumption-risk.html#s20060434
+Set Up an Agreement to Notify Agents about the Agreement Expiry	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/set-up-an-agreement-to-notify-agents-about-the-agreement-expiry.html#u30235510
+Considerations for Creating Supplier Agreements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-creating-supplier-agreements.html#s20030138
+Example of Supplier Agreement Business Unit Access	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-supplier-agreement-business-unit-access.html#s20030452
+Supplier Agreement Order Automation Controls	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-agreement-order-automation-controls.html#s20030141
+Allow Retroactive Pricing Options	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/allow-retroactive-pricing-options.html#s20027918
+Blanket Purchase Agreement Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/blanket-purchase-agreement-lines.html#s20030137
+Enter Price Break Information for Blanket Purchase Agreement Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/enter-price-break-information-for-blanket-purchase-agreement.html#s20030234
+How You Update Blanket Purchase Agreement Price Breaks in Bulk	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-update-blanket-purchase-agreement-price-breaks-in-bulk.html#s20074750
+How You Create a Purchase Agreement for Outside Processing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-a-purchase-agreement-for-outside-processing.html#s20059517
+How You Search for and Identify Purchase Agreements for Outside Processing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-search-for-and-identify-purchase-agreements-for-outside.html#s20059562
+How You Disable Automatic Order Creation for New Agreements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-disable-automatic-order-creation-for-new-agreements.html#s20080409
+How You Assign Priorities to Blanket Purchase Agreements to Rank Source Agreements for Requisitions and Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-assign-priorities-to-blanket-purchase-agreements-to-rank-source-agreements-for-requisitions-and-purchase-orders.html#u30246836
+Where do the supplier agreement defaults come from?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/where-do-the-supplier-agreement-defaults-come-from.html#s20030053
+How can I disable automatic communication of purchase agreements to suppliers?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-disable-automatic-communication-of-purchase-agreements.html#s20080422
+What's a consignment agreement?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-a-consignment-agreement.html#s20046410
+How can I create a purchase agreement for consignment inventory items?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-create-a-purchase-agreement-for-consignment-inventory.html#s20045559
+How can I import a blanket purchase agreement for outside processing?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-import-a-blanket-purchase-agreement-for-outside.html#s20059551
+How You Author Catalogs Collaboratively	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-author-catalogs-collaboratively.html#s20030471
+How You Create Master Items from the Blanket Purchase Agreement Import	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-master-items-from-the-blanket-purchase-agreement-import.html#u30248381
+Supplier Agreement Life Cycle	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-agreement-life-cycle.html#s20030268
+How can I view tracking or life cycle information on a consignment agreement?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-view-tracking-or-life-cycle-information-on-a-consignment-agreement.html#s20046424
+Manage Workflow Transactions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/manage-workflow-transactions.html#s20070145
+Statuses for Filtering Transactions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/statuses-for-filtering-transactions.html#s20070146
+Actions for Managing Transactions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/actions-for-managing-transactions.html#s20070147
+Overview of External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-external-purchase-prices.html#s20080526
+Import External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/import-external-purchase-prices.html#s20080527
+Update Item and Category for External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/update-item-and-category-for-external-purchase-prices.html#u30227233
+Select and Import Purchase Agreements from External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/select-and-import-purchase-agreements-from-external-purchase.html#s20080529
+Manage External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/manage-external-purchase-prices.html#s20080553
+Search External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/search-external-purchase-prices.html#s20081902
+View External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/view-external-purchase-prices.html#s20080554
+Approve External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/approve-external-purchase-prices.html#s20080559
+Work with External Purchase Prices or Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/work-with-external-purchase-prices-or-lines.html#s20080561
+Manage Changes to External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/manage-changes-to-external-purchase-prices.html#s20080562
+External Purchase Prices Mappings	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/external-purchase-prices-mappings.html#s20080545
+Selection Criteria for External Purchase Prices	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/selection-criteria-for-external-purchase-prices.html#s20080564
+Overview of Item Replacement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-item-replacement.html#u30227349
+Prerequisites	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/prerequisites-and-considerations.html#u30227352
+Considerations for Item Replacement	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/considerations-for-item-replacement.html#u30229410
+Create a Replacement Task	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-replacement-task.html#u30227356
+Delete a Replacement Task	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/delete-a-replacement-task.html#u30227370
+Reinstate an Original Item or Supplier	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/reinstate-an-original-item-or-a-supplier.html#u30227371
+Mark as Completed	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/mark-as-completed.html#u30242088
+What attributes can I use to search a requisition using the global search?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-attributes-can-i-use-to-search-a-requistion-using-the-global-search.html#u30240437
+What attributes can I use to search a purchase order using the global search?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-attributes-can-i-use-to-search-a-purchase-order-using-the.html#s20077688
+What attributes can I use to search a purchase agreement using the global search?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-attributes-can-i-use-to-search-a-purchase-agreement-using.html#s20077689
+Oracle Supplier Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/oracle-supplier-negotiations.html#s20030482
+Negotiation Types	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-types.html#u30238007
+Negotiation Abstracts	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-abstracts.html#s20059037
+Variables In Negotiation Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/variables-in-negotiation-documents.html#s20028009
+Examples of Negotiation Controls	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-negotiation-controls.html#s20029186
+Examples of Negotiation Response Rules	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-negotiation-response-rules.html#s20029188
+Staggered Closing	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/staggered-closing.html#s20030507
+Negotiation Style Contents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-style-contents.html#s20054383
+Choices to Use Autoextensions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/choices-to-use-autoextensions.html#s20031575
+Negotiation Styles	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-styles.html#s20028006
+Prebid Submissions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/prebid-submissions.html#s20077483
+Collaboration Teams	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/collaboration-teams.html#s20029056
+Create Collaboration Teams	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-collaboration-teams.html#s20029055
+Using Sourcing Negotiations with Project Management Project Plans	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-sourcing-negotiations-with-project-management.html#s20053515
+Associate a Negotiation with an Oracle Fusion Project Management Project Plan	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/associate-a-negotiation-with-an-oracle-fusion-project-management.html#s20053559
+Negotiation Terms and Conditions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-terms-and-conditions.html#s20028007
+Specify a Negotiation Currency Conversion Rate	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/specify-a-negotiation-currency-conversion-rate.html#s20029278
+Create Negotiation Requirements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-negotiation-requirements.html#s20043617
+Examples of Using Spreadsheet Import	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-using-spreadsheet-import.html#s20028899
+Negotiation Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-lines.html#s20030543
+Negotiation Terms	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-terms.html#s20053131
+What Happens When You Import Lines to Negotiations by Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-when-you-import-lines-to-negotiations-by.html#s20031082
+Price Breaks and Price Tiers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/price-breaks-and-price-tiers.html#s20029067
+Line Attribute Properties and Their Acceptable Values	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/line-attribute-properties-and-their-acceptable-values.html#s20028858
+Examples of Line Attributes	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-line-attributes.html#s20028859
+Create Attribute Lists	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-attribute-lists.html#s20029303
+Default Line Attributes in Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/default-line-attributes-in-negotiations.html#s20065087
+Negotiate Retainage for Services	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiate-retainage-for-services.html#s20077681
+Default Internal Cost Factors in Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/default-internal-cost-factors-in-negotiations.html#s20076280
+Control Supplier Access	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/control-supplier-access.html#s20028812
+How You Invite Suppliers to Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-invite-suppliers-to-negotiations.html#s20031227
+Invite Suppliers to a Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/invite-suppliers-to-a-negotiation.html#s20029184
+Prospective Suppliers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/prospective-suppliers.html#s20044336
+How you Access Supplier Profile Attachments	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-access-supplier-profile-attachments.html#s20080522
+How You Review a Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-review-a-negotiation.html#s20030503
+Negotiation Requirements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-requirements.html#s20028776
+Requirement Properties	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/requirement-properties.html#s20029291
+Acceptable Supplier Qualification Requirement Values	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/acceptable-supplier-qualification-requirement-values.html#s20029292
+Requirement Scores	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/requirement-scores.html#s20028775
+Rank Suppliers Based on Composite Score of Pricing and Requirements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/rank-suppliers-based-on-composite-score-of-pricing-and.html#s20081769
+How the Question Library Is Used	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-the-question-library-is-used.html#s20053882
+How to Use the Response Repository	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-to-use-the-response-repository.html#s20054040
+How You Add Requirements by Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-add-requirements-by-spreadsheet.html#s20031130
+How You Use a Two-Stage RFQ	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-a-two-stage-rfq.html#s20044371
+Create Requirements for a Two-stage RFQ	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-requirements-for-a-two-stage-rfq.html#s20044373
+Create Two-Stage RFQs	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-two-stage-rfqs.html#s20064254
+Conduct RFQ as Next Round After Two-Stage Evaluation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/conduct-rfq-as-next-round-after-two-stage-evaluation.html#s20076289
+Conduct Auction as Next Round After Two-Stage Evaluation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/conduct-auction-as-next-round-after-two-stage-evaluation.html#s20076297
+How You Create Large Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-large-negotiations.html#u30236917
+How Cost Factors Are Calculated	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-cost-factors-are-calculated.html#s20027997
+Cost Factors and Cost Factor Lists	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/cost-factors-and-cost-factor-lists.html#s20027898
+Create Cost Factor Lists	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-cost-factor-lists.html#s20028001
+Apply Internal Cost Factors	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/apply-internal-cost-factors.html#s20071240
+When does a Supplier See Transformed Amounts?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/when-does-a-supplier-see-transformed-amounts.html#s20071206
+How Transformed Amounts Are Calculated?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-transformed-amounts-are-calculated.html#s20071272
+What Happens if You Select Only Overall Rank?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-you-select-only-overall-rank.html#s20071273
+How can I renegotiate an existing agreement?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-renegotiate-an-existing-agreement.html#s20028806
+What's an attribute list?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-an-attribute-list.html#s20028011
+What's the difference between a price break and a price tier?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-a-price-break-and-a-price-tier.html#s20027903
+How can I invite suppliers to my negotiation?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-invite-suppliers-to-my-negotiation.html#s20031201
+What's the difference between a negotiation style and a negotiation template?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-a-negotiation-style-and-a.html#s20032230
+What happens if I invite eligible suppliers to my negotiation?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-i-invite-eligible-suppliers-to-my-negotiation.html#s20030505
+What happens if I invite suppliers based on their sourcing eligibility status?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-i-invite-suppliers-based-on-their-sourcing.html#s20072294
+What are automatic extensions?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-are-automatic-extensions.html#s20028012
+What is a cost factor list?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-is-a-cost-factor-list.html#s20028010
+What's the difference between negotiation display name and a response display name?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-difference-between-negotiation-display-name-and-a.html#s20028013
+Negotiation Calendar	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-calendar.html#s20028807
+Examples of Creating Default Content	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-creating-default-content.html#s20028003
+Examples of Cloning Default Content	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-cloning-default-content.html#s20059138
+Supplier Contracts from Negotiation Award	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/supplier-contracts-from-negotiation-award.html#s20071278
+Create Supplier Contracts from Negotiation Award	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-supplier-contracts-from-negotiation-award.html#s20071281
+How You Use Descriptive Flexfields for Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-descriptive-flexfields-for-negotiations.html#u30238469
+How You Add Requisitions to an Existing Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-add-requisitions-to-an-existing-negotiation.html#u30242288
+Initiate a New Round of Response	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/initiate-a-new-round-of-response.html#s20028804
+Seller Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/seller-negotiations.html#s20066999
+How Seller Negotiation Are Monitored	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-seller-negotiation-are-monitored.html#s20068056
+How Seller Negotiations Are Awarded	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-seller-negotiations-are-awarded.html#s20068059
+Create Seller Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-seller-negotiations.html#s20067000
+Document and Award Approvals	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/document-and-award-approvals.html#s20044476
+Negotiation Approval Process	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-approval-process.html#s20044507
+What happens if I acknowledge my intent to participate in a negotiation?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-i-acknowledge-my-intent-to-participate-in-a.html#s20028774
+Response to Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/response-to-negotiations.html#s20028855
+Response to a Negotiation by Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/response-to-a-negotiation-by-spreadsheet.html#s20031084
+Response to Negotiation Requirements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/response-to-negotiation-requirements.html#s20028836
+Respond to Requirements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/respond-to-requirements.html#s20028821
+How You Respond to Lines Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-respond-to-lines-using-a-spreadsheet.html#s20069173
+Mass Price Reduction	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/mass-price-reduction.html#s20028784
+Proxy Bidding	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/proxy-bidding.html#s20028785
+How Proxy Bids Are Calculated	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-proxy-bids-are-calculated.html#s20028786
+Respond to Price Breaks	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/respond-to-price-breaks.html#s20029034
+Respond to Price Tiers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/respond-to-price-tiers.html#s20029036
+Respond to Cost Factors	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/respond-to-cost-factors.html#s20030335
+How You Respond to Line Attributes	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-respond-to-line-attributes.html#s20030639
+Have Different Response Price Decrement for Each Line in Auctions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/have-different-response-price-decrement-for-each-line-in.html#s20079314
+How You Create Response to a Large Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-response-to-a-large-negotiation.html#u30236924
+How Managing Contract Deliverables Works for Suppliers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-managing-contract-deliverables-works-for-suppliers.html#s20028823
+Acknowledge an Amendment	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/acknowledge-an-amendment.html#s20028889
+Examples of Monitoring an Active Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-monitoring-an-active-negotiation.html#s20029069
+Negotiation Owner Change	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-owner-change.html#s20033645
+How You Download Attachments in Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-download-attachments-in-negotiations.html#s20062960
+Negotiation Controls	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-controls.html#s20054597
+Active Negotiations Monitoring	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/active-negotiations-monitoring.html#s20029356
+How You Monitor Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-monitor-negotiations.html#s20030240
+Example of Extending Auctions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-extending-auctions.html#s20028809
+How Automatic Extensions Are Calculated	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-automatic-extensions-are-calculated.html#s20027895
+Monitor Supplier Activities	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/monitor-supplier-activities.html#s20028798
+How You Audit Negotiation Changes	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-audit-negotiation-changes.html#u30247009
+How You Manage Large Negotiation Lifecycle	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-manage-large-negotiation-lifecycle.html#u30236926
+Example of Managing Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-managing-negotiations.html#s20028856
+Example of Inviting Additional Suppliers to an Active Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-inviting-additional-suppliers-to-an-active.html#s20028803
+Example of Managing a Collaboration Team	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-managing-a-collaboration-team.html#s20028802
+Example of Managing Requirements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-managing-requirements.html#s20028801
+Surrogate Responses	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/surrogate-responses.html#s20044269
+Create a Surrogate Response	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-a-surrogate-response.html#s20044268
+How can I resolve the invalid date range error when I create a surrogate response?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-can-i-resolve-the-invalid-date-range-error-when-you-create-a.html#s20072352
+How You Extend a Closed Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-extend-a-closed-negotiaiton.html#u30238242
+How You Cancel a Closed Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-cancel-a-closed-negotiation-0.html#u30243605
+Create Online Messages	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-online-messages.html#s20044369
+Use Online Messaging	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/use-online-messaging.html#s20044370
+How You Use Online Messages	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-use-online-messages.html#s20044359
+Ongoing Negotiations Section	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/ongoing-negotiations-section.html#s20028860
+Recent Activity Table	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/recent-activity-table.html#s20028864
+How You Track Negotiation Lifecycle Activities	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-track-negotiation-lifecycle-activities.html#u30247005
+Negotiation Requirement Responses Scoring	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-requirement-responses-scoring.html#s20059045
+Use Team Scoring	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/use-team-scoring.html#s20059039
+Use Scoring Requirements	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/use-scoring-requirements.html#s20030470
+Monitor Scoring	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/monitor-scoring.html#s20059132
+Example of Scoring Requirements in a Two-Stage RFQ	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-scoring-requirements-in-a-two-stage-rfq.html#s20044394
+Examples of Analyzing Supplier Responses	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/examples-of-analyzing-supplier-responses.html#s20028865
+Response Repository	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/response-repository.html#s20054043
+How Response Rank Using Weights and Scores Is Calculated	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-response-rank-using-weights-and-scores-is-calculated.html#s20053490
+Shortlist Responses	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/shortlist-responses.html#s20044393
+Negotiation Amendments	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-amendments.html#s20028874
+Amend a Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/amend-a-negotiation.html#s20028771
+How You Recover Approval Exceptions Using Transaction Console	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-recover-approval-exceptions-using-transaction-console.html#u30247010
+How You Calculate Default Requisition Allocation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-calculate-default-requisition-allocation.html#s20028811
+Modify Default Requisition Allocation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/modify-default-requisition-allocation.html#s20028799
+How You Award Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-award-negotiations.html#s20043585
+How You Analyze an RFI by Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-analyze-an-rfi-by-spreadsheet.html#s20031076
+How You Analyze and Award an Auction or RFQ by Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-analyze-and-award-an-auction-or-rfq-by-spreadsheet.html#s20031088
+Strategies to Award Negotiations	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/strategies-to-award-negotiations.html#s20029568
+Example of Awarding a Negotiation by Line	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-awarding-a-negotiation-by-line.html#s20029386
+Example of Awarding a Negotiation by Response	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-awarding-a-negotiation-by-response.html#s20028814
+Example of Awarding a Negotiation by Splitting Negotiation Lines	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-awarding-a-negotiation-by-splitting-negotiation-lines.html#s20027900
+Example of Awarding a Negotiation to Multiple Suppliers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/example-of-awarding-a-negotiation-to-multiple-suppliers.html#s20027899
+How You Calculate Automatic Award Recommendation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-calculate-automatic-award-recommendation.html#s20027897
+Use Automatic Award Recommendation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/use-automatic-award-recommendation.html#s20028815
+How You Calculate Cost Factors in Awards	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-calculate-cost-factors-in-awards.html#s20028805
+What happens if I do not award all the negotiation business?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-happens-if-i-do-not-award-all-the-negotiation-business.html#s20028772
+How You Upload Award Lines Spreadsheet	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-upload-award-lines-spreadsheet.html#s20074777
+How You Complete Your Award	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-complete-your-award.html#s20030220
+Options to Generate Purchasing Documents	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/options-to-generate-purchasing-documents.html#s20028808
+How You Create Purchase Documents Externally	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-create-purchase-documents-externally.html#s20053728
+How You Determine Supply Chain Financial Orchestration and Purchase Document Line Grouping	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-determine-supply-chain-financial-orchestration-and.html#s20045802
+How You Award a Large Negotiation	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-award-a-large-negotiaion.html#u30236927
+Negotiation Lines Grouped into Purchase Orders	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/negotiation-lines-grouped-into-purchase-orders.html#s20061518
+How You Update Blanket Purchase Agreement from Negotiated Award	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-update-blanket-purchase-agreement-from-negotiated-award.html#u30252075
+How You Withdraw Award Completion	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-withdraw-award-completion.html#s20077543
+How You Reopen Award Decision After Negotiation Is Completed	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-reopen-award-decision-after-negotiation-is-completed.html#u30247008
+How You Monitor Sourcing Programs	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-monitor-sourcing-programs.html#s20059051
+How You Plan a Sourcing Program	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-plan-a-sourcing-program.html#s20059066
+Create Sourcing Programs	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/create-sourcing-programs.html#s20059052
+Purchase Document Summary	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-document-summary.html#s20033810
+Oracle Sourcing Default Value Settings	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/oracle-sourcing-default-value-settings.html#s20052719
+Awarding by Response: Worked Example	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/awarding-by-response-worked-example.html#s20029370
+Overview	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview.html#s20080569
+Why You Use Spend Classification	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/why-you-use-spend-classification.html#s20080583
+Business Decisions to Consider	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/business-decisions-to-consider.html#s20080584
+Spend Classification Performance and Analytics	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/spend-classification-performance.html#s20080585
+Configuration	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/configuration.html#s20080586
+Taxonomies	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/taxonomies.html#s20080587
+Data Sets	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/data-sets.html#s20080588
+Knowledge Base	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/knowledge-base.html#s20080589
+Attributes	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/attributes.html#u30006788
+Training Exclusions	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/training-exclusions.html#u30227230
+Rules	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/rules.html#s20080590
+Batches	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/batches.html#s20080591
+How You Get Assigned to a Business Unit That Supports Requisitioning	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/how-you-get-assigned-to-a-business-unit-that-supports.html#s20078571
+What's the application limit on purchasing processes and services?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-application-limit-on-purchasing-processes-and.html#s20080424
+What's the application limit on requisitions?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-s-the-application-limit-on-requisitions.html#s20081454
+What diagnostic tests are available for Procurement?	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/what-diagnostic-tests-are-available-for-procurement.html#s20080154
+Run Touchless PO Creation Diagnostic Reports	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/run-touchless-po-creation-diagnostic-reports.html#s20075657
+Troubleshoot Internal Requisition Setup for Internal Material Transfers	https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/troubleshoot-internal-requisition-setup-for-internal-material.html#s20081836

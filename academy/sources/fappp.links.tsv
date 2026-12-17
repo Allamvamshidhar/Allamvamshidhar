@@ -1,0 +1,397 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/get-help-FA.html#PREFACE_FA
+Invoices Landing Page	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/introducing-the-invoices-landing-page.html#s20062230
+How Invoice Components Fit Together	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-invoice-components-fit-together.html#s20030971
+Invoice Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-types.html#s20031800
+Document Sequencing in Payables	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/document-sequencing-in-payables.html#s20032297
+Payables Security	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-security.html#s20044502
+Example of Creating Recurring Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/example-of-creating-recurring-invoices.html#s20045275
+Considerations for Creating Invoices in a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-creating-invoices-in-a-spreadsheet.html#s20033057
+How Payables Standard Invoice Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payables-standard-invoice-import-data-is-processed.html#s20064452
+Overview of One Time Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-one-time-payments.html#s20064731
+How Payables Payment Request Import Data is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payables-payment-request-import-data-is-processed.html#s20060655
+Integrated Invoice Imaging	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-integrated-invoice-imaging-works-for-oracle-cloud.html#s20035584
+Considerations for Receiving Invoice Images from Email	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-receiving-invoice-images-from-email.html#s20035067
+Automated Intercompany Cross Charge of Payables Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/automated-intercompany-cross-charge-of-payables-invoices.html#u30259062
+Routing Incomplete Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/routing-incomplete-invoices.html#s20043175
+Prepayments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/prepayments.html#s20032838
+Invoice Corrections	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-corrections.html#s20030884
+Invoice Line Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-line-types.html#s20033518
+Matching Invoice Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/matching-invoice-lines.html#s20032823
+Overview of Creating Invoices Using Match in Full	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-creating-invoices-using-match-in-full.html#s20067175
+Enhanced Invoicing Through the Supplier Portal	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/enhanced-invoicing-through-the-supplier-portal.html#s20068226
+Track as Asset	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/track-as-asset.html#s20033521
+Recording and Transferring Projects Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/recording-and-transferring-projects-information.html#s20032329
+Transferring Costs to Cost Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/transferring-costs-to-cost-management.html#s20033858
+Overview of Invoices for Landed Cost	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-invoices-for-landed-cost.html#s20052539
+Invoice Distributions	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-distributions.html#s20032345
+Overview of Intelligent Defaulting of Account Combination	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/intelligent-defaulting-of-account-combination.html#u30237153
+Intelligent Account Combination Defaulting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/intelligent-account-combination-defaulting.html#u30266364
+FAQs for Intelligent Account Combination Defaulting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/faqs-for-intelligent-account-combination-defaulting.html#u30239786
+Overview of Transaction Account Definition	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-transaction-account-definition.html#u30243657
+Transaction Account Definition vs. Intelligent Account Combination Defaulting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/transaction-accout-definition-vs--intelligent-account-combination-defaulting.html#u30243659
+Overview of User-Defined Holds	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-user-defined-holds.html#u30252027
+How User-Defined Holds Are Released	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-user-defined-holds-are-released.html#u30252028
+Rules Evaluation for User-Defined Holds	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/rules-evaluation-for-user-defined-holds.html#u30252029
+How You Configure User-Defined Holds	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-configure-user-defined-holds.html#u30251881
+Configure a User-Defined Hold for Invoices not Referenced to a Purchase Order	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-configure-user-defined-holds.html#u30252038
+Configure a User-Defined Hold for Capital Equipment Purchases	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-configure-user-defined-holds.html#u30252037
+Invoice Routing for Account Coding	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-routing-for-account-coding.html#s20064410
+Taxes on Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/taxes-on-invoices.html#s20033019
+Tax Calculation for PO-Matched Invoices Based on One-Time Address	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/tax-calculation-for-po-matched-invoices-based-on-one-time-address.html#u30243676
+Define Payables Setup for Withholding Tax	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/define-payables-setup-for-withholding-tax.html#s20030604
+Freight and Miscellaneous Charge Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/freight-and-miscellaneous-charge-allocations.html#s20032911
+Payment Terms	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-terms.html#s20029010
+Invoice Installments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-installments.html#s20033600
+How Invoice Installments Are Recalculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-invoice-installments-are-recalculated.html#s20029688
+How Invoices Are Validated	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-invoices-are-validated.html#s20030839
+Invoice Tolerances	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-tolerances.html#s20029829
+How PO Quantity Tolerance Is Validated	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-po-quantity-tolerance-is-validated.html#u30243668
+How Invoice Price Corrections and Tolerances Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-invoice-price-corrections-and-tolerances-are-calculated.html#s20048289
+Types of Holds	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/types-of-holds.html#s20032331
+Invoice Holds and Releases	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-holds-and-releases.html#s20029902
+How Invoice Holds Work	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-invoice-holds-work.html#u30229388
+How Tax Calculation Holds Work	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-tax-calculation-holds-work.html#u30243653
+Fix an Account Hold	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-fix-the-accounting-hold-error.html#u30228702
+How Routing Invoices with Manually-Releasable Holds Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-routing-invoices-with-manually-releasable-holds-are.html#s20051702
+Overview of Consolidating Workflow Hold Notification for Similar Matched Holds	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-consolidating-workflow-hold-notification-for-similar.html#s20068208
+Deferred Expenses	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/deferred-expenses.html#s20060928
+Example of Deferred Expenses Using Multiperiod Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/example-of-deferred-expenses-using-multiperiod-accounting.html#s20060932
+Example of Enforcing Chronological Order on Invoice Voucher Numbers	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/example-of-enforcing-chronological-order-on-invoice-voucher.html#s20046648
+Variance Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/variance-accounts.html#s20032082
+Considerations for Approval Actions	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-approval-actions.html#s20032295
+How Electronic Invoices Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-electronic-invoices-are-processed.html#s20033705
+Select Supplier Site Based on Purchase Order	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-select-supplier-site-based-on-purchase-order.html#u30249178
+Invoice Open Interface Table AP_INVOICES_INTERFACE	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-open-interface-table-ap-invoices-interface.html#s20033612
+Invoice Open Interface Table AP_INVOICE_LINES_INTERFACE	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-open-interface-table-ap-invoice-lines-interface.html#s20033622
+What's a self-service invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-a-self-service-invoice.html#s20032214
+What's a self-billed invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-a-self-billed-invoice.html#s20032126
+What attributes are required in the spreadsheet for project-related invoices?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-attributes-are-required-in-the-spreadsheet-for-project.html#s20077684
+What's an incomplete invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-an-incomplete-invoice.html#s20043115
+What's an invoice group?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-an-invoice-group.html#s20032120
+Why can't I find a specific receipt to match to an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-find-a-specific-receipt-to-match-to-an-invoice.html#s20045971
+Why can't I find a specific consumption advice to match to an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-find-a-specific-consumption-advice-to-match-to-an.html#s20045972
+How can I find duplicate invoices without considering the invoice number as the only check?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-find-duplicate-invoices-without-considering-the.html#s20061393
+Why can't I cancel an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-cancel-an-invoice.html#s20030720
+What happens if I cancel an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-cancel-an-invoice.html#s20030717
+Why can't I delete an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-delete-an-invoice.html#s20030722
+How can I cancel multiple invoices?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-cancel-multiple-invoices.html#u30229151
+Can I cancel an invoice that has a no rate hold?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-cancel-an-invoice-that-has-a-no-rate-hold.html#u30229631
+Can I pay an invoice with a withholding tax?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-pay-an-invoice-with-a-withholding-tax.html#u30229630
+What happens if I create recurring invoices for a Payables period with a status of Never Opened?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-create-recurring-invoices-for-a-payables.html#s20045593
+What happens if I force approve an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-force-approve-an-invoice.html#s20030724
+What happens to an invoice when I merge a supplier?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-an-invoice-when-i-merge-a-supplier.html#s20032296
+What's the difference between performing a price correction and matching to a purchase order?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-the-difference-between-performing-a-price-correction-and.html#s20030860
+Why did the status of a prepayment invoice be displayed as unpaid?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-did-the-status-of-a-prepayment-invoice-be-displayed-as.html#s20077131
+Can I match a prepayment to a purchase order?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-match-a-prepayment-to-a-purchase-order.html#s20030725
+Can I change a permanent prepayment invoice to temporary?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-change-a-permanent-prepayment-invoice-to-temporary.html#u30229387
+When does invoice matching include freight and miscellaneous lines as part of the tolerance?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-does-invoice-matching-include-freight-and-miscellaneous.html#s20078650
+What's a price correction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-a-price-correction.html#s20030680
+What's a quantity correction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-a-quantity-correction.html#s20030681
+What's an amount correction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-an-amount-correction.html#s20030682
+How can I initiate invoices for the Invoice Account Coding workflow in bulk mode?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-initiate-invoices-for-the-invoice-account-coding.html#s20064412
+Why didn't my invoices get picked up for validation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-didn-t-my-invoices-get-picked-up-for-validation.html#s20064367
+When do invoices get automatically initiated for the invoice account coding workflow?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-do-invoices-get-automatically-initiated-for-the-invoice.html#s20064435
+How can I restrict invoices with user defined holds for Automatic initiation to the Invoice Account Coding workflow?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-restrict-invoices-with-user-defined-holds-for.html#s20065419
+Can I complete the assigned task in the Account Coding workflow notification if the sum total of the distribution amount is less than the line amount?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-complete-the-assigned-task-in-the-account-coding-workflow.html#s20068736
+Why can't I create a manual distribution?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-create-a-manual-distribution.html#s20030716
+Can I enter an invoice distribution for every type of invoice transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-enter-an-invoice-distribution-for-every-type-of-invoice.html#s20033592
+Why can't I reverse an invoice distribution?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-reverse-an-invoice-distribution.html#s20030712
+What happens if I override the automatically generated discount amounts on an installment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-override-the-automatically-generated-discount.html#s20033514
+Where does the invoice number for an automatic withholding tax invoice come from?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/where-does-the-invoice-number-for-an-automatic-withholding-tax.html#s20032123
+Why can't I see third-party payment information on an invoice or payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-see-third-party-payment-information-on-an-invoice-or.html#s20045193
+What happens to invoice validation and other processes when I create an invoice with third-party payment information?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-invoice-validation-and-other-processes-when-i.html#s20045540
+What happens when I select the invoice action to check funds?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-when-i-select-the-invoice-action-to-check-funds.html#s20045883
+What's the difference between funds checking and funds reservation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-the-difference-between-funds-checking-and-funds.html#s20045886
+What happens when I request a budgetary control override for an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-when-i-request-a-budgetary-control-override-for-an.html#s20045892
+How can I release the funds hold on an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-release-the-funds-hold-on-an-invoice.html#s20045893
+What does it mean when an invoice has a funds status of partially reserved?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-does-it-mean-when-an-invoice-has-a-funds-status-of.html#s20045895
+What happens when I validate a credit memo that requires budgetary control?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-when-i-validate-a-credit-memo-that-requires.html#s20045896
+What happens to the available funds when I apply a prepayment that requires budgetary control?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-the-available-funds-when-i-apply-a-prepayment.html#s20045897
+What happens to the available funds when I perform a final match on a purchase order that requires budgetary control?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-the-available-funds-when-i-perform-a-final-match.html#s20045900
+When does the encumbrance on a purchase order get reversed?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-does-the-encumbrance-on-a-purchase-order-get-reversed.html#s20045901
+Why does this invoice have budgetary control actions?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-does-this-invoice-have-budgetary-control-actions.html#s20045890
+What happens to the budgetary control obligation on a PO when I match the PO to an invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-the-budgetary-control-obligation-on-a-po-when-i.html#s20045898
+Why does this invoice have a funds hold?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-does-this-invoice-have-a-funds-hold.html#s20046428
+What are the funds statuses and what do they mean?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-are-the-funds-statuses-and-what-do-they-mean.html#s20046576
+Why do I get a permissions error when I click on a payment number link from the Manage Invoices page?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-do-i-get-a-permissions-error-when-i-click-on-a-payment.html#s20045555
+How can I enable the One Time Payment feature?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-enable-the-one-time-payment-feature.html#s20064743
+How can I process One Time Payments separately?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-process-one-time-payments-separately.html#s20064727
+How do defaulting expense and liability accounts work for One Time Payments?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-do-defaulting-expense-and-liability-accounts-work-for-one.html#s20064728
+How can I enable approvals for One Time Payments?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-enable-approvals-for-one-time-payments.html#s20064730
+How can I activate the Consolidated Workflow Notification for Similar Matched Holds feature?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-activate-the-consolidated-workflow-notification-for.html#s20068225
+How can I create bank and branch data while importing payment requests?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-create-bank-and-branch-data-while-importing-payment.html#s20062106
+How can I bulk cancel invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-to-bulk-cancel-invoices.html#u30228757
+How do I view scanned invoices on WebCenter?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-do-i-view-scanned-invoices-on-webcenter.html#u30229152
+Overview of Payables Agent	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-payables-agent.html#u30269150
+Intelligent Document Recognition	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/intelligent-document-recognition.html#u30237249
+Best Practices for Configuring IDR	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/best-practices-for-configuring-idr.html#u30237251
+Overview of IDR Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-idr-configuration.html#u30237611
+Configure Scanner Settings	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/configure-scanner-settings.html#u30237257
+Manage Intelligent Document Recognition Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/manage-intelligent-document-recognition-options.html#u30237332
+Email for All Invoice Documents	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/email-for-all-invoice-documents.html#u30237334
+Business Unit Derivation Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/business-unit-derivation-options.html#u30237335
+Set the Default Business Unit Profile Option	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/set-the-default-business-unit-profile-option.html#u30237336
+Create the Email Mapping for Sender and Recipient Business Unit Derivation	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/create-the-email-mapping-for-sender-and-recipient-business-unit-derivation.html#u30237337
+Add the Requester Domain	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/add-the-requester-domain.html#u30237339
+Recognition and Processing Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/recognition-and-processing-options.html#u30237389
+Confirm the Designated Email	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/confirm-the-designated-email.html#u30237390
+Send and Verify Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/send-and-verify-invoices.html#u30237391
+Overview of Extra Setups	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-additional-setups.html#u30237396
+Include and Exclude Internal (Intercompany) Suppliers	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/include-and-exclude-internal-intercompany-suppliers.html#u30237397
+Include Internal Suppliers	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/include-internal-suppliers.html#u30237398
+Exclude Internal Suppliers	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/exclude-internal-suppliers.html#u30237399
+Avoid Loading Signature Images as Invoice Attachments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/avoid-loading-signature-images-as-invoice-attachments.html#u30256342
+Useful Information About IDR	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/useful-information-about-idr.html#u30237392
+Test New Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/test-new-implementation.html#u30237394
+Test Existing Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/test-existing-implementation.html#u30237395
+Schedule the Import Payables Invoices Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/schedule-the-import-payables-invoices-process.html#u30237400
+Configure Routing Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/configure-routing-rules.html#u30237401
+Modify Existing Routing Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/modify-existing-routing-rule-sets.html#u30237403
+Add New Condition to Existing Routing Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/add-new-condition-to-existing-routing-rule.html#u30237404
+View and Correct Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/view-and-correct-invoices.html#u30237405
+Share Adaptive Learning Between Environments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/share-adaptive-learning-between-environments.html#u30237701
+Adaptive Learning for Invoice Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/adaptive-learning-for-invoice-lines.html#u30237700
+Adaptive Learning for Routing Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/adaptive-learning-for-routing-attributes.html#u30237699
+Correct Invoices Using a Mouse	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/correct-invoices-using-a-mouse.html#u30237698
+using-payables-invoice-to-pay/topics/correct-invoices-using-a-keyboard.dita	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/correct-invoices-using-a-keyboard.html
+Keyboard Shortcuts for Interactive Viewer	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/keyboard-shortcuts-for-interactve-viewer.html#u30237408
+Invoice Documents Recognition Tracking Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-documents-recognition-tracking-report.html#u30237410
+Invoice Documents Recognition Rate Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-documents-recognition-rate-report.html#u30237412
+How Invoice Details Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-invoice-details-are-calculated.html#u30237415
+How You Monitor Recognition Accuracy	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-monitor-recognition-accuracy.html#u30239469
+Recognized Attributes and Languages	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/recognized-attributes-and-languages.html#u30237416
+Derive Suppliers Using IDR	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/supplier-detection-using-idr.html#u30246899
+Routing Attributes 1 to 4	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/routing-attributes-1-to-4.html#u30237417
+How Business Units Are Derived in IDR	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-business-units-are-derived-in-idr.html#u30252141
+How do I ensure correct defaulting of business unit for the sender's or recipient's email?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-do-i-ensure-correct-defaulting-of-business-unit-for-the-sender-s-or-recipient-s-email-address.html#u30252045
+Can I stop the overriding of the default business unit when the email subject has an underscore?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-do-i-stop-the-overriding-of-the-default-busines-unit-when-the-email-subject-has-an-underscore.html#u30252049
+How Invoices Are Approved	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-invoices-are-approved.html#s20033130
+Create Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/create-workflow-rules-using-a-spreadsheet.html#s20067008
+Manage Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/manage-workflow-rules-using-a-spreadsheet.html#s20067017
+Migrate Workflow Rules to Simplified Workflow Rules Configuration Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/migrate-workflow-rules-to-simplified-workflow-rules.html#s20076259
+Modify Workflow Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/modify-workflow-rules-using-a-spreadsheet.html#s20067018
+How You Create Invoice Approval Rules Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-create-invoice-approval-rules-using-a-spreadsheet.html#s20067275
+Simplified Rule Configuration Example for Invoice Approval	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/simplified-rule-configuration-example-for-invoice-approval.html#s20067276
+Overview of Financials Configurable Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-financials-configurable-workflow-notifications.html#s20062795
+Configuring Payables Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/configuring-payables-workflow-notifications.html#s20062892
+Reflect Changes from Edited Reports Sooner	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/reflect-changes-from-edited-reports-sooner.html#s20072794
+Example of Editing Invoice Approval Workflow Notifications Using Oracle Analytics Publisher	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/example-of-modifying-invoice-approval-workflow-notifications.html#s20062964
+Exclude Approval for Invoices Imported from a Specific Source	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/exclude-approval-for-invoices-imported-from-a-specific-source.html#u30229611
+Payment Process Request Template	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-process-requests.html#s20032381
+Bank Charge Bearer Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/bank-charge-bearer-codes.html#u30240605
+How Payment Process Requests Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payment-process-requests-are-processed.html#s20032427
+Business Calendar for Payment Processing Request	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/business-calendar-for-payment-processing-request.html#u30243666
+Considerations for Payment File Creation	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-payment-file-creation.html#s20032284
+Considerations for Cash Budgeting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-cash-budgeting.html#u30230836
+Example of Configuring Cash Budget	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/example-of-configuring-cash-budget.html#u30230835
+View Funds Status and Budget Details	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/view-funds-status-and-budget-details.html#u30230834
+Handling Funds Reservation Failure	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/handling-funds-reservation-failure.html#u30230833
+Create Payments When Funds Are Insufficient	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/create-payments-when-funds-are-insufficient.html#u30238929
+Void Payment or Payment File	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/void-payment-or-payment-file.html#u30230832
+How You Can Apply Credits Up to Zero Amount Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-can-apply-credits-up-to-zero-amount-payments.html#s20032492
+How the Maximize Credits Option Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-the-maximize-credits-option-is-processed.html#s20047998
+Pay Through Dates and Payment Dates in Payment Process Requests	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/pay-through-dates-and-payment-dates-in-payment-process-requests.html#s20031017
+Examples of Date Basis in Payment Process Requests	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/examples-of-date-basis-in-payment-process-requests.html#s20031045
+Considerations for Payment Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-payment-types.html#s20032245
+Payment Actions, Types, and Statuses	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-actions-types-and-statuses.html#s20048248
+How Payment Statuses Change	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payment-statuses-change.html#s20032255
+How Disbursement Bank Accounts and Payment Process Profiles Are Assigned	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-disbursement-bank-accounts-and-payment-process-profiles-are.html#s20041899
+Automatic Population of Bank Accounts by Company Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/automatic-population-of-bank-accounts-by-company-codes.html#s20064826
+Automatic Population of Payment Process Profiles by Company Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/automatic-population-of-payment-process-profiles-by-company.html#s20065343
+Considerations for Resolving Payment Validation Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-resolving-payment-validation-errors.html#s20033602
+Interest Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/interest-invoices.html#s20029221
+How Interest on Overdue Invoices is Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-interest-on-overdue-invoices-is-calculated.html#s20029296
+Cross-Currency Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/cross-currency-payments.html#s20045671
+How You Set Up Third-Party Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-set-up-third-party-payments.html#s20045123
+How You Add Cross-Currency User Rates to a Payment	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-add-cross-currency-user-rates-to-a-payment.html#s20045761
+Centralized Payment Processing Across Business Units	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/centralized-payment-processing-across-business-units.html#s20045576
+How Payment Approval Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payment-approval-is-processed.html#s20057389
+How Payments Are Escheated	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payments-are-escheated.html#u30249077
+Transfer Escheated Funds to the Escheatment Authority	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/transfer-escheated-funds-to-the-escheatment-authority.html#u30249924
+What happens if I don't define an interest rate for an overdue invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-don-t-define-an-interest-rate-for-an-overdue.html#s20032118
+What happens if I void a payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-void-a-payment.html#s20033515
+What's a stop payment request?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-a-stop-payment-request.html#s20030851
+Why didn't an installment get selected for payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-didn-t-an-installment-get-selected-for-payment.html#s20033533
+Why did the payment require a conversion rate when the option to require a conversion rate is disabled?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-did-the-payment-require-a-conversion-rate-when-the-option-to.html#s20030853
+What's a third-party payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-a-third-party-payment.html#s20044909
+Why is the payee name on the payment different from the supplier name on the paid invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-is-the-payee-name-on-the-payment-different-from-the-supplier.html#s20045194
+What happens if I create an invoice using Supplier Portal for a supplier that is set up for third-party payments?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-create-an-invoice-using-supplier-portal-for-a.html#s20045811
+How can I fix a payment process request that's missing cross-currency rates?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-fix-a-payment-process-request-that-s-missing-cross.html#s20046294
+Why do I get a permissions error when I click on an invoice number link from the Manage Payments page?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-do-i-get-a-permissions-error-when-i-click-on-an-invoice.html#s20045564
+What are the changes in the payment attributes flow when I create third-party payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-are-the-changes-in-the-payment-attributes-flow-when-i.html#s20046666
+Why do I see different names for the Payee and the Supplier or Party on payment process request pages?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-do-i-see-different-names-for-the-payee-and-the-supplier-or.html#s20046462
+What happens to payment validations when I create a third-party payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-payment-validations-when-i-create-a-third-party.html#s20046468
+What's the impact on grouping of installments for third-party payments?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-the-impact-on-grouping-of-installments-for-third-party.html#s20046463
+How Payment Status Bell Notifications Are Displayed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payment-status-bell-notifications-are-displayed.html#s20060347
+When do payment status bell notifications appear?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-do-payment-status-bell-notifications-appear.html#s20060835
+How can I access payment reports after a payment file is generated?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-access-payment-reports-after-a-payment-file-is.html#s20060837
+How Payment Reports Are Displayed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payment-reports-are-displayed.html#s20060350
+What's Oracle AI Apps?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-adaptive-intelligent-applications.html#s20063071
+What happens if I want to use the discount, do I need to have any special payment terms for the discount?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-want-to-use-the-discount-do-i-need-to-have-any.html#s20063073
+What's the difference between a supplier score and a credit score?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-the-difference-between-a-supplier-score-and-a-credit.html#s20063074
+Can I use my PayPal account to make payments to suppliers?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-use-my-paypal-account-to-make-payments-to-suppliers.html#s20060373
+How Invoices and Payments Are Accounted	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-invoices-and-payments-are-accounted.html#s20033024
+How Missing Conversion Rates Are Applied to Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-missing-conversion-rates-are-applied-to-invoices.html#s20032934
+How Cross-Currency Payments Are Accounted	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-cross-currency-payments-are-accounted.html#s20045778
+What's the difference between perpetual accrual and period end accrual accounting?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-the-difference-between-perpetual-accrual-and-period-end.html#s20033543
+Electronic Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/set-up-and-make-electronic-payments.html#s20062190
+Check Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/set-up-and-make-check-payments.html#s20062189
+How Disbursements Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-disbursements-are-processed.html#s20028853
+Configuring Disbursement Acknowledgment Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/configuring-disbursement-acknowledgment-processing.html#u30256344
+How a Separate Remittance Advice Report Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-a-separate-remittance-advice-report-is-processed.html#s20028662
+How a Positive Pay File Is Generated	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-a-positive-pay-file-is-generated.html#s20028660
+How You Confirm Electronic Payment Files	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-confirm-electronic-payment-files.html#s20028615
+Settings That Affect Printed Payment Files Statuses	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-printed-payment-file-statuses-are-impacted.html#s20028735
+Settings That Affect Electronic Payment File Statuses	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-electronic-payment-file-statuses-are-impacted.html#s20028736
+Skipped and Spoiled Payment Documents	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/skipped-and-spoiled-payment-documents.html#s20028396
+Options for Resolving Payment File Transmission Failures	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/options-for-resolving-payment-file-transmission-failures.html#s20028588
+Options for Resolving Payment File Validation Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/options-for-resolving-payment-file-validation-errors.html#s20028616
+How Payment Document Number Generation of Electronic Payments Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payment-document-number-generation-of-electronic-payments.html#s20034713
+How You Group ISO 20022 SEPA and CGI Credit Transfer Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-group-iso-20022-sepa-and-cgi-credit-transfer-messages.html#s20046117
+Validations for ISO 20022 SEPA and CGI Credit Transfer Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/validations-for-iso-20022-sepa-and-cgi-credit-transfer-messages.html#s20046712
+Payments Mapping of ISO 20022 Credit Transfer Message Structure for SEPA and CGI	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payments-mapping-of-iso-20022-credit-transfer-message-structure.html#s20046488
+How You Upgrade ISO 20022 Templates to 2019 Version	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-upgrade-iso-20022-templates-to-2019-version.html#u30243679
+Disbursement Acknowledgment for ISO 20022 Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/disbursement-acknowledgement-for-iso-20022-payments.html#u30243670
+Oracle Payments Disbursement Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/oracle-payments-disbursement-predefined-reports.html#s20047674
+Payment Process Request Status Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-process-request-status-reports.html#s20048894
+Payment File Register Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-file-register-reports.html#s20048892
+Separate Remittance Advice Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/separate-remittance-advice-reports.html#s20048900
+Positive Pay Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/positive-pay-reports.html#s20048890
+Disbursement Accompanying Letters	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/disbursement-accompanying-letters.html#s20048897
+What's a payment validation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-a-payment-validation.html#s20028706
+What happens if I terminate the payment process?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-terminate-the-payment-process.html#s20028401
+How can I unlock payment documents locked by another payment file?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-unlock-payment-documents-locked-by-another-payment.html#s20028400
+What happens to payment numbering if I reprint a range of numbered payment documents?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-payment-numbering-if-i-reprint-a-range-of.html#s20028398
+What happens to payment numbering if I reprint the complete payment file of numbered payment documents?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-payment-numbering-if-i-reprint-the-complete.html#s20028397
+Why did the payment file transmission fail?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-did-the-payment-file-transmission-fail.html#s20028558
+What's a confirmed printed payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-a-confirmed-printed-payment.html#s20028399
+When do I manually confirm electronic payment files?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-do-i-manually-confirm-electronic-payment-files.html#s20028673
+Oracle Fusion Payables Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/oracle-fusion-payables-predefined-reports.html#s20047186
+Payables Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-subject-areas-folders-and-attributes.html#s20047316
+Overview of Payables Negative Supplier Balance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-negative-supplier-balance-report-explained.html#s20048792
+Payables Negative Supplier Balance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-negative-supplier-balance-report.html#s20032380
+Overview of Payables Invoice Aging Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-invoice-aging-report.html#s20048760
+Payables Invoice Aging Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-incoice-aging-report-details.html#s20032323
+Overview of Supplier Balance Aging Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/supplier-balance-aging-report-explained.html#s20060929
+Supplier Balance Aging Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/supplier-balance-aging-report.html#s20060983
+Overview of Payables Key Indicators Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-key-indicators-report.html#s20048764
+Payables Key Indicators Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-key-indicators-report-details.html#s20033050
+Workflow Rules Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/workflow-rules-report.html#s20067011
+Approval Groups Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/approval-groups-report.html#s20067013
+Overview of Payables Matched and Modified Receipts Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-matched-and-modified-receipts-report.html#s20048765
+Payables Matched and Modified Receipts Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-matched-and-modified-receipts-report-details.html#s20032321
+Overview of Payables Matching Detail Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-matching-detail-report.html#s20048766
+Payables Matching Detail Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-matching-detail-report-details.html#s20032309
+Overview of Payables Matching Hold Detail Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-matching-hold-detail-report-explained.html#s20048788
+Payables Matching Hold Detail Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-matching-hold-detail-report.html#s20032308
+Overview of Payables Invoice Audit Listing	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-invoice-audit-listing.html#s20048762
+Payables Invoice Audit Listing	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-invoice-audit-listing-details.html#s20032300
+Overview of Payables Invoice Audit by Voucher Number Listing	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-invoice-audit-by-voucher-number-listing.html#s20048761
+Payables Invoice Audit by Voucher Number Listing	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-invoice-audit-by-voucher-number-listing-details.html#s20032299
+Overview of Payables Invoice Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-payables-invoice-register.html#s20048763
+Payables Invoice Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-invoice-register.html#s20032322
+Overview of Prepayment Remittance Notice	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/prepayment-remittance-notice.html#s20049489
+Prepayment Remittance Notice	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/prepayment-remittance-notice-details.html#s20032304
+Overview of Payables Credit Memo Matching Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-credit-memo-matching-report.html#s20049328
+Payables Credit Memo Matching Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-credit-memo-matching-report-details.html#s20032325
+Import Payables Invoices Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/import-payables-invoices-report.html#s20049320
+Overview of Payables Cash Requirement Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-cash-requirement-report.html#s20048793
+Payables Cash Requirement Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-cash-requirement-report-details.html#s20032180
+Overview of Payables Payment Requests Import Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/import-payables-payment-requests-report.html#s20060930
+Payables Payment Requests Import Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-payment-requests-import-report.html#s20060988
+Overview of Payables Discounts Taken and Lost Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-payables-discounts-taken-and-lost-report.html#s20049005
+Payables Discounts Taken and Lost Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-discounts-taken-and-lost-report.html#s20032302
+Overview of Payables Payment Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-payment-register-explained.html#s20049048
+Payables Payment Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-payment-register.html#s20032305
+Overview of Payment Audit by Voucher Number Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-audit-by-voucher-number-report-explained.html#s20049050
+Payment Audit by Voucher Number Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-audit-by-voucher-number-report.html#s20032307
+Overview of Payables Selected Installments Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-selected-installments-report-explained.html#s20049049
+Overview of Update Matured Bills Payable Status Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/update-matured-bills-payables-status-report-explained.html#s20049364
+Escheated Payments Listing Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/escheated-payments-listing-report.html#u30249078
+Remittance of Payments to Escheatment Authority Listing Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/remittance-of-payments-to-escheatment-authority-listing-report.html#u30249925
+Overview of Payables Withholding Tax Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-withholding-tax-report-explained.html#s20049398
+Payables Withholding Tax Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-withholding-tax-report.html#s20032953
+Overview of Payables Withholding Tax by Tax Authority Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-withholding-tax-by-tax-authority-report-explained.html#s20049391
+Payables Withholding Tax by Tax Authority Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-withholding-tax-by-tax-authority-report.html#s20032298
+Overview of Payables Withholding Tax Letter	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-withholding-tax-letter-explained.html#s20049393
+Payables Withholding Tax Letter	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-withholding-tax-letter.html#s20032303
+Overview of US 1096 Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1096-report-explained.html#s20049407
+US 1096 Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1096-report.html#s20032200
+Overview of US 1099 Invoice Exceptions Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-invoice-exceptions-report-explained.html#s20049412
+US 1099 Invoice Exceptions Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-invoice-exceptions-report.html#s20032203
+Overview of US 1099 Supplier Exceptions Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-supplier-exceptions-report-explained.html#s20049421
+US 1099 Supplier Exceptions Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-supplier-exceptions-report.html#s20032326
+Overview of US 1099 Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-report-explained.html#s20049418
+US 1099 Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-report.html#s20032328
+Overview of US 1099 Forms (Comma Delimited Format)	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-forms-comma-delimited-format-explained.html#s20049410
+Overview of US 1099 Electronic Media Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-electronic-media-report-explained.html#s20049376
+US 1099 Electronic Media Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-electronic-media-report.html#s20032202
+Overview of US 1099 Payments Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-payments-report-explained.html#s20049416
+US 1099 Payments Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-payments-report.html#s20034260
+US 1099-G Report for Government Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/us-1099-g-report-for-government-payments.html#u30243673
+How You Print Instructions for Suppliers for Forms 1099-MISC and 1099-NEC	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-print-instructions-for-suppliers-for-forms-1099-misc-and-1099-nec.html#u30243677
+Submit a Single 1099 Return for a Tax Reporting Entity	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/single-1099-return-for-a-tax-reporting-entity.html#u30242983
+How Income Tax Detail Updates Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-income-tax-detail-updates-are-processed.html#s20034254
+Update and Report Income Tax Details	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/update-and-report-income-tax-details.html#s20049405
+Considerations for Closing a Payables Period	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-closing-a-payables-period.html#s20033092
+Considerations for Setting Up for Payables to General Ledger Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-setting-up-for-payables-to-general-ledger.html#s20032968
+Prepare Payables to General Ledger Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/prepare-payables-to-general-ledger-reconciliation.html#s20032964
+Considerations For Payables to Ledger Reconciliation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-payables-to-general-ledger-reconciliation.html#s20032971
+Overview of Payables to Ledger Reconciliation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-to-ledger-reconciliation-report-explained.html#s20049379
+Overview of Payables Trial Balance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-trial-balance-report-explained.html#s20049485
+Payables Trial Balance Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-trial-balance-report.html#s20032921
+Overview of Payables Posted Invoice Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-posted-invoice-register-explained.html#s20049475
+Payables Posted Invoice Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-posted-invoice-register.html#s20032187
+Overview of Payables Posted Payment Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-posted-payment-register-explained.html#s20049478
+Payables Posted Payment Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-posted-payment-register.html#s20032196
+Overview of Payables Period Close Exceptions Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-period-close-exceptions-report-explained.html#s20049372
+Payables Period Close Exceptions Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-period-close-exceptions-report.html#s20032197
+Cancel Unsubmitted Invoices to Expedite Period Closure	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/cancel-unsubmitted-invoices-to-expedite-period-closure.html#u30239470
+Overview of Payables Open Items Revaluation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-open-items-revaluation-report-explained.html#s20049055
+Payables Open Items Revaluation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-open-items-revaluation-report.html#s20032324
+Overview of Payables Unaccounted Transactions and Sweep Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-unaccounted-transactions-and-sweep-report-explained.html#s20049487
+Payables Unaccounted Transactions and Sweep Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-unaccounted-transactions-and-sweep-report.html#s20032912
+Payables Exceptions Listing Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-exceptions-listing-report.html#u30246946
+Why did the export download only some of the rows on the Payables to Ledger Reconciliation report drill-down page?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-did-the-export-download-only-some-of-the-rows-on-the.html#s20033078
+How can I report invoices for merged suppliers on the Payables to Ledger Reconciliation report?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-report-invoices-for-merged-suppliers-on-the-payables.html#s20033056
+How Bank, Branch, and Account Components Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-bank-branch-and-account-components-work-together.html#s20029785
+Bulk Maintenance of Banks and Bank Branches in Japan	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/bulk-maintenance-of-banks-and-bank-branches-in-japan.html#u30242103
+How You Upload Addresses for Existing Banks and Bank Branches	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-upload-addresses-for-existing-banks-and-bank-branches.html#s20056039
+How You Process Electronic Bank Statements	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-process-electronic-bank-statements.html#s20032192
+Overview of Bank Statement Processing and Troubleshooting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-bank-statement-processing-and-troubleshooting.html#s20032212
+How Bank Statements Import Data is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-bank-statements-import-data-is-processed.html#s20064459
+How can I exclude reversal journal entries from the bank statement reconciliation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-exclude-reversal-journal-entries-from-the-bank.html#s20081758
+Overview of External Cash Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-external-cash-transactions.html#s20031275
+How External Transactions Import Data is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-external-transactions-import-data-is-processed.html#s20064458
+Automatic Reconciliation	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/automatic-reconciliation.html#s20028891
+Overview of Reconciling Rejected Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-reconciling-rejected-payments.html#s20070635
+Overview of Reconciliation Exceptions	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-reconciliation-exceptions.html#s20031283
+How You Manually Reconcile a Bank Statement	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-manually-reconcile-a-bank-statement.html#s20031273
+How Bank Statement Reconciliation Data is Imported	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-bank-statement-reconciliation-data-is-imported.html#s20081919
+How Mass Reconciliation of Bank Statement Lines and System Transactions Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-mass-reconciliation-of-bank-statement-lines-and-system.html#s20081918
+Overview of Cash Positioning and Forecasting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-cash-positioning-and-forecasting.html#s20052402
+Cash Positioning	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/cash-positioning.html#s20052409
+How Cash Position Import Data is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-cash-position-import-data-is-processed.html#s20065230
+Considerations for Cash Forecasting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-cash-forecasting.html#s20052410
+Overview of the Cash Management Dashboard	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-the-cash-management-dashboard.html#s20052469
+Notional and Physical Cash Pools	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/notional-and-physical-cash-pools-explained.html#s20078775
+Why can't I see the bank accounts for some transactions in the Cash Balances work area?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-see-the-bank-accounts-for-some-transactions-in-the.html#s20056997
+Why are system transactions available but the bank accounts aren't displayed on the Cash Balances work area or the Cash Position page?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-are-system-transactions-available-but-the-bank-accounts-aren.html#s20056999
+How can I change the reporting currency for the Cash Management infotiles, Cash Balances work area, and 5 Day Forecast after creating the cash position cube?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-change-the-reporting-currency-for-the-cash-management.html#s20057080
+Why does the Cash Position Data Extraction program show error messages for missing conversion rates in the log file?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-does-the-cash-position-data-extraction-program-show-error.html#s20056998
+Overview of Predictive Cash Forecasting	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-predictive-cash-forecasting.html#u30266073
+How Ad Hoc Payments Are Made	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-ad-hoc-payments-are-made.html#s20052460
+How You Transfer Funds Between Bank Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-transfer-funds-between-bank-accounts.html#s20052414
+Cancel Bank Account Transfers	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/cancel-bank-account-transfers.html#u30237924
+Additional Governance for Bank Account Transfers and Ad Hoc Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/additional-governance-for-bank-account-transfers-and-ad-hoc-payments.html#u30265993
+When does the accounting for ad hoc payments take place?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-does-the-accounting-for-ad-hoc-payments-take-place.html#s20052462
+When does the accounting for bank transfers take place?	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-does-the-accounting-for-bank-transfers-take-place.html#s20052429
+Bank Account Validation by Country: Albania to Guatemala	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/bank-account-validation-by-country-albania-to-guatemala.html#s20041591
+Bank Account Validation by Country: Hungary to Norway	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/bank-account-validation-by-country-hungary-to-norway.html#s20042746
+Bank Account Validation by Country: Pakistan to the United States	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/bank-account-validation-by-country-pakistan-to-the-united-states.html#s20043080
+Oracle Fusion Cash Management Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/oracle-fusion-cash-management-predefined-reports.html#s20047249
+Cash Management Bank Statement Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/cash-management-bank-statement-report.html#s20049136
+Cash in Transit Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/cash-in-transit-report.html#s20049141
+Cash to General Ledger Reconciliation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/cash-to-general-ledger-reconciliation-report.html#s20049130
+Cash Management Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/cash-management-subject-areas-folders-and-attributes.html#s20047565

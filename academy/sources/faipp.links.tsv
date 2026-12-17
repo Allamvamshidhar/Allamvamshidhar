@@ -1,0 +1,133 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/get-help-FA.html#PREFACE_FA
+How Integrated Invoice Imaging Works for Oracle Cloud Implementations	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-integrated-invoice-imaging-works-for-oracle-cloud.html#s20035584
+Considerations for Integrated Invoice Imaging for Oracle Cloud Implementations	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/considerations-for-integrated-invoice-imaging-for-oracle-cloud.html#s20035630
+Considerations for Receiving Invoice Images from Email	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/considerations-for-receiving-invoice-images-from-email.html#s20035067
+Routing Incomplete Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/routing-incomplete-invoices.html#s20043175
+How to Override Default Business Units on Unmatched Scanned Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-to-override-default-business-units-on-unmatched-scanned.html#s20052540
+Processing Electronic Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/processing-electronic-invoices.html#s20072365
+Payables Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payables-security.html#s20044502
+Guidelines for Common Options for Payables and Procurement	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/guidelines-for-common-options-for-payables-and-procurement.html#s20032079
+Default Distributions	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/default-distributions.html#s20029812
+Automatic Offsets	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/automatic-offsets.html#s20029337
+Considerations for Offset Segments	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/considerations-for-offset-segments.html#s20029317
+Example of Creating Balanced Liability Account Entries by Primary Balancing Segment	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/example-of-creating-balanced-liability-account-entries-by.html#s20029353
+Example of Creating Balanced Liability Account Entries by All Segments Except Natural Account	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/example-of-creating-balanced-liability-account-entries-by-all.html#s20029364
+Considerations for Accruing Expense Items	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/considerations-for-accruing-expense-items.html#s20030473
+Configure Escheatment Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/configure-escheatment-options.html#u30249079
+What's the difference between conversion rate gain or loss distributions and realized gain or loss distributions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-the-difference-between-conversion-rate-gain-or-loss.html#s20028903
+Guidelines For Invoice Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/guidelines-for-invoice-options.html#s20032022
+Attributes for Invoice Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/attributes-for-invoice-approval-rules.html#u30241266
+Document Sequencing in Payables	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/document-sequencing-in-payables.html#s20032297
+How Invoice Installments Are Recalculated	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-invoice-installments-are-recalculated.html#s20029688
+Considerations for Discount Allocation Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/considerations-for-discount-allocation-methods.html#s20029365
+Interest Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/interest-invoices.html#s20029221
+Interest Allocation Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/interest-allocation-methods.html#s20029265
+Payment Requests	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payment-requests.html#s20029804
+Manage Attachment Security for Payables	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/manage-attachment-security-for-payables.html#u30257759
+Defining Data Security Policies	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/manage-attachment-security-for-payables.html#u30257760
+Enabling Attachment Data Security for Business Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/manage-attachment-security-for-payables.html#u30257762
+FAQs for Managing Attachment Security for Payables	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/manage-attachment-security-for-payables.html#u30257880
+Does Payables support the use and security of custom attachment categories?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/manage-attachment-security-for-payables.html#u30257763
+Why do I see attachment categories that aren't related to my custom data security policy?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/manage-attachment-security-for-payables.html#u30257764
+How can I update the attachment category of existing invoice attachments?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/manage-attachment-security-for-payables.html#u30257765
+Guidelines for Payment Accounting Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/guidelines-for-payment-accounting-options.html#s20029632
+What's the difference between the currency conversion settings on the common options page and the payment options page?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-the-difference-between-the-currency-conversion-settings.html#s20045543
+Withholding Tax Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/withholding-tax-options.html#s20032080
+Calculation Point Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/calculation-point-options.html#s20029633
+Tax Invoice Creation Point Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/tax-invoice-creation-point-options.html#s20029656
+Include Discount Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/include-discount-options.html#s20029675
+Income Tax Reporting Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/income-tax-reporting-options.html#s20032069
+How You Use US 1099 Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/us-1099-reporting-explained.html#s20029905
+Distribution Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/distribution-sets.html#s20029574
+Payment Terms	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payment-terms.html#s20029010
+Payment Terms and Reference Data Sharing	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payment-terms-and-reference-data-sharing.html#s20034448
+Example of Creating Payment Terms Based on Days	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/example-of-creating-payment-terms-based-on-days.html#s20028961
+Invoice Tolerances	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/invoice-tolerances.html#s20029829
+Setting Up Tolerance Validation for PO Quantity	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/setting-up-tolerance-validation-for-po-quantity.html#u30243669
+Accounting Configuration for Lease Accounting Invoices	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/accounting-configuration-for-lease-accounting-invoices.html#u30243675
+Invoice Holds and Releases	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/invoice-holds-and-releases.html#s20029902
+Considerations for Payables Calendar Period Frequencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/considerations-for-payables-calendar-period-frequencies.html#s20030029
+How Periods for Payables Calendars Are Generated	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-periods-for-payables-calendars-are-generated.html#s20030048
+How You Set Up Third-Party Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-set-up-third-party-payments.html#s20045123
+Auditing Payables Business Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/auditing-payables-business-objects.html#s20067253
+Payables Setup Business Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payables-setup-business-objects.html#u30246783
+Payables Transaction Business Objects	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payables-transaction-business-objects.html#u30246784
+Configuring Subledger Accounting for TAD	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/setting-up-transaction-account-definition.html#u30243660
+Activating Transaction Account Definition	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/activating-transaction-account-definition.html#u30243664
+What's a Payables calendar?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-a-payables-calendar.html#s20030030
+Guidelines for Reporting Limit Methods for Income Tax Regions	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/guidelines-for-reporting-limit-methods-for-income-tax-regions.html#s20029681
+Reporting Entities	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/reporting-entities.html#s20030443
+Define Payables Setup for Withholding Tax	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/define-payables-setup-for-withholding-tax.html#s20030604
+Withholding Tax Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/withholding-tax-codes.html#s20032085
+Withholding Tax Code Rate Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/withholding-tax-code-rate-types.html#s20029660
+Withholding Tax Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/withholding-tax-classifications.html#s20029967
+Withholding Tax Certificates and Exceptions	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/withholding-tax-certificates-and-exceptions.html#s20032237
+How can I set thresholds for withholding taxes?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-can-i-set-thresholds-for-withholding-taxes.html#s20045114
+How Invoices Are Approved	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-invoices-are-approved.html#s20033130
+Overview of Invoice and Payment Configuration for Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-invoice-and-payment-configuration-for-rapid.html#s20035024
+Electronic Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/set-up-and-make-electronic-payments.html#s20062190
+Check Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/set-up-and-make-check-payments.html#s20062189
+How Disbursements Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-disbursements-are-processed.html#s20028853
+Payment Methods	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payment-methods.html#s20031994
+Usage Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/usage-rules.html#s20031930
+Payment Method Defaulting	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payment-method-defaulting.html#s20031951
+Payment Process Profiles	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payment-process-profiles.html#s20029625
+How You Set Up Payment Approval	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-set-up-payment-approval.html#s20057077
+How You Implement the Granting Payment Function Access Setup Task	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-implement-the-granting-payment-function-access-setup.html#s20042847
+How You Use Oracle Analytics Publisher to Modify Templates for Use with Formats	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-use-oracle-bi-publisher-enterprise-to-modify-templates.html#s20043132
+Example of Setting Up User-Defined Validations for Payment Methods or for Payment Files	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/example-of-setting-up-user-defined-validations-for-payment.html#s20043325
+Configuring Disbursement Acknowledgment Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/configuring-disbursement-acknowledgment-processing.html#u30256344
+What's a payment code?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-a-payment-code.html#s20031973
+What's a bank instruction code?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-a-bank-instruction-code.html#s20031974
+What's a delivery channel code?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-a-delivery-channel-code.html#s20031975
+What's a payment reason code?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-a-payment-reason-code.html#s20031976
+When do I need to add a second condition to a user-defined validation that runs against a payment file format or a payment method?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/when-do-i-need-to-add-a-second-condition-to-a-user-defined.html#s20043157
+Options for Validations	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/options-for-validations.html#s20030344
+How You Set Up Formats	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-set-up-formats.html#s20031243
+Transmission Protocols	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/transmission-protocols.html#s20031247
+Transmission Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/transmission-configurations.html#s20031248
+How You Set Up Transmission Configurations	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-set-up-transmission-configurations.html#s20048279
+Considerations for Environment Cloning	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/considerations-for-environment-cloning.html#u30242706
+How You Configure Pretty Good Privacy (PGP) Encryption and Digital Signature for Outbound and Inbound Messages	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-configure-pretty-good-privacy-pgp-encryption-and-digital.html#s20057358
+How You Configure Two-Factor Authentication Using A Security Key File	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-configure-two-factor-authentication-using-a-security-key.html#s20076707
+How You Test the Transmission Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-test-the-transmission-configuration.html#s20057409
+How You Set Up a Payment System	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-set-up-a-payment-system.html#s20031715
+Payment System Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/payment-system-accounts.html#s20031714
+Import a Security Credential File	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/import-a-security-credential-file.html#s20047643
+What's a format type?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-a-format-type.html#s20031244
+Options for System Security	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/options-for-system-security.html#s20029662
+Enable Encryption of Sensitive Payment Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/enable-encryption-of-sensitive-payment-information.html#s20045238
+Set Up a Supplier's Bank Account	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/set-up-a-supplier-s-bank-account.html#s20043134
+Bank Account Validation Service	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/bank-account-validation-service.html#u30259063
+How You Update Bank, Branch, and Bank Account Numbers on External Bank Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-update-bank-branch-and-bank-account-numbers-on-external.html#s20067980
+How Supplier Bank Account Import Data is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-supplier-bank-account-import-data-is-processed.html#s20034661
+Removal of Personally Identifiable Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/removal-of-personally-identifiable-information.html#s20069945
+What happens if I create a corporate card and didn't enable encryption?	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-happens-if-i-create-a-corporate-card-and-didn-t-enable.html#s20067947
+Employee Bank Account Rules by Country: Argentina to Guernsey	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/employee-bank-account-rules-by-country-argentina-to-guernsey.html#s20073616
+Employee Bank Account Rules by Country: Hong Kong to Norway	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/employee-bank-account-rules-by-country-hong-kong-to-norway.html#s20073681
+Employee Bank Account Rules by Country: Oman to Vietnam	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/employee-bank-account-rules-by-country-oman-to-vietnam.html#s20073680
+How Bank, Branch, and Account Components Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-bank-branch-and-account-components-work-together.html#s20029785
+Bulk Maintenance of Banks and Bank Branches in Japan	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/bulk-maintenance-of-banks-and-bank-branches-in-japan.html#u30242103
+Considerations When You Create Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/considerations-when-you-create-accounts.html#s20029797
+Cash Management Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/cash-management-profile-options.html#s20067292
+Overview of Parse Rule Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-parse-rule-sets.html#s20031122
+Overview of Transaction Type Mapping	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-transaction-type-mapping.html#s20031118
+Overview of Tolerance Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-tolerance-rules.html#s20031075
+Reconciliation Matching Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/reconciliation-matching-rules.html#s20056689
+Overview of Reconciliation Rules Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-reconciliation-rules-sets.html#s20031092
+Overview of Bank Statement Transaction Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-bank-statement-transaction-codes.html#s20031134
+How You Map Configurable BAI2 Transaction Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-map-configurable-bai2-transaction-codes.html#s20064467
+How You Set Up Wildcard Support for Bank Statement Processing Using UCM Protocol	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-set-up-wildcard-support-for-bank-statement-processing-using-UCM-protocol.html#u30230591
+Overview of Bank Statement Transaction Creation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-bank-statement-transaction-creation-rules.html#s20031132
+Overview of Cash Management Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-cash-management-rapid-implementation.html#s20035087
+How You Set Up Oracle Fusion Payments for Cash Management	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-set-up-oracle-fusion-payments-for-cash-management.html#s20052464
+How You Set Up Cash Positioning and Forecasting	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/how-you-set-up-cash-positioning-and-forecasting.html#s20052412
+Bank Account Validation by Country: Albania to Guatemala	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/bank-account-validation-by-country-albania-to-guatemala.html#s20041591
+Bank Account Validation by Country: Hungary to Norway	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/bank-account-validation-by-country-hungary-to-norway.html#s20042746
+Bank Account Validation by Country: Pakistan to the United States	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/bank-account-validation-by-country-pakistan-to-the-united-states.html#s20043080
+Overview of Public Business Events	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/overview-of-public-business-events.html#s20071647
+Business Events for Payables	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/business-events-for-payables.html#s20071648
+Enable the Payables Business Events Profile Option	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/enable-the-payables-business-events-profile-option.html#s20071668
+Business Events for Payments	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/business-events-for-payments.html#s20071753
+Enable the Payments Business Events Profile Option	https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/enable-the-payments-business-events-profile-option.html#s20071751
