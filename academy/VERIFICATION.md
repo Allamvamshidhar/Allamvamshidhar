@@ -954,3 +954,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Conflicting Oracle pages.** "Source Lines" says feeder-system source lines can't be changed at all. "Update Source Lines" allows the description, and on CIP assets the line amount. 1C.2 follows the more detailed page and says so.
 - The unplanned depreciation and freight transfer examples use Oracle's figures (EUR press of 120,000; USD 28,000 freight). Only company names were changed.
 - Errors added: fa-massadj-deprn, fa-massadj-rows-error.
+
+## Fixed Assets 1D
+
+- The text extract has two headings titled "How Depreciation Is Calculated": the main depreciation page and a reinstatement subsection. The links.tsv URL (how-depreciation-is-calculated.html#s20030091) is the main page, and 1D.1 cites only facts from that page.
+- No errors added. The Calculate Depreciation failure guidance is only "review the log", which isn't a fix.
