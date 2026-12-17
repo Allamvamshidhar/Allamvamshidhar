@@ -1,0 +1,17 @@
+// Section quiz for AP 1E Invoice approval.
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src });
+FFA.quizzes['ap/1E'] = [
+  Q('q-ap-1e-001', 'ap-1e-1', 'basic', 'Where do you turn on invoice approval for a business unit?', ['Manage Payables Lookups', 'Manage Invoice Options', 'Security Console', 'Manage Holds'], 1, 'Enable the Invoice Approval option.', 'fappp', 'How Invoices Are Approved'),
+  Q('q-ap-1e-002', 'ap-1e-1', 'basic', 'With the predefined rules, what happens to an invoice of 800?', ['Supervisor approval', 'Automatically approved', 'Finance group approval', 'Rejected'], 1, 'Invoices under 1000 are auto-approved; 1000 or more go to the requester\'s supervisor.', 'fappp', 'How Invoices Are Approved'),
+  Q('q-ap-1e-003', 'ap-1e-1', 'intermediate', 'What does the Hold approval action do?', ['Places an invoice hold', 'Delays approval: status becomes Held from Approval', 'Cancels the invoice', 'Approves it'], 1, 'Approval must be initiated later.', 'fappp', 'Considerations for Approval Actions'),
+  Q('q-ap-1e-004', 'ap-1e-1', 'intermediate', 'What happens to open notifications?', ['They stay open', 'They are cancelled and status becomes Manually approved', 'They are reassigned', 'They are escalated'], 1, 'The history records the force approval.', 'fappp', 'What happens if I force approve an invoice?', 'An invoice in status Initiated is force approved.'),
+  Q('q-ap-1e-005', 'ap-1e-1', 'intermediate', 'A workflow-approved invoice has its tax amount changed. Which action is now available?', ['Initiate', 'Resubmit', 'Hold', 'None'], 1, 'Amount, account, set, tax and line changes allow resubmission.', 'fappp', 'Considerations for Approval Actions'),
+  Q('q-ap-1e-006', 'ap-1e-2', 'intermediate', 'What does uploading a new rule file do to existing approval rules?', ['Adds to them', 'Overwrites all of them', 'Keeps the old ones inactive', 'Nothing until activated'], 1, 'Each successful upload replaces all rules for the workflow.', 'fappp', 'How You Create Invoice Approval Rules Using a Spreadsheet'),
+  Q('q-ap-1e-007', 'ap-1e-2', 'advanced', 'Which rate type does Rule Evaluation Currency use?', ['Spot', 'Corporate, at the invoice date', 'User', 'The invoice rate'], 1, 'Enter the currency as an ISO 4217 code.', 'fappp', 'How You Create Invoice Approval Rules Using a Spreadsheet'),
+  Q('q-ap-1e-008', 'ap-1e-2', 'basic', 'Which workflow task sends hold resolution notifications?', ['FinApInvoiceApproval', 'FinApHoldApproval', 'PaymentApproval', 'FinApInvoiceAccountCoding'], 1, 'Its layout is an Analytics Publisher template.', 'fappp', 'Configuring Payables Workflow Notifications'),
+  Q('q-ap-1e-009', 'ap-1e-3', 'intermediate', 'Which lookup type makes invoices from a source skip approval?', ['AP_SKIP_SOA_APPROVAL', 'ORA_AP_ACCOUNT_CODING_HOLDS', 'SOURCE', 'AP_APPROVAL_SOURCE'], 0, 'Add the source\'s code as a lookup code.', 'fappp', 'Exclude Approval for Invoices Imported from a Specific Source'),
+  Q('q-ap-1e-010', 'ap-1e-3', 'intermediate', 'For which invoices does the source exclusion NOT work?', ['Spreadsheet', 'Imported', 'Manually created and REST API', 'FBDI'], 2, 'It\'s only for import sources.', 'fappp', 'Exclude Approval for Invoices Imported from a Specific Source'),
+];
+})();

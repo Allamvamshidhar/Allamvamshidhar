@@ -204,3 +204,9 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - The tolerance example (5% received: 105 passes, 106 holds) is worked out from Oracle's definition, not quoted from it.
 - "Fix an Account Hold" is the TOC title of the page whose URL slug is how-can-i-fix-the-accounting-hold-error.
 - AP errors: 20 so far.
+
+## AP 1E — Invoice approval (ap-1e-1 to 1e-3, quiz-1E, 3 errors)
+
+- Sources: FAPPP (How Invoices Are Approved, Considerations for Approval Actions, force-approve FAQ, One Time Payments approvals FAQ, approval rules spreadsheet, Payables workflow notifications, Financials configurable notifications, Exclude Approval for Invoices Imported from a Specific Source) and FAIPP (Attributes for Invoice Approval Rules).
+- The predefined thresholds (1000) carry no currency in the source, so none is added.
+- AP errors: 23.
