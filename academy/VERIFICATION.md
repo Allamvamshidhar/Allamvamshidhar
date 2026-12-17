@@ -805,3 +805,15 @@ Payment terms and discounts (ar-2c-1, quiz-2C with 12 questions, 2 errors).
 | Balance forward terms | fairp FAQ | Supported |
 
 Notes: the USD 980 / USD 20 and 40/60 installment examples are course arithmetic applying Oracle's formulas; Oracle's own worked example (10/10, 5/15, Net 30) isn't reproduced.
+
+## Receivables 2D
+
+AutoAccounting (ar-2d-1, quiz-2D with 10 questions, 2 errors).
+
+| Claim | Source | Status |
+|---|---|---|
+| Account types, table sources, constants, freight-item rule | fairp: AutoAccounting Account Types and Segment Values | Supported |
+| Source matrix, Rev/Rec flexfield notes, multiple salespersons, incomplete flexfield, clearing always defined, header freight | fairp: Guidelines for Creating an AutoAccounting Structure | Supported |
+| Predefined SLA accepts AutoAccounting; own rules overwrite | fairp: Example of Deriving...; When does AutoAccounting create subledger accounting? | Supported |
+
+Notes: Oracle's example (sample salesperson and item names) is re-based on Vision India; segment logic unchanged.

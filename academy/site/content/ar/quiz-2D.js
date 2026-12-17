@@ -1,0 +1,17 @@
+// Section quiz for AR 2D.
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src });
+FFA.quizzes['ar/2D'] = [
+  Q('q-ar-2d-001', 'ar-2d-1', 'basic', 'When must AutoAccounting be defined?', ['After go-live', 'Before you can enter transactions', 'Only for AutoInvoice', 'Optional'], 1, 'One structure per account type.', 'fairp', 'AutoAccounting Account Types and Segment Values'),
+  Q('q-ar-2d-002', 'ar-2d-1', 'intermediate', 'Which source can\'t be used for the Receivable account?', ['Constant', 'Bill-to site', 'Transaction type', 'Standard item'], 3, 'Receivable uses constant, bill-to site, salesperson or transaction type.', 'fairp', 'Guidelines for Creating an AutoAccounting Structure'),
+  Q('q-ar-2d-003', 'ar-2d-1', 'intermediate', 'Which account type alone can use Tax Rate Code as a source?', ['Revenue', 'Tax', 'Freight', 'Receivable'], 1, 'Tax uses the tax rate code\'s account.', 'fairp', 'Guidelines for Creating an AutoAccounting Structure'),
+  Q('q-ar-2d-004', 'ar-2d-1', 'intermediate', 'AutoAccounting can\'t derive one segment. What happens?', ['Suspense', 'Incomplete account; you must complete it before completing the transaction', 'Transaction deleted', 'Default zero'], 1, 'It derives what it can.', 'fairp', 'Guidelines for Creating an AutoAccounting Structure', 'Vision India enters an invoice.'),
+  Q('q-ar-2d-005', 'ar-2d-1', 'advanced', 'Unbilled Receivable is based on Salesperson. Which salesperson flexfield is used?', ['Revenue', 'Receivable', 'Freight', 'Tax'], 1, 'Clearing, tax and unearned use the revenue flexfield.', 'fairp', 'Guidelines for Creating an AutoAccounting Structure'),
+  Q('q-ar-2d-006', 'ar-2d-1', 'intermediate', 'Which account is used when revenue is recognized before billing?', ['Unearned Revenue', 'Unbilled Receivable', 'Clearing', 'Receivable'], 1, 'In Arrears invoicing rule.', 'fairp', 'AutoAccounting Account Types and Segment Values'),
+  Q('q-ar-2d-007', 'ar-2d-1', 'intermediate', 'Is a clearing account needed if Create clearing is off?', ['No', 'Yes, it must be defined anyway', 'Only for imports', 'Only for credit memos'], 1, 'It is used only when Create clearing is on.', 'fairp', 'Guidelines for Creating an AutoAccounting Structure'),
+  Q('q-ar-2d-008', 'ar-2d-1', 'advanced', 'You define your own Subledger Accounting rules. What happens to AutoAccounting accounts?', ['Kept', 'SLA overwrites the defaulted accounts or segments', 'Both posted', 'Error'], 1, 'The predefined setup accepts them unchanged.', 'fairp', 'When does AutoAccounting create subledger accounting?'),
+  Q('q-ar-2d-009', 'ar-2d-1', 'intermediate', 'Two salespersons share an invoice and revenue depends on salesperson. Result?', ['One distribution', 'Separate distributions for each salesperson', 'Error', 'First salesperson only'], 1, 'Applies to clearing, revenue, tax, unbilled and unearned.', 'fairp', 'Guidelines for Creating an AutoAccounting Structure'),
+  Q('q-ar-2d-010', 'ar-2d-1', 'basic', 'Which table sources the segments of bills receivable accounts?', ['Bill-to site', 'Drawee site', 'Salesperson', 'Transaction type'], 1, 'Remittance banks also for factored and remitted.', 'fairp', 'AutoAccounting Account Types and Segment Values'),
+];
+})();
