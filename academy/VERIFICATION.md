@@ -382,3 +382,13 @@ Glossary: "Bank statement" added (faofc: Automatic Reconciliation). Receipts are
 | Four Cash Balances FAQs (cube creation, prior-day closing balance, reporting currency change, missing rates) | faofc FAQ pages (titles as cited) | Supported |
 | Predictive Cash Forecasting horizons and integration | faofc: Overview of Predictive Cash Forecasting | Supported |
 | 4 errors (cm-cube-missing-accounts … cm-cash-position-import-errors) | Same pages | Supported |
+
+## Cash Management 1G (reports, OTBI)
+
+| Claim | Source | Status |
+|---|---|---|
+| Predefined report areas, Scheduled Processes steps, Bank Statement Analysis Report | faofc: Oracle Fusion Cash Management Predefined Reports | Supported |
+| Bank Statement Report parameters, users, type Analytics Publisher | faofc: Cash Management Bank Statement Report | Supported |
+| Cash in Transit exclusions, parameters, type Oracle BI | faofc: Cash in Transit Report | Supported |
+| Cash to GL comparison, From/To Accounting Period, unique GL cash account advice | faofc: Cash to General Ledger Reconciliation Report (the overview table lists one Accounting Period; the report page's From/To is used) | Supported |
+| Four real-time subject areas, folder structure, Bank Statement Balance Detail attributes | faofc: Cash Management Subject Areas, Folders, and Attributes | Supported |
