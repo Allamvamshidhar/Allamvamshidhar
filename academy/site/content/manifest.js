@@ -72,6 +72,8 @@ window.FFA_MANIFEST = [
   'content/ar/quiz-2C.js',
   'content/ar/2d-autoaccounting.js',
   'content/ar/quiz-2D.js',
+  'content/ar/2e-receipt-setup.js',
+  'content/ar/quiz-2E.js',
   'content/ar/errors.js',
   'content/cm/errors.js',
 ];

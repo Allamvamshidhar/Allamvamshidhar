@@ -817,3 +817,13 @@ AutoAccounting (ar-2d-1, quiz-2D with 10 questions, 2 errors).
 | Predefined SLA accepts AutoAccounting; own rules overwrite | fairp: Example of Deriving...; When does AutoAccounting create subledger accounting? | Supported |
 
 Notes: Oracle's example (sample salesperson and item names) is re-based on Vision India; segment logic unchanged.
+
+## Receivables 2E
+
+Receipt sources, batch numbering and shared service model (ar-2e-1, quiz-2E with 6 questions, no new errors: the sources give no error-and-fix pairs).
+
+| Claim | Source | Status |
+|---|---|---|
+| Receipt sources only for batches; Automatic Receipts source used by processes | fairp: Where are receipt sources used? | Supported |
+| Batch Number Starts After increments | fairp: How does automatic batch numbering work? | Supported |
+| Servicing/client BUs, business functions, same ledger, supported receipt methods, cross-BU options | fairp: Create a Shared Service Model in Receivables | Supported |
