@@ -532,3 +532,25 @@ Map approved 2026-12-17 (docs/AR_TOPIC_MAP.md). Excluded by agreement: Collectio
 | Errors ar-upload-file-type, ar-upload-duplicate, ar-import-no-profile, ar-hierarchy-deactivated | pages above | Supported |
 | Example customer group in Pay Below example is generic (Oracle's example uses a fictitious corporation; name not reused) | — | Paraphrased |
 | Skipped: legacy credit card token import (vendor-specific steps; covered later in 2G payment data security if needed) | fairp: Import Legacy Customer Credit Card Data | Deferred |
+
+## Receivables 1C (transactions)
+
+| Claim | Source | Status |
+|---|---|---|
+| Completion creates payment schedules; completion requirements by class; Incomplete keeps receipt method | faofc: Requirements for Completing a Receivables Transaction | Supported |
+| Line types, unit price defaults, Amount Includes Tax | faofc: Guidelines for Entering Invoice Lines | Supported |
+| Distributions interim; posted changes create adjustments; run Revenue Recognition first for rules | faofc: Invoice Distributions | Supported |
+| No Sales Credit default and reference accounts | faofc: Create a Salesperson | Supported |
+| Automatic third-party tax registration assignment: timing, LE option, no match case | faofc: Automatic Assignment of Third-Party Tax Registration Number During Transaction Creation | Supported |
+| Conversion types, inverse rate, rate change rules for receipts vs completed invoices | faofc: How Foreign Currency Transactions Are Processed | Supported |
+| Installment updates, AR: Update Due Date, deletion limits, balance forward and bill plan limits | faofc: Guidelines for Updating Installments on Transactions; How do I create and update installments?; Why can't I update an installment on the transaction? | Supported |
+| Structured payment reference: 256 chars, permanent after print, QR template, One per Invoice, CM matching | faofc: Structured Payment References on Transactions and Receipts | Supported |
+| Completion control types, levels, combination table, exclusions, privileges, self-approval profile, rules template | faofc: Control of Transaction Completion Overview / Setup; External Control of Transaction Completion | Supported |
+| Print parameters, attachments storage and printing lookups, Portal Upload and AR_INV_DELIVERY_METHOD | faofc: Print Receivables Transactions; How You Store Printed Transactions as Attachments; How To Print Transaction Attachments; Portal Upload and Custom Delivery Methods | Supported |
+| Email delivery settings, contact rules, file name | fairp: How Transaction and Statement Delivery Using Email Works | Supported |
+| Email FAQ (adds Dunning exclusion; the main page says Collections only — both shown) | fairp: Why can't I print transactions or statements using email delivery? | Supported, minor Oracle inconsistency noted in topic |
+| B2B XML setup, XML Invoicing eligibility, failure stages, account-level only | fairp: B2B XML Invoicing in Receivables; XML Transactions in Receivables; Why can't I configure B2B XML on the profile class? | Supported |
+| UBL 2.1 opt-in, CMK methods B2B Adapter and Email, third-party for signatures; Generate and Transfer XML Transactions flow | fairp: UBL 2.1 XML Transaction Delivery for Receivables; Set Up UBL 2.1 XML Transaction Delivery | Supported |
+| Report descriptions and folders | faofc: Overview of the Transaction Register / Transaction Details Report / Invoices Posted to Suspense Report; Document Number Audit Report; Billing History Report | Supported |
+| Errors ar-cant-complete, ar-fx-rate-completed, ar-installment-locked, ar-email-not-sent, ar-xml-no-partner | pages above | Supported |
+| Not covered in depth: OAGIS 10.1 Collaboration Messaging setup steps and France UBL specifics (fairp 3) | — | Deferred; pointer only |

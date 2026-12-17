@@ -42,6 +42,8 @@ window.FFA_MANIFEST = [
   'content/ar/quiz-1A.js',
   'content/ar/1b-customers.js',
   'content/ar/quiz-1B.js',
+  'content/ar/1c-transactions.js',
+  'content/ar/quiz-1C.js',
   'content/ar/errors.js',
   'content/cm/errors.js',
 ];
