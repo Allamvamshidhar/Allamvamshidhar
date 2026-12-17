@@ -51,5 +51,7 @@ FFA.glossary.push(
   { term: 'Invoice line', def: 'Part of a Payables invoice recording goods, services, tax, freight or miscellaneous charges; created manually or by matching to a purchase order or receipt.', source: FFA.S('fappp', 'How Invoice Components Fit Together') },
   { term: 'Invoice distribution', def: 'Part of an invoice line that holds the accounting date and account combination; distributions create the accounting entries.', source: FFA.S('fappp', 'How Invoice Components Fit Together') },
   { term: 'Installment', def: 'Part of a Payables invoice with a due date, due amount, discount dates and payment method; payments are made against installments.', source: FFA.S('fappp', 'How Invoice Components Fit Together') },
+  { term: 'Supplier site', def: 'The relationship between a procurement business unit and a supplier address; holds the purchasing, receiving, invoicing and payment controls for that supplier.', source: FFA.S('oaprc', 'Supplier Sites and Supplier Site Assignments') },
+  { term: 'Site assignment', def: 'Links a supplier site to a client business unit (and bill-to BU) so that BU can create purchase orders and invoices for the site; holds default liability and prepayment distributions.', source: FFA.S('oaprc', 'Supplier Sites and Supplier Site Assignments') },
 );
 })();

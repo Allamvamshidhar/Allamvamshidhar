@@ -173,3 +173,10 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - Every statement is cited to FAPPP, FAESC or OAFRM pages, read from the 26D PDFs.
 - Not cited, and marked as such in the text: the debit/credit pattern in ap-1a-1 Accounting is general accounting ("typically… exact accounts come from your setup"). Business unit names, the INV-7781 invoice and supplier names are illustrative.
 - Role descriptions are paraphrased from the OAFRM role pages.
+
+## AP 1B — Suppliers (ap-1b-1 to 1b-5, quiz-1B, 5 errors)
+
+- Supplier pages come from OAPRC (Using Procurement). Bank accounts and the validation service come from FAIPP.
+- "Merge Suppliers" is in the OAPRC PDF (chapter Supplier Profiles, p. 65) but not in the HTML table of contents. It is cited to the public PDF.
+- No navigation paths were invented: Create Supplier, Manage Suppliers, the Sites and Site Assignments subtabs, Autocreate Assignments, Purge Supplier Interface Records, Inactivate Suppliers and Configure Procurement Business Function are all taken from the pages cited.
+- Errors library started (FFA.errors.ap) with 5 doc-backed entries: no site assignment, international payment flag, blank View Invoice, no BU data access, prospective supplier.
