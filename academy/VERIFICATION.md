@@ -128,3 +128,32 @@ _Phase (e) will record 20 random facts checked against their sources._
 - Opt-in expirations come from optincurrent.html and the 26D Opt In page. The local copy of whatsnew/optin.html was stale (it stops at 24C) and was not used.
 - Skipped because they need sign-in: Cloud Customer Connect forums, where Oracle says future expirations are announced.
 - The 5 quiz questions were checked against the same pages as the topic.
+
+## Self-check: 20 random facts (phase e)
+
+Picked by a seeded random script: 20 topics, one cited sentence each. Each was checked against the live 26D page it cites.
+
+| # | Topic | Claim | Result |
+|---|---|---|---|
+| 1 | gl-2e-2 | CTA can change only after deleting translated balances | ✓ |
+| 2 | gl-1d-6 | IC accounted amounts differ when rates differ | ✓ |
+| 3 | gl-1d-1 | Multitier IC covers loans and fund transfers | ✓ (page example is a working-capital loan routed through a clearing org) |
+| 4 | gl-2f-6 | User-level profile values override site level | ✓ |
+| 5 | gl-2e-8 | Saving a ledger set runs Create Ledger Set | ✓ |
+| 6 | gl-1c-7 | Balance sheet FX position and counter-position must differ | ✓ |
+| 7 | gl-1h-1 | Cube accounting period = years, quarters, periods from the calendar | ✓ |
+| 8 | gl-1e-3 | Funds Reserve from Manage Revisions updates Budgetary Control and GL | ✓ |
+| 9 | gl-1c-13 | Run Extract refreshes the AP/AR reconciliation infolets | ✓ |
+| 10 | gl-1d-8 | Up to two clearing organizations on a route | ✓ |
+| 11 | gl-1b-2 | "Post does save, complete and post in one step" | ✗ Not stated on the cited page or anywhere in the guide. **Fixed:** reworded in two places to what the page says (a journal posts once saved, completed and approved if needed), and the Post button is now cited to Automatic or Manual Journal Posting. |
+| 12 | gl-2c-2 | Wrong account type misstates statements and year-end handling | ✓ |
+| 13 | gl-1g-3 | XLA_OVERRIDE_SUBLEDGER_JOURNAL_ENTRY_PRIV needed to correct accounts | ✓ |
+| 14 | gl-2e-1 | One primary ledger, BSV per legal entity | ✓ |
+| 15 | gl-2e-5 | Replicate Journals… Target Ledger blank = all enabled secondaries | ✓ |
+| 16 | gl-2e-3 | Extra BSVs go directly to the ledger for adjustments | ✓ |
+| 17 | gl-1c-11 | Reconciliation exceptions: incomplete accounting, mismatched amounts, manual journals, other sources | ✓ |
+| 18 | gl-1f-2 | Annual budget calendar gives no monthly balances | ✓ |
+| 19 | gl-1b-13 | Journals work area plus Create Allocation Rules access | ✓ |
+| 20 | gl-2h-3 | FAA maintains financial setup, rules and access | ✓ |
+
+Result: 19 of 20 confirmed. The one failure was fixed; the same wording elsewhere was searched for and none remains.

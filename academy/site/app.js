@@ -60,6 +60,8 @@ function modStats(m) {
   const w = written(m), d = w.filter(t => P.done[t.id]).length;
   return { total: topicRefs(m).length, written: w.length, done: d, pct: w.length ? Math.round(d / w.length * 100) : 0 };
 }
+// Q&A bank = hand-written Q&A plus every section-quiz question of the module, tagged by section.
+const bank = m => [...(F.qa[m.id] || []), ...Object.entries(F.quizzes).filter(([k]) => k.startsWith(m.id + '/')).flatMap(([k, v]) => v.map(q => ({ ...q, tags: [...(q.tags || []), 'quiz ' + k.slice(m.id.length + 1)] })))];
 const allQuestions = () => [...Object.values(F.quizzes).flat(), ...Object.values(F.qa).flat()];
 const termIndex = () => Object.fromEntries(F.glossary.map(g => [slug(g.term), g]));
 
@@ -86,7 +88,7 @@ function renderSide(route) {
       const secs = m.sections.filter(s => s.path === pid);
       if (pid === 'qa') {
         h += `<h5>${plabel}</h5><ul>`;
-        if (F.qa[m.id]) h += `<li><a href="#qa--${m.id}" class="${cur === 'qa/' + m.id ? 'on' : ''}">Q&amp;A bank (${F.qa[m.id].length})</a></li><li><a href="#cards--${m.id}" class="${cur === 'cards/' + m.id ? 'on' : ''}">Flashcards</a></li>`;
+        if (F.qa[m.id]) h += `<li><a href="#qa--${m.id}" class="${cur === 'qa/' + m.id ? 'on' : ''}">Q&amp;A bank (${bank(m).length})</a></li><li><a href="#cards--${m.id}" class="${cur === 'cards/' + m.id ? 'on' : ''}">Flashcards</a></li>`;
         if (F.errors[m.id]) h += `<li><a href="#errors--${m.id}" class="${cur === 'errors/' + m.id ? 'on' : ''}">Errors and solutions (${F.errors[m.id].length})</a></li>`;
         h += '</ul>';
       }
@@ -209,7 +211,7 @@ function quizPage(title, crumb, qs, key) {
 }
 
 function qaPage(m) {
-  const qs = F.qa[m.id] || [];
+  const qs = bank(m);
   const tags = [...new Set(qs.flatMap(q => q.tags || []))].sort();
   let h = `<div class="crumb"><a href="#m--${m.id}">${esc(m.title)}</a></div><h1>${esc(m.title)}: Q&amp;A bank</h1><p class="lede">Easy-to-miss rules, support scenarios and interview questions. Open a question to see the answer. <a href="#cards--${m.id}">Flashcard mode →</a></p>
     <input class="filter" id="qaf" type="search" placeholder="Filter questions…"><div class="bar"><select id="qat" class="btn"><option value="">All tags</option>${tags.map(t => `<option>${esc(t)}</option>`).join('')}</select><span id="qac" style="color:var(--muted);font-size:14px"></span></div><div id="qal"></div>`;
@@ -225,7 +227,7 @@ function qaPage(m) {
 }
 
 function cardsPage(m) {
-  const qs = (F.qa[m.id] || []).slice();
+  const qs = bank(m);
   if (!qs.length) return `<h1>Flashcards</h1><div class="status info">No questions yet.</div>`;
   let i = 0, flipped = false;
   const h = `<div class="crumb"><a href="#m--${m.id}">${esc(m.title)}</a></div><h1>${esc(m.title)}: Flashcards</h1><p class="lede">Tap the card to flip it. "Missed it" adds the card to Revise weak areas.</p>

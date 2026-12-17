@@ -15,7 +15,7 @@ Every content file pushes into one registry, `window.FFA`:
 | `content/<module>/module.js` | the module and its full topic map | `FFA.modules.push({...})` |
 | `content/<module>/<section>-<name>.js` | topics of one section | `FFA.topics['<topic id>'] = {...}` |
 | `content/<module>/quiz-<section id>.js` | that section's quiz | `FFA.quizzes['<module>/<section id>'] = [Question]` |
-| `content/<module>/qa.js` | module Q&A bank (also used for flashcards) | `FFA.qa['<module>'] = [Question]` |
+| `content/<module>/qa.js` | hand-written Q&A; the Q&A bank and flashcards show these plus every section-quiz question of the module, tagged `quiz <section>` | `FFA.qa['<module>'] = [Question]` |
 | `content/<module>/errors.js` | Errors and solutions library | `FFA.errors['<module>'] = [ErrorEntry]` |
 
 **Adding a module** = create `content/<module>/`, write the files above, and add them to `manifest.js`. No change to `app.js` or `index.html`.

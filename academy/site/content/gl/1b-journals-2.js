@@ -6,6 +6,7 @@ const LI = (t, u) => ({ label: 'Implementing General Ledger 26D › ' + t, url: 
 const SRC = {
   capture: L('Journal Capture Options', 'journal-capture-options.html#s20026797'),
   over: L('Overview of Journal Entry and Actions', 'overview-of-journal-entry-and-actions.html#s20026789'),
+  manpost: L('Automatic or Manual Journal Posting', 'automatic-or-manual-journal-posting.html#s20026792'),
   comp: L('Journal Entry Components', 'journal-entry-components.html#s20026806'),
   fx: L('Enter Foreign Currency Journals', 'enter-foreign-currency-journals.html#s20027269'),
   chcur: L('What happens if I change the currency on a journal entry?', 'what-happens-if-i-change-the-currency-on-a-journal-entry.html#s20027221'),
@@ -37,7 +38,7 @@ function topic(keys, t) {
   const o = t(c); o.release = '26D'; o.sources = keys.map(k => SRC[k]); return o;
 }
 
-FFA.topics['gl-1b-2'] = topic(['capture', 'over', 'comp', 'copy', 'chcur'], c => ({
+FFA.topics['gl-1b-2'] = topic(['capture', 'over', 'comp', 'copy', 'chcur', 'manpost'], c => ({
   learn: `<ul><li>When a manual journal is the right tool, and when it isn't.</li><li>How to fill the Create Journal page: batch, journal and lines.</li><li>The difference between Save, Complete and Post.</li><li>How to copy a journal instead of retyping it.</li></ul>`,
   concept: `
     <p><b>The accounting idea.</b> Most entries reach the ledger automatically from subledgers. A person types an entry only for things no system produced: fixing a mistake, moving a balance to the right account, or accruing something unusual.</p>
@@ -50,7 +51,7 @@ FFA.topics['gl-1b-2'] = topic(['capture', 'over', 'comp', 'copy', 'chcur'], c =>
       <li><b>Batch</b>: name (optional; Fusion names it if blank), description, accounting period${c('comp')}.</li>
       <li><b>Journal</b>: [[Ledger|ledger]], journal name, accounting date, [[Journal category|category]] and currency. Source defaults to Manual. Description and [[Control total|control total]] are optional${c('comp')}.</li>
       <li><b>Lines</b>: one account and one amount per line, debits equal to credits${c('comp')}. You can view the combined description of the whole account combination on every line while you enter${c('over')}.</li>
-      <li><b>Save</b> (creates it, Incomplete), <b>Complete</b> (submits it for posting), or <b>Post</b> (saves, completes and posts in one click)${c('over')}.</li></ol>
+      <li><b>Save</b> (creates it, Incomplete), <b>Complete</b> (submits it for posting)${c('over')}, or click <b>Post</b> on the journal page during creation or later${c('manpost')}.</li></ol>
     <h3>Copy instead of retyping</h3>
     <p>Open a journal from Manage Journals and choose <b>Copy</b> in the Batch Actions menu. The whole batch is copied. Delete journals you don't need, change the batch name, period and accounting date, then save. The copy is an unposted batch with source <b>AutoCopy</b> instead of Manual${c('copy')}.</p>`,
   accounting: `
@@ -76,7 +77,7 @@ FFA.topics['gl-1b-2'] = topic(['capture', 'over', 'comp', 'copy', 'chcur'], c =>
     <tr><td>Monthly rent accrual, same every month</td><td>No: recurring journal or spreadsheet template${c('capture')}</td></tr>
     <tr><td>Thousands of lines from a payroll system</td><td>No: import${c('capture')}</td></tr></table>`,
   gotchas: `<ul>
-    <li><b>Post</b> on the page does save, complete and post in one step${c('over')}. Use Save if someone must review first.</li>
+    <li>A journal is available for posting only once it's saved, completed and, if needed, approved${c('over')}. Use Save if someone must review first.</li>
     <li>Currency can be changed only on an unposted journal${c('chcur')}.</li>
     <li>A copied batch has source AutoCopy, so source-based rules (approval, reversal criteria) treat it differently from Manual${c('copy')}. ⚠ Unverified — field knowledge: check your approval rules include AutoCopy.</li>
     <li>Posted journals can't be changed: reverse or enter a correcting journal${c('over')}.</li></ul>`,

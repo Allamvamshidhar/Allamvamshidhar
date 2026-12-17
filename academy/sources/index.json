@@ -34,9 +34,110 @@
   "OEFBF": {
    "title": "File-Based Data Import (FBDI) for Financials",
    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oefbf/index.html"
+  },
+  "FAESC": {
+   "title": "Understanding Enterprise Structures",
+   "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faesc/index.html"
+  },
+  "OAFSM": {
+   "title": "Using Functional Setup Manager",
+   "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/index.html"
   }
  },
  "topics": {
+  "gl-1a-2": [
+   {
+    "book": "FAUGL",
+    "section": "Example of an Accounting Cycle",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-an-accounting-cycle.html#s20029725"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Ledgers and Subledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-and-subledgers.html#s20027934"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-prevent-a-general-ledger-period-from-closing-when-open.html#s20072027"
+   }
+  ],
+  "gl-1a-3": [
+   {
+    "book": "FAIGL",
+    "section": "Ledgers and Subledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-and-subledgers.html#s20027934"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Primary Ledgers, Secondary Ledgers, and Reporting Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/primary-ledgers-secondary-ledgers-and-reporting-currencies.html#s20031971"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Ledgers, Legal Entities, Balancing Segments, and Business Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-legal-entities-balancing-segments-and-business-units.html#s20027872"
+   }
+  ],
+  "gl-1a-4": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Enterprise Structures",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview.html#s20029802"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Ledgers, Legal Entities, Balancing Segments, and Business Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-legal-entities-balancing-segments-and-business-units.html#s20027872"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Primary Ledgers, Secondary Ledgers, and Reporting Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/primary-ledgers-secondary-ledgers-and-reporting-currencies.html#s20031971"
+   }
+  ],
+  "gl-1a-5": [
+   {
+    "book": "FAIGL",
+    "section": "Ledgers, Legal Entities, Balancing Segments, and Business Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-legal-entities-balancing-segments-and-business-units.html#s20027872"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Ledgers and Subledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-and-subledgers.html#s20027934"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Chart of Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts.html#s20027886"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Chart of Accounts Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts-components.html#s20030163"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Accounting Calendar Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/accounting-calendar-options.html#s20030088"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Defining Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-defining-currencies.html#s20033496"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-charts-of-accounts-ledgers-legal-entities-and-business-units.html#s20035557"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Thick Versus Thin General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/thick-versus-thin-general-ledger.html#s20030207"
+   }
+  ],
   "gl-1b-1": [
    {
     "book": "FAUGL",
@@ -62,6 +163,2878 @@
     "book": "FAUGL",
     "section": "Statuses for Unposted Journal Batches",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/statuses-for-unposted-journal-batches.html#s20034182"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Can I edit a journal that's approved and not yet posted?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/can-i-edit-a-journal-that-s-approved-and-not-yet-posted.html#s20073807"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Why didn't my journal batch post?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-didn-t-my-journal-batch-post.html#s20026794"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Journal Batch Summary Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-batch-summary-report.html#s20031047"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What's the maximum number of journal lines that can be exported?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-maximum-number-of-journal-lines-that-can-be-exported.html#s20035993"
+   }
+  ],
+  "gl-1b-2": [
+   {
+    "book": "FAUGL",
+    "section": "Journal Capture Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-capture-options.html#s20026797"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Journal Entry and Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-entry-and-actions.html#s20026789"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Journal Entry Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-entry-components.html#s20026806"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I copy a journal entry?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-copy-a-journal-entry.html#s20027223"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What happens if I change the currency on a journal entry?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-change-the-currency-on-a-journal-entry.html#s20027221"
+   }
+  ],
+  "gl-1b-3": [
+   {
+    "book": "FAUGL",
+    "section": "Enter Foreign Currency Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/enter-foreign-currency-journals.html#s20027269"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What happens if I change the currency on a journal entry?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-change-the-currency-on-a-journal-entry.html#s20027221"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Guidelines for Creating Conversion Rate Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-creating-conversion-rate-types.html#s20030273"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Examples of Using Conversion Rate Types in a Journal",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-using-conversion-rate-types-in-a-journal.html#s20030654"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How You Require Manual Journals Balance by Entered Currency",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-require-manual-journals-balance-by-entered-currency.html#s20076394"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How You Limit a Journal to a Single Currency",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-limit-a-journal-to-a-single-currency.html#s20076422"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I add the Inverse Conversion Rate field to the Journal pages?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-add-the-inverse-conversion-rate-field-to-the-journal.html#s20029323"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Error Codes for Journal Import",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/error-codes-for-journal-import.html#s20051243"
+   }
+  ],
+  "gl-1b-4": [
+   {
+    "book": "FAUGL",
+    "section": "Example of Statistical Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-statistical-journal-entry.html#s20026808"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Journal Entry Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-entry-components.html#s20026806"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Error Codes for Journal Import",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/error-codes-for-journal-import.html#s20051243"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   }
+  ],
+  "gl-1b-5": [
+   {
+    "book": "FAUGL",
+    "section": "Financial Descriptive Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/financial-descriptive-flexfields.html#s20034968"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How You Search for Journal Descriptive Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-search-for-journal-descriptive-flexfields.html#s20035103"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Journal Attachments Audit",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-attachments-audit.html#u30246800"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Attachment URLs in Journal Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/attachment-urls-in-journal-spreadsheet.html#u30243336"
+   }
+  ],
+  "gl-1b-6": [
+   {
+    "book": "FAUGL",
+    "section": "How You Create Journals in Workbooks",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-create-journals-in-workbooks.html#s20065194"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Configure Import Submission Options for Journal Creation Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/configure-import-submission-options-for-journal-creation.html#s20081708"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Examples of Balancing Validations in Journal Workbook Upload",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-balancing-validations-in-journal-workbook-upload.html#s20048474"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Group ID in Journal Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/group-id-in-journal-spreadsheet.html#u30227820"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Attachment URLs in Journal Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/attachment-urls-in-journal-spreadsheet.html#u30243336"
+   }
+  ],
+  "gl-1b-7": [
+   {
+    "book": "FAUGL",
+    "section": "How Journals Are Imported",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journals-are-imported.html#s20028345"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Journal Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journal-import-data-is-processed.html#s20064369"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Error Codes for Journal Import",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/error-codes-for-journal-import.html#s20051243"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I prevent edits to journal entries created from journal import?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-prevent-edits-to-journal-entries-created-from-journal.html#s20026786"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What happens if I use suspense posting or other options to post an unbalanced journal entry?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-use-suspense-posting-or-other-options-to-post.html#s20029025"
+   }
+  ],
+  "gl-1b-8": [
+   {
+    "book": "FAUGL",
+    "section": "Considerations for Defining Journal Approval Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/considerations-for-defining-journal-approval-rules.html#s20030743"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Workflow Rule Templates for Journal Approval",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/workflow-rule-templates-for-journal-approval.html#s20066712"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Predefined Journal Approval Participants and Attributes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/predefined-journal-approval-participants-and-attributes.html#s20055521"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Can I edit a journal that's approved and not yet posted?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/can-i-edit-a-journal-that-s-approved-and-not-yet-posted.html#s20073807"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Journal Entry and Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-entry-and-actions.html#s20026789"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I run the AutoPost process?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-run-the-autopost-process.html#s20026787"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Create an AutoPost Criteria Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-autopost-criteria-set.html#s20026799"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I identify errors that occurred during the AutoPost process?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-identify-errors-that-occurred-during-the-autopost.html#s20026785"
+   }
+  ],
+  "gl-1b-9": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Journal Posting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-posting.html#s20026790"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Automatic or Manual Journal Posting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/automatic-or-manual-journal-posting.html#s20026792"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Create an AutoPost Criteria Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-autopost-criteria-set.html#s20026799"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Examples of Manually Running the AutoPost Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-manually-running-the-autopost-process.html#s20026791"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I run the AutoPost process?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-run-the-autopost-process.html#s20026787"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I confirm that my journal entries were automatically posted?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-confirm-that-my-journal-entries-were-automatically.html#s20027238"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Why didn't the AutoPost process post journal batches as expected?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-didn-t-the-autopost-process-post-journal-batches-as-expected.html#s20027237"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I identify errors that occurred during the AutoPost process?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-identify-errors-that-occurred-during-the-autopost.html#s20026785"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Why didn't my journal batch post?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-didn-t-my-journal-batch-post.html#s20026794"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What happens if I use suspense posting or other options to post an unbalanced journal entry?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-use-suspense-posting-or-other-options-to-post.html#s20029025"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What's the difference between incomplete and unposted batch statuses?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-difference-between-incomplete-and-unposted-batch.html#s20029022"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   }
+  ],
+  "gl-1b-10": [
+   {
+    "book": "FAUGL",
+    "section": "Journal Reversals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-reversals.html#s20067786"
+   },
+   {
+    "book": "FAUGL",
+    "section": "When does a journal become reversible?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-does-a-journal-become-reversible.html#s20068489"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Journal Posting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-posting.html#s20026790"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   }
+  ],
+  "gl-1b-11": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Journal Entry and Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-entry-and-actions.html#s20026789"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Can I edit a journal that's approved and not yet posted?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/can-i-edit-a-journal-that-s-approved-and-not-yet-posted.html#s20073807"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Journal Posting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-posting.html#s20026790"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I copy a journal entry?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-copy-a-journal-entry.html#s20027223"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What happens if I change the currency on a journal entry?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-change-the-currency-on-a-journal-entry.html#s20027221"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I prevent edits to journal entries created from journal import?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-prevent-edits-to-journal-entries-created-from-journal.html#s20026786"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What's the difference between incomplete and unposted batch statuses?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-difference-between-incomplete-and-unposted-batch.html#s20029022"
+   }
+  ],
+  "gl-1b-12": [
+   {
+    "book": "FAUGL",
+    "section": "How Journals Are Copied from Primary to Secondary Ledgers When Accounting Calendars Are Different",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journals-are-copied-from-primary-to-secondary-ledgers-when.html#s20079042"
+   }
+  ],
+  "gl-1b-13": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Recurring Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-recurring-journals.html#s20035602"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Types of Recurring Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/types-of-recurring-journals.html#s20035603"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Create Recurring Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-recurring-journals.html#s20042844"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Schedule Recurring Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/schedule-recurring-journals.html#s20043120"
+   }
+  ],
+  "gl-1b-14": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Allocations and Periodic Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-allocations-and-periodic-entries.html#s20029924"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Calculation Manager",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-calculation-manager.html#s20033476"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Allocation Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/allocation-security.html#s20033479"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Allocations Are Audited",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-allocations-are-audited.html#u30236750"
+   }
+  ],
+  "gl-1b-15": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Allocation Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-allocation-rules.html#s20036063"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Create an Allocation Rule with an Allocation Component",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-allocation-rule-with-an-allocation-component.html#s20044970"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Create an Allocation Rule with a Formula Component",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-allocation-rule-with-a-formula-component.html#s20044755"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Create Recurring Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-recurring-journals.html#s20042844"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Generate Allocations and Periodic Entries Manually",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/generate-allocations-and-periodic-entries-manually.html#s20030740"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Date Effective Allocation Rules and Rule Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/date-effective-allocation-rules-and-rule-sets.html#s20070367"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Considerations for Defining Journal Approval Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/considerations-for-defining-journal-approval-rules.html#s20030743"
+   }
+  ],
+  "gl-1b-16": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Allocation Rule Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-allocation-rule-sets.html#s20036064"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Calculation Manager",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-calculation-manager.html#s20033476"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Allocation Variables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-allocation-variables.html#s20043653"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Create Recurring Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-recurring-journals.html#s20042844"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Schedule Recurring Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/schedule-recurring-journals.html#s20043120"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Date Effective Allocation Rules and Rule Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/date-effective-allocation-rules-and-rule-sets.html#s20070367"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Cross-Ledger Allocations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/cross-ledger-allocations.html#s20043069"
+   }
+  ],
+  "gl-1b-17": [
+   {
+    "book": "FAUPS",
+    "section": "Overview of Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budgetary-control-and-encumbrance-accounting.html#s20080759"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Difference between Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/difference-between-budgetary-control-and-encumbrance-accounting.html#s20080766"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Deciding Between Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/deciding-between-budgetary-control-and-encumbrance-accounting.html#s20080769"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Enable Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-encumbrance-accounting.html#s20051429"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Error Codes for Journal Import",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/error-codes-for-journal-import.html#s20051243"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How You Create Journals in Workbooks",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-create-journals-in-workbooks.html#s20065194"
+   },
+   {
+    "book": "FAUGL",
+    "section": "When does a journal become reversible?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-does-a-journal-become-reversible.html#s20068489"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Journals Are Imported",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journals-are-imported.html#s20028345"
+   }
+  ],
+  "gl-1c-1": [
+   {
+    "book": "FAUGL",
+    "section": "Journal Entry Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/journal-entry-components.html#s20026806"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Journal Posting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-journal-posting.html#s20026790"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How General Ledger Account Balances Are Translated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-general-ledger-account-balances-are-translated.html#s20062598"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Validating Accounting Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-data-archive-and-purge.html#u30248006"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-prevent-a-general-ledger-period-from-closing-when-open.html#s20072027"
+   }
+  ],
+  "gl-1c-2": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Opening First Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-opening-first-period.html#s20032679"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Opening a Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/opening-a-period.html#s20075077"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-prevent-a-general-ledger-period-from-closing-when-open.html#s20072027"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Optimized Maintenance for Account Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-optimized-maintenance-for-account-balances.html#u30265669"
+   }
+  ],
+  "gl-1c-3": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Close Monitor",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-close-monitor.html#s20035013"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Period Close Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/period-close-components.html#s20032678"
+   },
+   {
+    "book": "FAUGL",
+    "section": "General Accounting Dashboard",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-accounting-dashboard.html#s20054071"
+   }
+  ],
+  "gl-1c-4": [
+   {
+    "book": "FAIGL",
+    "section": "Guidelines for Creating Conversion Rate Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-creating-conversion-rate-types.html#s20030273"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Enter Daily Rates Using the Daily Rates Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/enter-daily-rates-using-the-daily-rates-spreadsheet.html#s20034193"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Update Currency Rates",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/update-currency-rates.html#s20034196"
+   },
+   {
+    "book": "FAUGL",
+    "section": "When do I use historical rates?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-do-i-use-historical-rates.html#s20044249"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Period Close Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/period-close-components.html#s20032678"
+   }
+  ],
+  "gl-1c-5": [
+   {
+    "book": "FAUGL",
+    "section": "Revaluation Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/revaluation-process.html#s20030873"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Revaluation Unrealized Gains or Losses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-revaluation-unrealized-gains-or-losses.html#s20029880"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Revaluation Tracking by Multiple Segments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-revaluation-tracking-by-multiple-segments.html#s20068601"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Period Close Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/period-close-components.html#s20032678"
+   }
+  ],
+  "gl-1c-6": [
+   {
+    "book": "FAUGL",
+    "section": "Translation and Reporting Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/translation-and-reporting-currencies.html#s20043961"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How General Ledger Account Balances Are Translated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-general-ledger-account-balances-are-translated.html#s20062598"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Translated Balances Are Deleted",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-translated-balances-are-deleted.html#s20062605"
+   }
+  ],
+  "gl-1c-7": [
+   {
+    "book": "FAUGL",
+    "section": "Set Up FX Transfer and FX Revaluation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-up-fx-transfer-and-fx-revaluation.html#u30250888"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Example of Income Statement Account Balance Transfer to FX Position Accounts and Revaluation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-income-statement-account-balance-transfer-to-fx-position-accounts-and-revaluation.html#u30250890"
+   }
+  ],
+  "gl-1c-8": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Consolidation Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-consolidation-methods.html#s20035627"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Reporting Only or Balance Transfer Consolidation Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/reporting-only-or-balance-transfer-consolidation-methods.html#s20036030"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Example of Reporting Only Consolidation Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-reporting-only-consolidation-method.html#s20035629"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Example of Balance Transfer Consolidation Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-balance-transfer-consolidation-method.html#s20035700"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Examples of Elimination Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-elimination-entries.html#s20035839"
+   }
+  ],
+  "gl-1c-9": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Closing Journals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-closing-journals.html#s20044514"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Closing Journals for Balance Sheet Accounts Are Created",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-closing-journals-for-balance-sheet-accounts-are-created.html#s20044544"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Closing Journals for Income Statement Accounts Are Created",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-closing-journals-for-income-statement-accounts-are-created.html#s20044574"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Opening a Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/opening-a-period.html#s20075077"
+   }
+  ],
+  "gl-1c-10": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Clearing Accounts Reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-clearing-accounts-reconciliation.html#s20060374"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Set Up Clearing Accounts Reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-up-clearing-accounts-reconciliation.html#s20060424"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Reconciliation Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/reconciliation-types.html#s20060427"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Clearing Accounts Are Reconciled Automatically",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-clearing-accounts-are-reconciled-automatically.html#s20060445"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What's the difference between reconciling clearing accounts manually and automatically?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-difference-between-reconciling-clearing-accounts.html#s20060493"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Clearing Accounts Reconciliation Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/clearing-accounts-reconciliation-reports.html#s20060488"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   }
+  ],
+  "gl-1c-11": [
+   {
+    "book": "FAUGL",
+    "section": "Account Reconciliation and Subledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/account-reconciliation-and-subledgers.html#s20030857"
+   },
+   {
+    "book": "FAUGL",
+    "section": "General Ledger Reconciliation Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-reconciliation-reports.html#s20049425"
+   },
+   {
+    "book": "FAUGL",
+    "section": "General Accounting Infolets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-accounting-infolets.html#s20051390"
+   }
+  ],
+  "gl-1c-12": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Optimized Maintenance for Account Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-optimized-maintenance-for-account-balances.html#u30265669"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Considerations for Optimized Maintenance for Account Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/considerations-for-optimized-maintenance-for-account-balances.html#u30265671"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Opening a Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/opening-a-period.html#s20075077"
+   }
+  ],
+  "gl-1c-13": [
+   {
+    "book": "FAUGL",
+    "section": "General Accounting Dashboard",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-accounting-dashboard.html#s20054071"
+   },
+   {
+    "book": "FAUGL",
+    "section": "General Accounting Infolets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-accounting-infolets.html#s20051390"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Account Groups",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/account-groups.html#s20051796"
+   }
+  ],
+  "gl-1d-1": [
+   {
+    "book": "FAUGL",
+    "section": "Intercompany Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-transactions.html#u30249810"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Example of Generating Intercompany Receivables and Intercompany Payables Accounts for Manual Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-generating-intercompany-receivables-and-intercompany.html#s20034037"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Examples of Elimination Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-elimination-entries.html#s20035839"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Balancing Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-balancing-rules.html#s20032116"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Intercompany Agreement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-agreement.html#u30249808"
+   }
+  ],
+  "gl-1d-2": [
+   {
+    "book": "FAUGL",
+    "section": "Manage Intercompany Outbound Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/manage-intercompany-outbound-transactions.html#u30010733"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Manage Intercompany Inbound Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/manage-intercompany-inbound-transactions.html#u30010734"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Withdraw Intercompany Outbound Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/withdraw-intercompany-outbound-transactions.html#s20034679"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I resubmit rejected intercompany transactions?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-resubmit-rejected-intercompany-transactions.html#s20051896"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-prevent-a-general-ledger-period-from-closing-when-open.html#s20072027"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany System Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-system-options.html#s20034011"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Transaction Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-transaction-types.html#s20050745"
+   },
+   {
+    "book": "FAUGL",
+    "section": "General Accounting Dashboard",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-accounting-dashboard.html#s20054071"
+   }
+  ],
+  "gl-1d-3": [
+   {
+    "book": "FAUGL",
+    "section": "Import Intercompany Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/import-intercompany-transactions.html#s20035018"
+   }
+  ],
+  "gl-1d-4": [
+   {
+    "book": "FAUGL",
+    "section": "Import Intercompany Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/import-intercompany-transactions.html#s20035018"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Transaction Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-transaction-types.html#s20050745"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Example of Setting Up Transaction Account Definition for Intercompany",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-setting-up-transaction-account-definition-for.html#s20064439"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Example of Setting Up TAD Using Receivables Transaction Type for Creation of Credit Memo or Invoice for Intercompany",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-setting-up-tad-using-receivables-transaction-type-for-creation-of-credit-memo-or-invoice-for-intercompany.html#u30010735"
+   }
+  ],
+  "gl-1d-5": [
+   {
+    "book": "FAUGL",
+    "section": "Withdraw Intercompany Outbound Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/withdraw-intercompany-outbound-transactions.html#s20034679"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Intercompany Reversals and Credit Memo Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-reversals-and-credit-memo-processing.html#u30267585"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How can I resubmit rejected intercompany transactions?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-resubmit-rejected-intercompany-transactions.html#s20051896"
+   }
+  ],
+  "gl-1d-6": [
+   {
+    "book": "FAUGL",
+    "section": "Intercompany Reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-reconciliation.html#s20032130"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Prepare Intercompany Reconciliation Reporting Information",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/prepare-intercompany-reconciliation-reporting-information.html#s20032231"
+   },
+   {
+    "book": "FAUGL",
+    "section": "General Accounting Dashboard",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-accounting-dashboard.html#s20054071"
+   }
+  ],
+  "gl-1d-7": [
+   {
+    "book": "FAUGL",
+    "section": "Cross-Ledger Allocations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/cross-ledger-allocations.html#s20043069"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Examples of Cross-Ledger Allocations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-cross-ledger-allocations.html#s20043103"
+   }
+  ],
+  "gl-1d-8": [
+   {
+    "book": "FAUGL",
+    "section": "Intercompany Agreement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-agreement.html#u30249808"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Create an Intercompany Transfer Authorization",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/create-an-intercompany-transfer-authorization.html#u30249881"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Multitier Intercompany Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/multitier-intercompany-transactions.html#u30249821"
+   }
+  ],
+  "gl-1e-1": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Budget Uploads",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-budget-uploads.html#s20034857"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Import Budget Data from a Flat File",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/import-budget-data-from-a-flat-file.html#s20034684"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How General Ledger Budget Balance Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-general-ledger-budget-balance-import-data-is-processed.html#s20064332"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Import Budget Data from a Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/import-budget-data-from-a-spreadsheet.html#s20034860"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Correct Budget Import Errors Using a Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/correct-budget-import-errors-using-a-spreadsheet.html#s20034948"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How You Change Budget Amounts to Zero",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-change-budget-amounts-to-zero.html#u30227559"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for GL Balance Cube Dimension Values That Are Customer-Specific",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-gl-balance-cube-dimension-values-that-are.html#s20034821"
+   }
+  ],
+  "gl-1e-2": [
+   {
+    "book": "FAUGL",
+    "section": "How You Inquire on Detail Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-inquire-on-detail-balances.html#s20035121"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Budget Uploads",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-budget-uploads.html#s20034857"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Dimensions for Standard Balance Cubes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/dimensions-for-standard-balance-cubes.html#s20034802"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for GL Balance Cube Dimension Values That Are Customer-Specific",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-gl-balance-cube-dimension-values-that-are.html#s20034821"
+   }
+  ],
+  "gl-1e-3": [
+   {
+    "book": "FAUPS",
+    "section": "Loading Budget from EPM to Cloud Financials",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/loading-budget-from-epm-to-cloud-financials.html#s20080879"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Load Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/load-budgets.html#s20065799"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budget Scenario",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-scenario.html#s20080910"
+   }
+  ],
+  "gl-1f-1": [
+   {
+    "book": "FAUPS",
+    "section": "Overview of Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budgetary-control-and-encumbrance-accounting.html#s20080759"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Difference between Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/difference-between-budgetary-control-and-encumbrance-accounting.html#s20080766"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Implementation Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/implementation-options.html#s20080768"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Deciding Between Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/deciding-between-budgetary-control-and-encumbrance-accounting.html#s20080769"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Enabling Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enabling-budgetary-control-and-encumbrance-accounting.html#s20080771"
+   }
+  ],
+  "gl-1f-2": [
+   {
+    "book": "FAUPS",
+    "section": "Control Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budgets.html#s20052265"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Control Budget Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budget-options.html#s20051651"
+   },
+   {
+    "book": "FAUPS",
+    "section": "How You Determine Applicable Control Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/how-you-determine-applicable-control-budgets.html#s20051564"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Enable Budgetary Control",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-budgetary-control.html#s20051428"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Overview of Enterprise Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-enterprise-options.html#s20077392"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Additional Budgetary Control Liquidation Validation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/additional-budgetary-control-liquidation-validation.html#s20075881"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Change Budgetary Control Validations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/change-budgetary-control-validations.html#s20051647"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budget Period Status Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-period-status-options.html#u30239941"
+   }
+  ],
+  "gl-1f-3": [
+   {
+    "book": "FAUPS",
+    "section": "Load Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/load-budgets.html#s20065799"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Import Budget Data from a Flat File for Budgetary Control",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/import-budget-data-from-a-flat-file-for-budgetary-control.html#s20073723"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Import Budget Data for Budgetary Control and General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/import-budget-data-for-budgetary-control-and-general-ledger.html#s20077407"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Import Budget Data from a Spreadsheet for Budgetary Control",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/import-budget-data-from-a-spreadsheet-for-budgetary-control.html#s20072232"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budget Transfer",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-transfer.html#s20077412"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budget Import Results Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-import-results-report.html#s20049428"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Automated Funding of Expense Budgets from Revenue",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/automated-funding-of-expense-budgets-from-revenue.html#u30251509"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Create Budget Entry from Revenue Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/create-budget-entry-from-revenue-process.html#u30251510"
+   }
+  ],
+  "gl-1f-4": [
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Implementation: Vision City",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/case-study-for-budgetary-control-implementation.html#u30229148"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Results",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-results.html#s20044693"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Validation Failures and Corrective Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-validation-failures-and-corrective-actions.html#u30239176"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Control Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budgets.html#s20052265"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Clear Budgetary Control Funds Check or Failures Requests",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/clear-budgetary-control-funds-check-or-failures-requests.html#s20077470"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Change Budgetary Control Validations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/change-budgetary-control-validations.html#s20051647"
+   }
+  ],
+  "gl-1f-5": [
+   {
+    "book": "FAUPS",
+    "section": "Revenue and Cash Controls",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/revenue-and-cash-controls.html#u30230949"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Accounts in Journals Subject to Cash Controls",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/revenue-and-cash-controls.html#u30230950"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Control Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budgets.html#s20052265"
+   }
+  ],
+  "gl-1f-6": [
+   {
+    "book": "FAUPS",
+    "section": "Overview of Budgetary Control Inquiry and Reporting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budgetary-control-inquiry-and-reporting.html#u30216933"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budget Monitor",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-monitor.html#u30216934"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Review Budgetary Control Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/review-budgetary-control-balances.html#u30216937"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Oracle Fusion Budgetary Control Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/oracle-fusion-budgetary-control-predefined-reports.html#s20047349"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Clear Budgetary Control Funds Check or Failures Requests",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/clear-budgetary-control-funds-check-or-failures-requests.html#s20077470"
+   }
+  ],
+  "gl-1f-7": [
+   {
+    "book": "FAUPS",
+    "section": "Enable Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-encumbrance-accounting.html#s20051429"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-and-encumbrance-accounting.html#s20051427"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Overview of Invoice Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-invoice-encumbrance-accounting.html#s20077509"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Difference between Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/difference-between-budgetary-control-and-encumbrance-accounting.html#s20080766"
+   }
+  ],
+  "gl-1f-8": [
+   {
+    "book": "FAUPS",
+    "section": "Overview of Budget End Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budget-end-process.html#u30009224"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Control Budget Implementation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budget-implementation.html#u30010045"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Accounts and Transactions That Should Not Be Carried Forward",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/accounts-and-transactions-that-should-not-be-carried-forward.html#u30010046"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Surplus Funds to Carry Forward",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/surplus-funds-to-carry-forward.html#u30010047"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Purchase Order Carry Forward",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/purchase-order-carry-forward.html#u30010062"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Automated Purchase Order Carry Forward",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/automated-purchase-order-carry-forward.html#u30010064"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/encumbrance-accounting.html#u30121031"
+   }
+  ],
+  "gl-1g-1": [
+   {
+    "book": "FAUSL",
+    "section": "How You Submit Accounting Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-you-submit-accounting-process.html#s20033619"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Post Subledger Transactions to the General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/post-subledger-transactions-to-the-general-ledger.html#s20034678"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Review and Correct Accounting Exceptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/review-and-correct-accounting-exceptions.html#s20076285"
+   },
+   {
+    "book": "FAISL",
+    "section": "Subledger Accounting Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-accounting-options.html#s20041571"
+   }
+  ],
+  "gl-1g-2": [
+   {
+    "book": "FAISL",
+    "section": "Accounting Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-method.html#s20031093"
+   },
+   {
+    "book": "FAISL",
+    "section": "Subledger Journal Entry Rule Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-journal-entry-rule-set.html#s20031081"
+   },
+   {
+    "book": "FAISL",
+    "section": "Journal Line Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/journal-line-rules.html#s20030802"
+   },
+   {
+    "book": "FAISL",
+    "section": "Account Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/account-rules.html#s20030741"
+   },
+   {
+    "book": "FAISL",
+    "section": "Mapping Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/mapping-sets.html#s20034399"
+   },
+   {
+    "book": "FAISL",
+    "section": "Description Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/description-rules.html#s20031105"
+   }
+  ],
+  "gl-1g-3": [
+   {
+    "book": "FAUGL",
+    "section": "How You Inquire on Detail Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-inquire-on-detail-balances.html#s20035121"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Guidelines for Reviewing a Subledger Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/guidelines-for-reviewing-a-subledger-journal-entry.html#s20031228"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Analyze Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/analyze-journal-entry.html#s20079389"
+   },
+   {
+    "book": "FAUSL",
+    "section": "How You Manage Subledger Journal Adjustments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-you-manage-subledger-journal-adjustments.html#s20030272"
+   }
+  ],
+  "gl-1g-4": [
+   {
+    "book": "FAUPS",
+    "section": "Understanding When a Cash Basis Ledger Should be Used",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/understanding-when-a-cash-basis-ledger-should-be-used.html#u30250712"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Definition of Cash Basis of Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/definition-of-cash-basis-of-accounting.html#u30250713"
+   },
+   {
+    "book": "FAISL",
+    "section": "Accounting Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-method.html#s20031093"
+   }
+  ],
+  "gl-1h-1": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Oracle General Ledger Balances Cubes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-oracle-general-ledger-balances-cubes.html#s20034799"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Oracle Essbase Balances Cubes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-oracle-essbase-balances-cubes.html#s20035601"
+   },
+   {
+    "book": "FAIGL",
+    "section": "When do I rebuild the GL balances cubes?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-rebuild-the-gl-balances-cubes.html#s20034919"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How can I refresh balances in the GL balances cubes?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-refresh-balances-in-the-gl-balances-cubes.html#s20034916"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How can I secure the data in GL balances cubes?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-secure-the-data-in-gl-balances-cubes.html#s20034913"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for GL Balance Cube Dimension Values That Are Customer-Specific",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-gl-balance-cube-dimension-values-that-are.html#s20034821"
+   }
+  ],
+  "gl-1h-2": [
+   {
+    "book": "FAUGL",
+    "section": "Inquire on GL Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/inquire-on-gl-balances.html#s20043962"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How You Inquire on Detail Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-you-inquire-on-detail-balances.html#s20035121"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Financial Reporting Center",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-financial-reporting-center.html#s20033201"
+   }
+  ],
+  "gl-1h-3": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Smart View",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-smart-view.html#s20032666"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Creating an Ad Hoc Analysis in Smart View",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/creating-an-ad-hoc-analysis-in-smart-view.html#s20057887"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Financial Reporting Center",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-financial-reporting-center.html#s20033201"
+   }
+  ],
+  "gl-1h-4": [
+   {
+    "book": "FAUGL",
+    "section": "Financial Reporting Solutions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/financial-reporting-solutions.html#s20030934"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Financial Reporting Center",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-financial-reporting-center.html#s20033201"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Financial Reporting Web Studio",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-financial-reporting-web-studio.html#s20034761"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Reporting Web Studio",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-reporting-web-studio.html#s20071603"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Financial Reporting Reports and Account Groups Are Generated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-financial-reporting-reports-and-account-groups-are-generated.html#s20063513"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How to Access EPM Narrative Reporting Reports in Financial Reporting Center",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-to-access-epm-narrative-reporting-reports-in-financial-reporting-center.html#u30248431"
+   }
+  ],
+  "gl-1h-5": [
+   {
+    "book": "FAUGL",
+    "section": "Define a Basic Financial Report Using the Reporting Web Studio",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/define-a-basic-financial-report-using-the-reporting-web-studio.html#s20035409"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Add Formulas to a Financial Reporting Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/add-formulas-to-a-financial-reporting-report.html#s20071127"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Set User and Grid Points of View for a Financial Reporting Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-user-and-grid-points-of-view-for-a-financial-reporting.html#s20071131"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Schedule Financial Reporting Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/schedule-financial-reporting-reports.html#u30238453"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Overview of Financial Reporting Web Studio",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-financial-reporting-web-studio.html#s20034761"
+   }
+  ],
+  "gl-1h-6": [
+   {
+    "book": "FAUGL",
+    "section": "Oracle General Ledger Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/oracle-general-ledger-predefined-reports.html#s20034326"
+   },
+   {
+    "book": "FAUGL",
+    "section": "General Ledger Trial Balance Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-trial-balance-report.html#s20046620"
+   }
+  ],
+  "gl-1h-7": [
+   {
+    "book": "FAUGL",
+    "section": "General Ledger Subject Areas, Folders, and Attributes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/general-ledger-subject-areas-folders-and-attributes.html#s20047282"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Financial Reporting Solutions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/financial-reporting-solutions.html#s20030934"
+   }
+  ],
+  "gl-1i-1": [
+   {
+    "book": "FAUGL",
+    "section": "Overview of Average Balance Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/overview-of-average-balance-processing.html#s20074577"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Key Aspects of Average Balance Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/key-aspects-of-average-balance-processing.html#s20074954"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Amount Types for Average Balance Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/amount-types-for-average-balance-processing.html#s20074580"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Backdated Transactions and Average Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/backdated-transactions-and-average-balances.html#s20075047"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Examples of Average Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-average-balances.html#s20074578"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Set Up Average Balance Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/set-up-average-balance-processing.html#s20075075"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Oracle General Ledger Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/oracle-general-ledger-predefined-reports.html#s20034326"
+   }
+  ],
+  "gl-2a-1": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Enterprise Structures",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview.html#s20029802"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Model Your Enterprise Management Structure",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/model-your-enterprise-management-structure.html#s20030693"
+   }
+  ],
+  "gl-2a-2": [
+   {
+    "book": "FAIGL",
+    "section": "How You Establish Enterprise Structures Using the Enterprise Structures Configurator",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-establish-enterprise-structures-using-the-enterprise.html#s20032493"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How You Roll Back an Enterprise Structure Configuration",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-roll-back-an-enterprise-structure-configuration.html#s20035820"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What's an ultimate holding company?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-an-ultimate-holding-company.html#s20032083"
+   }
+  ],
+  "gl-2a-3": [
+   {
+    "book": "FAIGL",
+    "section": "Define Enterprises",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/define-enterprises.html#s20029876"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Enterprise Information for Non-HCM Users",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enterprise-information-for-non-hcm-users.html#s20032753"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Locations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/locations.html#s20029267"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What happens if I inactivate a location?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-inactivate-a-location.html#s20029270"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Jurisdictions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/jurisdictions.html#s20028626"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Legal Authorities",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/legal-authorities.html#s20028651"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create Legal Jurisdictions, Addresses and Authorities",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-legal-jurisdictions-addresses-and-authorities.html#s20034240"
+   }
+  ],
+  "gl-2a-4": [
+   {
+    "book": "FAIGL",
+    "section": "Model Legal Entities",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/model-legal-entities.html#s20028682"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create Legal Entities, Registrations, and Reporting Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-legal-entities-registrations-and-reporting-units.html#s20034241"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Plan Legal Reporting Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/plan-legal-reporting-units.html#s20028683"
+   },
+   {
+    "book": "FAIGL",
+    "section": "When does a party tax profile get created for a legal entity?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-does-a-party-tax-profile-get-created-for-a-legal-entity.html#s20030423"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Model Your Enterprise Management Structure",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/model-your-enterprise-management-structure.html#s20030693"
+   }
+  ],
+  "gl-2a-5": [
+   {
+    "book": "FAESC",
+    "section": "Business Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faesc/business-units.html#s20028820"
+   },
+   {
+    "book": "FAESC",
+    "section": "Business Functions",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faesc/business-functions.html#s20029092"
+   },
+   {
+    "book": "FAESC",
+    "section": "Shared Service Centers",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faesc/shared-service-centers.html#s20029918"
+   }
+  ],
+  "gl-2a-6": [
+   {
+    "book": "FAIGL",
+    "section": "Reference Data Sets and Sharing Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reference-data-sets-and-sharing-methods.html#s20028701"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What's the default reference data set?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-default-reference-data-set.html#s20032294"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What happens if I override the set assignment?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-override-the-set-assignment.html#s20032357"
+   }
+  ],
+  "gl-2a-7": [
+   {
+    "book": "FAESC",
+    "section": "Divisions",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faesc/divisions.html#s20029789"
+   },
+   {
+    "book": "FAESC",
+    "section": "Cost Centers and Departments",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faesc/cost-centers-and-departments.html#s20030018"
+   }
+  ],
+  "gl-2a-8": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Diagnostic Tests for Enterprise Structures Setup",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-diagnostic-tests-for-enterprise-structures-setup.html#s20045260"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Enterprise Structures Setup Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enterprise-structures-setup-report.html#s20052837"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Setup Data Import and Export for Oracle Fusion Financials",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/setup-data-import-and-export-for-oracle-fusion-financials.html#s20035952"
+   }
+  ],
+  "gl-2b-1": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Enterprise Structures Rapid Implementation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-enterprise-structures-rapid-implementation.html#s20034978"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create Chart of Accounts, Ledger, Legal Entities, and Business Units in Spreadsheets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-chart-of-accounts-ledger-legal-entities-and-business.html#s20035556"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-charts-of-accounts-ledgers-legal-entities-and-business-units.html#s20035557"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Centralized Management of Chart of Accounts Configurations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/centralized-management-of-chart-of-accounts-configurations.html#s20077923"
+   }
+  ],
+  "gl-2c-1": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Key Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-key-flexfields.html#s20030921"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Planning Key Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-planning-key-flexfields.html#s20043519"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Thick Versus Thin General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/thick-versus-thin-general-ledger.html#s20030207"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Chart of Accounts Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts-components.html#s20030163"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How can I use future accounting segments?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-use-future-accounting-segments.html#s20032053"
+   }
+  ],
+  "gl-2c-2": [
+   {
+    "book": "FAIGL",
+    "section": "Value Sets for Charts of Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/value-sets-for-charts-of-accounts.html#s20032627"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create a Value Set for Your Chart of Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-value-set-for-your-chart-of-accounts.html#s20034214"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Chart of Accounts Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts-components.html#s20030163"
+   }
+  ],
+  "gl-2c-3": [
+   {
+    "book": "FAIGL",
+    "section": "Example of One Chart of Accounts Structure with Many Instances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-one-chart-of-accounts-structure-with-many-instances.html#s20032054"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create a Chart of Accounts Structure and Instance",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-chart-of-accounts-structure-and-instance.html#s20034215"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Chart of Accounts Components",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts-components.html#s20030163"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Balancing Segments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-balancing-segments.html#s20034183"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Multiple Balancing Segments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-multiple-balancing-segments.html#s20032028"
+   }
+  ],
+  "gl-2c-4": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Flexfield Deployment",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-flexfield-deployment.html#s20030917"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Flexfield Deployment Status is Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-flexfield-deployment-status-is-calculated.html#s20030919"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Enabling Key Flexfield Segments for Business Intelligence",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-enabling-key-flexfield-segments-for-business.html#s20035020"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create a Chart of Accounts Structure and Instance",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-chart-of-accounts-structure-and-instance.html#s20034215"
+   }
+  ],
+  "gl-2c-5": [
+   {
+    "book": "FAIGL",
+    "section": "Chart of Accounts Segments Dependency Management Using Related Value Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/chart-of-accounts-segments-dependency-management-using-related.html#s20065884"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How to Create Related Value Sets for a Chart of Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-to-create-related-value-sets-for-a-chart-of-accounts.html#s20065938"
+   }
+  ],
+  "gl-2c-6": [
+   {
+    "book": "FAIGL",
+    "section": "Account Hierarchy Trees",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/account-hierarchy-trees.html#s20034494"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Using Account Hierarchies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-using-account-hierarchies.html#s20034736"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Publish an Account Hierarchy",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/publish-an-account-hierarchy.html#s20034244"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Account Hierarchy Maintenance",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-account-hierarchy-maintenance.html#s20034478"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Segment Value and Hierarchy Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-segment-value-and-hierarchy-import-data-is-processed.html#s20064347"
+   }
+  ],
+  "gl-2c-7": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Account Combinations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-account-combinations.html#s20044278"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Example of One Chart of Accounts Structure with Many Instances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-one-chart-of-accounts-structure-with-many-instances.html#s20032054"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Account Aliases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/account-aliases.html#s20051397"
+   }
+  ],
+  "gl-2c-8": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Cross-Validation Rules in General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-cross-validation-rules-in-general-ledger.html#s20032658"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Cross-Validation Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-cross-validation-rules.html#s20043538"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Cross-Validation Combination Sets in General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-cross-validation-combination-sets-in-general-ledger.html#u30236545"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Types of Combination Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/types-of-combination-sets.html#u30236547"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Statuses of Combination Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/statuses-of-combination-sets.html#u30236549"
+   }
+  ],
+  "gl-2c-9": [
+   {
+    "book": "FAIGL",
+    "section": "Segment Rules and Account Rules for Chart of Accounts Mapping",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/segment-rules-and-account-rules-for-chart-of-accounts-mapping.html#s20034181"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of the Chart of Accounts Mapping Page",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-the-chart-of-accounts-mapping-page.html#u30011110"
+   },
+   {
+    "book": "FAIGL",
+    "section": "When do account rules override segment rules in a chart of accounts mapping?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-account-rules-override-segment-rules-in-a-chart-of.html#s20032148"
+   }
+  ],
+  "gl-2d-1": [
+   {
+    "book": "FAIGL",
+    "section": "Accounting Calendar Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/accounting-calendar-options.html#s20030088"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Accounting Calendars Are Validated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-accounting-calendars-are-validated.html#s20030148"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How can I identify errors in my accounting calendar?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-identify-errors-in-my-accounting-calendar.html#s20030142"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What's the difference between calendar and fiscal period naming?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-calendar-and-fiscal-period-naming.html#s20030125"
+   },
+   {
+    "book": "FAIGL",
+    "section": "When do I update an existing calendar?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-update-an-existing-calendar.html#s20030150"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Can I change the period format of an existing calendar?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/can-i-change-the-period-format-of-an-existing-calendar.html#s20070974"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What happens if I upgrade my calendar from Oracle E-Business Suite Release 12?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-upgrade-my-calendar-from-oracle-e-business.html#s20034179"
+   }
+  ],
+  "gl-2d-2": [
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Defining Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-defining-currencies.html#s20033496"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Euro Currency Derivation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/euro-currency-derivation.html#s20033495"
+   },
+   {
+    "book": "FAIGL",
+    "section": "When do I create or enable currencies?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-create-or-enable-currencies.html#s20029408"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What's the difference between precision, extended precision, and minimum accountable unit for a currency?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-precision-extended-precision-and.html#s20029407"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What's a statistical unit currency type?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-a-statistical-unit-currency-type.html#s20033494"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Guidelines for Creating Conversion Rate Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/guidelines-for-creating-conversion-rate-types.html#s20030273"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Examples of Using Conversion Rate Types in a Journal",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-using-conversion-rate-types-in-a-journal.html#s20030654"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What's the difference between spot, corporate, user, and fixed rate types?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-spot-corporate-user-and-fixed-rate.html#s20030643"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of GL Currency Rates Upload",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-gl-currency-rates-upload.html#s20049931"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Enter Daily Rates Using the Daily Rates Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/enter-daily-rates-using-the-daily-rates-spreadsheet.html#s20034193"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Daily Rate Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-daily-rate-import-data-is-processed.html#s20064168"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Load Daily Rates Automatically Using Web Services",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/load-daily-rates-automatically-using-web-services.html#s20049947"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Required Security for Loading GL Currency Rates",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/required-security-for-loading-gl-currency-rates.html#s20049958"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Update Currency Rates",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/update-currency-rates.html#s20034196"
+   }
+  ],
+  "gl-2e-1": [
+   {
+    "book": "FAIGL",
+    "section": "Primary Ledgers, Secondary Ledgers, and Reporting Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/primary-ledgers-secondary-ledgers-and-reporting-currencies.html#s20031971"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Ledgers, Legal Entities, Balancing Segments, and Business Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-legal-entities-balancing-segments-and-business-units.html#s20027872"
+   }
+  ],
+  "gl-2e-2": [
+   {
+    "book": "FAIGL",
+    "section": "Create a Primary Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-a-primary-ledger.html#s20034219"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How You Require Manual Journals Balance by Entered Currency",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-require-manual-journals-balance-by-entered-currency.html#s20076394"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How You Limit a Journal to a Single Currency",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-limit-a-journal-to-a-single-currency.html#s20076422"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How You Configure the Language for Subledger Journal Descriptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-configure-the-language-for-subledger-journal-descriptions.html#u30240260"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What happens if I change the retained earnings account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-change-the-retained-earnings-account.html#s20032350"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What happens if I change the cumulative translation adjustment account?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-change-the-cumulative-translation-adjustment.html#s20032355"
+   }
+  ],
+  "gl-2e-3": [
+   {
+    "book": "FAIGL",
+    "section": "Ledgers, Legal Entities, Balancing Segments, and Business Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-legal-entities-balancing-segments-and-business-units.html#s20027872"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Legal Entities and Primary and Secondary Ledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/legal-entities-and-primary-and-secondary-ledgers.html#s20079866"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Assign Legal Entities and Balancing Segments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assign-legal-entities-and-balancing-segments.html#s20034225"
+   }
+  ],
+  "gl-2e-4": [
+   {
+    "book": "FAIGL",
+    "section": "Primary Ledgers, Secondary Ledgers, and Reporting Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/primary-ledgers-secondary-ledgers-and-reporting-currencies.html#s20031971"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Ledgers, Legal Entities, Balancing Segments, and Business Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledgers-legal-entities-balancing-segments-and-business-units.html#s20027872"
+   }
+  ],
+  "gl-2e-5": [
+   {
+    "book": "FAIGL",
+    "section": "Legal Entity-Specific Secondary Ledgers with Controlled Replication from Primary Ledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246928"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Using Controlled Replication from Primary Balancing Segment Values",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246929"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Enable Replication by Primary Balancing Segment Values",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246933"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Define Primary Balancing Segment Value Conversion Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246934"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Journals Are Replicated by Primary Balancing Segment Values",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-legal-entity-specific-secondary-ledgers-with-controlled-replication-from-primary-ledgers.html#u30246935"
+   }
+  ],
+  "gl-2e-6": [
+   {
+    "book": "FAIGL",
+    "section": "Primary Ledgers, Secondary Ledgers, and Reporting Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/primary-ledgers-secondary-ledgers-and-reporting-currencies.html#s20031971"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Balances for Reporting Currencies Are Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-balances-for-reporting-currencies-are-calculated.html#s20030211"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Defining Reporting Currencies and Secondary Ledgers for Existing Primary or Secondary Ledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/defining-reporting-currencies-and-secondary-ledgers-for-existing-primary-or-secondary-ledgers.html#u30247570"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Balance Initialization Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-balance-initialization-process.html#u30247571"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Initialization Period Affects Balance Initialization Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-initialization-period-affects-balance-initialization-process.html#u30247572"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Initialize Balances in New Reporting Currencies or Secondary Ledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247576"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Determine the Initialization Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247577"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Set Up Balance Initialization",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247578"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Stop Journal Posting in Source Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247580"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Open Periods in New Target Ledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247581"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Run the Create Opening Balance Journals in Reporting Currency or Secondary Ledger Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/initialize-balances-in-new-reporting-currencies-or-secondary-ledgers.html#u30247582"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How Balance Initialization Affects Retained Earnings",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/other-considerations-for-balance-initialization.html#u30247574"
+   }
+  ],
+  "gl-2e-7": [
+   {
+    "book": "FAIGL",
+    "section": "GL Balance Cube Processes Run from User Interface",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/gl-balance-cube-processes-run-from-user-interface.html#s20034925"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Opening First Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-opening-first-period.html#s20032679"
+   }
+  ],
+  "gl-2e-8": [
+   {
+    "book": "FAIGL",
+    "section": "Examples of Ledger Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-ledger-sets.html#s20027937"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Ledger Set Classifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/ledger-set-classifications.html#u30251816"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Data Access Set Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-set-security.html#s20071107"
+   },
+   {
+    "book": "FAIGL",
+    "section": "GL Balance Cube Processes Run from User Interface",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/gl-balance-cube-processes-run-from-user-interface.html#s20034925"
+   }
+  ],
+  "gl-2f-1": [
+   {
+    "book": "FAUGL",
+    "section": "How can I prevent edits to journal entries created from journal import?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-prevent-edits-to-journal-entries-created-from-journal.html#s20026786"
+   },
+   {
+    "book": "FAUGL",
+    "section": "What happens when I set the option to exclude a category from manual journal entry?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-when-i-set-the-option-to-exclude-a-category-from.html#s20079611"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How Journal Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-journal-import-data-is-processed.html#s20064369"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How You Limit a Journal to a Single Currency",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-limit-a-journal-to-a-single-currency.html#s20076422"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Defining Journal Approval Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-defining-journal-approval-rules.html#s20030743"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Financial Application Administrator (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Financial_Application_Administrator_job_roles.html#Financial_Application_Administrator_job_roles"
+   }
+  ],
+  "gl-2f-2": [
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Considerations for Defining Journal Approval Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/considerations-for-defining-journal-approval-rules.html#s20030743"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Configure Workflow Approvals and Notifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/configure-workflow-approvals-and-notifications.html#s20078349"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create Workflow Rules Using a Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-workflow-rules-using-a-spreadsheet.html#s20067008"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Manage Workflow Rules Using a Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/manage-workflow-rules-using-a-spreadsheet.html#s20067017"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Workflow Rule Templates for Journal Approval",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/workflow-rule-templates-for-journal-approval.html#s20066712"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Financials Configurable Workflow Notifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-financials-configurable-workflow-notifications.html#s20062795"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Modify Journal Approval Notifications with Analytics Publisher",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/modify-journal-approval-notifications-with-analytics-publisher.html#s20062760"
+   }
+  ],
+  "gl-2f-3": [
+   {
+    "book": "FAIGL",
+    "section": "Create an AutoPost Criteria Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-an-autopost-criteria-set.html#s20026799"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Journal Reversals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/journal-reversals.html#s20067786"
+   },
+   {
+    "book": "FAIGL",
+    "section": "When does a journal become reversible?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-does-a-journal-become-reversible.html#s20068489"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   }
+  ],
+  "gl-2f-4": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Accounting and Reporting Sequences",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-and-reporting-sequences.html#s20046649"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How to Define Journal Sequences Manually",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-to-define-journal-sequences-manually.html#s20046655"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What happens when I enable sequencing in the rapid implementation spreadsheet?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-when-i-enable-sequencing-in-the-rapid.html#s20046683"
+   }
+  ],
+  "gl-2f-5": [
+   {
+    "book": "FAIGL",
+    "section": "Accounting Automation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/accounting-automation.html#s20064042"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How can I provide users access to the log and output files for the accounting automation child processes?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-provide-users-access-to-the-log-and-output-files-for.html#s20064460"
+   }
+  ],
+  "gl-2f-6": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Lookups",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-lookups.html#s20030035"
+   },
+   {
+    "book": "FAIGL",
+    "section": "What's the difference between a lookup type and a value set?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-a-lookup-type-and-a-value-set.html#s20030041"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Descriptive Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-descriptive-flexfields.html#s20030935"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Financial Descriptive Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/financial-descriptive-flexfields.html#s20034968"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Example of Additional Journal Information with Descriptive Flexfields Based on Ledger or Account Value",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-additional-journal-information-with-descriptive.html#s20067374"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Date and Number Validations for General Ledger Descriptive Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/date-and-number-validations-for-general-ledger-descriptive.html#s20077792"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Profile Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-profile-options.html#s20052785"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Hierarchy in Profile Levels",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/hierarchy-in-profile-levels.html#s20030156"
+   }
+  ],
+  "gl-2f-7": [
+   {
+    "book": "FAIGL",
+    "section": "Create and Use a Processing Schedule That's Based on an Accounting Calendar",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/create-and-use-a-processing-schedule-that-s-based-on-an.html#s20075681"
+   }
+  ],
+  "gl-2g-1": [
+   {
+    "book": "FAIGL",
+    "section": "Intercompany System Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-system-options.html#s20034011"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Transaction Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-transaction-types.html#s20050745"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Period Status",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-period-status.html#s20057020"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Define Transaction Type for Multitier Flow",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/defining-transaction-type-for-multitier-flow.html#u30249831"
+   }
+  ],
+  "gl-2g-2": [
+   {
+    "book": "FAIGL",
+    "section": "Manage Intercompany Organizations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/manage-intercompany-organizations.html#s20057670"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Associate Intercompany Organization with One or More Balancing Segment Values",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/associating-intercompany-organization-with-one-or-more-balancing-segment-values.html#u30249833"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Customer and Supplier Assignment",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/customer-and-supplier-assignment.html#s20057671"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Configure Credit Memo Processing for Negative Intercompany Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/configure-credit-memo-processing-for-negative-intercompany-transactions.html#u30267787"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Receivables Assignments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-receivables-assignments.html#s20034026"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Example of Intercompany Organization Configuration",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-intercompany-organization-configuration.html#s20056764"
+   }
+  ],
+  "gl-2g-3": [
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Balancing Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-balancing-rules.html#s20032116"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Example of Intercompany Balancing Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-intercompany-balancing-rules.html#s20032143"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Examples of Using Chart of Accounts Rules for Intercompany Balancing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/examples-of-using-chart-of-accounts-rules-for-intercompany.html#s20034039"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Example of Additional Intercompany Balancing and Clearing Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/example-of-additional-intercompany-balancing-and-clearing.html#s20032134"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Specify Ledger Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/specify-ledger-options.html#s20032251"
+   }
+  ],
+  "gl-2h-1": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of General Ledger Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-general-ledger-security.html#s20044500"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Overview of Data Access Set Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-data-access-set-security.html#s20035219"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Examples of Data Access Set Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-data-access-set-security.html#s20035565"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Read-Only Data Access Sets with Segment Value Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/data-access-sets.html#u30251620"
+   }
+  ],
+  "gl-2h-2": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Segment Value Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-segment-value-security.html#u30251546"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Key Steps for Configuring Chart of Accounts Segment Value Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251547"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Select Business Functions That Enforce Segment Value Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251549"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Enable Security for a Value Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251550"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Deploy the Accounting Flexfield and Publish Account Hierarchies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251448"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Open the Manage Segment Value Security Rules Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/key-steps-for-configuring-chart-of-accounts-segment-value-security.html#u30251447"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Using the Manage Segment Value Security Rules Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251443"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251552"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Create Rule Assignments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/using-the-manage-segment-value-security-rules-spreadsheet.html#u30251442"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Best Practices for Creating Segment Value Security Roles",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/best-practices-for-creating-segment-value-security-roles.html#u30251425"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Assign Segment Value Security Roles to Users",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/assign-segment-value-security-roles-to-users.html#u30251424"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Segment Value Security Rules Based on Account Hierarchies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/reporting-on-general-ledger-balances-cubes-reports-with-account-hierarchies.html#u30251622"
+   }
+  ],
+  "gl-2h-3": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of General Ledger Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-general-ledger-security.html#s20044500"
+   },
+   {
+    "book": "OAFRM",
+    "section": "General Accountant (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/General_Accountant_job_roles.html#General_Accountant_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "General Accounting Manager (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/General_Accounting_Manager_job_roles.html#General_Accounting_Manager_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Financial Analyst (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Financial_Analyst_job_roles.html#Financial_Analyst_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Financial Application Administrator (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Financial_Application_Administrator_job_roles.html#Financial_Application_Administrator_job_roles"
+   }
+  ],
+  "gl-2i-1": [
+   {
+    "book": "FAUPS",
+    "section": "Enable Budgetary Control",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-budgetary-control.html#s20051428"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Example of Setting the Control Budget Filter",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/example-of-setting-the-control-budget-filter.html#s20051612"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Overview of Enterprise Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-enterprise-options.html#s20077392"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Additional Budgetary Control Liquidation Validation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/additional-budgetary-control-liquidation-validation.html#s20075881"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Secure Control Budget Definitions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/secure-control-budget-definitions.html#s20075947"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Synchronize Hierarchy Maintenance",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/synchronize-hierarchy-maintenance.html#s20075993"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budget to Summary Accounts in General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-to-summary-accounts-in-general-ledger.html#s20075995"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Chart of Accounts and Budgets Accounts Mapping",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/chart-of-accounts-and-budgets-accounts-mapping.html#s20080450"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Journal Exceptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-journal-exceptions.html#u30243193"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control and Encumbrance Accounting Enablement Diagnostic Test",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-and-encumbrance-accounting-enablement.html#s20059571"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Control Budget Validation Diagnostic",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budget-validation-diagnostic.html#s20062636"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Enable Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-encumbrance-accounting.html#s20051429"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Setting Up Invoice Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/setting-up-invoice-encumbrance-accounting.html#s20077527"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Revenue and Cash Controls",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/revenue-and-cash-controls.html#u30230949"
+   }
+  ],
+  "gl-2j-1": [
+   {
+    "book": "OAFSM",
+    "section": "Overview of Configuring Offerings",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/overview-of-configuring-offerings.html#s20051182"
+   },
+   {
+    "book": "OAFSM",
+    "section": "Configure Offerings",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/configure-offerings.html#s20058272"
+   },
+   {
+    "book": "OAFSM",
+    "section": "How You Use Functional Areas to Manage Setup",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-you-use-functional-areas-to-manage-setup.html#s20051183"
+   },
+   {
+    "book": "OAFSM",
+    "section": "How You Use Implementation Projects to Manage Setup",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/how-you-use-implementation-projects-to-manage-setup.html#s20051185"
+   }
+  ],
+  "gl-2j-2": [
+   {
+    "book": "OAFSM",
+    "section": "Overview of Setup Data Export and Import",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/overview-of-setup-data-export-and-import.html#s20050124"
+   },
+   {
+    "book": "OAFSM",
+    "section": "Key Information About Setup Data Export and Import Processes",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/key-information-about-setup-data-export-and-import-processes.html#s20063958"
+   },
+   {
+    "book": "OAFSM",
+    "section": "Export Setup Data Using Offering or Functional Area",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/export-setup-data-using-offering-or-functional-area.html#s20064295"
+   },
+   {
+    "book": "OAFSM",
+    "section": "Export and Import CSV File Packages",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/export-and-import-csv-file-packages.html#s20062601"
+   }
+  ],
+  "gl-2j-3": [
+   {
+    "book": "FAIGL",
+    "section": "Overview of Accounting Data Archive and Purge",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/overview-of-accounting-data-archive-and-purge.html#u30248003"
+   },
+   {
+    "book": "FAIGL",
+    "section": "How You Archive and Purge Accounting Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248009"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Before You Archive and Purge Accounting Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248047"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Set Up the Archive and Purge Policies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248048"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Enable the Business Object for Archive",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248049"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Validate the Accounting Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248050"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Archive the Accounting Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248051"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Purge the Archived Accounting Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248053"
+   },
+   {
+    "book": "FAIGL",
+    "section": "(Optional) Enable Archiving for a New Fiscal Year",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248054"
+   }
+  ],
+  "gl-3-1": [
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Ledger Agent for Agentic AI-Powered General Ledger Experience",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f44033.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Cash Basis Accounting Method for Payables and Receivables Subledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f42086.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Advanced Event Model Configuration in Accounting Hub",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f42085.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "User-Defined Rate Type to Generate Accounted Amounts for Agreement Based Intercompany Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f42244.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Relocation of the Permanently Close Control Budget Action",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f42090.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Ledger Agent for Agentic AI-Powered General Ledger Experience",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f43814.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Optimized Maintenance for Account Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f43348.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Deep Links for Budget Entries and Budgetary Control Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f43446.htm"
+   },
+   {
+    "book": "WHATSNEW-26B",
+    "section": "Payroll Encumbrance and Liquidation",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f43498.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Ledger Agentic Application",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f50687.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Budget Adjustment Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49403.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "AutoApproved Multitier Intercompany Transaction",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49224.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Intercompany Batch Reversals with Standard Credit Memos",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f46535.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Budget Entry Creation from Revenue for Control Budget",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f47293.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Ledger Agentic Application",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51915.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Budget Adjustment Assistant with policy and approvals",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51221.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Budget-level control budget management using Oracle Visual Builder Add-in for Excel",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50778.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Optional Uptake of New Features (Opt In)",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-t78612.htm"
+   },
+   {
+    "book": "OTHER",
+    "section": "Current Opt-In Expirations",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html"
    }
   ]
  }
