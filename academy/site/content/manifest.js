@@ -5,8 +5,8 @@ window.FFA_MANIFEST = [
   'content/gl/module.js',
   'content/gl/1a-foundations.js',
   'content/gl/1b-journals.js', 'content/gl/1b-journals-2.js', 'content/gl/1b-journals-3.js', 'content/gl/1b-journals-4.js',
-  'content/gl/1c-close.js', 'content/gl/1d-intercompany.js', 'content/gl/1e-budgets.js', 'content/gl/1f-budgetary-control.js', 'content/gl/1g-sla.js', 'content/gl/1h-reporting.js', 'content/gl/1i-average.js', 'content/gl/2a-enterprise.js', 'content/gl/2b-rapid.js',
-  'content/gl/quiz-1B.js', 'content/gl/quiz-1C.js', 'content/gl/quiz-1D.js', 'content/gl/quiz-1E.js', 'content/gl/quiz-1F.js', 'content/gl/quiz-1G.js', 'content/gl/quiz-1H.js', 'content/gl/quiz-1I.js', 'content/gl/quiz-2A.js', 'content/gl/quiz-2B.js',
+  'content/gl/1c-close.js', 'content/gl/1d-intercompany.js', 'content/gl/1e-budgets.js', 'content/gl/1f-budgetary-control.js', 'content/gl/1g-sla.js', 'content/gl/1h-reporting.js', 'content/gl/1i-average.js', 'content/gl/2a-enterprise.js', 'content/gl/2b-rapid.js', 'content/gl/2c-coa.js',
+  'content/gl/quiz-1B.js', 'content/gl/quiz-1C.js', 'content/gl/quiz-1D.js', 'content/gl/quiz-1E.js', 'content/gl/quiz-1F.js', 'content/gl/quiz-1G.js', 'content/gl/quiz-1H.js', 'content/gl/quiz-1I.js', 'content/gl/quiz-2A.js', 'content/gl/quiz-2B.js', 'content/gl/quiz-2C.js',
   'content/gl/errors.js',
   'content/gl/qa.js',
 ];

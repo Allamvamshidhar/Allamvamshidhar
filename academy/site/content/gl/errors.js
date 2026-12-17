@@ -179,5 +179,15 @@ FFA.errors.gl.push(
     fix: ['Post the journal batches in GL (Manage Journals or AutoPost).', 'If posting from the subledger is wanted, enable Enable Posting from Subledger in Manage Subledger Accounting Options and grant the privilege.'],
     prevention: 'Decide who posts subledger journals during design; use AutoPost criteria for subledger sources.',
     topics: ['gl-1g-1'], sources: [FFA.S('faisl', 'Subledger Accounting Options'), FFA.S('fausl', 'Post Subledger Transactions to the General Ledger')] },
+  { id: 'cvr-violation', title: 'Account combination violates a cross-validation rule',
+    cause: 'With dynamic insertion on, a new combination is created only if it passes every enabled cross-validation rule, combination set and related value set; this one fails one of them and shows that rule\'s error message.',
+    fix: ['Read the error message: it names the rule you defined.', 'Use a valid combination (check Manage Cross-Validation Rules for the condition and validation filters).', 'If the combination is genuinely needed, change the rule or create the combination after approval.'],
+    prevention: 'Write simple, two-segment rules with clear error messages; publish rule lists to users.',
+    topics: ['gl-2c-8'], sources: [FFA.S('faigl', 'Considerations for Cross-Validation Rules'), FFA.S('faigl', 'Overview of Cross-Validation Combination Sets in General Ledger')] },
+  { id: 'flexfield-not-deployed', title: 'Chart of accounts change not visible to users',
+    cause: 'The flexfield is in Edited or Error status: the change (new segment setting, value set change, related value set) hasn\'t been deployed to mainline metadata.',
+    fix: ['Open Manage Chart of Accounts Structure Instances and check the deployment status.', 'Click Deploy Flexfield; if Error, read the deployment message and fix it.', 'Sign out and back in to see the change.'],
+    prevention: 'Deploy after every chart of accounts change and check status Deployed.',
+    topics: ['gl-2c-4'], sources: [FFA.S('faigl', 'How Flexfield Deployment Status is Calculated'), FFA.S('faigl', 'Overview of Flexfield Deployment')] },
 );
 })();
