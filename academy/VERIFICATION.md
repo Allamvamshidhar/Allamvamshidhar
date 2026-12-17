@@ -238,3 +238,11 @@ Sources added: FAPPP Using Payables Invoice to Pay, FAIPP Implementing Payables 
 - Sources: FAPPP (Oracle Fusion Payables Predefined Reports, PPR Status reports, Payment File Register reports, US 1099 Report overview, single 1099 return, US 1099 Invoice Exceptions overview, Payables Subject Areas).
 - The report descriptions paraphrase the predefined reports table. The aging buckets and the discount terms in the examples are illustrative.
 - Process part (sections 1A–1I) is complete: 56 topics.
+
+## AP 2A–2C — Common, invoice and payment options (6 topics, 3 quizzes, 2 errors)
+
+- Sources: FAIPP (Guidelines for Common Options, Default Distributions, Accruing Expense Items, Configure Escheatment Options, gain/loss FAQ, Automatic Offsets, Offset Segments and the balanced-liability example, Guidelines For Invoice Options, Document Sequencing, Attachment Security, Discount and Interest Allocation Methods, Payment Accounting Options, currency conversion FAQ) and FAPPP (Centralized Payment Processing; chronological voucher example).
+- FAIPP 26D has no full field table for Manage Payment Options. ap-2c-1 lists only the three documented settings (payment accounting, currency conversion, minimum days to escheat) and adds no other fields.
+- The document sequencing table repeats only the rows that read clearly in the source.
+- The account numbers in the ap-2a-1 example are illustrative.
+- AP errors: 38.

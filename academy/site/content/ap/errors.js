@@ -183,5 +183,15 @@ FFA.errors.ap = [
     fix: ['Run Prepare Payables to General Ledger Reconciliation successfully.', 'Reconcile by ledger unless BUs map to balancing segment values.', 'Open the report with that request name.'],
     prevention: 'Name prepare requests by period and time, as Oracle suggests.',
     topics: ['ap-1h-2'], sources: [S('fappp', 'Prepare Payables to General Ledger Reconciliation'), S('fappp', 'Overview of Payables to Ledger Reconciliation Report')] },
+  { id: 'ap-voucher-number-required', title: 'Invoice can\'t be saved: voucher number required or accounting date out of order',
+    cause: 'The ledger enforces document sequencing for Payables, or sequences by legal entity with Enforce Chronological Order on Document Date, and no valid sequence applies or the invoice accounting date is earlier than the latest one for that legal entity and sequence.',
+    fix: ['Check Manage Payables Document Sequences has an active sequence for the category and legal entity.', 'With chronological order, use an accounting date on or after the latest one in that sequence.'],
+    prevention: 'Set up sequences for every invoice and payment category before go-live.',
+    topics: ['ap-2b-2'], sources: [S('faipp', 'Document Sequencing in Payables'), S('fappp', 'Example of Enforcing Chronological Order on Invoice Voucher Numbers')] },
+  { id: 'ap-unbalanced-segments', title: 'Invoice accounting doesn\'t balance by balancing segment',
+    cause: 'The invoice charges several primary balancing segment values but Offset Segments is None, and no intracompany or intercompany rules exist in GL.',
+    fix: ['Decide on an offset method (primary balancing segment, or all except natural account) with your accountants.', 'Or define intracompany/intercompany balancing rules in GL.'],
+    prevention: 'Set offsets before any accounting is created; changing later causes inconsistencies.',
+    topics: ['ap-2a-2'], sources: [S('faipp', 'Considerations for Offset Segments')] },
 ];
 })();

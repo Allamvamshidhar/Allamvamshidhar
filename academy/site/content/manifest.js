@@ -10,7 +10,7 @@ window.FFA_MANIFEST = [
   'content/gl/errors.js',
   'content/gl/qa.js',
   'content/ap/module.js',
-  'content/ap/1a-foundations.js', 'content/ap/1b-suppliers.js', 'content/ap/1c-invoices.js', 'content/ap/1c-invoices-2.js', 'content/ap/1c-invoices-3.js', 'content/ap/1d-validation.js', 'content/ap/1e-approval.js', 'content/ap/1f-payments.js', 'content/ap/1f-payments-2.js', 'content/ap/1g-1h-accounting-close.js', 'content/ap/1i-reports.js',
-  'content/ap/quiz-1B.js', 'content/ap/quiz-1C.js', 'content/ap/quiz-1D.js', 'content/ap/quiz-1E.js', 'content/ap/quiz-1F.js', 'content/ap/quiz-1G-1H.js', 'content/ap/quiz-1I.js',
+  'content/ap/1a-foundations.js', 'content/ap/1b-suppliers.js', 'content/ap/1c-invoices.js', 'content/ap/1c-invoices-2.js', 'content/ap/1c-invoices-3.js', 'content/ap/1d-validation.js', 'content/ap/1e-approval.js', 'content/ap/1f-payments.js', 'content/ap/1f-payments-2.js', 'content/ap/1g-1h-accounting-close.js', 'content/ap/1i-reports.js', 'content/ap/2a-2c-options.js',
+  'content/ap/quiz-1B.js', 'content/ap/quiz-1C.js', 'content/ap/quiz-1D.js', 'content/ap/quiz-1E.js', 'content/ap/quiz-1F.js', 'content/ap/quiz-1G-1H.js', 'content/ap/quiz-1I.js', 'content/ap/quiz-2A-2C.js',
   'content/ap/errors.js',
 ];
