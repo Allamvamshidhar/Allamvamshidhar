@@ -699,3 +699,22 @@ Prepayments and bills receivable (ar-1j-1 to 1j-3, quiz-1J with 18 questions, 6 
 | Journal entries for completion, remittance, factoring, risk elimination | faofc: Examples of Accounting Entries for Bills Receivable Activities | Supported |
 | Report locations | faofc report overview pages | Supported |
 | Vision Group amounts and dates | — | Illustrative |
+
+## Receivables 1K
+
+Revenue in Receivables (ar-1k-1 to 1k-2, quiz-1K with 14 questions, 4 errors). Oracle Revenue Management (ASC 606 contract accounting) stays out of scope. The event-based revenue management built into Receivables is covered here.
+
+| Claim | Source | Status |
+|---|---|---|
+| Rule types and how each calculates revenue | faofc: How Revenue Scheduling Rules Are Used | Supported (example re-based to USD 1,200; Oracle's uses 900) |
+| Recognize Revenue outputs, closed-period handling, execution report sections | faofc: How You Recognize Revenue on Transactions | Supported |
+| Deferred rules: single unearned distribution, In Advance only | faofc: Examples of Deferred and Non-Deferred Revenue Scheduling Rules | Supported |
+| Require salesperson, Sales Credit Percent Limit, lookups, Standard Line restriction | faofc: Implementation Settings for Revenue Recognition | Supported |
+| Scheduled vs unscheduled; accounting date change; sales credit rules | faofc FAQs; How You Transfer Sales Credits; Sales Credits and AutoAccounting | Supported |
+| Revenue policy thresholds and 180-day example | fairp: Guidelines for Defining Revenue Policies | Supported |
+| Event-based process; manual adjustment stops monitoring | fairp: How Event-Based Revenue Management Works | Supported |
+| Contingencies and removal events | fairp: Revenue Contingencies; Revenue Contingency Removal Events | Supported |
+| Payment-based rules, In Arrears lookup, receipts without effect | fairp: Payment-Based Revenue Contingencies | Supported |
+| Assignment rule parameters; when rules aren't needed | fairp: Revenue Contingency Assignment Rules; FAQ | Supported |
+| Multiple contingencies; weighted average receipt allocation (350 example) | faofc: How Multiple Contingencies Are Processed; Examples of Revenue Recognition after Receipt Application | Supported |
+| Credit memo and receipt reversal effects | faofc: Modifications to Invoices with Deferred Revenue; Examples of Accounting for Credit Memos Against Invoices with Revenue Contingencies | Supported. The credit memo example's fourth entry credits Accounts Receivable where Earned Revenue would be expected; that entry isn't reproduced |
