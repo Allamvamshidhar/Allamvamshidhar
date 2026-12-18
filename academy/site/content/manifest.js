@@ -114,5 +114,7 @@ window.FFA_MANIFEST = [
   'content/fa/quiz-1L.js',
   'content/fa/1m-approvals.js',
   'content/fa/quiz-1M.js',
+  'content/fa/1n-reports-close.js',
+  'content/fa/quiz-1N.js',
   'content/fa/errors.js',
 ];

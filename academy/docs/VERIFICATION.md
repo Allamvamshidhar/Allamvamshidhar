@@ -42,3 +42,8 @@
 - Sources: faalm a95–a112 (26D).
 - The sample user names and book names in Oracle's rule examples are not reproduced; only the banding pattern is described.
 - fa-approval-failed combines three pages: rules must be exhaustive, the console shows failing rule conditions, and Recover restarts after the fix.
+
+## Fixed Assets 1N (Reports and period close)
+- Sources: faalm a195–a202 plus the close-related pages already used in 1A and 1D.
+- "Assets Subject Areas, Folders, and Attributes" says Assets has eight subject areas but lists three in the 26D text. Only the three listed are named.
+- The advice to close Assets before GL is tagged "⚠ Unverified — field knowledge".
