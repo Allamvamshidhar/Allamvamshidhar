@@ -39,20 +39,20 @@ FFA.topics['rm-1a-1'] = T(['ov', 'std', 'five', 'imp', 'frz'], c => ({
     <li>Run <b>Validate Customer Contract Source Data</b> and correct errors in the Correct Contract Document Errors spreadsheet${c('imp')}.</li>
     <li>Run <b>Identify Customer Contracts</b> to create or revise contracts and performance obligations${c('imp')}.</li>
     <li>When the contract is frozen, the transaction price is set and allocated across obligations by relative standalone selling price${c('frz')}${c('ov')}.</li>
-    <li>Revenue is recognized as each obligation is satisfied, at a point in time or over time${c('ov')}; see ${L('rm-1a-3', 'recognition')}.</li></ol>`,
+    <li>Revenue is recognized as each obligation is satisfied, at a point in time or over time${c('ov')}; see ${L('rm--rm-1a-3', 'recognition')}.</li></ol>`,
   config: `<table><tr><th>Step</th><th>Where it happens</th></tr>
-    <tr><td>1 Identify contract</td><td>User-defined rules group data into contracts${c('ov')}; see ${L('rm-1c-3', 'contract identification rules')}</td></tr>
+    <tr><td>1 Identify contract</td><td>User-defined rules group data into contracts${c('ov')}; see ${L('rm--rm-1c-3', 'contract identification rules')}</td></tr>
     <tr><td>2 Identify obligations</td><td>User-defined rules group data into obligations${c('ov')}</td></tr>
     <tr><td>3 Transaction price</td><td>Determined per accounting contract${c('ov')}</td></tr>
-    <tr><td>4 Allocate</td><td>Relative share of standalone selling prices${c('ov')}; see ${L('rm-1a-2', 'SSP')}</td></tr>
+    <tr><td>4 Allocate</td><td>Relative share of standalone selling prices${c('ov')}; see ${L('rm--rm-1a-2', 'SSP')}</td></tr>
     <tr><td>5 Recognize</td><td>Satisfaction events or satisfaction plans${c('ov')}</td></tr></table>`,
-  accounting: `<p>Revenue Management uses Subledger Accounting; business events (initial performance, billing, satisfaction, revisions and returns) trigger accounting events${c('ov')}. The entries are in ${L('rm-1b-1', 'contract accounts')}.</p>`,
+  accounting: `<p>Revenue Management uses Subledger Accounting; business events (initial performance, billing, satisfaction, revisions and returns) trigger accounting events${c('ov')}. The entries are in ${L('rm--rm-1b-1', 'contract accounts')}.</p>`,
   flow: [['Source data', 'Order, invoice, import'], ['Validate', 'Fix errors'], ['Identify', 'Contracts + obligations'], ['Freeze', 'Price final'], ['Allocate', 'By SSP'], ['Recognize', 'On satisfaction']],
   example: `<p>Vision US (illustrative): an order has a server and a year of support. Revenue Management makes one contract with two obligations. The server's share is recognized at shipment; support's share is spread over twelve months.</p>`,
   gotchas: `<ul><li>A contract waits for its freeze date before the transaction price is determined; you can freeze up to 1,000 contracts at once from Manage Customer Contracts${c('frz')}.</li>
     <li>The accounting contract isn't the same as a legal contract; several may be combined into one${c('five')}.</li>
     <li>Variable consideration is included only to the extent a significant reversal is not probable${c('five')}.</li></ul>`,
-  reports: `<p>See ${L('rm-1d-2', 'reports')}.</p>`,
+  reports: `<p>See ${L('rm--rm-1d-2', 'reports')}.</p>`,
   security: `<p>Not described for these topics.</p>`,
   takeaways: `<ul><li>Five steps, one central repository.</li><li>Validate, then Identify Customer Contracts.</li><li>No freeze, no allocation.</li></ul>`,
 }));
@@ -71,7 +71,7 @@ FFA.topics['rm-1a-2'] = T(['ssp', 'ossp', 'calc', 'resw', 'resh', 'rng', 'pol'],
     <tr><td>SSP range</td><td>Upload low and high points, or a midpoint plus tolerance %${c('rng')}</td></tr>
     <tr><td>Range policy</td><td>For Below low point, In range and Above high point choose SSP Low Point, SSP Midpoint, SSP High Point, Selling Price or Sales Point${c('pol')}</td></tr>
     <tr><td>Reference currency</td><td>Define SSPs in one currency; converted to the line currency when assigned${c('ssp')}</td></tr></table>`,
-  accounting: `<p>The allocated amount, not the invoice amount, becomes each obligation's revenue; the difference is tracked through the allocation discount account. See ${L('rm-1b-1', 'entries')}.</p>`,
+  accounting: `<p>The allocated amount, not the invoice amount, becomes each obligation's revenue; the difference is tracked through the allocation discount account. See ${L('rm--rm-1b-1', 'entries')}.</p>`,
   flow: [['SSP source', 'Upload, line, observed, residual'], ['Lookup', 'Line first, then repository'], ['Range test', 'Below, in, above'], ['Allocate', 'Relative SSP']],
   example: `<p>Vision US (illustrative): server SSP 600, support SSP 400, total 1,000. The customer pays 900. Allocation: server 900 × 600/1,000 = 540; support 900 × 400/1,000 = 360. The 100 discount is shared 60/40.</p>`,
   gotchas: `<ul><li>A list price or contract price may be, but isn't presumed to be, the SSP${c('ssp')}.</li>
@@ -80,7 +80,7 @@ FFA.topics['rm-1a-2'] = T(['ssp', 'ossp', 'calc', 'resw', 'resh', 'rng', 'pol'],
     <li>With Use Residual Approach on a line, the unit SSP sent on that line is ignored${c('resw')}.</li>
     <li>Any revenue contract with only one performance obligation counts as a standalone sale${c('calc')}.</li>
     <li>From the Subscription Management integration, Unit SSP is filled with the unit list price${c('ssp')}.</li></ul>`,
-  reports: `<p>The Standalone Selling Price Report; see ${L('rm-1d-2', 'reports')}.</p>`,
+  reports: `<p>The Standalone Selling Price Report; see ${L('rm--rm-1d-2', 'reports')}.</p>`,
   security: `<p>Not described for these topics.</p>`,
   takeaways: `<ul><li>No SSP, no allocation.</li><li>Line SSP beats repository SSP.</li><li>Residual only for variable or new prices.</li></ul>`,
 }));
@@ -99,13 +99,13 @@ FFA.topics['rm-1a-3'] = T(['rec', 'ver', 'ase', 'impl'], c => ({
     <tr><td>Measurement model</td><td>Measure Quantity Satisfied · Measure Percentage Satisfied · Measure Period Satisfied${c('rec')}</td></tr>
     <tr><td>Additional satisfaction event</td><td>Customer acceptance, proof of delivery, payment${c('ase')}</td></tr>
     <tr><td>Additional event status</td><td>Fully satisfied, Extent satisfied, Not started${c('ase')}</td></tr></table>`,
-  accounting: `<p>A satisfaction event moves the amount from contract liability to contract revenue; see ${L('rm-1b-1', 'entries')}.</p>`,
+  accounting: `<p>A satisfaction event moves the amount from contract liability to contract revenue; see ${L('rm--rm-1b-1', 'entries')}.</p>`,
   flow: [['Obligation', 'Method + model'], ['Events', 'Source or plan'], ['Extra conditions', 'Acceptance etc.'], ['Recognize', 'Full or partial']],
   example: `<p>Vision US (illustrative): installation is Require Complete with a Customer Acceptance rule. Installation finishes in March but acceptance arrives in April, so revenue is recognized in April.</p>`,
   gotchas: `<ul><li>Revenue isn't recognized until all assigned additional satisfaction events are fulfilled${c('ase')}.</li>
     <li>A contract modification or return re-evaluates additional event rules for all revenue lines${c('ase')}.</li>
     <li>Revenue Management doesn't accept new versions of sublines; send extra positive or negative events instead. Sublines apply only to the Quantity model${c('ver')}.</li></ul>`,
-  reports: `<p>The Open Performance Obligation Report; see ${L('rm-1d-2', 'reports')}.</p>`,
+  reports: `<p>The Open Performance Obligation Report; see ${L('rm--rm-1d-2', 'reports')}.</p>`,
   security: `<p>Not described for these topics.</p>`,
   takeaways: `<ul><li>Method decides whole or partial.</li><li>Model decides how progress is measured.</li><li>Additional events can hold revenue back.</li></ul>`,
 }));
@@ -133,7 +133,7 @@ FFA.topics['rm-1a-4'] = T(['imm', 'immh', 'immg', 'pros', 'cls', 'desc', 'disc']
     <li>Discard sets status Discarded, transaction price zero, and reverses any accounting; discarded contracts are read-only${c('disc')}.</li>
     <li>Changing descriptive attributes (record types U and V) doesn't modify the contract; rules use the new values only if the contract is discarded and reprocessed${c('desc')}.</li>
     <li>Prospective accounting also handles minor unit price changes${c('pros')}.</li></ul>`,
-  reports: `<p>See ${L('rm-1d-2', 'reports')}.</p>`,
+  reports: `<p>See ${L('rm--rm-1d-2', 'reports')}.</p>`,
   security: `<p>You can discard contracts only in ledgers you have access to${c('disc')}.</p>`,
   takeaways: `<ul><li>Immaterial = prospective; past revenue stays.</li><li>Mixed batch = material.</li><li>Discard, fix setup, re-identify.</li></ul>`,
 }));

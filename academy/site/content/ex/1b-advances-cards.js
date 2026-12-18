@@ -68,7 +68,7 @@ FFA.topics['ex-1b-2'] = T(['who', 'file', 'cpay', 'ccacc', 'use'], c => ({
     <li>The clearing account is cleared when the reports holding the card lines are processed by Payables${c('cpay')}.</li>
     <li>No cash limits defined means cash expenses of any amount can be submitted${c('use')}.</li></ul>`,
   reports: `<p>Payables import results for issuer payment requests${c('cpay')}.</p>`,
-  security: `<p>Card program setup is an administrator task; see ${L('ex-1c-1', 'Setup')}.</p>`,
+  security: `<p>Card program setup is an administrator task; see ${L('ex--ex-1c-1', 'Setup')}.</p>`,
   takeaways: `<ul><li>Payment option = who pays the issuer.</li><li>Company Pay pays the issuer on its own schedule.</li></ul>`,
 }));
 
@@ -82,7 +82,7 @@ FFA.topics['ex-1b-3'] = T(['sa', 'sarel'], c => ({
     <li>Close the authorization from the Actions menu to release unused funds${c('sarel')}.</li></ol>`,
   flow: [['Request', 'Authorizations infotile'], ['Manager', 'Approve'], ['Expense report', 'Attach'], ['Close', 'Release funds']],
   example: `<p>Vision India (illustrative) authorizes INR 80,000; the report comes in at INR 65,000; closing releases the rest${c('sarel')}.</p>`,
-  gotchas: `<ul><li>With budgetary control, the employee may be warned about entries that contradict the authorization; managers and auditors see the violations${c('sa')}. See ${L('bc-1a-1', 'Budgetary Control')}.</li>
+  gotchas: `<ul><li>With budgetary control, the employee may be warned about entries that contradict the authorization; managers and auditors see the violations${c('sa')}. See ${L('bc--bc-1a-1', 'Budgetary Control')}.</li>
     <li>Close fails if budgetary control validation fails or a linked report is still outstanding (for example, pending approval or awaiting receipts)${c('sarel')}.</li></ul>`,
   reports: `<p>Comparing authorized estimates with incurred expenses on the report${c('sa')}.</p>`,
   security: `<p>Manager approval${c('sa')}.</p>`,

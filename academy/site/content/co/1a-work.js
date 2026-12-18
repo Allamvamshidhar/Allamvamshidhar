@@ -48,7 +48,7 @@ FFA.topics['co-1a-1'] = T(['wa', 'nodel', 'ws', 'cust'], c => ({
     <li>To take a fully paid customer off the dashboard, run Delinquency Identification, then set the Delinquency Method to Delete and run Update Collections Dashboard Summary${c('ws')}.</li>
     <li>Changing the preferred contact method changes the dunning method; changing the collector changes who works the customer${c('cust')}.</li>
     <li>The Activities table is independent of the Delinquent Customers table${c('wa')}.</li></ul>`,
-  reports: `<p>The Collections Manager Dashboard gives KPIs; see ${L('co-1c-1', 'metrics')}.</p>`,
+  reports: `<p>The Collections Manager Dashboard gives KPIs; see ${L('co--co-1c-1', 'metrics')}.</p>`,
   security: `<p>You see only customers assigned to you or your collector group${c('wa')}.</p>`,
   takeaways: `<ul><li>No processes, no dashboard.</li><li>Follow-up and Ignore fall back to Open.</li></ul>`,
 }));
@@ -97,7 +97,7 @@ FFA.topics['co-1a-3'] = T(['ptp', 'cptp', 'ptpu', 'case', 'casew'], c => ({
     <li>Only credit cards and automatic fund transfers can be taken for immediate payment${c('cptp')}.</li>
     <li>Case folders need the same currency and bill-to customer, and only invoices, debit memos or chargebacks${c('case')}.</li>
     <li>Adding or removing transactions cancels open or collectible promises for the whole folder; enter a new promise${c('case')}.</li></ul>`,
-  reports: `<p>Promises infotile; Promise Reconciliation Report (${L('co-1c-2', 'reports')})${c('ptp')}.</p>`,
+  reports: `<p>Promises infotile; Promise Reconciliation Report (${L('co--co-1c-2', 'reports')})${c('ptp')}.</p>`,
   security: `<p>Collector access to the customer${c('ptp')}.</p>`,
   takeaways: `<ul><li>Promise Reconciliation sets Fulfilled or Broken.</li><li>Mass promises are full amount only.</li></ul>`,
 }));
@@ -122,7 +122,7 @@ FFA.topics['co-1a-4'] = T(['dun', 'dunerr', 'ags', 'agsd', 'dopt', 'mind', 'stra
   flow: [['Delinquency', 'Identify'], ['Configuration', 'Aged / staged'], ['Letter', 'BI Publisher'], ['Send', 'Email / fax / print'], ['History', 'Follow-up call']],
   example: `<p>Vision US (illustrative) uses aged dunning: a polite letter for 1–30 days and a firmer one for 31–60. One consolidated letter covers all of a customer's overdue invoices.</p>`,
   gotchas: `<ul><li>Dunning ended in error: check the BI Publisher setup and the customer's Profile data, and run the Validate Customer Dunning Setup Report${c('dunerr')}.</li>
-    <li>Strategies and dunning plans are alternatives; use one, not both${c('strat')} (see ${L('co-1b-2', 'strategies')}).</li>
+    <li>Strategies and dunning plans are alternatives; use one, not both${c('strat')} (see ${L('co--co-1b-2', 'strategies')}).</li>
     <li>A consolidated letter avoids several letters to one customer${c('ags')}.</li></ul>`,
   reports: `<p>Validate Customer Dunning Setup Report${c('dunerr')}.</p>`,
   security: `<p>Correspondence configuration is a setup task${c('dopt')}.</p>`,

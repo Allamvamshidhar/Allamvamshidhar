@@ -46,7 +46,7 @@ FFA.topics['rm-1c-1'] = T(['sdt', 'so', 'inv', 'invp', 'item', 'prof', 'wo', 'cl
     <tr><td>Recommended up to 200,000 lines</td><td>10 processes, unit size 100${c('prof')}</td></tr>
     <tr><td>Immaterial Change Type default</td><td>On the source document type${c('immh')}</td></tr>
     <tr><td>Default revision intent</td><td>On the source document type${c('cls')}</td></tr></table>`,
-  accounting: `<p>Contract accounts and thresholds sit in the revenue accounting part of system options${c('so')}; entries are in ${L('rm-1b-1', 'contract accounting')}.</p>`,
+  accounting: `<p>Contract accounts and thresholds sit in the revenue accounting part of system options${c('so')}; entries are in ${L('rm--rm-1b-1', 'contract accounting')}.</p>`,
   flow: [['Source type', 'Model, plan, defaults'], ['Item relationships', 'Third-party only'], ['System options', 'Lines, currency, accounts'], ['Profile options', 'Performance']],
   example: `<p>Vision US (illustrative): all lines of an order must stay in one contract, so Invalid Line Handling is set to Reject contract. One bad line holds the whole order until it is fixed.</p>`,
   gotchas: `<ul><li>Reject contract: valid lines show a related line error until the invalid ones are fixed${c('invp')}.</li>
@@ -74,14 +74,14 @@ FFA.topics['rm-1c-2'] = T(['pds', 'pd', 'band', 'eff', 'sspp', 'ig', 'excl'], c 
     <tr><td>SSP Tolerance Usage</td><td>Median, High or Low${c('sspp')}</td></tr>
     <tr><td>Minimum standalone sales</td><td>Below it, the observed SSP is Suggested Invalid${c('sspp')}</td></tr>
     <tr><td>Item group</td><td>Items sharing a pricing policy, usually a percentage SSP${c('ig')}</td></tr></table>`,
-  accounting: `<p>No direct accounting; SSPs drive allocation (${L('rm-1a-2', 'SSP')}).</p>`,
+  accounting: `<p>No direct accounting; SSPs drive allocation (${L('rm--rm-1a-2', 'SSP')}).</p>`,
   flow: [['Pricing policy', 'Analyse'], ['Dimensions + bands', 'Structure'], ['Effective periods', 'Dates'], ['SSP profile', 'Items + SSPs']],
   example: `<p>Oracle's example: North America, Government, 1,000,000–4,999,999 USD gets a 17% SSP discount; the same band for Commercial also gets 17%, and 10,000,000 USD or more gets 32%${c('pds')}.</p>`,
   gotchas: `<ul><li>Bands must not have gaps: 0–100 then 101–1000 leaves 100.1 with no band. Use 0–100 then 100–1000; 100 falls in the lower band${c('band')}.</li>
     <li>The contract date picks the SSP effective period${c('eff')}.</li>
     <li>If a segment has no value for a line, its default is used if defined${c('pd')}.</li>
     <li>An observed SSP set to Don't Establish Price releases its sales back to the pool${c('sspp')}.</li></ul>`,
-  reports: `<p>Standalone Selling Price Report; see ${L('rm-1d-2', 'reports')}.</p>`,
+  reports: `<p>Standalone Selling Price Report; see ${L('rm--rm-1d-2', 'reports')}.</p>`,
   security: `<p>Not described for these topics.</p>`,
   takeaways: `<ul><li>Dimensions mirror pricing policy.</li><li>No gaps in bands.</li><li>Effective periods come first.</li></ul>`,
 }));

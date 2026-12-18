@@ -1334,3 +1334,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   - rm-1a-1: the step table named "contract identification rules" and "performance obligation identification rules", citing the Overview page, which only says "user-defined rules". It now says that and links to rm-1c-3 for the rule names.
   - rm-1d-2: "Reconcile … balances" overstated the report page, which says "analyze account balances". Reworded.
 - sources/index.json was regenerated.
+
+## Cross-link fix (co, ex, rm) and AR 1K pointer
+- **Bug:** 22 in-topic links in Collections (4), Expenses (3) and Revenue Management (15) used `#t--<id>` instead of the router's `#t--<module>--<id>`, so they opened "not found". All are fixed.
+- A new link check renders every topic and error and resolves each internal link against the module maps: 83 links, 0 broken. A click test on rm-1b-1 → rm-1a-2 opened the right page.
+- ar-1k-1 now notes that sources enabled for Revenue Management are managed there, and links to rm-1d-1. The note restates the cited fafrm Receivables guideline, which the rm topic cites.

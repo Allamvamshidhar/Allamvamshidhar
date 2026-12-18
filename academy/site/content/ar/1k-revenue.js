@@ -1,4 +1,4 @@
-// Section 1K (Revenue in Receivables): ar-1k-1 to ar-1k-2. Oracle Revenue Management (ASC 606 contracts) is out of scope.
+// Section 1K (Revenue in Receivables): ar-1k-1 to ar-1k-2. Oracle Revenue Management (ASC 606 contracts) has its own module (rm).
 (function () {
 const S = FFA.S, T = (keys, fn) => FFA.topic(SRC, keys, fn);
 const U = t => S('faofc', t), I = t => S('fairp', t);
@@ -51,7 +51,7 @@ FFA.topics['ar-1k-1'] = T(['rsr', 'rr', 'defx', 'manual', 'impl', 'sched', 'accd
     <tr><td>Deferred Revenue option on the rule</td><td>Only with the In Advance invoicing rule${c('defx')}</td></tr>
     <tr><td>AutoAccounting from Salesperson (revenue account)</td><td>Needed for sales credit transfers to have accounting impact${c('scaa')}</td></tr></table>`,
   example: `<p>Vision US bills USD 1,200 for a 90-day service from 14 January to 13 April. With Daily Revenue Rate, All Periods, the rate is 1,200 / 90, about 13.33 a day: January gets 18 days, February 28, March 31 and April 13, with rounding caught up in April. With a Fixed Schedule over four periods, each month gets 300${c('rsr')}.</p>`,
-  gotchas: `<ul><li>Recognize Revenue puts amounts for Closed or Close Pending periods into the next Open, Future or Not Open period${c('rr')}.</li>
+  gotchas: `<ul><li>When a transaction source is enabled for Oracle Revenue Management, revenue for its transactions is managed there instead; see <a href="#t--rm--rm-1d-1">Revenue Management integration</a>.</li><li>Recognize Revenue puts amounts for Closed or Close Pending periods into the next Open, Future or Not Open period${c('rr')}.</li>
     <li>Changing the accounting date resets the revenue start only with no rule or a single-period rule${c('accdt')}.</li>
     <li>If AutoAccounting uses Standard Line, lines must be inventory items or standard memo lines${c('impl')}.</li>
     <li>After posting, or after revenue recognition on rule-based transactions, change sales credits only on Manage Revenue Adjustments${c('scupd')}${c('scaa')}.</li>

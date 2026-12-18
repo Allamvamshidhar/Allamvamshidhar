@@ -50,7 +50,7 @@ FFA.topics['ex-1c-2'] = T(['acct'], c => ({
     <li>With the <b>Override Expense Account Allocation</b> privilege, the employee can change company and department: 02-540-7670-0000-000${c('acct')}.</li>
     <li>With profile option <b>EXM_ALLOW_FULL_ACCT_OVERRIDE</b> enabled, any segment can change: 02-540-7670-3251-478${c('acct')}.</li>
     <li>On reimbursement, Payables pulls the item accounting from Expenses into the payment request${c('acct')}.</li></ol>`,
-  accounting: `<p>The derived account is the debit on the payment request; the credit is the employee liability (see ${L('ex-1b-1', 'cash advances')} for the liability entries)${c('acct')}.</p>`,
+  accounting: `<p>The derived account is the debit on the payment request; the credit is the employee liability (see ${L('ex--ex-1b-1', 'cash advances')} for the liability entries)${c('acct')}.</p>`,
   config: `<table><tr><th>Control</th><th>Effect</th></tr>
     <tr><td>HR default expense account</td><td>Base account${c('acct')}</td></tr>
     <tr><td>Expense type natural account</td><td>Overlays the natural account segment${c('acct')}</td></tr>

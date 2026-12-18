@@ -42,11 +42,11 @@ FFA.topics['rm-1b-1'] = T(['acc', 'cacl', 'ca', 'cl', 'disc', 'clr', 'wo', 'basi
     <tr><td>Percentage based</td><td>A bridge, by percentage complete${c('acc')}</td></tr></table>`,
   flow: [['Initial performance', 'Dr asset / Cr liability'], ['Satisfaction', 'Dr liability / Cr revenue'], ['Billing', 'Dr clearing / Cr asset'], ['Discount', 'Nets to zero']],
   example: `<p>Oracle's 12-month phone plan example: SSPs 300 (phone) and 960 (network), total 1,260; transaction price 1,200. Oracle rounds the network share to 76.4%, so network gets 914.40 and the phone 285.60. The phone's 285.60 is recognized on day one; network is 76.40 a month. Each 100 monthly invoice credits contract asset 76.40 and discount clearing 23.80; after 12 months 23.80 × 12 = 285.60 offsets the phone's discount${c('ex')}.</p>
-    <p>Vision US (illustrative, from ${L('rm-1a-2', 'the SSP example')}): server allocated 540 but invoiced 600, so billing is Dr Clearing 600 / Cr Asset 540 / Cr Discount 60. Support allocated 360, invoiced 300: Dr Clearing 300, Dr Discount 60 / Cr Asset 360. Discount nets to zero.</p>`,
+    <p>Vision US (illustrative, from ${L('rm--rm-1a-2', 'the SSP example')}): server allocated 540 but invoiced 600, so billing is Dr Clearing 600 / Cr Asset 540 / Cr Discount 60. Support allocated 360, invoiced 300: Dr Clearing 300, Dr Discount 60 / Cr Asset 360. Discount nets to zero.</p>`,
   gotchas: `<ul><li>Invoices and obligations needn't have the same values; obligations use relative allocation${c('ca')}.</li>
     <li>An invoice that isn't a receivable under the standard has no asset to match; move it to a contra receivables account${c('clr')}.</li>
     <li>Whether fulfilment or invoicing comes first, the initial performance event is the same Dr asset / Cr liability${c('basic')}.</li></ul>`,
-  reports: `<p>Revenue Contract Account Activity report; see ${L('rm-1d-2', 'reports')}.</p>`,
+  reports: `<p>Revenue Contract Account Activity report; see ${L('rm--rm-1d-2', 'reports')}.</p>`,
   security: `<p>Not described for these topics.</p>`,
   takeaways: `<ul><li>Asset and liability first, revenue on satisfaction.</li><li>Clearing should be zero.</li><li>Discount nets to zero by contract end.</li></ul>`,
 }));
