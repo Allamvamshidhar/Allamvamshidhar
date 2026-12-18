@@ -66,6 +66,18 @@
   "FACSF": {
    "title": "Getting Started with Your Financials Implementation",
    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/index.html"
+  },
+  "FAALM": {
+   "title": "Using Assets",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/index.html"
+  },
+  "FAIAS": {
+   "title": "Implementing Assets",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/index.html"
+  },
+  "FASER": {
+   "title": "Securing ERP",
+   "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/index.html"
   }
  },
  "topics": {
@@ -7678,6 +7690,1609 @@
     "book": "WHATSNEW-27A",
     "section": "Billing Operations Workspace for resolving missing bill rates",
     "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52870.htm"
+   },
+   {
+    "book": "OTHER",
+    "section": "Current Opt-In Expirations",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html"
+   }
+  ],
+  "fa-1a-1": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Asset Lifecycle Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-asset-lifecycle-management.html#s20032908"
+   },
+   {
+    "book": "FAALM",
+    "section": "Overview of Using the Assets Landing Page",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-using-the-assets-landing-page.html#s20062238"
+   },
+   {
+    "book": "FAALM",
+    "section": "Assets Watchlist",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-watchlist.html#s20032240"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Guidelines for Creating or Modifying Asset Books",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/guidelines-for-creating-or-modifying-asset-books.html#s20030771"
+   },
+   {
+    "book": "FAALM",
+    "section": "Mass Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/mass-additions.html#s20027355"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Asset Accountant (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Asset_Accountant_job_roles.html#Asset_Accountant_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Asset Accounting Manager (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Asset_Accounting_Manager_job_roles.html#Asset_Accounting_Manager_job_roles"
+   }
+  ],
+  "fa-1a-2": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Asset Lifecycle Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-asset-lifecycle-management.html#s20032908"
+   },
+   {
+    "book": "FAALM",
+    "section": "Run the Create Accounting for Assets Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/run-the-create-accounting-for-assets-process.html#s20032845"
+   },
+   {
+    "book": "FAALM",
+    "section": "What happens when I run the Create Accounting for Assets process?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-happens-when-i-run-the-create-accounting-for-assets-process.html#s20032847"
+   },
+   {
+    "book": "FAUSL",
+    "section": "How You Submit Accounting Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-you-submit-accounting-process.html#s20033619"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I review journal entries in Oracle Subledger Accounting?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-review-journal-entries-in-oracle-subledger.html#s20032913"
+   },
+   {
+    "book": "FAALM",
+    "section": "View Transaction Accounting Information for an Asset",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/view-transaction-accounting-information-for-an-asset.html#s20031766"
+   },
+   {
+    "book": "FAALM",
+    "section": "Review Journal Entries for Addition Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/review-journal-entries-for-addition-transactions.html#s20031805"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I execute additional transactions after processing depreciation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-execute-additional-transactions-after-processing.html#s20032848"
+   }
+  ],
+  "fa-1b-1": [
+   {
+    "book": "FAALM",
+    "section": "Considerations for Adding Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/considerations-for-adding-assets.html#s20028878"
+   },
+   {
+    "book": "FAALM",
+    "section": "What's a CIP asset?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-s-a-cip-asset.html#s20029318"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I save an addition or retirement transaction in draft mode?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-save-an-addition-or-retirement-transaction-in-draft.html#s20032850"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I add an expensed asset?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-add-an-expensed-asset.html#s20035712"
+   },
+   {
+    "book": "FAALM",
+    "section": "Manually Add Assets Using an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/manually-add-assets-using-an-integrated-workbook.html#s20036093"
+   },
+   {
+    "book": "FAALM",
+    "section": "Review Journal Entries for Addition Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/review-journal-entries-for-addition-transactions.html#s20031805"
+   }
+  ],
+  "fa-1b-2": [
+   {
+    "book": "FAALM",
+    "section": "Mass Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/mass-additions.html#s20027355"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Fixed Asset Mass Additions Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-mass-additions-import-data-is-processed.html#s20034962"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Mass Additions Queues Are Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-additions-queues-are-set.html#s20027369"
+   },
+   {
+    "book": "FAALM",
+    "section": "Split Mass Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/split-mass-additions.html#s20027367"
+   },
+   {
+    "book": "FAALM",
+    "section": "How You Merge Mass Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-merge-mass-additions.html#u30247772"
+   },
+   {
+    "book": "FAALM",
+    "section": "Merge Mass Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/merge-mass-additions.html#s20027368"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Posted Mass Additions Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-posted-mass-additions-are-processed.html#s20029360"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Payables Source Lines Are Imported",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-payables-source-lines-are-imported.html#s20029336"
+   },
+   {
+    "book": "FAALM",
+    "section": "How to Default Asset Status to Post for Payables Invoice Lines",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-to-default-asset-status-to-post-for-payables-invoice-lines.html#u30263999"
+   }
+  ],
+  "fa-1b-3": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Assets Added Upon Receipt",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-assets-added-upon-receipt.html#u30241710"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Oracle Receiving Source Lines Are Imported",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-oracle-receiving-source-lines-are-imported.html#u30241711"
+   },
+   {
+    "book": "FAALM",
+    "section": "Example of Creating an Expense Asset at Receipt",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/example-of-creating-an-expense-asset-at-receipt.html#u30241713"
+   },
+   {
+    "book": "FAALM",
+    "section": "Example of Creating an Inventory Asset at Receipt",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/example-of-creating-an-inventory-asset-at-receipt.html#u30242939"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Project Costing Source Lines Are Imported",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-project-costing-source-lines-are-imported.html#s20029349"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Allowing an Expense Type Account as the Asset Clearing Account for GASB 34",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-allowing-an-expense-type-account-as-the-asset.html#s20082039"
+   }
+  ],
+  "fa-1b-4": [
+   {
+    "book": "FAALM",
+    "section": "Convert Assets from a Legacy System",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/convert-assets-from-a-legacy-system.html#s20032726"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Fixed Asset Mass Additions Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-mass-additions-import-data-is-processed.html#s20034962"
+   },
+   {
+    "book": "FAALM",
+    "section": "Prepare Source Lines in an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/prepare-source-lines-in-an-integrated-workbook.html#s20036040"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Changing an Asset Book During Source Line Preparation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-changing-the-asset-book-during-source-line-preparation.html#u30226591"
+   },
+   {
+    "book": "FAALM",
+    "section": "Change the Asset Book During Source Line Preparation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-the-asset-book-during-source-line-preparation.html#u30226676"
+   },
+   {
+    "book": "FAALM",
+    "section": "Mass Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/mass-additions.html#s20027355"
+   }
+  ],
+  "fa-1b-5": [
+   {
+    "book": "FAALM",
+    "section": "Fix Posting Errors",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/fix-posting-errors.html#s20047160"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Fixed Asset Mass Additions Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-mass-additions-import-data-is-processed.html#s20034962"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Posted Mass Additions Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-posted-mass-additions-are-processed.html#s20029360"
+   }
+  ],
+  "fa-1b-6": [
+   {
+    "book": "FAALM",
+    "section": "How Assets Added Through Oracle Payables Are Cleared in Secondary Ledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-assets-added-through-oracle-payables-are-cleared-in-secondary-ledgers.html#u30241493"
+   },
+   {
+    "book": "FAALM",
+    "section": "Example of Primary and Secondary Clearing Accounts Reconciliation for Oracle Payables Asset Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/example-of-primary-and-secondary-clearing-accounts-reconciliation-for-oracle-payables-asset-additions.html#u30241494"
+   },
+   {
+    "book": "FAALM",
+    "section": "How You Initialize Balances for New Reporting Currencies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-initialize-balances-for-new-reporting-currencies.html#u30253717"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Initializing Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-initialize-balances-for-new-reporting-currencies.html#u30253718"
+   },
+   {
+    "book": "FAALM",
+    "section": "How to Perform Direct Asset Transactions in Secondary Ledger Tax Books with a Different Currency",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-to-perform-direct-asset-transactions-in-secondary-ledger-tax-books-with-a-different-currency.html#u30264965"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I view asset information in another currency?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-view-asset-information-in-another-currency.html#s20032390"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I view accounting information in another currency?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-view-accounting-information-in-another-currency.html#s20032392"
+   },
+   {
+    "book": "FAALM",
+    "section": "When does Oracle Assets convert transactions into the reporting currency?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/when-does-oracle-assets-convert-transactions-into-the.html#s20032389"
+   }
+  ],
+  "fa-1c-1": [
+   {
+    "book": "FAALM",
+    "section": "Adjustments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/adjustments.html#s20030090"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Changing Financial and Depreciation Information",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-changing-financial-and-depreciation-information.html#s20030092"
+   },
+   {
+    "book": "FAALM",
+    "section": "Change Financial Details of an Asset",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-financial-details-of-an-asset.html#s20030349"
+   },
+   {
+    "book": "FAALM",
+    "section": "Change Categories",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-categories.html#s20031359"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Category Change",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-category-change.html#s20035452"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Category Change Using an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-category-change-using-an-integrated-workbook.html#s20036104"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I change the asset category?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-change-the-asset-category.html#s20030340"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I delete an asset?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-delete-an-asset.html#s20041552"
+   }
+  ],
+  "fa-1c-2": [
+   {
+    "book": "FAALM",
+    "section": "Source Lines",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/source-lines.html#s20030454"
+   },
+   {
+    "book": "FAALM",
+    "section": "Source Line Transfers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/source-line-transfers.html#s20030455"
+   },
+   {
+    "book": "FAALM",
+    "section": "Transfer Source Lines from CIP Assets to Capitalized Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-source-lines-from-cip-assets-to-capitalized-assets.html#s20041601"
+   },
+   {
+    "book": "FAALM",
+    "section": "Create a Mass Source Line Transfer",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-a-mass-source-line-transfer.html#s20035669"
+   },
+   {
+    "book": "FAALM",
+    "section": "Update Source Lines",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/update-source-lines.html#s20041551"
+   },
+   {
+    "book": "FAALM",
+    "section": "Transfer Source Lines Using an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-source-lines-using-an-integrated-workbook.html#s20036112"
+   },
+   {
+    "book": "FAALM",
+    "section": "Adjustments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/adjustments.html#s20030090"
+   }
+  ],
+  "fa-1c-3": [
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Suspending and Resuming Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-suspending-and-resuming-depreciation.html#s20030770"
+   },
+   {
+    "book": "FAALM",
+    "section": "Suspend Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-suspending-and-resuming-depreciation.html#u30249115"
+   },
+   {
+    "book": "FAALM",
+    "section": "Resume Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-suspending-and-resuming-depreciation.html#u30249116"
+   },
+   {
+    "book": "FAALM",
+    "section": "Suspend or Resume Depreciation Using an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-suspending-and-resuming-depreciation.html#s20036106"
+   },
+   {
+    "book": "FAALM",
+    "section": "Unplanned Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/unplanned-depreciation.html#s20032470"
+   },
+   {
+    "book": "FAALM",
+    "section": "Enter Unplanned Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enter-unplanned-depreciation.html#s20032488"
+   },
+   {
+    "book": "FAALM",
+    "section": "Enter Unplanned Depreciation Amortized Beginning in the Following Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enter-unplanned-depreciation-amortized-beginning-in-the.html#s20032508"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I view unplanned depreciation amounts?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-view-unplanned-depreciation-amounts.html#s20032482"
+   },
+   {
+    "book": "FAALM",
+    "section": "Units of Production Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/units-of-production-depreciation.html#s20034587"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Units of Production Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-units-of-production-import-data-is-processed.html#s20035012"
+   }
+  ],
+  "fa-1c-4": [
+   {
+    "book": "FAALM",
+    "section": "How Fixed Asset Mass Adjustments Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-mass-adjustments-import-data-is-processed.html#s20035008"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Creating Mass Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-creating-mass-transactions.html#s20031563"
+   },
+   {
+    "book": "FAALM",
+    "section": "Enter Mass Depreciation Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enter-mass-depreciation-rules.html#s20034551"
+   },
+   {
+    "book": "FAALM",
+    "section": "Create and Update Depreciation Rules in an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-and-update-depreciation-rules-in-an-integrated-workbook.html#s20036098"
+   },
+   {
+    "book": "FAALM",
+    "section": "Asset Descriptive Details",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/asset-descriptive-details.html#s20041274"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Mass Update Descriptive Details Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-update-descriptive-details-import-data-is-processed.html#s20058534"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I change the descriptive details of an asset?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-change-the-descriptive-details-of-an-asset.html#s20041544"
+   }
+  ],
+  "fa-1d-1": [
+   {
+    "book": "FAALM",
+    "section": "How Depreciation Is Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-is-calculated.html#s20030091"
+   },
+   {
+    "book": "FAALM",
+    "section": "Overview of Using the Assets Landing Page",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-using-the-assets-landing-page.html#s20062238"
+   },
+   {
+    "book": "FAALM",
+    "section": "How is an asset with a 1 month life depreciated?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-is-an-asset-with-a-1-month-life-depreciated.html#u30263995"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I review the depreciation calculated for each period?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-review-the-depreciation-calculated-for-each-period.html#s20031711"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I execute additional transactions after processing depreciation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-execute-additional-transactions-after-processing.html#s20032848"
+   }
+  ],
+  "fa-1d-2": [
+   {
+    "book": "FAALM",
+    "section": "Deferred Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/deferred-depreciation.html#s20032408"
+   },
+   {
+    "book": "FAALM",
+    "section": "Default Subcomponent Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/default-subcomponent-rules.html#s20032407"
+   },
+   {
+    "book": "FAALM",
+    "section": "What's a subcomponent asset?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-s-a-subcomponent-asset.html#s20032428"
+   },
+   {
+    "book": "FAALM",
+    "section": "How You Override Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-override-depreciation.html#u30248786"
+   },
+   {
+    "book": "FAALM",
+    "section": "Override Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-override-depreciation.html#u30248788"
+   },
+   {
+    "book": "FAALM",
+    "section": "Override Depreciation Using an Adjustment",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-override-depreciation.html#u30248789"
+   }
+  ],
+  "fa-1d-3": [
+   {
+    "book": "FAALM",
+    "section": "What-if Depreciation Analysis",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-if-depreciation-analysis.html#s20032702"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform What-if Depreciation Analysis on Existing Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-what-if-depreciation-analysis-on-existing-assets.html#u30231096"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform What-if Depreciation Analysis on Hypothetical Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-what-if-depreciation-analysis-on-hypothetical-assets.html#u30231098"
+   }
+  ],
+  "fa-1e-1": [
+   {
+    "book": "FAALM",
+    "section": "Transfer Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-assets.html#s20030669"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Transfer",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-transfer.html#s20034577"
+   },
+   {
+    "book": "FAALM",
+    "section": "Change Asset Assignments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-asset-assignments.html#s20031021"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Mass Transfers Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-transfers-import-data-is-processed.html#s20035011"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Transfer or Unit Adjustment Using an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-transfer-or-unit-adjustment-using-an-integrated.html#s20036118"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I adjust the number of units in an asset?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-adjust-the-number-of-units-in-an-asset.html#s20041543"
+   }
+  ],
+  "fa-1e-2": [
+   {
+    "book": "FAALM",
+    "section": "How You Transfer Assets to Another Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-transfer-assets-to-another-book.html#u30258140"
+   },
+   {
+    "book": "FAALM",
+    "section": "Subledger Accounting Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-transfer-assets-to-another-book.html#u30258141"
+   },
+   {
+    "book": "FAALM",
+    "section": "Accounting for Transfers Between Books",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-transfer-assets-to-another-book.html#u30258143"
+   },
+   {
+    "book": "FAALM",
+    "section": "Access Requirements for Transferring Assets to Another Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/access-requirements-for-transferring-assets-to-another-book.html#u30258142"
+   },
+   {
+    "book": "FAALM",
+    "section": "Prerequisites for Transferring Assets to Another Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/prerequisites-for-transferring-assets-to-another-book.html#u30261179"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Transferring Assets from One Book to Another",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-transferring-assets-from-one-book-to-another.html#u30258144"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Transferring Project Assets to Another Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-transferring-project-assets-to-another-book.html#u30258145"
+   },
+   {
+    "book": "FAALM",
+    "section": "Transfer Assets to Another Book Within the Same Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-assets-to-another-book-within-the-same-ledger.html#u30258146"
+   },
+   {
+    "book": "FAALM",
+    "section": "Transfer Assets to Another Book in a Different Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-assets-to-another-book-in-a-different-ledger.html#u30261178"
+   }
+  ],
+  "fa-1f-1": [
+   {
+    "book": "FAALM",
+    "section": "Overview of the Perform Periodic Mass Copy Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-the-perform-periodic-mass-copy-process.html#s20030407"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Running the Perform Periodic Mass Copy Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-running-the-perform-periodic-mass-copy-process.html#s20030448"
+   },
+   {
+    "book": "FAALM",
+    "section": "Run the Perform Periodic Mass Copy Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/run-the-perform-periodic-mass-copy-process.html#s20041574"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Running the Perform Initial Mass Copy Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-running-the-perform-initial-mass-copy-process.html#s20030450"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Previous Year Tax Report Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-previous-year-tax-report-import-data-is-processed.html#s20065979"
+   }
+  ],
+  "fa-1g-1": [
+   {
+    "book": "FAALM",
+    "section": "Considerations for Retiring Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/considerations-for-retiring-assets.html#s20029691"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Depreciation for Retirements Is Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-for-retirements-is-calculated.html#s20029731"
+   },
+   {
+    "book": "FAALM",
+    "section": "Review Journal Entries for Retirement Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/review-journal-entries-for-retirement-transactions.html#s20031835"
+   },
+   {
+    "book": "FAALM",
+    "section": "Partially Retire an Asset",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/partially-retire-an-asset.html#s20035714"
+   },
+   {
+    "book": "FAALM",
+    "section": "What happens to subcomponent assets if I retire a parent asset?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-happens-to-subcomponent-assets-if-i-retire-a-parent-asset.html#s20032399"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Cost Retirement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-cost-retirement.html#s20034561"
+   }
+  ],
+  "fa-1g-2": [
+   {
+    "book": "FAALM",
+    "section": "What's a reinstatement?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-s-a-reinstatement.html#s20031282"
+   },
+   {
+    "book": "FAALM",
+    "section": "Reinstate Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/reinstate-assets.html#s20041553"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Depreciation for Reinstatements Is Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-for-reinstatements-is-calculated.html#s20029690"
+   },
+   {
+    "book": "FAALM",
+    "section": "Review Journal Entries for Reinstatement Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/review-journal-entries-for-reinstatement-transactions.html#s20031845"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Cost Retirement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-cost-retirement.html#s20034561"
+   }
+  ],
+  "fa-1g-3": [
+   {
+    "book": "FAALM",
+    "section": "How Mass Retirements Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-retirements-are-processed.html#s20029689"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Cost Retirement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-cost-retirement.html#s20034561"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Retirement Using an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-retirement-using-an-integrated-workbook.html#s20035875"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Source Line Retirement Using an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-source-line-retirement-using-an-integrated-workbook.html#s20036117"
+   },
+   {
+    "book": "FAALM",
+    "section": "Perform a Mass Reinstatement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/perform-a-mass-reinstatement.html#s20035575"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Mass Retirements Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-mass-retirements-import-data-is-processed.html#s20035007"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Asset Retirements Are Synchronized Between Installed Base and Oracle Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-asset-retirements-are-synchronized-between-installed-base-and-oracle-assets.html#u30252097"
+   },
+   {
+    "book": "FAALM",
+    "section": "Synchronize Asset Retirements Between Installed Base and Oracle Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/synchronize-asset-retirements-between-installed-base-and-oracle-assets.html#u30252098"
+   }
+  ],
+  "fa-1h-1": [
+   {
+    "book": "FAALM",
+    "section": "Construction-in-Process Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/construction-in-process-assets.html#s20031431"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I capitalize a CIP asset?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-capitalize-a-cip-asset.html#s20031796"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I reverse capitalize an asset that should not have been capitalized?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-reverse-capitalize-an-asset-that-should-not-have-been.html#s20031798"
+   },
+   {
+    "book": "FAALM",
+    "section": "Transfer Source Lines from CIP Assets to Capitalized Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/transfer-source-lines-from-cip-assets-to-capitalized-assets.html#s20041601"
+   }
+  ],
+  "fa-1i-1": [
+   {
+    "book": "FAALM",
+    "section": "Group Asset Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/group-asset-depreciation.html#s20074734"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Creating Group and Member Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-creating-group-and-member-assets.html#s20074876"
+   },
+   {
+    "book": "FAALM",
+    "section": "Create a Group Asset",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-a-group-asset.html#u30255256"
+   },
+   {
+    "book": "FAALM",
+    "section": "Specify Group Asset Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/specify-group-asset-rules.html#u30255336"
+   },
+   {
+    "book": "FAALM",
+    "section": "Add a Member Asset to a Group Asset",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/add-a-member-asset-to-a-group-asset.html#u30255337"
+   },
+   {
+    "book": "FAALM",
+    "section": "Add a Standalone Asset to a Group Asset",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/add-a-standalone-asset-to-a-group-asset.html#u30255338"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Copying Group Assets to the Tax Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-copying-group-assets-to-the-tax-book.html#s20074930"
+   },
+   {
+    "book": "FAALM",
+    "section": "Adjust Retirements for Group Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/adjust-retirements-for-group-assets.html#s20074931"
+   }
+  ],
+  "fa-1j-1": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Asset Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-asset-leases.html#s20065470"
+   },
+   {
+    "book": "FAALM",
+    "section": "Create a Leased Asset",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-a-leased-asset.html#s20065647"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Classifying Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-classifying-leases.html#s20066221"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Calculating Monthly Lease Interest for Nonmonthly Lease Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-calculating-monthly-lease-interest-for-nonmonthly.html#s20073367"
+   },
+   {
+    "book": "FAALM",
+    "section": "Reporting Currency Conversion for Asset Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/reporting-currency-conversion-for-asset-leases.html#u30249106"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Fixed Asset Lease Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-lease-import-data-is-processed.html#s20065657"
+   }
+  ],
+  "fa-1j-2": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Asset Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-asset-leases.html#s20065470"
+   },
+   {
+    "book": "FAALM",
+    "section": "Generate Lease Payment Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/generate-lease-payment-invoices.html#u30231095"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Classifying Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-classifying-leases.html#s20066221"
+   },
+   {
+    "book": "FAALM",
+    "section": "Lease Termination",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/lease-termination.html#s20067585"
+   },
+   {
+    "book": "FAALM",
+    "section": "Terminate a Lease",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/terminate-a-lease.html#s20067586"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Lease Liability on Terminated Leases Is Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-lease-liability-on-terminated-leases-is-calculated.html#s20067598"
+   }
+  ],
+  "fa-1k-1": [
+   {
+    "book": "FAALM",
+    "section": "Asset Impairments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/asset-impairments.html#s20034529"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Impairment Status Is Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-impairment-status-is-set.html#s20034533"
+   },
+   {
+    "book": "FAALM",
+    "section": "View an Impairment Accounting Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/view-an-impairment-accounting-entry.html#s20034874"
+   },
+   {
+    "book": "FAALM",
+    "section": "Impairment Loss Reversals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/impairment-loss-reversals.html#s20067034"
+   },
+   {
+    "book": "FAALM",
+    "section": "Create an Impairment Reversal",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-an-impairment-reversal.html#s20067046"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I update a cash-generating unit impairment allocation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-update-a-cash-generating-unit-impairment-allocation.html#s20034639"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I post an impairment transaction?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-post-an-impairment-transaction.html#s20034885"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I roll back an impairment transaction?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-roll-back-an-impairment-transaction.html#s20034887"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I delete an impairment transaction?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-delete-an-impairment-transaction.html#s20034886"
+   },
+   {
+    "book": "FAALM",
+    "section": "Can I enter a backdated transaction for an asset on which an impairment transaction was performed?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/can-i-enter-a-backdated-transaction-for-an-asset-on-which-an-impairment-transaction-was-performed.html#u30226597"
+   }
+  ],
+  "fa-1k-2": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Revaluing Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-revaluing-assets.html#s20046104"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I enable asset revaluation for an existing asset book?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-enable-asset-revaluation-for-an-existing-asset-book.html#s20046266"
+   },
+   {
+    "book": "FAALM",
+    "section": "Asset Revaluation Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/asset-revaluation-rules.html#s20046115"
+   },
+   {
+    "book": "FAALM",
+    "section": "Asset Revaluation Value Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/asset-revaluation-value-types.html#s20046173"
+   },
+   {
+    "book": "FAALM",
+    "section": "Create an Asset Cost Revaluation Transaction",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-an-asset-cost-revaluation-transaction.html#s20046159"
+   },
+   {
+    "book": "FAALM",
+    "section": "Enter Revaluation in an Integrated Workbook",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enter-revaluation-in-an-integrated-workbook.html#s20046284"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Fixed Asset Mass Revaluations Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-fixed-asset-mass-revaluations-import-data-is-processed.html#u30242944"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Revaluing Fully Reserved Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-revaluing-fully-reserved-assets.html#s20046355"
+   },
+   {
+    "book": "FAALM",
+    "section": "Fund-Based Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/fund-based-accounting.html#s20046652"
+   }
+  ],
+  "fa-1l-1": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Physical Inventory",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-physical-inventory.html#s20058839"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Physical Inventory Interface Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-physical-inventory-interface-import-data-is-processed.html#s20058527"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Physical Inventory Posting Statuses Are Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-physical-inventory-posting-statuses-are-set.html#s20064418"
+   },
+   {
+    "book": "FAALM",
+    "section": "Process Physical Inventory Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/process-physical-inventory-data.html#s20058531"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Physical Inventory Comparison Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-physical-inventory-comparison-data-is-processed.html#s20058919"
+   },
+   {
+    "book": "FAALM",
+    "section": "Physical Inventory Corrective Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/physical-inventory-corrective-actions.html#s20058935"
+   }
+  ],
+  "fa-1m-1": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Oracle Assets Approvals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-oracle-assets-approvals.html#u30253053"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Oracle Assets Transactions Are Approved",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-oracle-assets-transactions-are-approved.html#u30253054"
+   },
+   {
+    "book": "FAALM",
+    "section": "Enable Approvals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enable-approvals.html#u30253055"
+   },
+   {
+    "book": "FAALM",
+    "section": "Create a Workflow in a Spreadsheet",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/create-a-workflow-in-a-spreadsheet.html#u30253056"
+   },
+   {
+    "book": "FAALM",
+    "section": "Download the Rules Template for the First Time",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/download-the-rules-template-for-the-first-time.html#u30253057"
+   },
+   {
+    "book": "FAALM",
+    "section": "Download the Template to Modify Your Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/download-the-template-to-modify-your-rules.html#u30253058"
+   },
+   {
+    "book": "FAALM",
+    "section": "How You Initiate Approvals for Individual Asset Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-initiate-approvals-for-individual-asset-transactions.html#u30253059"
+   },
+   {
+    "book": "FAALM",
+    "section": "Initiate Approvals for Mass Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/initiate-approvals-for-mass-additions.html#u30253061"
+   },
+   {
+    "book": "FAALM",
+    "section": "How You Initiate Approvals for Mass Adjustments, Transfers, and Retirements",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-initiate-approvals-for-mass-adjustments-transfers-and-retirements.html#u30253062"
+   },
+   {
+    "book": "FAALM",
+    "section": "Overview of the Asset Transactions Approval Rule Creation Template",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-the-asset-transactions-approval-rule-creation-template.html#u30253063"
+   },
+   {
+    "book": "FAALM",
+    "section": "Define Approval Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/define-approval-rules.html#u30253074"
+   },
+   {
+    "book": "FAALM",
+    "section": "Supported Operators for Approval Conditions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/supported-operators-for-approval-conditions.html#u30253075"
+   },
+   {
+    "book": "FAALM",
+    "section": "Examples of Rules in the Asset Transactions Approval Rule Creation Template",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/examples-of-rules-in-the-asset-transactions-approval-rule-creation-template.html#u30253076"
+   },
+   {
+    "book": "FAALM",
+    "section": "Data Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/data-sets.html#u30253077"
+   }
+  ],
+  "fa-1m-2": [
+   {
+    "book": "FAALM",
+    "section": "How You Correct Errors Caused During the Approval Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-correct-errors-caused-during-the-approval-process.html#u30253078"
+   },
+   {
+    "book": "FAALM",
+    "section": "Enable the Transaction Console",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/enable-the-transaction-console.html#u30253079"
+   },
+   {
+    "book": "FAALM",
+    "section": "How You Find Transactions in the Transaction Console",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-you-find-transactions-in-the-transaction-console.html#u30253080"
+   },
+   {
+    "book": "FAALM",
+    "section": "Actions for Managing Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/actions-for-managing-transactions.html#u30253081"
+   }
+  ],
+  "fa-1n-1": [
+   {
+    "book": "FAALM",
+    "section": "Oracle Assets Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/oracle-assets-predefined-reports.html#s20047291"
+   },
+   {
+    "book": "FAALM",
+    "section": "Assets Transaction Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-transaction-reports.html#s20049547"
+   },
+   {
+    "book": "FAALM",
+    "section": "Assets Mass Additions Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-mass-additions-reports.html#s20049375"
+   },
+   {
+    "book": "FAALM",
+    "section": "Assets Reconciliation Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-reconciliation-reports.html#s20049404"
+   },
+   {
+    "book": "FAALM",
+    "section": "Assets Group Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-group-reports.html#s20049352"
+   },
+   {
+    "book": "FAALM",
+    "section": "Other Assets Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/other-assets-reports.html#s20049578"
+   },
+   {
+    "book": "FAALM",
+    "section": "Assets Subject Areas, Folders, and Attributes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-subject-areas-folders-and-attributes.html#s20047430"
+   }
+  ],
+  "fa-1n-2": [
+   {
+    "book": "FAALM",
+    "section": "Overview of Using the Assets Landing Page",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/overview-of-using-the-assets-landing-page.html#s20062238"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Depreciation Is Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-is-calculated.html#s20030091"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I execute additional transactions after processing depreciation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-execute-additional-transactions-after-processing.html#s20032848"
+   },
+   {
+    "book": "FAALM",
+    "section": "Run the Create Accounting for Assets Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/run-the-create-accounting-for-assets-process.html#s20032845"
+   },
+   {
+    "book": "FAALM",
+    "section": "What happens when I run the Create Accounting for Assets process?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-happens-when-i-run-the-create-accounting-for-assets-process.html#s20032847"
+   },
+   {
+    "book": "FAALM",
+    "section": "Guidelines for Classifying Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/guidelines-for-classifying-leases.html#s20066221"
+   },
+   {
+    "book": "FAALM",
+    "section": "Assets Reconciliation Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/assets-reconciliation-reports.html#s20049404"
+   }
+  ],
+  "fa-2a-1": [
+   {
+    "book": "FAIAS",
+    "section": "Overview of Assets Rapid Implementation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-assets-rapid-implementation.html#s20046647"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Implement Assets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/implement-assets.html#s20044469"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Asset Category Key Flexfield",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-category-key-flexfield.html#s20032385"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Asset Key Flexfield",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-key-flexfield.html#s20032146"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Location Flexfield",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/location-flexfield.html#s20032151"
+   }
+  ],
+  "fa-2a-2": [
+   {
+    "book": "FAIAS",
+    "section": "Assets Descriptive Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/assets-descriptive-flexfields.html#s20032681"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Asset Category Descriptive Flexfield",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-category-descriptive-flexfield.html#s20032157"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Configurable Attributes for Asset Assignment Information",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/configurable-attributes-for-asset-assignment-information.html#u30253712"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Set Up Descriptive Flexfields for Asset Assignments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/set-up-descriptive-flexfields-for-asset-assignments.html#u30253716"
+   }
+  ],
+  "fa-2b-1": [
+   {
+    "book": "FAIAS",
+    "section": "Asset Locations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-locations.html#u30249107"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create an Asset Location",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/asset-locations.html#u30249108"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Derive the Assets Location from the Payables Invoice Ship-to Location",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/derive-the-assets-location-from-the-payables-invoice-ship-to.html#s20082022"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create a Location Mapping",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-a-location-mapping.html#s20082023"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Location Flexfield",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/location-flexfield.html#s20032151"
+   }
+  ],
+  "fa-2c-1": [
+   {
+    "book": "FAIAS",
+    "section": "System Controls",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/system-controls.html#s20031998"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Guidelines for Creating or Modifying Asset Books",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/guidelines-for-creating-or-modifying-asset-books.html#s20030771"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create a Corporate Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-a-corporate-book.html#s20035599"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create a Tax Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-a-tax-book.html#s20035727"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Guidelines for Transferring Asset Invoices Using Rule-Based Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/guidelines-for-transferring-asset-invoices-using-rule-based-accounting.html#u30226866"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Example of an Asset Book Using the Primary Balancing and Natural Account Segments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/example-of-an-asset-book-using-the-primary-balancing-and-natural-account-segments.html#u30226869"
+   }
+  ],
+  "fa-2c-2": [
+   {
+    "book": "FAIAS",
+    "section": "Enable the Allow Group Asset Lookup for Your Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-group-asset-lookup-for-your-book.html#u30249008"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Guidelines for Defining Group Asset Rules in Your Corporate Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/guidelines-for-defining-group-asset-rules-in-your-corporate-book.html#u30249009"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Set Up Group Assets in the Corporate Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/set-up-group-assets-in-the-corporate-book.html#s20074925"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Group Asset Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-asset-categories.html#u30249010"
+   }
+  ],
+  "fa-2d-1": [
+   {
+    "book": "FAIAS",
+    "section": "Fiscal Years",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/fiscal-years.html#s20031560"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Considerations for Creating Calendars",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/considerations-for-creating-calendars.html#s20030668"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create an Asset Calendar",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-an-asset-calendar.html#s20035612"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Prorate and Retirement Conventions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/prorate-and-retirement-conventions.html#s20031447"
+   }
+  ],
+  "fa-2e-1": [
+   {
+    "book": "FAIAS",
+    "section": "Overview of Capitalization Threshold Amounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-capitalization-threshold-amounts.html#s20068227"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Enable Capitalization Thresholds",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-capitalization-thresholds.html#s20069219"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Set Capitalization and Low Value Thresholds",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/set-capitalization-and-low-value-thresholds.html#s20069220"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Validate Capitalization Threshold Results",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/validate-capitalization-threshold-results.html#s20070305"
+   },
+   {
+    "book": "FAIAS",
+    "section": "How to Default Asset Status to Post for Payables Invoice Lines",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/how-to-default-asset-status-to-post-for-payables-invoice-lines.html#u30263999"
+   }
+  ],
+  "fa-2f-1": [
+   {
+    "book": "FAIAS",
+    "section": "Depreciation Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/depreciation-methods.html#s20031628"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Set Up a Life in Periods Depreciation Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/set-up-a-life-in-periods-depreciation-method.html#s20035814"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Use a Life in Periods Depreciation Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/use-a-life-in-periods-depreciation-method.html#s20035813"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Overview of Annuity Depreciation Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-annuity-depreciation-methods.html#u30253082"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Enable Annuity Depreciation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-annuity-depreciation.html#u30253083"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create an Annuity Depreciation Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-an-annuity-depreciation-method.html#u30253084"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Assign Annuity Depreciation Attributes to Categories",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/assign-annuity-depreciation-attributes-to-categories.html#u30253085"
+   },
+   {
+    "book": "FAIAS",
+    "section": "How You Add Assets With an Annuity Depreciation Method and Interest Rate",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/how-you-add-assets-with-an-annuity-depreciation-method-and-interest-rate.html#u30253086"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Example of Annuity Depreciation and Interest Calculation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/example-of-annuity-depreciation-and-interest-calculation.html#u30253087"
+   }
+  ],
+  "fa-2g-1": [
+   {
+    "book": "FAIAS",
+    "section": "Overview of Asset Categories",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/overview-of-asset-categories.html#s20031546"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create an Asset Category",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/Chunk315586859.html#s20035581"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create a Lease Category",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/Chunk315586859.html#s20067214"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Define Cash-Generating Units",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/define-cash-generating-units.html#s20034638"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Use a Cash-Generating Unit",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/use-a-cash-generating-unit.html#s20034773"
+   },
+   {
+    "book": "FAIAS",
+    "section": "What's a cash-generating unit?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/what-s-a-cash-generating-unit.html#s20034525"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Why can't I change a cash-generating unit's assignments?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/why-can-t-i-change-a-cash-generating-unit-s-assignments.html#s20034775"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Price Indexes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/price-indexes.html#s20046349"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create a Price Index",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/create-a-price-index.html#s20046350"
+   }
+  ],
+  "fa-2h-1": [
+   {
+    "book": "FAIAS",
+    "section": "Assets Profile Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/assets-profile-options.html#s20032107"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Segregation of Transaction Entry and Posting Duties",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30244505"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Define Roles for Transaction Preparers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30244506"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Define Roles for Transaction Reviewers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30244507"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create and Enable the Asset Impairment Preparer Profile Option",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30247775"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Enable the Allow Depreciation Override Lookup",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-depreciation-override-lookup.html#u30248784"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Enable Depreciation Override for Your Asset Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-depreciation-override-lookup.html#u30248785"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Enable the Allow Asset Revaluation Lookup",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-asset-revaluation-lookup.html#u30249113"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Enable Revaluation for Your Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-the-allow-asset-revaluation-lookup.html#u30249114"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Enable Aliases for Asset Key Flexfields",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-aliases-for-asset-key-flexfields.html#u30249109"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create an Asset Key Alias",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-aliases-for-asset-key-flexfields.html#u30249110"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create a Category Alias",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-aliases-for-asset-key-flexfields.html#u30249111"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Create a Location Alias",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/enable-aliases-for-asset-key-flexfields.html#u30249112"
+   }
+  ],
+  "fa-2i-1": [
+   {
+    "book": "OAFRM",
+    "section": "Asset Accountant (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Asset_Accountant_job_roles.html#Asset_Accountant_job_roles"
+   },
+   {
+    "book": "OAFRM",
+    "section": "Asset Accounting Manager (Job Role)",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Asset_Accounting_Manager_job_roles.html#Asset_Accounting_Manager_job_roles"
+   },
+   {
+    "book": "FASER",
+    "section": "Data Access",
+    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/data-access.html#s20052512"
+   },
+   {
+    "book": "FAALM",
+    "section": "Access Requirements for Transferring Assets to Another Book",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/access-requirements-for-transferring-assets-to-another-book.html#u30258142"
+   },
+   {
+    "book": "FAIAS",
+    "section": "Segregation of Transaction Entry and Posting Duties",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faias/segregation-of-transaction-entry-and-posting-duties.html#u30244505"
+   }
+  ],
+  "fa-3-1": [
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Automated Asset Creation from Payables Invoices",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f41827.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Direct Asset Transactions in Secondary Ledger Tax Books with Different Currency",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f41861.htm"
+   },
+   {
+    "book": "WHATSNEW-26A",
+    "section": "Foreign Currency Lease Right-of-Use Asset Remeasurement",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f41927.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Fixed Asset Inquiry Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49378.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Retirement Request Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49477.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Retirement Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49559.htm"
+   },
+   {
+    "book": "WHATSNEW-26C",
+    "section": "Attributes for Asset Addition Using ERP Integration REST API",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f43609.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Asset Additions Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50889.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Depreciation Expense Projection Assistant",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50895.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Asset Acquisition Cost Analyst",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50899.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Depreciation adjustment for tax book",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50297.htm"
+   },
+   {
+    "book": "WHATSNEW-26D",
+    "section": "Leases with nonstandard payment schedules",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50484.htm"
+   },
+   {
+    "book": "WHATSNEW-27A",
+    "section": "Partial transfer of asset from one book to another book",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f53088.htm"
+   },
+   {
+    "book": "WHATSNEW-27A",
+    "section": "Lease reassessments",
+    "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52326.htm"
    },
    {
     "book": "OTHER",

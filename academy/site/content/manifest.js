@@ -136,5 +136,6 @@ window.FFA_MANIFEST = [
   'content/fa/quiz-2I.js',
   'content/fa/3-whatsnew.js',
   'content/fa/quiz-3.js',
+  'content/fa/qa.js',
   'content/fa/errors.js',
 ];

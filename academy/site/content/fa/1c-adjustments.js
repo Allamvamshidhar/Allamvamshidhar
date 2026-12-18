@@ -81,7 +81,7 @@ FFA.topics['fa-1c-2'] = T(['sl', 'slt', 'slcip', 'mslt', 'usl', 'sltwb', 'adj'],
   example: `<p>Vision India installed machine 1 in January and capitalized it. In February it moves half the USD 56,000 freight (28,000) from CIP machine 2. It <b>expenses</b> the transfer, so machine 1 catches up depreciation on the freight from the period it was capitalized${c('slcip')}.</p>`,
   gotchas: `<ul><li>Only manual source lines can be added to CIP assets${c('adj')}.</li>
     <li>One Oracle page says feeder source lines can't be changed at all${c('sl')}. Update Source Lines allows the description, and on CIP assets the line amount${c('usl')}. Follow the detailed page.</li>
-    <li>Expense the transfer when the cost should have been depreciating since capitalization; amortize when it should only affect the future${c('slcip')}.</li></ul>`,
+    <li>If depreciation on the moved cost must be calculated from an earlier period, expense the transfer rather than amortize it, as in Oracle's freight example${c('slcip')}.</li></ul>`,
   reports: `<p>The source lines on the asset show the trail after a transfer${c('sl')}.</p>`,
   security: `<p>Same access as other adjustments.</p>`,
   takeaways: `<ul><li>Expensed source lines stay with expensed assets.</li><li>CIP to capitalized: DR Asset Cost, CR CIP Cost.</li><li>Feeder lines can only be edited in limited ways.</li></ul>`,
