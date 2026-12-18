@@ -33,3 +33,7 @@
 - The company name in Oracle's CGU example is not reproduced. Its figures are applied to Vision Gulf and labelled as Oracle's.
 - Conflict: "How can I roll back an impairment transaction?" says the status changes to Deleted after rollback, but "How Impairment Status Is Set" lists Rollback Complete. The topic shows only the status table.
 - Conflict: "How can I delete an impairment transaction?" names Depreciation Failed and Posting Failed statuses, while the status table uses Preview Failed and Post Failed. The topic quotes the delete rule as written.
+
+## Fixed Assets 1L (Physical inventory)
+- Sources: faalm a153–a158 (26D). Three errors come from "Physical Inventory Corrective Actions".
+- "Process Physical Inventory Data" says to search for the Manage Physical Inventory task in the Scheduled Processes work area. The comparison page says to open it from the Assets landing page Tasks panel. The topic names only the task.
