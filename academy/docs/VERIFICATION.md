@@ -47,3 +47,6 @@
 - Sources: faalm a195–a202 plus the close-related pages already used in 1A and 1D.
 - "Assets Subject Areas, Folders, and Attributes" says Assets has eight subject areas but lists three in the 26D text. Only the three listed are named.
 - The advice to close Assets before GL is tagged "⚠ Unverified — field knowledge".
+
+## Fixed Assets 2A (Rapid implementation and flexfields)
+- Sources: faias i3–i10 and i15 (26D). The MOS KB reference in "Implement Assets" is not followed: it needs a login.
