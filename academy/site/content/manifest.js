@@ -187,6 +187,6 @@ window.FFA_MANIFEST = [
   'content/bc/qa.js',
   'content/ex/module.js',
   'content/ex/1a-reports.js',
-  'content/ex/quiz-1A.js','content/ex/1b-advances-cards.js','content/ex/quiz-1B.js','content/ex/1c-setup.js','content/ex/quiz-1C.js','content/ex/errors.js','content/ex/qa.js','content/co/module.js','content/co/1a-work.js','content/co/quiz-1A.js','content/co/1b-setup.js','content/co/quiz-1B.js',
+  'content/ex/quiz-1A.js','content/ex/1b-advances-cards.js','content/ex/quiz-1B.js','content/ex/1c-setup.js','content/ex/quiz-1C.js','content/ex/errors.js','content/ex/qa.js','content/co/module.js','content/co/1a-work.js','content/co/quiz-1A.js','content/co/1b-setup.js','content/co/quiz-1B.js','content/co/1c-measure.js','content/co/quiz-1C.js',
   'content/fa/errors.js',
 ];

@@ -1281,3 +1281,11 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Sources (faofc):** Manage Collectors; Collections Task; What's a Collections method set?; How can I assign a strategy to a customer?; How do scoring engines and strategies work together?
 - Left out as technical: writing custom data points (SQL or PL/SQL), segment database views, and the REST API operations. The app only notes that these exist and need technical skills.
 - The 0.25/0.75 weights and the 50/30/35 strategy example are Oracle's, paraphrased. Oracle's sample company names are left out.
+
+## Advanced Collections section 1C (co-1c-1, co-1c-2), quiz co/1C (8 Qs)
+- **Sources (faofc):** Collections Effectiveness Index Metrics; Days Sales Outstanding; How You Calculate Weighted Average Metrics; Promise Metrics; What's a metric?; Overview of Collections Manager Dashboard; Oracle Fusion Advanced Collections Predefined Reports; Aging Reports; Validate Customer Dunning Setup Report; Promise Reconciliation Report; Guidelines for Using the Receivables to General Ledger Reconciliation Report, for the warning not to reconcile with Collections aging.
+- **Sources (fairp):** Define Collections Preferences.
+- **Left out because Oracle's own worked numbers don't add up:**
+  - Sales Weighted DSO: the operands and the stated subtotals don't match.
+  - Weighted Average Days Late: "21,000 + 15 = 1,015", and a receipt dated before its invoice.
+  - The formulas are kept; the app uses only the DSO, Best Possible DSO, Average Days Delinquent and promise examples, which do add up.
