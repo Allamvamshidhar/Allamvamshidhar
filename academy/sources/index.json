@@ -102,6 +102,14 @@
   "FAFRM": {
    "title": "Using Revenue Management",
    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/index.html"
+  },
+  "FAULA": {
+   "title": "Using Lease Accounting",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/index.html"
+  },
+  "FAILA": {
+   "title": "Implementing Lease Accounting",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/index.html"
   }
  },
  "topics": {
@@ -11616,6 +11624,420 @@
     "book": "FAFRM",
     "section": "Revenue Management Subject Areas, Folders, and Attributes",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-management-subject-areas-folders-and-attributes.html#s20063123"
+   }
+  ],
+  "la-1a-1": [
+   {
+    "book": "FAULA",
+    "section": "Overview of Lease Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/overview-of-lease-accounting.html#s20074258"
+   },
+   {
+    "book": "FAULA",
+    "section": "Key Features",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/key-features.html#s20074278"
+   },
+   {
+    "book": "FAULA",
+    "section": "Overview of Lease Landing Page",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/overview-of-lease-landing-page-lease-display-section.html#s20074298"
+   },
+   {
+    "book": "FAULA",
+    "section": "Overview of Lease Creation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/overview-of-lease-creation.html#s20074277"
+   },
+   {
+    "book": "FAULA",
+    "section": "Cancel Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/cancel-leases.html#u30237083"
+   }
+  ],
+  "la-1a-2": [
+   {
+    "book": "FAULA",
+    "section": "Create Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-leases.html#s20074279"
+   },
+   {
+    "book": "FAULA",
+    "section": "Overview of Lease Creation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/overview-of-lease-creation.html#s20074277"
+   }
+  ],
+  "la-1a-3": [
+   {
+    "book": "FAULA",
+    "section": "Create Assets for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-assets.html#s20074291"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Payment Terms for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-payment-terms.html#s20074293"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Payment Increase Agreements for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-payment-increase-agreements.html#s20082011"
+   }
+  ],
+  "la-1a-4": [
+   {
+    "book": "FAULA",
+    "section": "Create Options for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-options.html#s20076361"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Milestones for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-milestones.html#u30231298"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Rights for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-rights.html#u30231299"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Obligations for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-obligations.html#u30231300"
+   }
+  ],
+  "la-1b-1": [
+   {
+    "book": "FAULA",
+    "section": "Overview of the Lease Processes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/overview-of-the-lease-processes.html#s20074300"
+   },
+   {
+    "book": "FAULA",
+    "section": "Validate Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/validate-leases.html#s20074302"
+   },
+   {
+    "book": "FAULA",
+    "section": "Generate Lease Schedules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-schedules.html#s20074303"
+   },
+   {
+    "book": "FAULA",
+    "section": "Activate Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/activate-leases.html#s20074304"
+   }
+  ],
+  "la-1b-2": [
+   {
+    "book": "FAULA",
+    "section": "Process Expense Lease Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/process-lease-payments.html#s20074283"
+   },
+   {
+    "book": "FAULA",
+    "section": "Manage Expense Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/manage-payments.html#s20081988"
+   },
+   {
+    "book": "FAULA",
+    "section": "Process Index-based Assessments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/process-index-based-assessments.html#u30226690"
+   },
+   {
+    "book": "FAULA",
+    "section": "Process Expense Lease Accruals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/process-lease-accounting.html#s20074296"
+   }
+  ],
+  "la-1b-3": [
+   {
+    "book": "FAULA",
+    "section": "Create Payment Terms for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-payment-terms.html#s20074293"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up Subledger Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-subledger-accounting.html#s20074309"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-accounting.html#s20074289"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Adjustment Journal",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-adjustment-journal.html#s20074292"
+   },
+   {
+    "book": "FAULA",
+    "section": "Review Journal Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/review-journal-entries.html#s20074294"
+   },
+   {
+    "book": "FAULA",
+    "section": "Manage Accounting Errors",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/manage-accounting-errors.html#s20076378"
+   },
+   {
+    "book": "FAULA",
+    "section": "Sweep Lease Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/sweep-lease-transactions.html#u30269711"
+   }
+  ],
+  "la-1c-1": [
+   {
+    "book": "FAULA",
+    "section": "Create Lease Amendment",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-lease-amendment.html#s20074267"
+   },
+   {
+    "book": "FAULA",
+    "section": "Resume Changes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/resume-changes.html#s20074280"
+   },
+   {
+    "book": "FAULA",
+    "section": "Review Changes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/review-changes.html#s20074282"
+   },
+   {
+    "book": "FAULA",
+    "section": "Discard Changes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/discard-changes.html#s20076395"
+   },
+   {
+    "book": "FAULA",
+    "section": "Overview of the Lease Processes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/overview-of-the-lease-processes.html#s20074300"
+   }
+  ],
+  "la-1c-2": [
+   {
+    "book": "FAULA",
+    "section": "Cancel Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/cancel-options.html#s20076366"
+   },
+   {
+    "book": "FAULA",
+    "section": "Exercise Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/exercise-options.html#s20080571"
+   },
+   {
+    "book": "FAULA",
+    "section": "Terminate a Lease or an Asset",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/terminate-a-lease-or-an-asset.html#s20080576"
+   },
+   {
+    "book": "FAULA",
+    "section": "Lease Supplier Amendments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/lease-supplier-amendments.html#u30240785"
+   },
+   {
+    "book": "FAULA",
+    "section": "Overview of Lease Landing Page",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/overview-of-lease-landing-page-lease-display-section.html#s20074298"
+   },
+   {
+    "book": "FAULA",
+    "section": "Bulk Impairments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/bulk-impairments.html#u30237173"
+   },
+   {
+    "book": "FAULA",
+    "section": "Generate Lease Impairments Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-impairments-report.html#u30237085"
+   },
+   {
+    "book": "FAILA",
+    "section": "Enable Lease Accounting Features",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/enable-lease-accounting-features.html#s20074319"
+   }
+  ],
+  "la-1d-1": [
+   {
+    "book": "FAULA",
+    "section": "Create Revenue Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-revenue-leases.html#u30267280"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Assets for Revenue Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-assets-for-revenue-leases.html#u30267281"
+   },
+   {
+    "book": "FAULA",
+    "section": "Create Payment Terms for Revenue Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/create-payment-terms-for-revenue-leases.html#u30267282"
+   },
+   {
+    "book": "FAULA",
+    "section": "Generate Lease Schedules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-schedules.html#s20074303"
+   },
+   {
+    "book": "FAULA",
+    "section": "Process Payments for Property Revenue Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/process-payments-for-property-revenue-leases.html#u30269707"
+   },
+   {
+    "book": "FAULA",
+    "section": "Manage Revenue Lease Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/manage-revenue-payments.html#u30269708"
+   },
+   {
+    "book": "FAULA",
+    "section": "Process Payment Tiebacks for Property Revenue Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/process-payment-tiebacks-for-property-revenue-leases.html#u30269709"
+   },
+   {
+    "book": "FAULA",
+    "section": "Process Accruals for Property Revenue Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/process-accruals-for-property-revenue-leases.html#u30269710"
+   },
+   {
+    "book": "FAULA",
+    "section": "Update Lease Status for Property Revenue Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/update-lease-status-for-property-revenue-leases.html#u30269702"
+   },
+   {
+    "book": "FAULA",
+    "section": "Process Expirations for Property Revenue Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/process-expirations-for-property-revenue-leases.html#u30269703"
+   },
+   {
+    "book": "FAULA",
+    "section": "Review Properties",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/review-properties-0.html#u30240783"
+   },
+   {
+    "book": "FAULA",
+    "section": "Import Properties",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/import-properties.html#u30240784"
+   }
+  ],
+  "la-1e-1": [
+   {
+    "book": "FAILA",
+    "section": "Overview of Lease Implementation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/overview-of-lease-accounting-implementation.html#s20080593"
+   },
+   {
+    "book": "FAILA",
+    "section": "Functional Setup Manager File Upload",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/functional-setup-manager-file-upload.html#s20076386"
+   },
+   {
+    "book": "FAILA",
+    "section": "User Interface Setup",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/user-interface-setup.html#s20074312"
+   },
+   {
+    "book": "FAILA",
+    "section": "Rapid Implementation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/rapid-implementation.html#s20074313"
+   },
+   {
+    "book": "FAILA",
+    "section": "Enable Lease Accounting Features",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/enable-lease-accounting-features.html#s20074319"
+   },
+   {
+    "book": "FAILA",
+    "section": "Assign Job Roles for Lease Accounting Users",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/assign-job-roles-for-lease-accounting-users.html#s20074320"
+   },
+   {
+    "book": "FAILA",
+    "section": "Manage Duties",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/manage-duties.html#s20074921"
+   },
+   {
+    "book": "FAILA",
+    "section": "Road Map for Setting Up",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/roadmap-for-setting-up.html#s20074924"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up Payables Financials Option",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-payables-financials-option.html#s20074926"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up General Ledger Calendars",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-general-ledger-calendars.html#s20074315"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up Payables Suppliers and Sites",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-payables-suppliers-and-sites.html#s20074316"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up Document Sequencing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-document-sequencing.html#s20074317"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up Payment Terms",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-payment-terms.html#s20074927"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up Business Functions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-business-functions.html#s20077767"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up Payables Integration",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-payables-integration.html#s20074917"
+   },
+   {
+    "book": "FAILA",
+    "section": "Set Up Subledger Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faila/set-up-subledger-accounting.html#s20074309"
+   }
+  ],
+  "la-1e-2": [
+   {
+    "book": "FAULA",
+    "section": "Import Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/import-leases.html#s20074914"
+   },
+   {
+    "book": "FAULA",
+    "section": "Bulk Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/bulk-leases.html#u30237172"
+   },
+   {
+    "book": "FAULA",
+    "section": "Bulk Amendments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/bulk-amendments.html#u30231306"
+   },
+   {
+    "book": "FAULA",
+    "section": "Viewing Lease Accounting Dashboard",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/viewing-lease-accounting-dashboard.html#s20074297"
+   },
+   {
+    "book": "FAULA",
+    "section": "Generate Lease Liability Analysis Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-liability-analysis-report.html#s20080488"
+   },
+   {
+    "book": "FAULA",
+    "section": "Generate Lease Transactions and Balances Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-transactions-and-balances-report.html#s20081790"
+   },
+   {
+    "book": "FAULA",
+    "section": "Generate Lease Abstraction Report for Expense Leases",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-abstraction-details-report.html#u30010915"
+   },
+   {
+    "book": "FAULA",
+    "section": "Generate Lease Disclosures Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-disclosures-report.html#u30231301"
    }
   ]
  }
