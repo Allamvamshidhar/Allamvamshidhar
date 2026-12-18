@@ -1268,3 +1268,10 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   - Netting agreement setup (xs-2-3).
   - Void period rule (xs-1-2).
   - AR versus CM close order (xs-4-3).
+
+## Advanced Collections module: map and section 1A (co-1a-1 … co-1a-4), quiz co/1A (11 Qs)
+- **Map:** docs/COLLECTIONS_TOPIC_MAP.md. Sources: faofc chapter 10 and the fairp Collections setup chapter (26D). Both were already downloaded; no new books.
+- **Sources for 1A (faofc):** Overview of Advanced Collections Work Area; Why did my collections dashboard fail…; Delinquent Customers Work Status; Manage Customer Data; Overview of Processing Payments; Make Credit Card Payments; Make Electronic Fund Transfer Payments; Create a Dispute; Create an Adjustment Request; How does the dispute apply…; Promise to Pay; Create Promise to Pay; When does the customer account get updated…; Manage Case Folder; What's a case folder?; Overview of Dunning; Why did my Dunning Process end in Error?
+- **Sources for 1A (fairp):** Aged or Staged Dunning; What's the difference between an aged and staged dunning method?; Customer Dunning Configuration Options; What's the difference between minimum dunning amount and minimum dunning invoice amount?; Collections Strategies.
+- Process and program names are copied exactly from the pages. Oracle's own sample customer names are not used; the Vision examples are illustrative.
+- **Inconsistency in Oracle's text:** the Aged or Staged Dunning page says staged dunning is based on days since the last letter, while the FAQ adds the age of the oldest transaction. The app states the main page's rule.
