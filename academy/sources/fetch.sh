@@ -11,7 +11,7 @@ for u in $B/faigl/implementing-enterprise-structures-and-general-ledger.pdf $B/f
   $C/faesc/understanding-enterprise-structures.pdf $C/faser/securing-erp.pdf \
   $B/faipp/implementing-payables-invoice-to-pay.pdf $B/fappp/using-payables-invoice-to-pay.pdf \
   $B/faofc/using-receivables-credit-to-cash.pdf $B/fairp/implementing-receivables-credit-to-cash.pdf \
-  $B/faalm/using-assets.pdf $B/faias/implementing-assets.pdf $B/fautx/using-tax.pdf $B/faitx/implementing-tax.pdf $B/fawde/using-expenses.pdf $B/faiex/implementing-expenses.pdf \
+  $B/faalm/using-assets.pdf $B/faias/implementing-assets.pdf $B/fautx/using-tax.pdf $B/faitx/implementing-tax.pdf $B/fawde/using-expenses.pdf $B/faiex/implementing-expenses.pdf $B/fafrm/using-revenue-management.pdf \
   https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/using-procurement.pdf; do
   f=pdf/$(basename "$u"); [ -s "$f" ] || curl -sS --retry 3 -o "$f" "$u"
   pdftotext -layout "$f" "txt/$(basename "$f" .pdf).txt"

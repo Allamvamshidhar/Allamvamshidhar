@@ -1,0 +1,161 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/get-help-FA.html#PREFACE_FA
+Overview of Revenue Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-revenue-management.html#s20055482
+Customer Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/customer-contracts.html#s20055539
+Update the Freeze Date for Revenue Accounting Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/update-the-freeze-date-for-revenue-accounting-contracts.html#u30228110
+Update the Contract Freeze Date for Multiple Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/update-the-contract-freeze-date-for-multiple-contracts.html#u30228111
+Performance Obligations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/performance-obligations.html#s20055541
+Import Additional Satisfaction Events for Revenue Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/import-additional-satisfaction-events-for-revenue-contracts.html#s20070196
+Revenue Recognition for Additional Satisfaction Events	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-recognition-for-additional-satisfaction-events.html#u30242940
+Guidelines for Importing Additional Satisfaction Events	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-importing-additional-satisfaction-events.html#u30242941
+Guidelines for Working with Additional Satisfaction Events	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-working-with-additional-satisfaction-events.html#u30242942
+How Revenue Basis Import Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-basis-import-data-is-processed.html#s20057541
+Service Start Date as Initial Performance Event	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/service-start-date-as-initial-performance-event.html#u30263585
+Override Currency Conversion Details for Revenue Contract Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/override-currency-conversion-details-for-revenue-contract-lines.html#u30239852
+How Currency is Converted in Accounting Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-currency-is-converted-in-accounting-contracts.html#u30239853
+Invalid Line Handling Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/invalid-line-handling-options.html#u30235570
+How Invalid Source Document Lines are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-invalid-source-document-lines-are-processed.html#u30235574
+Invalid Line Handling Considerations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/invalid-line-handling-considerations.html#u30235575
+Source Document Lines REST API	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-the-source-document-lines-rest-api.html#u30252002
+Enable and Use the Source Document Lines REST API	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-the-source-document-lines-rest-api.html#u30252015
+Update Source Document Line Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-the-source-document-lines-rest-api.html#u30252090
+Purge Unprocessed or Rejected Source Records	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/purge-unprocessed-or-rejected-source-records.html#s20080172
+Example of Purging Unprocessed or Rejected Source Records	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-purging-unprocessed-or-rejected-source-records.html#s20080270
+Guidelines for Reviewing Contracts That Require Attention	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-reviewing-contracts-that-require-attention.html#s20058221
+How Imported Billing Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-billing-data-import-data-is-processed.html#s20057515
+Classify Contract Revisions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/classify-contract-revisions.html#s20063104
+Update Descriptive Attributes without Invoking Contract Modifications	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/update-descriptive-attributes-without-invoking-contract-modifications.html#u30231094
+Discard Customer Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/discard-customer-contracts.html#s20057874
+Guidelines for Renewing Revenue Contracts Automatically	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-renewing-revenue-contracts-automatically.html#s20065455
+Create a Recurring Service Line	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/create-a-recurring-service-line.html#s20065461
+How Contract Renewal Source Data Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-contract-renewal-source-data-is-processed.html#s20066013
+Billing Lines for Free Goods or Services	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/billing-lines-for-free-goods-or-services.html#s20067269
+Business Events for Managing Revenue Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/business-events-for-managing-revenue-contracts.html#u30231077
+How can I correct contract document errors?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-can-i-correct-contract-document-errors.html#s20046446
+What's an implied performance obligation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/what-s-an-implied-performance-obligation.html#s20063107
+Overview of Standalone Selling Prices	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-standalone-selling-prices.html#u30241704
+How You Upload Standalone Selling Prices Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-you-upload-standalone-selling-prices-using-a-spreadsheet.html#u30241709
+Create Standalone Selling Prices Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/create-standalone-selling-prices-using-a-spreadsheet.html#s20045917
+How You Assign Standalone Selling Prices Using the Revenue Basis Data Import Template	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-you-assign-standalone-selling-prices-using-the-revenue-basis-data-import-template.html#u30241688
+Overview of Observed Standalone Selling Prices	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-observed-standalone-selling-prices.html#u30241681
+How Observed Standalone Selling Prices Are Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-observed-standalone-selling-prices-are-calculated.html#u30241682
+Standalone Selling Price Estimation Using the Residual Approach	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-estimation-using-the-residual-approach.html#u30239700
+When the Residual Approach is Used to Estimate the Standalone Selling Price	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/when-the-residual-approach-is-used-to-estimate-the-standalone-selling-price.html#u30239701
+How the Standalone Selling Price Is Estimated Using the Residual Approach	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-the-standalone-selling-price-is-estimated-using-the-residual-approach.html#u30239702
+How Revenue Management Derives the Extended Standalone Selling Price	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-management-derives-the-extended-standalone-selling-price.html#u30241680
+Manage Standalone Selling Prices Using a Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/manage-standalone-selling-prices-using-a-spreadsheet.html#s20045921
+Reference Currency for Standalone Selling Prices	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/reference-currency-for-standalone-selling-prices.html#u30230125
+Guidelines for Using a Reference Currency for Standalone Selling Prices	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-using-a-reference-currency-for-standalone-selling-prices.html#u30230131
+Define a Reference Currency for Standalone Selling Prices	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/define-a-reference-currency-for-standalone-selling-prices.html#u30230127
+Reference Currency for Pricing Dimension Bands	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/reference-currency-for-pricing-dimension-bands.html#u30230128
+Resolve Reference Currency Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/resolve-reference-currency-errors.html#u30230129
+Subscription Duration and Price Periodicity	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/subscription-duration-and-price-periodicity.html#u30230336
+Service Duration and Price Periodicity Impact on Existing Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/service-duration-and-price-periodicity-impact-on-existing-contracts.html#u30230337
+Guidelines for Using the Service Duration and Price Periodicity Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-using-the-service-duration-and-price-periodicity-attributes.html#u30230338
+Standalone Selling Price Ranges	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-ranges.html#u30226675
+Standalone Selling Price Policy for Ranges	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-policy-for-ranges.html#u30226569
+Standalone Selling Price Type	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-type.html#u30226573
+Standalone Selling Price Range Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-range-attributes.html#u30226579
+Upload Standalone Selling Price Ranges	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/upload-standalone-selling-price-ranges.html#u30226581
+Modify Standalone Selling Price Ranges	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/modify-standalone-selling-price-ranges.html#u30226582
+View Standalone Selling Price Range Results in a Contract	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/view-standalone-selling-price-range-results-in-a-contract.html#u30226583
+How Revenue Recognition Is Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-recognition-is-processed.html#s20059046
+Can Revenue Management receive different versions of sublines or satisfaction events?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/can-revenue-management-receive-different-versions-of-sublines-or-satisfaction-events.html#u30226588
+Overview of Revenue Management Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-revenue-management-accounting.html#s20055547
+IFRS 15 and ASC 606 Revenue Standards	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/ifrs-15-and-asc-606-revenue-standards.html#u30238215
+Five Key Steps to Revenue Recognition	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/five-key-steps-to-revenue-recognition.html#u30238226
+Accounting in Revenue Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/accounting-in-revenue-management.html#u30238227
+Contract Asset and Contract Liability Accounts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-asset-and-contract-liability-accounts.html#u30238520
+Contract Asset Account	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-asset-account.html#u30238521
+Contract Liability Account	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-liability-account.html#u30238523
+Allocation Discount Account	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/allocation-discount-account.html#u30238526
+Contract Clearing Account	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-clearing-account.html#u30238527
+Revenue Write-Off Account	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-write-off-account.html#u30238528
+Basic Accounting Entries in Revenue Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/basic-accounting-entries-in-revenue-management.html#u30238621
+Example of Accounting Before ASC 606 and IFRS-15	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-accounting-before-asc-606-and-ifrs-15.html#u30238628
+Example of ASC 606 and IFRS-15 Accounting	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-asc-606-and-ifrs-15-accounting.html#u30238629
+Clear Residual Account Balances on Fully Satisfied Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/clear-residual-account-balances-on-fully-satisfied-contracts.html#u30230225
+Residual Account Balance Write-Off Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/residual-account-balance-write-off-process.html#u30230247
+Contract Residual Account Balance Write-Off Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-residual-account-balance-write-off-report.html#u30230251
+Residual Balance Adjustment Status	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/residual-balance-adjustment-status.html#u30230252
+Considerations for Clearing Residual Account Balances	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/considerations-for-clearing-residual-account-balances.html#u30230253
+Immaterial Contract Changes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/immaterial-contract-changes.html#u30230132
+How Revenue Is Allocated Due to Immaterial Changes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-is-allocated-due-to-immaterial-changes.html#u30230134
+Guidelines for Performing Immaterial Changes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-performing-immaterial-changes.html#u30230137
+Example of an Immaterial Change Due to Termination	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-an-immaterial-change-due-to-termination.html#u30230141
+Example of an Immaterial Change Due to an Upgrade	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-an-immaterial-change-due-to-an-upgrade.html#u30230144
+Prospective Accounting for Immaterial Price Changes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/prospective-accounting-for-immaterial-price-changes.html#u30246832
+Prospective Accounting for Over-Time Performance Obligations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/prospective-accounting-for-immaterial-price-changes.html#u30252101
+Prospective Accounting for Point-in-Time Performance Obligations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/prospective-accounting-for-immaterial-price-changes.html#u30252102
+Example of Prospective Accounting for Over-Time Immaterial Price Changes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-prospective-accounting-for-over-time-immaterial-price-changes.html#u30246834
+Example of Prospective Accounting for Point-in-Time Immaterial Price Changes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-prospective-accounting-for-point-in-time-immaterial-price-changes.html#u30253047
+Sweep Subledger Transactions to Another Period Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/sweep-subledger-transactions-to-another-period-process.html#u30252094
+Sweep Transactions to Another Period	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/sweep-transactions-to-another-period.html#u30252095
+Overview of Revenue Management Integration	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-revenue-management-integration.html#s20076161
+Guidelines for Integrating Revenue Management with Order Management and Cost Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-order.html#s20076145
+Guidelines for Integrating Revenue Management with Subscription Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-subscription.html#s20076110
+Prospective Accounting for Immaterial Price Changes in Subscription Products	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/prospective-accounting-for-immaterial-price-changes-in-subscription-products.html#u30247774
+Guidelines for Using Prospective Accounting with Subscription Products	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-using-prospective-accounting-with-subscription-products.html#u30247773
+Integration with Distributed Order Orchestration Integrated Subscriptions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/integration-with-distributed-order-orchestration-integrated-subscriptions.html#u30243633
+Management of Services and Subscriptions from Subscription Management	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/integration-with-distributed-order-orchestration-integrated-subscriptions.html#u30243634
+Guidelines for Using Distributed Order Orchestration Integrated Subscriptions to Support Revenue Recognition	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/integration-with-distributed-order-orchestration-integrated-subscriptions.html#u30243635
+Guidelines for Integrating Revenue Management with Enterprise Contracts and Project Billing	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-enterprise.html#s20055581
+Guidelines for Integrating Revenue Management with Receivables	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-receivables.html#s20076268
+Guidelines for Integrating Revenue Management with Oracle E-Business Suite	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-oracle-e.html#s20055545
+Revenue Contract Account Activity Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-contract-account-activity-report.html#s20055523
+Standalone Selling Price Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-report.html#s20069148
+Open Performance Obligation Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/open-performance-obligation-report.html#s20069217
+Revenue Management Subject Areas, Folders, and Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-management-subject-areas-folders-and-attributes.html#s20063123
+Source Document Types	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/source-document-types.html#s20059837
+System Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/system-options.html#s20059811
+Disable Override from Source Option	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/disable-override-from-source-option.html#u30228112
+Item Relationships	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/item-relationships.html#u30241719
+Example of Setting Up an Item Relationship for a Spoke System	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-setting-up-an-item-relationship-for-a-spoke-system.html#u30241720
+Example of Setting Up a Cross-Reference Item Relationship	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-setting-up-a-cross-reference-item-relationship.html#u30241721
+Configure Revenue Management Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-management-profile-options.html#u30226590
+Pricing Dimension Structures and Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/pricing-dimension-structures-and-value-sets.html#s20055576
+Create a Pricing Dimension Structure and Value Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/create-a-pricing-dimension-structure-and-value-sets.html#s20046323
+Pricing Dimensions	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/pricing-dimensions.html#s20055577
+Pricing Dimension Bands	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/pricing-dimension-bands.html#s20046287
+Create Standalone Selling Price Effective Periods	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/create-standalone-selling-price-effective-periods.html#u30241679
+Standalone Selling Price Profiles	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-profiles.html#s20059999
+Automatically Assign Items to Standalone Selling Price Profiles	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/automatically-assign-items-to-a-standalone-selling-price-profile.html#s20076309
+Populate Standalone Selling Price Repository Using a REST API	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/populate-standalone-selling-price-repository-using-a-rest-api.html#u30265819
+Item Groups	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/item-groups.html#s20055578
+Standalone Sales Pool Exclusion Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-sales-pool-exclusion-rules.html#s20060907
+Contract Identification Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-identification-rules.html#s20060546
+Create a Contract Identification Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/create-a-contract-identification-rule.html#s20080473
+View Consolidated Account Activity for a Revenue Contract Group	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/view-consolidated-account-activity-for-a-revenue-contract-group.html#s20076418
+Performance Satisfaction Plans	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/performance-satisfaction-plans.html#s20055550
+Performance Obligation Identification Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/performance-obligation-identification-rules.html#s20060899
+Create a Performance Obligation Identification Rule	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/create-a-performance-obligation-identification-rule.html#s20080477
+Devolve Performance Obligations Associated with Revenue Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/devolve-performance-obligations-associated-with-revenue.html#s20076308
+Performance Obligation Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/performance-obligation-templates.html#s20063105
+Considerations for Using Performance Obligation Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/considerations-for-using-performance-obligation-templates.html#u30242920
+Performance Obligation Template Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/performance-obligation-template-attributes.html#u30242923
+Example of Creating a Performance Obligation Template	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-creating-a-performance-obligation-template.html#u30239699
+Duplicate a Performance Obligation Template	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/duplicate-a-performance-obligation-template.html#u30242922
+Delete a Performance Obligation Template	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/delete-a-performance-obligation-template.html#u30242921
+Implied Performance Obligation Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/implied-performance-obligation-templates.html#u30226584
+Create an Implied Performance Obligation Template	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/create-an-implied-performance-obligation-template.html#u30226585
+Additional Satisfaction Event Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/additional-satisfaction-event-rules.html#u30242943
+Allocate Revenue Based on Extended Standalone Selling Prices	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/allocate-revenue-based-on-extended-standalone-selling-prices.html#s20073362
+Release Revenue Using Additional Satisfaction Events REST API	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/release-revenue-using-additional-satisfaction-events-rest-api.html#u30267552
+Configure Access to Use REST API	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/configure-access-to-use-rest-api.html#u30267553
+Considerations	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/prerequisites-and-considerations.html#u30267554
+Overview	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-enhanced-revenue-recognition.html#u30267539
+Prerequisites	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/prerequisites-for-allowance-based-revenue-recognition.html#u30267588
+How Allowance-Based Revenue Recognition Works	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-allowance-based-revenue-recognition-works.html#u30267586
+Supported Scenarios and Lifecycle Events	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/supported-scenarios-and-lifecycle-events.html#u30267587
+Revenue Recognition and Allocation in the Transaction Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-recognition-and-allocation-in-the-transaction-currency.html#u30249118
+Allocation Currency Basis Option	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-recognition-and-allocation-in-the-transaction-currency.html#u30249119
+Performance Obligation Foreign Currency Treatment Attribute	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-recognition-and-allocation-in-the-transaction-currency.html#u30249120
+Conversion Rate Type and Rates	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-recognition-and-allocation-in-the-transaction-currency.html#u30249121
+Thresholds	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-recognition-and-allocation-in-the-transaction-currency.html#u30249122
+Accounting for Revenue Recognition and Allocation in the Transaction Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/accounting-for-revenue-recognition-and-allocation-in-the-transaction-currency.html#u30249123
+How the General Ledger Revaluation Process Works for Revenue Recognition	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-the-general-ledger-revaluation-process-works-for-revenue-recognition.html#u30249124
+Guidelines for Recognizing Revenue in the Transaction Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-recognizing-revenue-in-the-transaction-currency.html#u30249125
+Extensible Attribute Values in Customer Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/extensible-attribute-values-in-customer-contracts.html#u30244498
+View Extensible Attribute Values in Customer Contracts	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/view-extensible-attribute-values-in-customer-contracts.html#u30244499
+What's an item group?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/what-s-an-item-group.html#s20046277
+What's an implied performance obligation template?	https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/what-s-an-implied-performance-obligation-template.html#s20063106
