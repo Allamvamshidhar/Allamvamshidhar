@@ -1249,3 +1249,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Sources:** faiex Card Processing Validation Errors; fawde Expense Report Rejection Reasons; Fix Expense Account Issues; How can I fix the expense account error?; How can I resolve a corporate card dispute?; Upload dual currency corporate card transactions.
 - Every fix is a corrective action stated on those pages. Message code EXM-630424 and the rejection codes are copied exactly.
 - Left out: the rejection codes whose fix is checking AP tables directly, because that is technical.
+
+## Expenses Q&A (156) and 20-fact check
+- **Q&A:** qa.js has 156 standalone questions, cited per topic. Duplicate check against the ex quizzes: none. The distractors are plain wrong answers or real Oracle names from the same pages; none are invented.
+- **Fix found while writing the Q&A:** the 1a-2 hold gotcha now states Oracle's condition. A report on hold pays neither the employee nor the issuer only under Both Pay with Apply Hold Rule To covering both. The project-only hold opt-in was added too.
+- **20-fact check:** 20 facts sampled, at most 3 per topic, and checked against the cited 26D page text. Result: 20/20 supported. One fact needs two pages: "Cash or corporate card" in ex-1a-1 step 2 comes from the hotel itemization page [4] (card charge feed versus cash expense types), not from the work area page alone.

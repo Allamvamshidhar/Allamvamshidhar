@@ -90,6 +90,14 @@
   "FAITX": {
    "title": "Implementing Tax",
    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/index.html"
+  },
+  "FAWDE": {
+   "title": "Using Expenses",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/index.html"
+  },
+  "FAIEX": {
+   "title": "Implementing Expenses",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/index.html"
   }
  },
  "topics": {
@@ -10713,6 +10721,157 @@
     "book": "FAUPS",
     "section": "Accounts and Transactions That Should Not Be Carried Forward",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/accounts-and-transactions-that-should-not-be-carried-forward.html#u30010046"
+   }
+  ],
+  "ex-1a-1": [
+   {
+    "book": "FAWDE",
+    "section": "Overview of the Expenses Work Area",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/example-of-introducing-the-expenses-work-area.html#s20061602"
+   },
+   {
+    "book": "FAWDE",
+    "section": "What's an expense template?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/what-s-an-expense-template.html#s20029459"
+   },
+   {
+    "book": "FAWDE",
+    "section": "What's the difference between an expense type and an expense item?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/what-s-the-difference-between-an-expense-type-and-an-expense.html#s20028769"
+   },
+   {
+    "book": "FAWDE",
+    "section": "Example of Itemizing a Hotel Bill",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/example-of-itemizing-a-hotel-bill.html#s20029111"
+   },
+   {
+    "book": "FAWDE",
+    "section": "How You Split Expenses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-you-split-expenses.html#s20073357"
+   },
+   {
+    "book": "FAWDE",
+    "section": "Detection of Duplicate Expenses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/detection-of-duplicate-expenses.html#s20081284"
+   }
+  ],
+  "ex-1a-2": [
+   {
+    "book": "FAWDE",
+    "section": "Expense Report Approval",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/expense-report-approval.html#s20029561"
+   },
+   {
+    "book": "FAWDE",
+    "section": "Overview of the Audit Expense Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/overview-of-the-audit-expense-report.html#s20034197"
+   },
+   {
+    "book": "FAWDE",
+    "section": "Audit Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/audit-actions.html#s20033941"
+   },
+   {
+    "book": "FAWDE",
+    "section": "Can I reject part of an expense report?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/can-i-reject-part-of-an-expense-report.html#s20034111"
+   },
+   {
+    "book": "FAWDE",
+    "section": "How Missing Receipts Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-missing-receipts-are-processed.html#s20034177"
+   },
+   {
+    "book": "FAWDE",
+    "section": "Expense Report Payment Hold Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/expense-report-payment-hold-rules.html#s20033932"
+   }
+  ],
+  "ex-1a-3": [
+   {
+    "book": "FAWDE",
+    "section": "How Expense Report Payment Requests Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-expense-report-payment-requests-are-processed.html#s20030548"
+   }
+  ],
+  "ex-1b-1": [
+   {
+    "book": "FAWDE",
+    "section": "Cash Advances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/cash-advances.html#s20034307"
+   },
+   {
+    "book": "FAWDE",
+    "section": "Apply Cash Advances Manually to Expense Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/apply-cash-advances-manually-to-the-expense-report.html#u30227976"
+   },
+   {
+    "book": "FAWDE",
+    "section": "How Accounting Entries for Cash Advances Are Distributed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-accounting-entries-for-cash-advances-are-distributed.html#s20064473"
+   }
+  ],
+  "ex-1b-2": [
+   {
+    "book": "FAIEX",
+    "section": "Options for Deciding Who Pays the Corporate Card Issuer",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-deciding-who-pays-the-corporate-card-issuer.html#s20029737"
+   },
+   {
+    "book": "FAWDE",
+    "section": "How Corporate Card Transaction Files Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-corporate-card-transaction-files-are-processed.html#s20029832"
+   },
+   {
+    "book": "FAWDE",
+    "section": "How Corporate Card Issuer Payment Requests for Company Pay Transactions Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-corporate-card-issuer-payment-requests-for-company-pay.html#s20030559"
+   },
+   {
+    "book": "FAWDE",
+    "section": "How Accounting Entries for Corporate Card Transactions Are Distributed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-accounting-entries-for-corporate-card-transactions-are.html#s20061646"
+   },
+   {
+    "book": "FAWDE",
+    "section": "How can I enforce corporate card usage policies?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-can-i-enforce-corporate-card-usage-policies.html#s20029694"
+   }
+  ],
+  "ex-1b-3": [
+   {
+    "book": "FAWDE",
+    "section": "Overview of Spend Authorizations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/overview-of-spend-authorizations.html#s20066681"
+   },
+   {
+    "book": "FAWDE",
+    "section": "Release Funds from Unused Spend Authorization Reservations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/release-funds-from-unused-spend-authorization-reservations.html#s20076248"
+   }
+  ],
+  "ex-1c-1": [
+   {
+    "book": "FAIEX",
+    "section": "Options for Configuring Expense Policies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-configuring-expense-policies.html#s20030456"
+   },
+   {
+    "book": "FAIEX",
+    "section": "How You Configure Approval Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-configure-approval-rules.html#s20032586"
+   },
+   {
+    "book": "FAIEX",
+    "section": "Audit Selection Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/audit-selection-rules.html#s20033911"
+   }
+  ],
+  "ex-1c-2": [
+   {
+    "book": "FAIEX",
+    "section": "How Expense Item Accounting Is Derived",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-expense-item-accounting-is-derived.html#s20057371"
    }
   ]
  }

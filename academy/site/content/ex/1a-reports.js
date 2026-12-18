@@ -50,7 +50,8 @@ FFA.topics['ex-1a-2'] = T(['appr', 'aud', 'act', 'short', 'miss', 'hold'], c => 
   flow: [['Submit'], ['Approve', 'Manager'], ['Audit', 'Adjust / short pay'], ['Receipts', 'Missing → declaration'], ['Holds', 'Release'], ['Pay']],
   example: `<p>A Vision US auditor short-pays a minibar line; the approved part goes to payment and the short-paid report returns to the employee to fix or delete${c('short')}.</p>`,
   gotchas: `<ul><li>Auditors can't change the type of mileage or per diem items, or project information${c('aud')}.</li>
-    <li>Holds stop payment to both employees and card issuers until released${c('hold')}.</li></ul>`,
+    <li>A held report pays neither the employee nor the card issuer only when the card option is Both Pay and Apply Hold Rule To covers reports of both individuals and corporate card issuers${c('hold')}.</li>
+    <li>Project-only reports aren't held by default; select Apply hold rules to expense reports to include them${c('hold')}.</li></ul>`,
   reports: `<p>Audit Expense Report page; notifications${c('act')}.</p>`,
   security: `<p>Expense auditor and approver roles.</p>`,
   takeaways: `<ul><li>Short pay splits the report.</li><li>Holds release on receipt, waiver, declaration or manually.</li></ul>`,
