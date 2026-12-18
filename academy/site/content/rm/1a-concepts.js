@@ -41,8 +41,8 @@ FFA.topics['rm-1a-1'] = T(['ov', 'std', 'five', 'imp', 'frz'], c => ({
     <li>When the contract is frozen, the transaction price is set and allocated across obligations by relative standalone selling price${c('frz')}${c('ov')}.</li>
     <li>Revenue is recognized as each obligation is satisfied, at a point in time or over time${c('ov')}; see ${L('rm-1a-3', 'recognition')}.</li></ol>`,
   config: `<table><tr><th>Step</th><th>Where it happens</th></tr>
-    <tr><td>1 Identify contract</td><td>Contract identification rules${c('ov')}; see ${L('rm-1c-3', 'rules')}</td></tr>
-    <tr><td>2 Identify obligations</td><td>Performance obligation identification rules${c('ov')}</td></tr>
+    <tr><td>1 Identify contract</td><td>User-defined rules group data into contracts${c('ov')}; see ${L('rm-1c-3', 'contract identification rules')}</td></tr>
+    <tr><td>2 Identify obligations</td><td>User-defined rules group data into obligations${c('ov')}</td></tr>
     <tr><td>3 Transaction price</td><td>Determined per accounting contract${c('ov')}</td></tr>
     <tr><td>4 Allocate</td><td>Relative share of standalone selling prices${c('ov')}; see ${L('rm-1a-2', 'SSP')}</td></tr>
     <tr><td>5 Recognize</td><td>Satisfaction events or satisfaction plans${c('ov')}</td></tr></table>`,

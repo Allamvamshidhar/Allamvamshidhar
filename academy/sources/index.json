@@ -98,6 +98,10 @@
   "FAIEX": {
    "title": "Implementing Expenses",
    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/index.html"
+  },
+  "FAFRM": {
+   "title": "Using Revenue Management",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/index.html"
   }
  },
  "topics": {
@@ -11215,6 +11219,398 @@
     "book": "FAOFC",
     "section": "Guidelines for Using the Receivables to General Ledger Reconciliation Report",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-using-the-receivables-to-general-ledger.html#s20032937"
+   }
+  ],
+  "rm-1a-1": [
+   {
+    "book": "FAFRM",
+    "section": "Overview of Revenue Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-revenue-management.html#s20055482"
+   },
+   {
+    "book": "FAFRM",
+    "section": "IFRS 15 and ASC 606 Revenue Standards",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/ifrs-15-and-asc-606-revenue-standards.html#u30238215"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Five Key Steps to Revenue Recognition",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/five-key-steps-to-revenue-recognition.html#u30238226"
+   },
+   {
+    "book": "FAFRM",
+    "section": "How Revenue Basis Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-basis-import-data-is-processed.html#s20057541"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Update the Freeze Date for Revenue Accounting Contracts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/update-the-freeze-date-for-revenue-accounting-contracts.html#u30228110"
+   }
+  ],
+  "rm-1a-2": [
+   {
+    "book": "FAFRM",
+    "section": "Overview of Standalone Selling Prices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-standalone-selling-prices.html#u30241704"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Overview of Observed Standalone Selling Prices",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-observed-standalone-selling-prices.html#u30241681"
+   },
+   {
+    "book": "FAFRM",
+    "section": "How Observed Standalone Selling Prices Are Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-observed-standalone-selling-prices-are-calculated.html#u30241682"
+   },
+   {
+    "book": "FAFRM",
+    "section": "When the Residual Approach is Used to Estimate the Standalone Selling Price",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/when-the-residual-approach-is-used-to-estimate-the-standalone-selling-price.html#u30239701"
+   },
+   {
+    "book": "FAFRM",
+    "section": "How the Standalone Selling Price Is Estimated Using the Residual Approach",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-the-standalone-selling-price-is-estimated-using-the-residual-approach.html#u30239702"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Standalone Selling Price Ranges",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-ranges.html#u30226675"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Standalone Selling Price Policy for Ranges",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-policy-for-ranges.html#u30226569"
+   }
+  ],
+  "rm-1a-3": [
+   {
+    "book": "FAFRM",
+    "section": "How Revenue Recognition Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-recognition-is-processed.html#s20059046"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Can Revenue Management receive different versions of sublines or satisfaction events?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/can-revenue-management-receive-different-versions-of-sublines-or-satisfaction-events.html#u30226588"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Revenue Recognition for Additional Satisfaction Events",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-recognition-for-additional-satisfaction-events.html#u30242940"
+   },
+   {
+    "book": "FAFRM",
+    "section": "What's an implied performance obligation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/what-s-an-implied-performance-obligation.html#s20063107"
+   }
+  ],
+  "rm-1a-4": [
+   {
+    "book": "FAFRM",
+    "section": "Immaterial Contract Changes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/immaterial-contract-changes.html#u30230132"
+   },
+   {
+    "book": "FAFRM",
+    "section": "How Revenue Is Allocated Due to Immaterial Changes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-is-allocated-due-to-immaterial-changes.html#u30230134"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Guidelines for Performing Immaterial Changes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-performing-immaterial-changes.html#u30230137"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Prospective Accounting for Immaterial Price Changes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/prospective-accounting-for-immaterial-price-changes.html#u30246832"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Classify Contract Revisions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/classify-contract-revisions.html#s20063104"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Update Descriptive Attributes without Invoking Contract Modifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/update-descriptive-attributes-without-invoking-contract-modifications.html#u30231094"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Discard Customer Contracts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/discard-customer-contracts.html#s20057874"
+   }
+  ],
+  "rm-1b-1": [
+   {
+    "book": "FAFRM",
+    "section": "Accounting in Revenue Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/accounting-in-revenue-management.html#u30238227"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Contract Asset and Contract Liability Accounts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-asset-and-contract-liability-accounts.html#u30238520"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Contract Asset Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-asset-account.html#u30238521"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Contract Liability Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-liability-account.html#u30238523"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Allocation Discount Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/allocation-discount-account.html#u30238526"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Contract Clearing Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-clearing-account.html#u30238527"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Revenue Write-Off Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-write-off-account.html#u30238528"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Basic Accounting Entries in Revenue Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/basic-accounting-entries-in-revenue-management.html#u30238621"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Example of ASC 606 and IFRS-15 Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/example-of-asc-606-and-ifrs-15-accounting.html#u30238629"
+   }
+  ],
+  "rm-1b-2": [
+   {
+    "book": "FAFRM",
+    "section": "Clear Residual Account Balances on Fully Satisfied Contracts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/clear-residual-account-balances-on-fully-satisfied-contracts.html#u30230225"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Residual Account Balance Write-Off Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/residual-account-balance-write-off-process.html#u30230247"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Considerations for Clearing Residual Account Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/considerations-for-clearing-residual-account-balances.html#u30230253"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Contract Residual Account Balance Write-Off Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-residual-account-balance-write-off-report.html#u30230251"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Revenue Write-Off Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-write-off-account.html#u30238528"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Sweep Transactions to Another Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/sweep-transactions-to-another-period.html#u30252095"
+   }
+  ],
+  "rm-1c-1": [
+   {
+    "book": "FAFRM",
+    "section": "Source Document Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/source-document-types.html#s20059837"
+   },
+   {
+    "book": "FAFRM",
+    "section": "System Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/system-options.html#s20059811"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Invalid Line Handling Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/invalid-line-handling-options.html#u30235570"
+   },
+   {
+    "book": "FAFRM",
+    "section": "How Invalid Source Document Lines are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-invalid-source-document-lines-are-processed.html#u30235574"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Item Relationships",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/item-relationships.html#u30241719"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Configure Revenue Management Profile Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-management-profile-options.html#u30226590"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Revenue Write-Off Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-write-off-account.html#u30238528"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Classify Contract Revisions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/classify-contract-revisions.html#s20063104"
+   },
+   {
+    "book": "FAFRM",
+    "section": "How Revenue Is Allocated Due to Immaterial Changes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-is-allocated-due-to-immaterial-changes.html#u30230134"
+   }
+  ],
+  "rm-1c-2": [
+   {
+    "book": "FAFRM",
+    "section": "Pricing Dimension Structures and Value Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/pricing-dimension-structures-and-value-sets.html#s20055576"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Pricing Dimensions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/pricing-dimensions.html#s20055577"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Pricing Dimension Bands",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/pricing-dimension-bands.html#s20046287"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Create Standalone Selling Price Effective Periods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/create-standalone-selling-price-effective-periods.html#u30241679"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Standalone Selling Price Profiles",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-profiles.html#s20059999"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Item Groups",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/item-groups.html#s20055578"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Standalone Sales Pool Exclusion Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-sales-pool-exclusion-rules.html#s20060907"
+   }
+  ],
+  "rm-1c-3": [
+   {
+    "book": "FAFRM",
+    "section": "Contract Identification Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/contract-identification-rules.html#s20060546"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Performance Obligation Identification Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/performance-obligation-identification-rules.html#s20060899"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Performance Satisfaction Plans",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/performance-satisfaction-plans.html#s20055550"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Performance Obligation Templates",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/performance-obligation-templates.html#s20063105"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Implied Performance Obligation Templates",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/implied-performance-obligation-templates.html#u30226584"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Additional Satisfaction Event Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/additional-satisfaction-event-rules.html#u30242943"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Update the Freeze Date for Revenue Accounting Contracts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/update-the-freeze-date-for-revenue-accounting-contracts.html#u30228110"
+   }
+  ],
+  "rm-1d-1": [
+   {
+    "book": "FAFRM",
+    "section": "Overview of Revenue Management Integration",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/overview-of-revenue-management-integration.html#s20076161"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Guidelines for Integrating Revenue Management with Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-receivables.html#s20076268"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Guidelines for Integrating Revenue Management with Order Management and Cost Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-order.html#s20076145"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Guidelines for Integrating Revenue Management with Subscription Management",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-subscription.html#s20076110"
+   },
+   {
+    "book": "FAFRM",
+    "section": "How Revenue Basis Import Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-revenue-basis-import-data-is-processed.html#s20057541"
+   },
+   {
+    "book": "FAFRM",
+    "section": "How Imported Billing Data Is Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/how-billing-data-import-data-is-processed.html#s20057515"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Purge Unprocessed or Rejected Source Records",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/purge-unprocessed-or-rejected-source-records.html#s20080172"
+   }
+  ],
+  "rm-1d-2": [
+   {
+    "book": "FAFRM",
+    "section": "Guidelines for Reviewing Contracts That Require Attention",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-reviewing-contracts-that-require-attention.html#s20058221"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Resolve Reference Currency Errors",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/resolve-reference-currency-errors.html#u30230129"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Revenue Contract Account Activity Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-contract-account-activity-report.html#s20055523"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Standalone Selling Price Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/standalone-selling-price-report.html#s20069148"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Open Performance Obligation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/open-performance-obligation-report.html#s20069217"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Revenue Management Subject Areas, Folders, and Attributes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/revenue-management-subject-areas-folders-and-attributes.html#s20063123"
    }
   ]
  }

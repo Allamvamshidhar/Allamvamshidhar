@@ -1327,3 +1327,10 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Revenue Management Q&A (167)
 - qa.js has 167 standalone questions, cited per topic from the same fafrm pages as the topics. Duplicate check against the rm quizzes: none.
 - Two sets of invented-looking distractors were replaced with plain wrong answers before commit: lookup names on the costing question and folder paths on the upload question.
+
+## Revenue Management 20-fact check
+- 20 facts sampled, at most 2 per topic, checked against the cited page text. 18 were supported.
+- **Corrected:**
+  - rm-1a-1: the step table named "contract identification rules" and "performance obligation identification rules", citing the Overview page, which only says "user-defined rules". It now says that and links to rm-1c-3 for the rule names.
+  - rm-1d-2: "Reconcile … balances" overstated the report page, which says "analyze account balances". Reworded.
+- sources/index.json was regenerated.

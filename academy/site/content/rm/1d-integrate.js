@@ -61,7 +61,7 @@ FFA.topics['rm-1d-2'] = T(['att', 'refc', 'cae', 'sspr', 'opo', 'sa'], c => ({
     <tr><td>Standalone Selling Price Report</td><td>OTBI; SSPs by effective period, drill to Observed SSP Details. Shared Folders > Financials > Revenue Management > Standalone Selling Price${c('sspr')}</td></tr>
     <tr><td>Open Performance Obligation Report</td><td>OTBI; open obligations and expected recognition by ledger. Shared Folders > Financials > Revenue Management > Revenue Recognition${c('opo')}</td></tr>
     <tr><td>Subject areas</td><td>Revenue Management - Customer Contracts Real Time; Revenue Management - Standalone Selling Price Real Time${c('sa')}</td></tr></table>`,
-  accounting: `<p>Reconcile contract account balances with the Revenue Contract Account Activity report${c('cae')}.</p>`,
+  accounting: `<p>Analyse contract account balances by contract and obligation with the Revenue Contract Account Activity report${c('cae')}.</p>`,
   flow: [['Overview', 'Requires attention'], ['Review', 'Mark reviewed'], ['Allocation', 'SSP or rate'], ['Recognition', 'Plan data'], ['Reports', 'Audit']],
   example: `<p>Vision US (illustrative): a CAD contract sits in Pending Allocation because the reference currency rate is missing. After the daily rate is loaded and Identify Customer Contracts is rerun, it allocates${c('refc')}.</p>`,
   gotchas: `<ul><li>Pending Review includes contracts above the threshold in system options, contracts on Hold, and contracts with Manual Review Required = Yes on a line${c('att')}.</li>
