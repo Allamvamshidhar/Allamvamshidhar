@@ -1,0 +1,16 @@
+// Section quiz for FA 2C.
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src });
+FFA.quizzes['fa/2C'] = [
+  Q('q-fa-2c-001', 'fa-2c-1', 'basic', 'How many corporate books can one asset belong to?', ['Any number', 'Exactly one', 'Two', 'None'], 1, 'It can be in many tax books.', 'faias', 'Guidelines for Creating or Modifying Asset Books'),
+  Q('q-fa-2c-002', 'fa-2c-1', 'intermediate', 'Automatic numbering starts at 50,001. Which manual numbers are allowed?', ['Any', '1 to 50,000', 'Above 50,001', 'None'], 1, 'Prevent user entered asset number blocks manual entry.', 'faias', 'System Controls'),
+  Q('q-fa-2c-003', 'fa-2c-1', 'intermediate', 'When can you change the oldest date placed in service?', ['Any time', 'Before calendars are assigned to books', 'After first depreciation', 'Never'], 1, 'It also sets the calendar start.', 'faias', 'System Controls'),
+  Q('q-fa-2c-004', 'fa-2c-1', 'advanced', 'A tax book posts to a secondary ledger. Which is required there?', ['Valuation Method Ledger = Yes', 'SLA enabled, Valuation Method Ledger = No, Assets enabled for SLA', 'Nothing', 'A separate chart of accounts'], 1, 'The ledger must be a secondary of the corporate book\'s ledger.', 'faias', 'Guidelines for Creating or Modifying Asset Books'),
+  Q('q-fa-2c-005', 'fa-2c-1', 'advanced', 'Two books share a ledger with Natural Account + Primary Balancing rules. An invoice has balancing segment 03, but no category clearing account uses 03. Result?', ['Goes to the first book', 'Not transferred until a category with that clearing account exists', 'Error and deleted', 'Split between books'], 1, 'Set up categories for every balancing segment.', 'faias', 'Example of an Asset Book Using the Primary Balancing and Natural Account Segments', 'Vision US'),
+  Q('q-fa-2c-006', 'fa-2c-1', 'intermediate', 'Which invoice rule can\'t be disabled?', ['Primary Balancing', 'Natural Account', 'Cost Center', 'Second Balancing'], 1, 'The others are optional.', 'faias', 'Guidelines for Transferring Asset Invoices Using Rule-Based Accounting'),
+  Q('q-fa-2c-007', 'fa-2c-2', 'intermediate', 'Which lookup type makes Allow group depreciation visible for a book?', ['ORA_FA_ALLOW_GROUP', 'ORA_FA_ALLOW_OVERRIDE', 'FA_ADVANCE_DEV_CODE', 'ORA_ERP_CONTROLLED_CONFIG'], 0, 'Add the book name as a lookup code.', 'faias', 'Enable the Allow Group Asset Lookup for Your Book'),
+  Q('q-fa-2c-008', 'fa-2c-2', 'advanced', 'Which group option can\'t be disabled after saving?', ['Allow intercompany member', 'Allow CIP members', 'Allow group depreciation', 'Allow amortized changes'], 1, 'Allow member tracking is also one-way.', 'faias', 'Set Up Group Assets in the Corporate Book'),
+  Q('q-fa-2c-009', 'fa-2c-2', 'advanced', 'Recognize Gain or Loss = Immediately when retired. How is the retiring member\'s reserve calculated by default?', ['Its own reserve', 'Member cost ÷ group cost × group reserve', 'Zero', 'Group reserve'], 1, 'It can also be entered manually.', 'faias', 'Group Asset Options'),
+];
+})();

@@ -118,5 +118,9 @@ window.FFA_MANIFEST = [
   'content/fa/quiz-1N.js',
   'content/fa/2a-flexfields.js',
   'content/fa/quiz-2A.js',
+  'content/fa/2b-locations.js',
+  'content/fa/quiz-2B.js',
+  'content/fa/2c-books.js',
+  'content/fa/quiz-2C.js',
   'content/fa/errors.js',
 ];

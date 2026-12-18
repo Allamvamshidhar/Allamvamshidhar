@@ -50,3 +50,8 @@
 
 ## Fixed Assets 2A (Rapid implementation and flexfields)
 - Sources: faias i3–i10 and i15 (26D). The MOS KB reference in "Implement Assets" is not followed: it needs a login.
+
+## Fixed Assets 2B and 2C (Locations, system controls and books)
+- Sources: faias i11–i14, i16–i24 and "Group Asset Options" (26D).
+- The book and ledger names and sample account values in Oracle's "Create a Corporate Book" and "Create a Tax Book" are not reproduced; only the field names are used.
+- Error fa-ma-not-transferred is the untransferred-invoice case in "Example of an Asset Book Using the Primary Balancing and Natural Account Segments".
