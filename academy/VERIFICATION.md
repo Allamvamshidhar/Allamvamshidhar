@@ -1217,3 +1217,6 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Source:** Using Financials for the Public Sector (faups) 26D, Budgetary Control chapters. These are general Budgetary Control pages, not public-sector-only features.
 - **Pages cited:** the overview, difference and decision pages, Enable Budgetary Control, Control Budgets, Control Budget Options, How You Determine Applicable Control Budgets, and Budget Period Status Options.
 - **Not used:** Oracle's sample-entity case studies ("Vision City", "City of Sunshine", "City of Marquee"), so no Oracle sample entity names are reproduced. The Vision examples are illustrative.
+
+## Budgetary Control 1C–1D (bc-1c-1 … bc-1d-3), quiz bc/1CD (10 Qs)
+- **Sources (faups):** Load Budgets, Budget Transfer, Budgetary Control Validation Failures and Corrective Actions, Budgetary Control Validation of Payables Payments, Budgetary Control Results, Enable Encumbrance Accounting, invoice encumbrance overview and setup, Budget Monitor, the predefined reports, Budgetary Control Analysis Report, Overview of Budget End Process, and Purchase Order Carry Forward.
