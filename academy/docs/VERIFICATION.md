@@ -58,3 +58,6 @@
 
 ## Fixed Assets 2D and 2E (Calendars, conventions, capitalization thresholds)
 - Sources: faias i25–i33 (26D). Error fa-deprn-no-next-fy comes from the note in "Fiscal Years".
+
+## Fixed Assets 2F (Depreciation methods)
+- Sources: faias i34–i42 (26D). The annuity figures are Oracle's example, quoted without company names.

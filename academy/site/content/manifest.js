@@ -126,5 +126,7 @@ window.FFA_MANIFEST = [
   'content/fa/quiz-2D.js',
   'content/fa/2e-thresholds.js',
   'content/fa/quiz-2E.js',
+  'content/fa/2f-methods.js',
+  'content/fa/quiz-2F.js',
   'content/fa/errors.js',
 ];
