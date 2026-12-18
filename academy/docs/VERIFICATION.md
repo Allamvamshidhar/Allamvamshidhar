@@ -69,3 +69,7 @@
 - All six profile options, defaults and ranges paraphrased from "Assets Profile Options" (26D). The Default Book "effect" text is truncated in the PDF extraction; only "book shown by default" is stated.
 - Role-copy steps, privilege codes, lookup types ORA_FA_ALLOW_OVERRIDE / ORA_FA_ALLOW_REVAL and profile code FA_IMPAIRMENT_PREPARER are taken verbatim as identifiers (names, not prose).
 - Oracle's example alias "HQ" replaced with a Vision alias in use cases; no unverified claims added.
+
+### FA 2I.1 — Assets security (oafrm, faser, faalm)
+- Duty comparison built from the 26D Security Reference role hierarchies (Asset Accountant p.582ff, Asset Accounting Manager p.616ff). Only duties listed in those tables are shown.
+- Book data-access steps from faalm "Access Requirements for Transferring Assets to Another Book" (Manage Asset Book Data Access for Users, spreadsheet, LDAP processes). Oracle's sample user name in faser "Data Access" not reproduced.
