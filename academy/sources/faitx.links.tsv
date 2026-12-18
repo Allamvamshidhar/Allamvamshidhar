@@ -1,0 +1,255 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/get-help-FA.html#PREFACE_FA
+Overview of Define Tax Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-define-tax-configuration.html#s20030684
+Considerations for Defining Tax Configuration for Transaction Taxes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-defining-tax-configuration-for-transaction.html#s20026818
+Scope Values for Define Tax Configuration Task List	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/scope-values-for-define-tax-configuration-task-list.html#s20033074
+Foundation Tax Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/foundation-tax-configuration.html#s20029446
+Tax Rule Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rule-configuration.html#s20029458
+Example of Defining an Exception to the Tax Registration Tax Rule Default	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-defining-an-exception-to-the-tax-registration-tax.html#s20045513
+Overview of Define Taxes for Rapid Implementation	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-define-taxes-for-rapid-implementation.html#s20034997
+Implement Tax	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/implement-tax.html#s20044363
+Example of Creating a Tax Regime Using the Manage Tax Regimes Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-creating-a-tax-regime-using-the-manage-tax-regimes.html#s20035031
+Tax Configuration Content Upload Program	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-configuration-content-upload-program.html#s20035040
+Tax Configuration Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-configuration-workbook.html#s20043188
+Example of Creating Tax Setup Using the Tax Configuration Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-creating-tax-setup-using-the-tax-configuration.html#s20043196
+Example of Creating Tax Setup Using Tax Partner Content in the Tax Configuration Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-creating-tax-setup-using-tax-partner-content-in-the.html#s20043197
+Tax Implementation Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-implementation-workbook.html#s20043182
+Example of Creating Tax Setup Using the Tax Implementation Workbook	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-creating-tax-setup-using-the-tax-implementation.html#s20043184
+Can I only use the rapid implementation task list to create my tax configuration?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/can-i-only-use-the-rapid-implementation-task-list-to-create-my.html#s20043238
+What's the difference between the Tax Configuration Workbook and the Tax Implementation Workbook?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-s-the-difference-between-the-tax-configuration-workbook-and.html#s20043239
+What happens during spreadsheet upload?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-happens-during-spreadsheet-upload.html#s20043240
+Can I update an existing tax configuration using spreadsheet upload?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/can-i-update-an-existing-tax-configuration-using-spreadsheet.html#s20043242
+How can I identify the cause of an error during a tax spreadsheet upload?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-can-i-identify-the-cause-of-an-error-during-a-tax.html#s20043247
+Regime to Rate Setup	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/regime-to-rate-setup.html#s20029661
+Tax Regimes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-regimes.html#s20053443
+Taxes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/taxes.html#s20053452
+Tax Jurisdictions	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-jurisdictions.html#s20053454
+Tax Statuses	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-statuses.html#s20053465
+Minimum Tax Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/minimum-tax-configuration.html#s20030897
+Minimum Tax Configuration Setup	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/minimum-tax-configuration-setup.html#s20030905
+Example of Setting Up Minimum Tax Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-setting-up-minimum-tax-configuration.html#s20030947
+Considerations for Setting Up Withholding Tax	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-up-withholding-tax.html#s20046196
+Define Tax Configuration Setup for Withholding Tax	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/define-tax-configuration-setup-for-withholding-tax.html#s20046600
+Manage Withholding Tax Settings	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/manage-withholding-tax-settings.html#s20048288
+Reporting-Only Taxes and Calculation Formulas in Withholding	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/reporting-only-taxes-and-calculation-formulas-in-withholding.html#u30249769
+Examples of Setting Up Rate Schedules for Withholding Taxes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/examples-of-setting-up-rate-schedules-for-withholding-taxes.html#s20046531
+When do I use Oracle Fusion Tax to update the Payables withholding tax setup?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/when-do-i-use-oracle-fusion-tax-to-update-the-payables.html#s20045654
+How do I set up withholding tax options?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-do-i-set-up-withholding-tax-options.html#s20045649
+What happens if you select Allow invoice amount withholding option in the withholding tax setup with the Calculation Point set to Invoice or Payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-happens-if-you-select-allow-invoice-amount-withholding.html#s20080520
+Associated Taxes Setup for a Tax Regime	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/associated-taxes-setup-for-a-tax-regime.html#s20030804
+How You Set Up Tax Regime	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-set-up-tax-regime.html#s20030787
+Inclusive Taxes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/inclusive-taxes.html#s20031865
+Considerations for Configuring Inclusive Taxes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-configuring-inclusive-taxes.html#s20032133
+How Tax Inclusiveness Hierarchy Is Determined	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-tax-inclusiveness-hierarchy-is-determined.html#s20032129
+Tax Configuration Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-configuration-options.html#s20028911
+Tax Content Subscription Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-content-subscription-options.html#s20028932
+How Tax Configuration Options Are Used for Tax Determination	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-tax-configuration-options-are-used-for-tax-determination.html#s20028941
+Example of Setting Up Tax Configuration Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-setting-up-tax-configuration-options.html#s20029394
+What's a service subscription?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-s-a-service-subscription.html#s20030461
+Why are controls and defaults important?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-are-controls-and-defaults-important.html#s20032672
+How to enable tax calculation on rounded amounts for Payables invoices?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-to-enable-tax-calculation-on-rounded-amounts-for-payables-invoices.html#u30247722
+Tax Account Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-account-configuration.html#s20032939
+Tax Controls and Defaults	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-controls-and-defaults.html#s20032648
+Tax Amount Rounding	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-amount-rounding.html#s20032144
+Considerations for Setting Up Rounding Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-up-rounding-rules.html#s20032172
+How Rounding Precedence Hierarchy Is Determined	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-rounding-precedence-hierarchy-is-determined.html#s20032185
+Examples of Tax Rounding	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/examples-of-tax-rounding.html#s20032210
+Self-Assessment of Taxes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/self-assessment-of-taxes.html#s20032373
+How Self-Assessed Taxes Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-self-assessed-taxes-are-processed.html#s20032387
+How Offset Taxes Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-offset-taxes-are-processed.html#s20032471
+How Reporting-Only Taxes Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-reporting-only-taxes-are-processed.html#s20032473
+Transaction Tax Thresholds	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/transaction-tax-thresholds.html#s20046113
+What's the minimum setup to enable a tax for transactions or simulation?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-s-the-minimum-setup-to-enable-a-tax-for-transactions-or.html#s20030768
+Overview of Tax Rates	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-tax-rates.html#s20032472
+Tax Rate Setup	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rate-setup.html#s20032474
+Considerations for Setting Up Tax Rates	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-up-tax-rates.html#s20032486
+Tax Rates Controls and Defaults	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rates-controls-and-defaults.html#s20032659
+Examples of Tax Rates for a Canadian Tax Regime	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/examples-of-tax-rates-for-a-canadian-tax-regime.html#s20032490
+Tax Recovery	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-recovery.html#s20030958
+Considerations for Tax Recovery	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-tax-recovery.html#s20030810
+Tax Recovery Rates Controls and Defaults	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-recovery-rates-controls-and-defaults.html#s20032700
+Example of Tax Recovery	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-tax-recovery.html#s20030966
+Tax Recovery Distributions	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-recovery-distributions.html#s20028360
+Example of Tax Recovery Distributions	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-tax-recovery-distributions.html#s20028356
+How Tax Exception is Applied to a Transaction Line	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-tax-exception-is-applied-to-a-transaction-line.html#s20027865
+Party Tax Profiles	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/party-tax-profiles.html#s20029805
+Considerations for Specifying First-Party Tax Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-specifying-first-party-tax-profile-options.html#s20030444
+Considerations for Specifying Third-Party Tax Profile Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-specifying-third-party-tax-profile-options.html#s20030353
+When does a party tax profile get created for a business unit?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/when-does-a-party-tax-profile-get-created-for-a-business-unit.html#s20030432
+What happens if I use a subscription from a legal entity?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-happens-if-i-use-a-subscription-from-a-legal-entity.html#s20030431
+When does a party tax profile get created for a legal entity?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/when-does-a-party-tax-profile-get-created-for-a-legal-entity.html#s20030423
+When do I create a party tax profile for a legal reporting unit?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/when-do-i-create-a-party-tax-profile-for-a-legal-reporting-unit.html#s20030424
+When does a party tax profile get created for a third party?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/when-does-a-party-tax-profile-get-created-for-a-third-party.html#s20030356
+Tax Registrations	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-registrations.html#s20030474
+Considerations for Setting Up Tax Registrations	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-up-tax-registrations.html#s20030533
+Global Tax Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/global-tax-reporting.html#s20028663
+Considerations for Setting Tax Reporting Configuration Controls for VAT	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-tax-reporting-configuration-controls.html#s20028732
+Example of Setting Up VAT Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-setting-up-vat-reporting.html#s20028752
+Tax Exemptions	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-exemptions.html#s20030589
+Considerations for Tax Exemptions	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-tax-exemptions.html#s20028217
+Examples of Exemption Types and Percentages	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/examples-of-exemption-types-and-percentages.html#s20030594
+What's the difference between using tax exemptions and tax rules to modify the taxable nature of a transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-s-the-difference-between-using-tax-exemptions-and-tax-rules.html#s20032489
+Overview of Transaction-Based Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-transaction-based-fiscal-classifications.html#s20031545
+Transaction Business Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/transaction-business-categories.html#s20031530
+Example of Transaction Business Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-transaction-business-categories.html#s20031501
+Document Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/document-fiscal-classifications.html#s20031532
+Example of Document Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-document-fiscal-classifications.html#s20031505
+User-Defined Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/user-defined-fiscal-classifications.html#s20031533
+Example of User-Defined Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-user-defined-fiscal-classifications.html#s20031507
+Party Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/party-information.html#s20031026
+How Party Fiscal Classifications Work in Tax Rules and Tax Reporting	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-party-fiscal-classifications-work-in-tax-rules-and-tax.html#s20031182
+Example of Using Party Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-party-fiscal-classifications.html#s20031285
+What's the difference between legal classifications and fiscal classifications?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-s-the-difference-between-legal-classifications-and-fiscal.html#s20030453
+Overview of Product-Based Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-product-based-fiscal-classifications.html#s20031597
+Product Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/product-fiscal-classifications.html#s20031539
+Example of Using Product Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-product-fiscal-classifications.html#s20031526
+Product Category Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/product-category-fiscal-classifications.html#s20031540
+Example of Using Product Category Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-product-category-fiscal-classifications.html#s20031527
+Intended Use Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/intended-use-fiscal-classifications.html#s20031541
+Example of Using Intended Use Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-intended-use-fiscal-classifications.html#s20031528
+Tax Determination	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-determination.html#s20031822
+Tax Determination Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-determination-process.html#s20054785
+Tax Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rules.html#s20031898
+Direct Tax Rate Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/direct-tax-rate-rules.html#s20032476
+How You Use Tax Setup Components in Tax Determination Process	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-use-tax-setup-components-in-tax-determination-process.html#s20032626
+Tax Rule Qualifiers	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rule-qualifiers.html#s20031529
+Example of Evaluating Tax Rules with Event Qualifiers	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-evaluating-tax-rules-with-event-qualifiers.html#s20053466
+Tax Rules Processing Order	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rules-processing-order.html#s20031932
+Examples of Using Tax Rules Processing Order	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/examples-of-using-tax-rules-processing-order.html#s20054760
+Considerations for Setting Up Tax Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-up-tax-rules.html#s20031962
+Example of Turning Tax Regulations into Tax Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-turning-tax-regulations-into-tax-rules.html#s20031792
+Tax Applicability	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-applicability.html#s20029591
+Tax Applicability Options	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-applicability-options.html#s20029621
+Example of Setting Up Tax Applicability	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-setting-up-tax-applicability.html#s20029624
+Tax Calculation Influencers	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-calculation-influencers.html#s20031864
+Manage Transaction Tax Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/manage-transaction-tax-lines.html#s20027887
+How You Set Up Configuration Owner Tax Options for Payables and Purchasing Event Classes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-set-up-configuration-owner-tax-options-for-payables-and.html#s20032671
+How You Set Up Configuration Owner Tax Options for Receivables Event Classes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-set-up-configuration-owner-tax-options-for-receivables.html#s20045804
+How You Set Up Configuration Owner Tax Options for Withholding Taxes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-set-up-configuration-owner-tax-options-for-withholding.html#s20045825
+Tax Simulator	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-simulator.html#s20026800
+How You Simulate Subledger Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-simulate-subledger-transactions.html#s20026802
+Simulating Tax on Transaction Data	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/simulating-tax-on-transaction-data.html#s20032253
+Example of Using Tax Simulator	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-tax-simulator.html#s20052501
+Example of Using Applied Documents	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-applied-documents.html#s20052500
+Enabling Taxes for Transactions and Simulation	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/enabling-taxes-for-transactions-and-simulation.html#s20032291
+Example of Enabling Taxes for Transactions and Simulation	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-enabling-taxes-for-transactions-and-simulation.html#s20053439
+Tax Determination in Tax Simulator	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-determination-in-tax-simulator.html#s20031952
+Details for Simulated Transaction Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/details-for-simulated-transaction-lines.html#s20032330
+Example of Using Rounding Level on Tax Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-rounding-level-on-tax-lines.html#s20052473
+Line Level Details for Simulated Transaction Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/line-level-details-for-simulated-transaction-lines.html#s20032351
+Tax Rule Details for Simulated Transaction Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rule-details-for-simulated-transaction-lines.html#s20032354
+Example of Reviewing Tax Rule Details for Simulated Transaction Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-reviewing-tax-rule-details-for-simulated-transaction.html#s20052288
+Example of Using Tax Simulator to Analyze Tax Not Calculating as Expected	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-tax-simulator-to-analyze-tax-not-calculating-as.html#s20032340
+When do I create a simulated transaction and when do I copy a subledger transaction in the Tax Simulator?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/when-do-i-create-a-simulated-transaction-and-when-do-i-copy-a.html#s20026801
+What's the difference between taxes enabled for transactions and taxes enabled for simulation?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-s-the-difference-between-taxes-enabled-for-transactions-and.html#s20026805
+Place Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/place-information.html#s20031028
+How Country Information Works in Tax Rules and on Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-country-information-works-in-tax-rules-and-on-transactions.html#s20031183
+Example of Using Country Information in Tax Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-country-information-in-tax-rules.html#s20031030
+How Geography Elements Work in Tax Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-geography-elements-work-in-tax-rules.html#s20031257
+Example of Using Geography Levels in Tax Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-geography-levels-in-tax-rules.html#s20031033
+How Tax Zones Work in Tax Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-tax-zones-work-in-tax-rules.html#s20031256
+Example of Using Tax Zones in Tax Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-using-tax-zones-in-tax-rules.html#s20031034
+How You Set Up Tax Status Controls and Defaults	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-set-up-tax-status-controls-and-defaults.html#s20032652
+Tax Formulas	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-formulas.html#s20031858
+Examples of Taxable Basis Tax Formula	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/examples-of-taxable-basis-tax-formula.html#s20031807
+Example of Tax Calculation Tax Formula	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-tax-calculation-tax-formula.html#s20031866
+Transaction Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/transaction-fiscal-classifications.html#s20031531
+Example of Transaction Fiscal Classifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-transaction-fiscal-classifications.html#s20031502
+Tax Determining Factor Sets and Condition Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-determining-factor-sets-and-condition-sets.html#s20031923
+Party, Product, Place, and Process as Determining Factors	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/party-product-place-and-process-as-determining-factors.html#s20031753
+Examples of Setting Up Determining Factor and Condition Sets	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/examples-of-setting-up-determining-factor-and-condition-sets.html#s20032613
+Why are party, product, place, and process important?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-are-party-product-place-and-process-important.html#s20031765
+Tax Reporting Types and Codes	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-reporting-types-and-codes.html#s20032957
+Legal Justification Tax Reporting Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/legal-justification-tax-reporting-types.html#s20033053
+Tax Point Basis	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-point-basis.html#s20046172
+Tax Point Basis Hierarchy	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-point-basis-hierarchy.html#s20046708
+Profile Options Controls and Defaults	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/profile-options-controls-and-defaults.html#s20032669
+Tax Box Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-box-allocations.html#s20046231
+Tax Box Allocation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-box-allocation-rules.html#s20046234
+How You Use Tax Reporting Type for Tax Box Allocation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-use-tax-reporting-type-for-tax-box-allocation-rules.html#s20046240
+Example of Setting Up Tax Box Allocation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/example-of-setting-up-tax-box-allocation-rules.html#s20046309
+Supplier Exemptions for Italy	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/supplier-exemptions-for-italy.html#s20046645
+How do I apply exemption limits to invoices?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-do-i-apply-exemption-limits-to-invoices.html#s20030992
+Can I adjust the monthly limits once they're created?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/can-i-adjust-the-monthly-limits-once-they-re-created.html#s20030997
+What are the letter types for supplier exemptions for Italy?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-are-the-letter-types-for-supplier-exemptions-for-italy.html#s20030998
+Overview of External Tax Partner Integrations	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-external-tax-partner-integrations.html#s20033667
+Oracle Fusion Tax Configuration for External Tax Partner Calculation	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/oracle-fusion-tax-configuration-for-external-tax-partner.html#s20033666
+Automatic Invoice Validation for Partner Tax Calculation	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/automatic-invoice-validation-for-partner-tax-calculation.html#u30247725
+How Catalogs Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-catalogs-work-together.html#s20030862
+Catalog Formatting	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/catalog-formatting.html#s20030840
+Catalog Details	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/catalog-details.html#s20029891
+Automatic Assignment Catalogs	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/automatic-assignment-catalogs.html#s20029828
+What Can You Edit on the Edit Catalog Page	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-can-you-edit-on-the-edit-catalog-page.html#s20029945
+Relationship Between Categories and Catalogs	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/relationship-between-categories-and-catalogs.html#s20029824
+Date Enablement for Catalogs and Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/date-enablement-for-catalogs-and-categories.html#s20029830
+How Various Catalog Hierarchies Fit Together	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-various-catalog-hierarchies-fit-together.html#s20030881
+Category Edits	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/category-edits.html#s20030978
+Catalog Category Association	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/catalog-category-association.html#s20030979
+Category Details	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/category-details.html#s20029892
+Create Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/create-categories.html#s20029931
+Category Moves	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/category-moves.html#s20029932
+Category Hierarchy Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/category-hierarchy-reports.html#s20029894
+Catalog and Category Attachments	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/catalog-and-category-attachments.html#s20030865
+Items to Categories Assignment	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/items-to-categories-assignment.html#s20029952
+Category Sharing	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/category-sharing.html#s20055983
+Default Catalog Assignment	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/default-catalog-assignment.html#s20056208
+How can I define category hierarchies?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-can-i-define-category-hierarchies.html#s20029893
+How can I duplicate categories?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-can-i-duplicate-categories.html#s20032606
+How can I add categories?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-can-i-add-categories.html#s20029915
+How can I add shared categories?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-can-i-add-shared-categories.html#s20029917
+How can I add images to a catalog or category?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-can-i-add-images-to-a-catalog-or-category.html#s20029672
+What is catalog mapping?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/what-is-catalog-mapping.html#s20029972
+Overview of Tax Registration Number Validation Logic	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-tax-registration-number-validation-logic.html#s20077393
+Argentina	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/argentina.html#s20077600
+Australia	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/australia.html#s20077724
+Austria	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/austria.html#s20077655
+Belgium	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/belgium.html#s20077698
+Brazil	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/brazil.html#s20077725
+Bulgaria	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/bulgaria.html#u30226527
+Chile	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/chile.html#s20077700
+Colombia	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/colombia.html#s20077726
+Cyprus	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/cyprus.html#s20077701
+Czech Republic	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/czech-republic.html#u30226536
+Denmark	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/denmark.html#s20077703
+Estonia	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/estonia.html#s20077704
+Ecuador	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/ecuador.html#s20077730
+Finland	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/finland.html#s20077706
+France	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/france.html#s20077707
+Germany	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/germany.html#s20077702
+Greece	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/greece.html#s20077727
+Hungary	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/hungary.html#s20077709
+Ireland	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/ireland.html#s20077710
+Italy	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/italy.html#s20077711
+India	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/india.html#u30226525
+Latvia	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/latvia.html#s20077714
+Lithuania	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/lithuania.html#s20077712
+Luxembourg	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/luxembourg.html#s20077713
+Malta	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/malta.html#s20077715
+Mexico	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/mexico.html#s20077731
+Netherlands	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/netherlands.html#s20077716
+New Zealand	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/new-zealand.html#s20077729
+Poland	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/poland.html#s20077717
+Portugal	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/portugal.html#s20077718
+Peru	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/peru.html#s20077723
+Russia	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/russia.html#s20077719
+Romania	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/romania.html#u30226545
+Slovakia	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/slovakia.html#s20077722
+Slovenia	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/slovenia.html#s20077721
+Spain	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/spain.html#s20077705
+Sweden	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/sweden.html#s20077720
+Switzerland	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/switzerland.html#s20077699
+Taiwan	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/taiwan.html#s20077728
+United Kingdom	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/united-kingdom.html#s20077708
+Why isn't the link to Tax Authority Invoice enabled for the AP invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-isn-t-the-link-to-tax-authority-invoice-enabled-for-the-ap.html#s20079966
+Why are decimal values eliminated from the total tax amount and shown as an integer?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-are-decimal-values-eliminated-from-the-total-tax-amount-and.html#s20079967
+Why isn't Edit Taxes enabled for the AP invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-isn-t-edit-taxes-enabled-for-the-ap-invoice.html#s20079968
+Why is the Calculate Tax button missing from the Create Invoice page on the supplier portal?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-is-the-calculate-tax-button-missing-from-the-create-invoice.html#s20079969
+Why isn't the tax applied to a transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-isn-t-the-tax-applied-to-a-transaction.html#s20079960
+Why are there no values in the Product Fiscal Classification LOV while creating an AR transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-are-there-no-values-in-the-product-fiscal-classification-lov.html#s20079964
+Why is the Tax Classification Code (TCC) not displayed as a default value on the purchase order?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-is-the-tax-classification-code-tcc-not-displayed-as-a.html#s20079962
+Why isn't the tax getting applied per the Product Fiscal Classification (PFC) rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-isn-t-the-tax-getting-applied-per-the-product-fiscal.html#s20079963
+Why is the Inclusive option disabled from detail tax lines for the AP invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/why-is-the-inclusive-option-disabled-from-detail-tax-lines-for.html#s20079965
+How to create a new postal code range in a tax zone?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-to-create-a-new-postal-code-range-in-a-tax-zone.html#s20081310
+How to have a different tax on specific item categories?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-to-have-a-different-tax-on-some-item-categories.html#u30011408
+How to stop a tax from applying in Procurement but still run in other modules?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-to-stop-a-tax-from-applying-in-procurement-but-still-in-other-modules.html#u30011412
+How is the tax coming on Purchase Order based on the Purchasing Category?	https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-is-tax-coming-on-purchase-order-based-on-purchasing-category.html#u30011414

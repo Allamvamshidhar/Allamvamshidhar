@@ -1,0 +1,154 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/get-help-FA.html#PREFACE_FA
+How You View Details About Predefined Scheduled Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-view-details-about-predefined-scheduled-processes.html#s20055349
+Set Up and Use HTML Email Approval Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-and-use-html-email-approval-notifications.html#s20066943
+Overview of Financials Configurable Workflow Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/overview-of-financials-configurable-workflow-notifications.html#s20062795
+Enable Expenses Configurable Email Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-expenses-configurable-email-notifications.html#s20062922
+How Rules Determine the Display Behavior of Fields on Email Approval Notifications	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-rules-determine-the-display-behavior-of-fields-on-email.html#s20062993
+Example of Modifying Expenses Email Notifications Using Oracle Analytics Publisher	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/example-of-modifying-expenses-email-notifications-using-oracle.html#s20062534
+Reflect Changes from Edited Reports Sooner	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/reflect-changes-from-edited-reports-sooner.html#s20072794
+Example of Modifying Expenses Spend Authorization Approval Notification Using Oracle Analytics Publisher	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/example-of-modifying-expenses-spend-authorization-approval.html#s20066868
+Enable Contingent Workers to Enter Expense Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-contingent-workers-to-enter-expense-reports.html#s20048951
+Translate an Expense Report Template into Another Language	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/translate-an-expense-report-template-into-another-language.html#s20072835
+Enable Creating Expenses from Email Receipts	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-creating-expenses-from-email-receipts.html#s20074364
+Set Up Drill Down to Expense Reports and Expense Items from OTBI	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-drill-down-to-expense-reports-and-expense-items-from-otbi.html#s20080144
+Allow Adding Attachments After Submission of Expense Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/allow-adding-attachments-after-submission.html#u30010153
+How can I configure an employee's address for payments?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-configure-an-employee-s-address-for-payments.html#s20032593
+How can I access Expenses predefined flexfields?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-access-expenses-predefined-flexfields.html#s20055347
+How can I access Expenses predefined lookups?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-access-expenses-predefined-lookups.html#s20055346
+How can I access Expenses predefined profile options?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-access-expenses-predefined-profile-options.html#s20055348
+Can I implement Expenses in another country if I have already implemented Expenses in one country?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/can-i-implement-expenses-in-another-country-if-i-have-already.html#s20031494
+Why do I have to configure the barcode font mapping?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/why-do-i-have-to-configure-the-barcode-font-mapping.html#s20033018
+Can I implement a country-specific version of Oracle Fusion Expenses?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/can-i-implement-a-country-specific-version-of-oracle-fusion.html#s20030218
+How can I enable employees to enter expense reports?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-employees-to-enter-expense-reports.html#s20032222
+How can I enable only a set of users to charge expenses against projects?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-only-a-set-of-users-to-charge-expenses-against.html#s20030216
+How can I enable some or all users to charge against other accounts or cost centers?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-some-or-all-users-to-charge-against-other.html#s20030217
+How can I enable all account segments for expense report users?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-all-account-segments-for-expense-report-users.html#s20051939
+How can I prevent automatic population of expense fields?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-prevent-automatic-population-of-expense-fields.html#s20061659
+What's an expense location?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/what-s-an-expense-location.html#s20030219
+Can I deploy Oracle Expenses Cloud as a stand-alone application?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/can-i-deploy-oracle-expenses-cloud-as-a-stand-alone-application.html#s20030228
+How can I enable third-party integration for expense report payments?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-third-party-integration-for-expense-report.html#s20048985
+How Corporate Card Transaction Files Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-corporate-card-transaction-files-are-processed.html#s20029832
+Options for Deciding Who Pays the Corporate Card Issuer	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-deciding-who-pays-the-corporate-card-issuer.html#s20029737
+How Accounting Entries for Corporate Card Transactions Are Distributed	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-accounting-entries-for-corporate-card-transactions-are.html#s20061646
+Steps Your Administrator Takes to Receive Transaction Files from a Card Issuer	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/steps-your-administrator-takes-to-receive-transaction-files-from.html#s20031555
+Options for Creating Corporate Cards	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-creating-corporate-cards.html#s20029835
+Mapping Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/mapping-rules.html#s20030635
+Wait Days	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/wait-days.html#s20031060
+Travel Card Processing	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/travel-card-processing.html#s20052277
+Card Processing Validation Errors	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/card-processing-validation-errors.html#s20073748
+How Corporate Card Issuer Payment Requests for Company Pay Transactions Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-corporate-card-issuer-payment-requests-for-company-pay.html#s20030559
+How Corporate Card Transactions for Inactive Employees Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-corporate-card-transactions-for-inactive-employees-are.html#s20042884
+How Downloading Corporate Card Transaction Files From American Express Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-downloading-corporate-card-transaction-files-from-american.html#s20029766
+Upload VISA, MasterCard, and Diner's Club Corporate Card Transactions Files	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/upload-visa-mastercard-and-diner-s-club-corporate-card.html#s20049748
+Exclude Adjustment Records in MasterCard Transaction File Upload	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/exclude-adjustment-records-in-mastercard-transaction-file-upload.html#u30234778
+Enable Pretty Good Privacy (PGP) for Corporate Card Transaction Files	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-pretty-good-privacy-pgp-for-corporate-card-transaction.html#s20057654
+Set Up to Receive American Express GL1025 Tokenized Files	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-to-receive-american-express-gl1025-tokenized-files.html#s20060926
+Enable Tokenization for Visa VCF4 Files	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-tokenization-for-visa-vcf4-files.html#s20068347
+Simplified Configuration for MasterCard CDF3 and Visa VCF4 Files	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/simplified-configuration-for-mastercard-cdf3-and-visa-vcf4-files.html#s20070075
+Upload American Express Non-Financial Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/upload-american-express-non-financial-transactions.html#s20068823
+Set Up Remittance Advice for American Express Tokenized GL1025 Files	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-remittance-advice-for-american-express-tokenized-gl1025.html#s20068891
+Upload dual currency corporate card transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/upload-dual-currency-corporate-card-transactions.html#s20081844
+Change Payment Options for Unpaid Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/change-payment-options-for-unpaid-transactions.html#s20076249
+Enable Notifications for Credit Card Charges	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-notifications-for-credit-card-charges.html#u30236452
+What's a corporate card program?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/what-s-a-corporate-card-program.html#s20029692
+How can I configure corporate card issuers?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-configure-corporate-card-issuers.html#s20029693
+How can I enforce corporate card usage policies?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enforce-corporate-card-usage-policies.html#s20029694
+Can corporate card administrators view credit card numbers in Expenses?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/can-corporate-card-administrators-view-credit-card-numbers-in-expenses.html#u30010095
+Can corporate card administrators view full credit card numbers associated with tokenized card numbers in American Express?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/can-corporate-card-administrators-view-full-credit-card-numbers.html#s20060925
+How can I prevent workers from overriding the merchant name on credit card transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-prevent-workers-from-overriding-the-merchant-name-on.html#s20060102
+Can I change the credit card charges notification template?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/can-i-customize-the-credit-card-charges-notification-template.html#u30237613
+How can I set up MasterCard as a centrally-billed card for travel expenses?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-set-up-mastercard-as-a-centrally-billed-card-for-travel-expenses.html#u30243689
+Set Up Delegations	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-delegations.html#s20063894
+How You Configure Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-configure-approval-rules.html#s20032586
+How You Define Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-define-approval-rules.html#s20032487
+How You Set Up Approval Rules for Delegated Expense Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-set-up-approval-rules-for-delegated-expense-reports.html#s20035057
+Modify the Printable Expense Report Template	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/modify-the-printable-expense-report-template.html#s20064197
+Printable Expense Report Template Attributes	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/printable-expense-report-template-attributes.html#s20064200
+Modify Terms and Agreements	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/modify-terms-and-agreements.html#s20060542
+Options for Configuring Expense Policies	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-configuring-expense-policies.html#s20030456
+Expense Category-Specific Fields	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/expense-category-specific-fields.html#s20029507
+Tax Recoverability Determination for Expense Payment Requests	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/allow-adding-tax-information-in-expense-report.html#u30227997
+How to Assign Tax Product Category to an Expense Type	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-to-assign-tax-product-category-to-an-expense-type.html#u30235935
+How You Capture Tax-Related Information in Expense Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-capture-tax-related-information-in-expense-reports.html#s20029508
+Options for Showing or Hiding the Tax Classification Code	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-showing-or-hiding-the-tax-classification-code.html#s20056696
+How You Capture Company-Specific Information	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-capture-company-specific-information.html#s20029514
+How You Create Expense Report Header Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-create-expense-report-header-descriptive-flexfields.html#s20062940
+How You Create Cash Advance Descriptive Flexfields	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-create-cash-advance-descriptive-flexfields.html#s20080991
+Pay Groups for Expense Reports and Cash Advances	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/pay-groups-for-expense-reports-and-cash-advances.html#u30009213
+Expense Types	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/expense-types.html#s20033678
+Prepaid Expenses	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/prepaid-expenses.html#u30235932
+Options for Controlling the Behavior of Expense Fields	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-controlling-the-behavior-of-expense-fields.html#s20063918
+Options for Creating Expense Templates	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-creating-expense-templates.html#s20033677
+How Expense Item Accounting Is Derived	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-expense-item-accounting-is-derived.html#s20057371
+Enable Splitting Expenses	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-splitting-expenses.html#s20073355
+Entertainment Expense Policy	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/entertainment-expense-policy.html#s20041900
+Set Up an Accommodations Expense Policy	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-an-accommodations-expense-policy.html#s20047323
+Set Up a Meals Expense Policy	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-a-meals-expense-policy.html#s20047308
+Itemize Meals Expense Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/itemize-meals-expense-categories.html#s20065428
+Set Up an Airfare Policy	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-an-airfare-policy.html#s20050976
+Set Up a Car Rental Policy	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-a-car-rental-policy.html#s20050978
+Set Up a Miscellaneous Expense Policy	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-a-miscellaneous-expense-policy.html#s20047290
+Capture Attendee Information for Expense Categories	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/capture-attendee-information-for-expense-categories.html#s20062988
+How You Set Up a Mileage Expense Policy	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-set-up-a-mileage-expense-policy.html#s20043008
+Example of Completing a Mileage Rate Spreadsheet	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/example-of-completing-a-mileage-rate-spreadsheet.html#s20043036
+How You Upload Cumulative Mileage from a Third Party	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-upload-cumulative-mileage-from-a-third-party.html#s20057299
+Use Oracle Maps for Trip Distance Calculation	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/use-oracle-maps-for-trip-distance-calculation.html#s20070033
+How You Set Up Expense Report Auditing	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-set-up-expense-report-auditing.html#s20033902
+Audit Selection Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/audit-selection-rules.html#s20033911
+How You Set Up Keyword Audit	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-set-up-keyword-audit.html#s20077661
+How You Add to or Remove Employees from the Audit List	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-add-to-or-remove-employees-from-the-audit-list.html#s20033901
+Options for Setting Up Receipt Management Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-setting-up-receipt-management-rules.html#s20033912
+Audit Rules to Identify Anomalies in the Expense Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/audit-rules-to-identify-anomalies-in-the-expense-report.html#s20080468
+How You Enable Preconfigured Audit Rules to Identify Anomalies in the Expense Report	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-enable-preconfigured-audit-rules-to-identify-anomalies.html#s20080469
+Expense Report Payment Hold Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/expense-report-payment-hold-rules.html#s20033932
+Expense Report Risk Indicator in Expense Audit	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/expense-report-risk-indicator-in-expense-audit.html#u30010058
+Can expense types be used across expense templates?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/can-expense-types-be-used-across-expense-templates.html#s20029505
+How can I enable users to select reimbursement currencies for each expense report?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-users-to-select-reimbursement-currencies-for.html#s20029509
+How can I enable users to select payment methods in expense reports?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-users-to-select-payment-methods-in-expense.html#s20029510
+How can I enforce users to attach a required receipt to an expense line?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enforce-users-to-attach-a-required-receipt-to-an.html#s20075124
+How can I display the barcode?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-display-the-barcode.html#s20029512
+How can I configure expense report number prefixes for different business units?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-configure-expense-report-number-prefixes-for-different.html#s20029513
+How can I enable a printable expense report format and assign it to a business unit?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-a-printable-expense-report-format-and-assign-it.html#s20035670
+How can I change a default expense template for a business unit?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-change-a-default-expense-template-for-a-business-unit.html#s20034308
+How can I enable expense auditors to audit expense reports for specific business units?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-enable-expense-auditors-to-audit-expense-reports-for.html#s20034114
+What's a rate determinant?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/what-s-a-rate-determinant.html#s20041814
+How can the administrator enable the Oracle Fusion Expenses mobile application on an iPhone or iPad?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-the-administrator-enable-the-oracle-fusion-expenses.html#s20035056
+How can I view the audit rules that are configured in the Manage Expense Report Audit Rules task?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-view-the-audit-rules-that-are-configured-in-the-manage.html#s20080470
+How can I edit the preconfigured expense audit rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-edit-the-preconfigured-expense-audit-rules.html#s20080471
+How can I route expense reports to specific account owners for approval?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-route-expense-reports-to-specific-account-owners-for-approval.html#u30227996
+How can I customize rules for the employee bank accounts?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-customize-rules-for-the-employee-bank-accounts.html#u30227981
+How can I view the complete route information for mileage expenses?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-view-the-complete-route-information-for-mileage-expenses.html#u30240642
+How can I create custom mileage add-on rates?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-create-custom-mileage-add-on-rates.html#u30241589
+How can I use award funding patterns for project cost distribution in Expenses?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-can-i-use-award-funding-patterns-for-project-cost-distribution-in-expenses.html#u30261696
+How You Set Up Prerequisites for Travel Partner Integration	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-set-up-prerequisites-for-travel-partner-integration.html#s20045930
+How You Set Up a Travel Partner and Booking Sites	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-set-up-a-travel-partner-and-booking-sites.html#s20045920
+How You Set Up Travel Integration	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-set-up-travel-integration.html#s20045948
+How You Set Up Travel Itinerary Validation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-set-up-travel-itinerary-validation-rules.html#s20045963
+How You Resolve Travel Itinerary Import and Validation Issues	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-resolve-travel-itinerary-import-and-validation-issues.html#s20045931
+Manage Trip Expense Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/manage-trip-expense-reports.html#s20061822
+Automatic Trip Expense Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/automatic-trip-expense-reports.html#s20045927
+How Do I Create Prepaid Cash Expenses for Prepaid Reservations?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-do-i-create-prepaid-cash-expenses-for-prepaid-reservations.html#u30238075
+Set Up Approval Rules for Delegated Cash Advance	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-approval-rules-for-delegated-cash-advance.html#s20073239
+Set Up Manual Application of Cash Advances	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-manual-application-of-cash-advances.html#u30227995
+Enable Payment Method Selection for Cash Advances	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-payment-method-selection-for-cash-advances.html#u30240179
+Upload a Cash Advance File from a Third-Party System	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/upload-a-cash-advance-file-from-a-third-party-system.html#s20062970
+How Accounting Entries for Cash Advances Are Distributed	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-accounting-entries-for-cash-advances-are-distributed.html#s20064473
+Set Up Cash Advance in Nonfunctional Currencies	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-cash-advance-in-nonfunctional-currencies.html#s20074847
+Cancellation of Payment Requests for Cash Advances and Expense Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/cancellation-of-payment-requests-for-cash-advances-and-expense-reports.html#u30010206
+Overview of Spend Authorizations	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/overview-of-spend-authorizations.html#s20066681
+How You Configure Spend Authorization Request Approval Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-you-configure-spend-authorization-request-approval-rules.html#s20067174
+Options for Setting Up Spend Authorizations with Budgetary Control	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/options-for-setting-up-spend-authorizations-with-budgetary.html#s20066682
+Create a Spend Authorization and Attach Authorization Lines to Expense Items	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/create-a-spend-authorization-and-attach-authorization-lines-to.html#s20068812
+How Budgetary Control and Spend Authorizations Work Together	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-budgetary-control-and-spend-authorizations-work-together.html#s20066683
+How Third-Party Expense Reimbursements Are Processed	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-third-party-expense-reimbursements-are-processed.html#s20048984
+Expense Report Data Flow Using a Third-Party Application	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/expense-report-data-flow-using-a-third-party-application.html#s20048989
+Disable the Scan Option on Mobile Expenses	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/disable-the-scan-option-on-mobile-expenses.html#s20065429
+Enforcement of Miscellaneous Expenses Policy in Mobile Application	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enforcement-of-miscellaneous-expenses-policy-in-mobile-application.html#u30009222
+Enable Allocation of Project Expenditure Organization to Expenses in Mobile Application	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/enable-allocation-of-project-expenditure-organization-to-expenses.html#u30010947
+Multi-Factor Authentication in the Expenses Mobile Application	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/multi-factor-authentication-in-the-expenses-mobile-application.html#u30243335
+Can I configure my own prompts for the Expenses Policy Agent?	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/can-i-configure-my-own-prompts-for-the-expenses-policy-agent.html#u30260374
+Overview of Setting up Expense Assistant	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/overview-of-setting-up-expense-assistant.html#s20074791
+Schedule Processes	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/schedule-processes.html#s20076649
+Set up Expense Assistant	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/set-up-expense-assistant.html#s20074793
+Fix Expense Account Issues	https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/fix-expense-account-issues.html#s20078729

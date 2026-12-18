@@ -163,5 +163,8 @@ window.FFA_MANIFEST = [
   'content/xs/quiz-3.js',
   'content/xs/4-ledger-close.js',
   'content/xs/quiz-4.js',
+  'content/tx/module.js',
+  'content/tx/1a-basics.js',
+  'content/tx/quiz-1A.js',
   'content/fa/errors.js',
 ];

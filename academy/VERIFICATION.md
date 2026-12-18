@@ -1173,3 +1173,11 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   - The step for each module comes from that module's close guidance: fappp 'Considerations for Closing a Payables Period', the faofc AR period FAQs, the faofc 'Cash to General Ledger Reconciliation Report', the faalm depreciation pages, and the faugl strict-close and revaluation pages.
   - ⚠ Unverified — field knowledge: the relative order of AR and CM. No single 26D page gives a cross-module order.
 - Amounts and Vision cases are illustrative.
+
+## Tax module: sources added and section 1A
+- **New 26D books:**
+  - Using Tax (fautx, 99 titles) and Implementing Tax (faitx, 255 titles), for the Tax module.
+  - Using Expenses (fawde) and Implementing Expenses (faiex), for the planned Expenses module.
+  - Links were built from each guide's public toc.htm; fetch.sh is updated.
+- **Scope:** country localization guides, such as India GST, aren't used. Vision tax rates are illustrative.
+- **1A (tx-1a-1, tx-1a-2) and quiz tx/1A (10 Qs):** facts come from Tax Calculation on Transactions, Tax Determination, Tax Point Basis, Tax Point Basis Determination on Transactions and Tax Point Basis Hierarchy (fautx), and Minimum Tax Configuration (faitx). The UK VAT place-of-supply example is Oracle's own, paraphrased.

@@ -1,0 +1,99 @@
+Title and Copyright Information	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/index.html
+Get Help	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/get-help-FA.html#PREFACE_FA
+Tax Calculation on Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-calculation-on-transactions.html#s20026783
+Tax Determination	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-determination.html#s20031822
+How You Use Tax Setup Components in Tax Determination Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-you-use-tax-setup-components-in-tax-determination-process.html#s20032626
+How Tax Configuration Options Are Used for Tax Determination	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-tax-configuration-options-are-used-for-tax-determination.html#s20028941
+Manage Transaction Tax Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/manage-transaction-tax-lines.html#s20027887
+How Tax Exception is Applied to a Transaction Line	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-tax-exception-is-applied-to-a-transaction-line.html#s20027865
+Transaction Tax Thresholds	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/transaction-tax-thresholds.html#s20046113
+Tax Point Basis	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-point-basis.html#s20046172
+Tax Point Basis Determination on Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-point-basis-determination-on-transactions.html#s20046687
+Tax Point Basis Hierarchy	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-point-basis-hierarchy.html#s20046708
+Examples of Tax Handling on Payables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-tax-handling-on-payables-transactions.html#s20026803
+Example of Allocation of Payables Summary Tax Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-allocation-of-payables-summary-tax-lines.html#s20028309
+Tax Recovery Distributions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-recovery-distributions.html#s20028360
+Example of Tax Recovery Distributions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-tax-recovery-distributions.html#s20028356
+Tax Overrides and Tolerances on Payables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-overrides-and-tolerances-on-payables-transactions.html#s20032856
+Examples of Impact of Control Amount on Tax Calculations for Payables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-impact-of-control-amount-on-tax-calculations-for.html#s20032864
+Examples of Impact on Summary and Detail Tax Lines for Tax Detail Changes	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-impact-on-summary-and-detail-tax-lines-for-tax.html#s20032868
+Tax Treatment on Imported Documents for Payables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-treatment-on-imported-documents-for-payables-transactions.html#s20032873
+Tax Calculation on Payables Transactions Using Tax Point Basis	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-calculation-on-payables-transactions-using-tax-point-basis.html#s20046688
+Examples of Tax Point Handling on Procure-to-Pay Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-tax-point-handling-on-procure-to-pay-transactions.html#s20046673
+Tax Calculation on Delivery Transactions Using Tax Point Basis	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-calculation-on-delivery-transactions-using-tax-point-basis.html#s20046684
+Examples of Tax Handling on Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-tax-handling-on-receivables-transactions.html#s20026804
+How Receivables Transaction Attributes are Used in the Tax Determination Process	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-receivables-transaction-attributes-are-used-in-the-tax.html#s20032905
+Example of Additional Tax Determining Factors on a Receivables Transaction Line	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-additional-tax-determining-factors-on-a-receivables.html#s20028290
+Considerations for Tax Exemptions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/considerations-for-tax-exemptions.html#s20028217
+Examples of Impact on Tax Lines for Receivables Transaction Changes	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-impact-on-tax-lines-for-receivables-transaction.html#s20032915
+Example of Tax Treatment on Receivables Adjustments	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-tax-treatment-on-receivables-adjustments.html#s20032916
+Tax Treatment on Imported Documents for Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-treatment-on-imported-documents-for-receivables-transactions.html#s20032917
+Tax Calculation on Receivables Transactions Using Tax Point Basis	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-calculation-on-receivables-transactions-using-tax-point.html#s20046702
+Example of Tax Point Handling on Order-to-Cash Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-tax-point-handling-on-order-to-cash-transactions.html#s20046690
+Tax Calculation on Intercompany Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-calculation-on-intercompany-transactions.html#s20032925
+How Tax on Intercompany Transactions is Calculated	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-tax-on-intercompany-transactions-is-calculated.html#s20032927
+Tax Account Configuration	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-account-configuration.html#s20032939
+Accounting for Tax on Payables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/accounting-for-tax-on-payables-transactions.html#s20032946
+Accounting for Tax on Receivables Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/accounting-for-tax-on-receivables-transactions.html#s20032954
+What happens if I make the transaction line inclusive of tax?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-happens-if-i-make-the-transaction-line-inclusive-of-tax.html#s20028071
+What options can I set while making the transaction line inclusive of tax?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-options-can-i-set-while-making-the-transaction-line.html#s20052284
+Why isn't the tax amount included in the line amount of a transaction line?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-isn-t-the-tax-amount-included-in-the-line-amount-of-a.html#s20052285
+Why is the tax different for a transaction line of another accounting segment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-is-the-tax-different-for-a-transaction-line-of-another.html#s20027850
+When does tax get calculated or recalculated on a Receivables transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/when-does-tax-get-calculated-or-recalculated-on-a-receivables.html#s20032901
+Tax Simulator	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-simulator.html#s20026800
+How You Simulate Subledger Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-you-simulate-subledger-transactions.html#s20026802
+Simulating Tax on Transaction Data	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/simulating-tax-on-transaction-data.html#s20032253
+Enabling Taxes for Transactions and Simulation	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/enabling-taxes-for-transactions-and-simulation.html#s20032291
+Tax Determination in Tax Simulator	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-determination-in-tax-simulator.html#s20031952
+Details for Simulated Transaction Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/details-for-simulated-transaction-lines.html#s20032330
+Line Level Details for Simulated Transaction Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/line-level-details-for-simulated-transaction-lines.html#s20032351
+Tax Rule Details for Simulated Transaction Lines	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-rule-details-for-simulated-transaction-lines.html#s20032354
+Example of Using Tax Simulator to Analyze Tax Not Calculating as Expected	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-using-tax-simulator-to-analyze-tax-not-calculating-as.html#s20032340
+When do I create a simulated transaction and when do I copy a subledger transaction in the Tax Simulator?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/when-do-i-create-a-simulated-transaction-and-when-do-i-copy-a.html#s20026801
+What's the difference between taxes enabled for transactions and taxes enabled for simulation?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-s-the-difference-between-taxes-enabled-for-transactions-and.html#s20026805
+Manage Withholding Tax Settings	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/manage-withholding-tax-settings.html#s20048288
+Examples of Setting Up Rate Schedules for Withholding Taxes	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-setting-up-rate-schedules-for-withholding-taxes.html#s20046531
+How can I review withholding taxes?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-can-i-review-withholding-taxes.html#s20046526
+What happens if you select Allow invoice amount withholding option in the withholding tax setup with the Calculation Point set to Invoice or Payment?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-happens-if-you-select-allow-invoice-amount-withholding.html#s20080520
+Using Spreadsheets for Tax Transaction Entry	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/using-spreadsheets-for-tax-transaction-entry.html#s20045964
+Import External Transactions to Tax Repository	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/import-external-transactions-to-tax-repository.html#s20065897
+Setup for External Taxable Transactions	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/setup-for-external-taxable-transactions.html#s20056544
+What happens if an error occurs when I upload tax transaction data from a spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-happens-if-an-error-occurs-when-i-upload-tax-transaction.html#s20046293
+How can I purge external taxable transactions that aren't successfully processed?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-can-i-purge-external-taxable-transactions-that-aren-t.html#s20046340
+Can I enter a manual tax line in the taxable transactions spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/can-i-enter-a-manual-tax-line-in-the-taxable-transactions.html#s20046352
+What happens if I have a recoverable tax line in an external tax transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-happens-if-i-have-a-recoverable-tax-line-in-an-external-tax.html#s20046356
+What happens if an inclusive tax is calculated on my external tax transactions?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-happens-if-an-inclusive-tax-is-calculated-on-my-external.html#s20046359
+Why are there shaded cells when I enter multiple lines in the Tax Entry Repository Data Upload spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-are-there-shaded-cells-when-i-enter-multiple-lines-in-the.html#s20046420
+What happens if I upload a tax exemption applicable to a sales transaction using the spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-happens-if-i-upload-a-tax-exemption-applicable-to-a-sales.html#s20046429
+Why is the same value being allowed again for the document sequence value in the Tax Entry Repository Data Upload Interface spreadsheet?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-is-the-same-value-being-allowed-again-for-the-document-sequence-value-in-the-tax-entry-repository-data-upload-interface-spreadsheet.html#u30228894
+Overview of Transaction Tax Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/overview-of-transaction-tax-reports.html#s20046265
+Transaction Tax Report Features	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/transaction-tax-report-features.html#s20046268
+Oracle Fusion Tax Predefined Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/oracle-fusion-tax-predefined-reports.html#s20047276
+Tax Reporting Ledger	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-reporting-ledger.html#s20046507
+Tax Register and Financial Tax Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-register-and-financial-tax-register.html#s20046270
+Tax Reconciliation and Audit Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-reconciliation-and-audit-reports.html#s20028624
+Interim Tax Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/interim-tax-register.html#s20046321
+Example of Reporting Interim Tax	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-reporting-interim-tax.html#s20049256
+Sales Tax Report	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/sales-tax-report.html#s20034027
+Example of Reporting Output Taxes for Tax Setup Options on Receivables Activities in the Tax Register and Nonrecoverable Tax Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-reporting-output-taxes-for-tax-setup-options-on.html#s20028595
+Example of Reporting Input Taxes in the Nonrecoverable Tax Register and Recoverable Tax Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-reporting-input-taxes-in-the-nonrecoverable-tax.html#s20028598
+Example of Reporting Prepayments in the Tax Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-reporting-prepayments-in-the-tax-register.html#s20028617
+Example of Reporting Offset Taxes in the Tax Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-reporting-offset-taxes-in-the-tax-register.html#s20028621
+Example of Reporting Input Taxes in the Tax Register in Primary and Secondary Ledger Currency	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-reporting-input-taxes-in-the-tax-register-in-primary.html#s20029388
+Example of Reporting Transactions Based on Tax Point Basis	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-reporting-transactions-based-on-tax-point-basis.html#s20046547
+Example of Reporting Account Postings in the Interim Tax Register and Tax Register	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-reporting-account-postings-in-the-interim-tax.html#s20028585
+Can I see adjustments in the Sales Tax Report when no tax rate exists for the tax jurisdiction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/can-i-see-adjustments-in-the-sales-tax-report-when-no-tax-rate.html#s20034302
+Tax Box Allocations	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-box-allocations.html#s20046231
+Tax Box Allocation Reports	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-box-allocation-reports.html#s20046302
+Generate Tax Returns Based on Tax Box Allocation Rules	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/generate-tax-returns-based-on-tax-box-allocation-rules.html#s20046237
+How can I correct transactions when tax box allocation rules aren't applied?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-can-i-correct-transactions-when-tax-box-allocation-rules.html#s20046236
+Why isn't the link to Tax Authority Invoice enabled for the AP invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-isn-t-the-link-to-tax-authority-invoice-enabled-for-the-ap.html#s20079966
+Why are decimal values eliminated from the total tax amount and shown as an integer?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-are-decimal-values-eliminated-from-the-total-tax-amount-and.html#s20079967
+Why isn't Edit Taxes enabled for the AP invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-isn-t-edit-taxes-enabled-for-the-ap-invoice.html#s20079968
+Why is the Calculate Tax button missing from the Create Invoice page on the supplier portal?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-is-the-calculate-tax-button-missing-from-the-create-invoice.html#s20079969
+Why isn't the tax applied to a transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-isn-t-the-tax-applied-to-a-transaction.html#s20079960
+Why are there no values in the Product Fiscal Classification LOV while creating an AR transaction?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-are-there-no-values-in-the-product-fiscal-classification-lov.html#s20079964
+Why is the Tax Classification Code (TCC) not displayed as a default value on the purchase order?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-is-the-tax-classification-code-tcc-not-displayed-as-a.html#s20079962
+Why isn't the tax getting applied per the Product Fiscal Classification (PFC) rules?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-isn-t-the-tax-getting-applied-per-the-product-fiscal.html#s20079963
+Why is the Inclusive option disabled from detail tax lines for the AP invoice?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-is-the-inclusive-option-disabled-from-detail-tax-lines-for.html#s20079965
+How to create a new postal code range in a tax zone?	https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-to-create-a-new-postal-code-range-in-a-tax-zone.html#s20081310
