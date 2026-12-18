@@ -1,0 +1,15 @@
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, topic, level, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src, scenario });
+FFA.quizzes['sla/2A'] = [
+  Q('q-sla-2a-001', 'sla-2a-1', 'basic', 'What is the default GL Journal Entry Summarization option?', ['Summarize by general ledger period', 'Group by general ledger date', 'Summarize by general ledger date', 'Group by general ledger period'], 0, 'GL date defaults to the period end.', 'faisl', 'Subledger Accounting Options'),
+  Q('q-sla-2a-002', 'sla-2a-1', 'intermediate', 'Which summarization options copy subledger line descriptions to GL?', ['Group by GL period or Group by GL date', 'Summarize by GL period only', 'All options', 'None'], 0, 'Summarize options drop them.', 'faisl', 'Subledger Accounting Options'),
+  Q('q-sla-2a-003', 'sla-2a-1', 'intermediate', 'With Rounding Rule = Nearest, how is 5.985 rounded (precision 2)?', ['5.99', '5.98', '5.90', '6.00'], 0, 'A tie rounds up.', 'faisl', 'Subledger Accounting Options'),
+  Q('q-sla-2a-004', 'sla-2a-1', 'advanced', 'Stop at Error Limit is reached mid-run. Can errors exceed the limit?', ['Yes; batches already started finish', 'No, never', 'Only in Draft', 'Only for secondary ledgers'], 0, 'Processing is in batches.', 'faisl', 'Subledger Accounting Options'),
+  Q('q-sla-2a-005', 'sla-2a-1', 'intermediate', 'Two ways to stop subledger users posting to GL?', ['Remove Journal Posting Program Duty, or turn off Enable Posting from Subledger', 'Close the period, or end-date the ledger', 'Disable Create Accounting', 'Remove the data access set'], 0, 'They can still transfer.', 'faisl', 'Disable Posting Subledger Transactions to General Ledger'),
+  Q('q-sla-2a-006', 'sla-2a-1', 'advanced', 'Which items migrate for all applications even when you pick specific ones?', ['Supporting references, accounting options, accounting class usages', 'Journal line rules', 'Accounting methods', 'Mapping sets'], 0, 'Full task lists are required.', 'faisl', 'Considerations for Migrating Accounting Rules'),
+  Q('q-sla-2a-007', 'sla-2a-1', 'intermediate', 'Which duty role is needed to configure accounting rules?', ['Subledger Accounting Administration', 'Subledger Accounting Duty', 'Journal Posting Program Duty', 'General Accounting Manager'], 0, 'In Financial Application Administrator.', 'faisl', 'Security for Subledger Accounting'),
+  Q('q-sla-2a-008', 'sla-2a-1', 'advanced', 'Oracle\'s guidance for volume above 500K events?', ['7 Create Accounting workers at 5,000; 4 GL transfer workers at 40K', '1 worker', '20 workers', '3 workers at 1,000'], 0, 'Stagger runs too.', 'faisl', 'Tips to Improve Accounting Performance'),
+  Q('q-sla-2a-009', 'sla-2a-1', 'intermediate', 'A secondary ledger has Subledger Accounting Enabled off for Payables. Result?', ['No Payables entries are generated for that ledger', 'Entries are Draft', 'Entries go to suspense', 'Nothing changes'], 0, 'Visible only for secondary ledgers.', 'faisl', 'Subledger Accounting Options'),
+];
+})();

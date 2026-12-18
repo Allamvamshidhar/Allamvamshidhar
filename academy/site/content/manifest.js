@@ -151,5 +151,7 @@ window.FFA_MANIFEST = [
   'content/sla/1c-run-3.js',
   'content/sla/1c-run-4.js',
   'content/sla/quiz-1C.js',
+  'content/sla/2a-options.js',
+  'content/sla/quiz-2A.js',
   'content/fa/errors.js',
 ];

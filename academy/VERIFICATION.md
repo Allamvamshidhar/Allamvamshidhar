@@ -1114,3 +1114,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Oracle's party-merge and initialization examples use sample company, site and ledger names and account strings. None of these are reproduced; only the documented behavior is paraphrased.
 - Not cited, not read in detail: Use the Supporting References Report, and Subledger Accounting Subject Areas, Folders, and Attributes.
 - New errors: sla-gl-manual-control-account, sla-balances-not-updated.
+
+## SLA 2A.1 (options, performance, security, profile options, migration) — all SLA topics written
+- Sources: Implementing SLA 26D (Subledger Accounting Options, Tips to Improve Accounting Performance, Security for Subledger Accounting, Disable Posting Subledger Transactions to General Ledger, Subledger Accounting-Specific Considerations for Segment Value Security, Subledger Accounting Profile Options, Considerations for Migrating Accounting Rules).
+- The case-study user names, data access set names and business unit names on the segment value security page are not reproduced.
+- Worker and unit-size numbers are Oracle's published guidance and are quoted as guidance only.
+- Not used: the summarization FAQ (its text did not extract cleanly; the options page covers the same behavior).
