@@ -1144,3 +1144,13 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   18. sla-1c-5: Customer Control Account / Supplier Control Account / Third Party Control Account: subledger lines must carry that party[1].
   19. sla-2a-1: Dependent setup such as ledgers must be imported before accounting rules[7].
   20. sla-1a-1: User transaction identifiers (up to ten) let you recognise the transaction in event inquiries and reports, even before it is accounted[1].
+
+## Scenarios (xs) section 1: Payables scenarios
+- Sources: Using Payables 26D (Payment Actions, Types, and Statuses; How Payment Statuses Change; Considerations for Payment Types; What happens if I void a payment?; Void Payment or Payment File; Why can't I cancel an invoice?; What happens if I cancel an invoice?; How You Manually Reconcile a Bank Statement; How You Can Apply Credits Up to Zero Amount Payments; Payables Credit Memo Matching Report; Prepayments; Can I match a prepayment to a purchase order?; How can I find duplicate invoices…?).
+- Key evidence for 1.1: Void is allowed only for Negotiable, Issued and Stop initiated payments, and a reconciled payment is Cleared. So the reconciliation must come off before the void.
+- ⚠ Unverified — field knowledge, tagged inline:
+  - The Cash Management unreconcile action, and the status the payment returns to. No 26D page describes manually unreconciling a payment; 26D covers only automatic unreconciliation of bank-rejected payments.
+  - The rule that the void accounting date must be in an open Payables period.
+  - Standard debit and credit entries for refunds and prepayments.
+  - Advice on cash when the bank never returns the funds.
+- Invoice, check and amount figures in examples are invented for Vision Group.

@@ -1,0 +1,16 @@
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, topic, level, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src, scenario });
+FFA.quizzes['xs/1'] = [
+  Q('q-xs-1-001', 'xs-1-1', 'intermediate', 'Why can\'t a reconciled check be voided straight away?', ['Void is allowed only for Negotiable, Issued or Stop initiated payments; reconciled is Cleared', 'Checks can never be voided', 'The invoice must be cancelled first', 'GL must be closed'], 0, 'Remove the reconciliation first.', 'fappp', 'Payment Actions, Types, and Statuses'),
+  Q('q-xs-1-002', 'xs-1-1', 'basic', 'When voiding a payment, what can you choose for its invoices?', ['Cancel them, hold them, or leave them available for payment', 'Only cancel', 'Only hold', 'Nothing'], 0, 'Cancel during the void saves a step.', 'fappp', 'What happens if I void a payment?'),
+  Q('q-xs-1-003', 'xs-1-1', 'advanced', 'Correct order for a paid, reconciled invoice that must go?', ['Unreconcile in CM, void the payment, cancel the invoice, account', 'Cancel the invoice, void, unreconcile', 'Void, cancel, then reconcile', 'Reverse in GL only'], 0, 'Each block must be cleared in turn.', 'fappp', "Why can't I cancel an invoice?"),
+  Q('q-xs-1-004', 'xs-1-2', 'intermediate', 'The original payment period is closed. Where does the void reversal go?', ['The period of the void accounting date', 'The closed period, which reopens', 'Nowhere', 'The next fiscal year'], 0, 'Budget date defaults to it.', 'fappp', 'Void Payment or Payment File'),
+  Q('q-xs-1-005', 'xs-1-2', 'intermediate', 'Which payment type can be reissued?', ['Quick', 'Manual', 'Refund', 'Payment process request'], 0, 'Not for bills payable or electronic methods.', 'fappp', 'Payment Actions, Types, and Statuses'),
+  Q('q-xs-1-006', 'xs-1-3', 'basic', 'An invoice is partly paid and the rest isn\'t owed. What does Oracle suggest?', ['A credit memo reconciled with the invoice', 'Cancel it', 'Void the partial payment', 'A GL journal'], 0, 'Turns it into a fully paid invoice.', 'fappp', "Why can't I cancel an invoice?"),
+  Q('q-xs-1-007', 'xs-1-4', 'intermediate', 'What is a Refund payment in Payables?', ['A negative payment that closes an outstanding credit balance', 'A void', 'A stop payment', 'A prepayment'], 0, 'Used when the supplier returns money.', 'fappp', 'Considerations for Payment Types'),
+  Q('q-xs-1-008', 'xs-1-5', 'intermediate', 'You must void the payment of an applied prepayment. First step?', ['Unapply the prepayment', 'Cancel the invoice', 'Close the period', 'Reissue'], 0, 'Then void.', 'fappp', 'Payment Actions, Types, and Statuses'),
+  Q('q-xs-1-009', 'xs-1-5', 'advanced', 'A PO-matched prepayment can be applied to which invoices?', ['Those with at least one line matched to the same PO', 'Any invoice of the supplier', 'Only unmatched invoices', 'Only credit memos'], 0, 'Same PO rule.', 'fappp', 'Can I match a prepayment to a purchase order?'),
+  Q('q-xs-1-010', 'xs-1-1', 'advanced', 'What does cancelling an invoice do to PO matches?', ['Reverses them', 'Keeps them', 'Closes the PO', 'Nothing'], 0, 'Amounts set to zero and distributions reversed.', 'fappp', 'What happens if I cancel an invoice?'),
+];
+})();
