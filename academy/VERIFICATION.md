@@ -1357,3 +1357,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Oracle wording:** the Review Changes page says to select "View Changes" from the Actions menu; the landing page lists the action as View Changes. The topic uses View Changes.
 - **Gap:** Oracle has no separate page on the single-lease Impair Lease flow. The topic covers only what the landing page, Bulk Impairments and the impairments report state.
 - **Oracle inconsistency:** the Bulk Impairments page tells you to pick Import Type "Lease Terminations", while the Bulk Leases import types list "Lease Impairments". Not used in the quiz.
+
+## Lease Accounting section 1D (la-1d-1), quiz la/1D (8 Qs)
+- **Sources:** faula: Create Revenue Leases; Create Assets for Revenue Leases; Create Payment Terms for Revenue Leases; Generate Lease Schedules (the Process Properties and Revenue Lease Actions note); Process Payments for Property Revenue Leases; Manage Revenue Lease Payments; Process Payment Tiebacks for Property Revenue Leases; Process Accruals for Property Revenue Leases; Update Lease Status for Property Revenue Leases; Process Expirations for Property Revenue Leases; Review Properties; Import Properties.
+- **Oracle inconsistency:** the tiebacks page says to select "Import Expense Leases" from the side panel. Shown as a gotcha.
+- Oracle's sample ledger name in the revenue default-accounts table is left out. The Vision Gulf example is illustrative.
