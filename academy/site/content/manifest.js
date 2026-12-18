@@ -185,5 +185,8 @@ window.FFA_MANIFEST = [
   'content/bc/quiz-1CD.js',
   'content/bc/errors.js',
   'content/bc/qa.js',
+  'content/ex/module.js',
+  'content/ex/1a-reports.js',
+  'content/ex/quiz-1A.js',
   'content/fa/errors.js',
 ];

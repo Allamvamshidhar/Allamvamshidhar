@@ -1229,3 +1229,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Extra pages cited for Q&A depth:** Budgetary Control Journal Exceptions, Revenue and Cash Controls, Change Budgetary Control Validations, the spreadsheet budget import page, Budgetary Control Validation of Receivables Receipts, Budgetary Control Exception Analysis Report, Surplus Funds to Carry Forward, and Accounts and Transactions That Should Not Be Carried Forward. Each is also cited in its topic.
 - **20-fact check:** 20 statements sampled across all 9 BC topics and checked against the extracted 26D text. Result: 20/20 supported.
 - **Sampler fix:** the sampler allows 3 per topic, because the module has only 9 topics.
+
+## Expenses module: section 1A (ex-1a-1 … ex-1a-3), quiz ex/1A (9 Qs)
+- **Sources:** Using Expenses (fawde) 26D. Pages: the work area overview, the expense template and type FAQs, the hotel itemization example, splitting, duplicate detection, approval, audit overview, audit actions, the short-pay FAQ, missing receipts, payment hold rules, and payment request processing.
+- The Vision examples are illustrative. Oracle's hotel example is paraphrased.
