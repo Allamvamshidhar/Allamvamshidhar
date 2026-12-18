@@ -55,3 +55,6 @@
 - Sources: faias i11–i14, i16–i24 and "Group Asset Options" (26D).
 - The book and ledger names and sample account values in Oracle's "Create a Corporate Book" and "Create a Tax Book" are not reproduced; only the field names are used.
 - Error fa-ma-not-transferred is the untransferred-invoice case in "Example of an Asset Book Using the Primary Balancing and Natural Account Segments".
+
+## Fixed Assets 2D and 2E (Calendars, conventions, capitalization thresholds)
+- Sources: faias i25–i33 (26D). Error fa-deprn-no-next-fy comes from the note in "Fiscal Years".

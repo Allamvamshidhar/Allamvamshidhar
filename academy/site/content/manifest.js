@@ -122,5 +122,9 @@ window.FFA_MANIFEST = [
   'content/fa/quiz-2B.js',
   'content/fa/2c-books.js',
   'content/fa/quiz-2C.js',
+  'content/fa/2d-calendars.js',
+  'content/fa/quiz-2D.js',
+  'content/fa/2e-thresholds.js',
+  'content/fa/quiz-2E.js',
   'content/fa/errors.js',
 ];
