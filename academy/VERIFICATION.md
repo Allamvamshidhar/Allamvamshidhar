@@ -1212,3 +1212,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Tax Q&A bank (153) and 20-fact check
 - **Q&A:** standalone questions, each tied to one cited source of its topic. The duplicate check against the Tax quizzes found none.
 - **20-fact check:** sampled 20 cited statements across 14 Tax topics and checked each against the 26D page text extracted in this session. Result: 20/20 supported. Topics sampled: tx-1a-1, 1b-1 (×2), 1b-2, 1b-4, 1c-1 (×2), 1c-2 (×2), 1c-3, 1d-1, 1d-2, 1e-1 (×2), 1e-2, 1e-4 (×2), 1f-1, 1f-2 (×2).
+
+## Budgetary Control and Encumbrance module: sections 1A–1B (bc-1a-1 … bc-1b-2), quiz bc/1AB (10 Qs)
+- **Source:** Using Financials for the Public Sector (faups) 26D, Budgetary Control chapters. These are general Budgetary Control pages, not public-sector-only features.
+- **Pages cited:** the overview, difference and decision pages, Enable Budgetary Control, Control Budgets, Control Budget Options, How You Determine Applicable Control Budgets, and Budget Period Status Options.
+- **Not used:** Oracle's sample-entity case studies ("Vision City", "City of Sunshine", "City of Marquee"), so no Oracle sample entity names are reproduced. The Vision examples are illustrative.
