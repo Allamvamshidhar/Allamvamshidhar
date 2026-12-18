@@ -172,5 +172,7 @@ window.FFA_MANIFEST = [
   'content/tx/quiz-1C.js',
   'content/tx/1d-rules.js',
   'content/tx/quiz-1D.js',
+  'content/tx/1e-transactions.js',
+  'content/tx/quiz-1E.js',
   'content/fa/errors.js',
 ];

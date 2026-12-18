@@ -1194,3 +1194,10 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Tax 1D (tx-1d-1 … tx-1d-3), quiz tx/1D (10 Qs)
 - **Sources (faitx):** Tax Rules, Tax Rules Processing Order, Tax Rule Qualifiers, Considerations for Setting Up Tax Rules, Direct Tax Rate Rules, Tax Determining Factor Sets and Condition Sets, How Tax Zones Work in Tax Rules, How You Simulate Subledger Transactions, Simulating Tax on Transaction Data, and Tax Controls and Defaults.
 - The Vision county-zone and simulator debugging examples are illustrative.
+
+## Tax 1E (tx-1e-1 … tx-1e-4), quiz tx/1E (11 Qs)
+- **Sources:**
+  - fautx: Payables and Receivables tax handling examples, tolerances, recovery distributions, Receivables adjustments, the withholding review FAQ, Payables and Receivables tax accounting, and Tax Account Configuration.
+  - faitx: self-assessed taxes, the third-party profile options, and the withholding considerations, setup and configuration owner options.
+- **Citation correction:** the withholding option table appears in the PDF text under the TOC title "Taxes". Its real page, confirmed in the PDF, is 'How You Set Up Configuration Owner Tax Options for Withholding Taxes', so it's cited there.
+- The tolerance, recovery and CAD adjustment examples are Oracle's, paraphrased. The Vision India withholding example is illustrative and doesn't depict Indian TDS rules.
