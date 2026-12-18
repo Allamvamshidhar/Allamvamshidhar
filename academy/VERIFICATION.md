@@ -1165,3 +1165,11 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - All facts come from Using Assets (faalm) 26D: How Payables Source Lines Are Imported, Adjustments, Change Categories, How can I change the asset category?, How can I execute additional transactions after processing depreciation?, Mass Additions, How Posted Mass Additions Are Processed, and How Depreciation Is Calculated.
 - The amounts and the Vision US server and Vision India vehicle cases are illustrative.
 - No Unverified items in this section.
+
+## Scenarios section 4 (xs-4-1 … xs-4-3), quiz xs/4 (10 Qs)
+- **Intercompany (xs-4-1):** Using General Ledger (faugl) intercompany pages plus faigl Intercompany Transaction Types and Intercompany Balancing Rules. These are the same sources verified for GL 1D.
+- **Subledger journal correction (xs-4-2):** Using Subledger Accounting (fausl). These are the same sources verified for SLA 1C.3.
+- **Close order (xs-4-3):**
+  - The step for each module comes from that module's close guidance: fappp 'Considerations for Closing a Payables Period', the faofc AR period FAQs, the faofc 'Cash to General Ledger Reconciliation Report', the faalm depreciation pages, and the faugl strict-close and revaluation pages.
+  - ⚠ Unverified — field knowledge: the relative order of AR and CM. No single 26D page gives a cross-module order.
+- Amounts and Vision cases are illustrative.

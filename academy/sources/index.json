@@ -78,6 +78,10 @@
   "FASER": {
    "title": "Securing ERP",
    "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faser/index.html"
+  },
+  "OCUAR": {
+   "title": "Using Analytics and Reports for Financials",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/ocuar/index.html"
   }
  },
  "topics": {
@@ -9767,6 +9771,401 @@
     "book": "FAISL",
     "section": "Considerations for Migrating Accounting Rules",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/considerations-for-migrating-accounting-rules.html#s20034053"
+   }
+  ],
+  "xs-1-1": [
+   {
+    "book": "FAPPP",
+    "section": "Payment Actions, Types, and Statuses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-actions-types-and-statuses.html#s20048248"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How Payment Statuses Change",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-payment-statuses-change.html#s20032255"
+   },
+   {
+    "book": "FAPPP",
+    "section": "What happens if I void a payment?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-void-a-payment.html#s20033515"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Why can't I cancel an invoice?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-cancel-an-invoice.html#s20030720"
+   },
+   {
+    "book": "FAPPP",
+    "section": "What happens if I cancel an invoice?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-cancel-an-invoice.html#s20030717"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How You Manually Reconcile a Bank Statement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-manually-reconcile-a-bank-statement.html#s20031273"
+   }
+  ],
+  "xs-1-2": [
+   {
+    "book": "FAPPP",
+    "section": "Payment Actions, Types, and Statuses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-actions-types-and-statuses.html#s20048248"
+   },
+   {
+    "book": "FAPPP",
+    "section": "What happens if I void a payment?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-void-a-payment.html#s20033515"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Void Payment or Payment File",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/void-payment-or-payment-file.html#u30230832"
+   }
+  ],
+  "xs-1-3": [
+   {
+    "book": "FAPPP",
+    "section": "Why can't I cancel an invoice?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-cancel-an-invoice.html#s20030720"
+   },
+   {
+    "book": "FAPPP",
+    "section": "What happens if I cancel an invoice?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-cancel-an-invoice.html#s20030717"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How You Can Apply Credits Up to Zero Amount Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-can-apply-credits-up-to-zero-amount-payments.html#s20032492"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Payables Credit Memo Matching Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payables-credit-memo-matching-report-details.html#s20032325"
+   }
+  ],
+  "xs-1-4": [
+   {
+    "book": "FAPPP",
+    "section": "Considerations for Payment Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-payment-types.html#s20032245"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Payment Actions, Types, and Statuses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-actions-types-and-statuses.html#s20048248"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Why can't I cancel an invoice?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-cancel-an-invoice.html#s20030720"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How You Manually Reconcile a Bank Statement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-manually-reconcile-a-bank-statement.html#s20031273"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How can I find duplicate invoices without considering the invoice number as the only check?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-find-duplicate-invoices-without-considering-the.html#s20061393"
+   }
+  ],
+  "xs-1-5": [
+   {
+    "book": "FAPPP",
+    "section": "Prepayments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/prepayments.html#s20032838"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Can I match a prepayment to a purchase order?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-match-a-prepayment-to-a-purchase-order.html#s20030725"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Payment Actions, Types, and Statuses",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/payment-actions-types-and-statuses.html#s20048248"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Why can't I cancel an invoice?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-cancel-an-invoice.html#s20030720"
+   }
+  ],
+  "xs-2-1": [
+   {
+    "book": "FAOFC",
+    "section": "What's the difference between reversing a receipt, unapplying a receipt, and deleting a receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-reversing-a-receipt-unapplying-a.html#s20031015"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Considerations for Reversing Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/considerations-for-reversing-receipts.html#s20031014"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I reverse a receipt?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-reverse-a-receipt.html#s20034941"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Debit Memo Reversals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/debit-memo-reversals.html#s20031009"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Reversed Receipts Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-reversed-receipts-report.html#s20049349"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How You Manually Reconcile a Bank Statement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-manually-reconcile-a-bank-statement.html#s20031273"
+   }
+  ],
+  "xs-2-2": [
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Applying Receipts and On-Account Credit Memos",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-applying-receipts-and-on-account-credit-memos.html#s20030191"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Issue Manual Refunds",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-issue-manual-refunds.html#s20030187"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Invoice Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/invoice-types.html#s20031800"
+   },
+   {
+    "book": "FAPPP",
+    "section": "How You Manually Reconcile a Bank Statement",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-you-manually-reconcile-a-bank-statement.html#s20031273"
+   }
+  ],
+  "xs-2-3": [
+   {
+    "book": "OCUAR",
+    "section": "Netting Settlement Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/ocuar/netting-settlement-report.html#s20062848"
+   },
+   {
+    "book": "OCUAR",
+    "section": "Netting Settlement Letter",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/ocuar/netting-settlement-letter.html#s20062831"
+   },
+   {
+    "book": "OCUAR",
+    "section": "Netting Reversal Letter",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/ocuar/netting-reversal-letter.html#s20062833"
+   }
+  ],
+  "xs-2-4": [
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Applying Receipts and On-Account Credit Memos",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-applying-receipts-and-on-account-credit-memos.html#s20030191"
+   },
+   {
+    "book": "FAPPP",
+    "section": "What happens if I void a payment?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-void-a-payment.html#s20033515"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Revaluation Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/revaluation-process.html#s20030873"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of the Projected Gains and Losses Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-the-projected-gains-and-losses-report.html#s20049338"
+   }
+  ],
+  "xs-3-1": [
+   {
+    "book": "FAALM",
+    "section": "How Payables Source Lines Are Imported",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-payables-source-lines-are-imported.html#s20029336"
+   },
+   {
+    "book": "FAALM",
+    "section": "Mass Additions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/mass-additions.html#s20027355"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Posted Mass Additions Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-posted-mass-additions-are-processed.html#s20029360"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Depreciation Is Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-is-calculated.html#s20030091"
+   }
+  ],
+  "xs-3-2": [
+   {
+    "book": "FAALM",
+    "section": "How Payables Source Lines Are Imported",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-payables-source-lines-are-imported.html#s20029336"
+   },
+   {
+    "book": "FAALM",
+    "section": "Adjustments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/adjustments.html#s20030090"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I execute additional transactions after processing depreciation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-execute-additional-transactions-after-processing.html#s20032848"
+   }
+  ],
+  "xs-3-3": [
+   {
+    "book": "FAALM",
+    "section": "Adjustments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/adjustments.html#s20030090"
+   },
+   {
+    "book": "FAALM",
+    "section": "Change Categories",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/change-categories.html#s20031359"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I change the asset category?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-change-the-asset-category.html#s20030340"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I execute additional transactions after processing depreciation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-execute-additional-transactions-after-processing.html#s20032848"
+   }
+  ],
+  "xs-4-1": [
+   {
+    "book": "FAUGL",
+    "section": "Intercompany Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-transactions.html#u30249810"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Manage Intercompany Inbound Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/manage-intercompany-inbound-transactions.html#u30010734"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Import Intercompany Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/import-intercompany-transactions.html#s20035018"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Transaction Types",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-transaction-types.html#s20050745"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Example of Setting Up Transaction Account Definition for Intercompany",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-setting-up-transaction-account-definition-for.html#s20064439"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Intercompany Reversals and Credit Memo Processing",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-reversals-and-credit-memo-processing.html#u30267585"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Intercompany Reconciliation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/intercompany-reconciliation.html#s20032130"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Examples of Elimination Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/examples-of-elimination-entries.html#s20035839"
+   },
+   {
+    "book": "FAIGL",
+    "section": "Intercompany Balancing Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/intercompany-balancing-rules.html#s20032116"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-prevent-a-general-ledger-period-from-closing-when-open.html#s20072027"
+   }
+  ],
+  "xs-4-2": [
+   {
+    "book": "FAUSL",
+    "section": "Overview of Subledger Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/overview-of-subledger-journal-entry.html#s20030245"
+   },
+   {
+    "book": "FAUSL",
+    "section": "How You Manage Subledger Journal Adjustments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-you-manage-subledger-journal-adjustments.html#s20030272"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Guidelines for Reviewing a Subledger Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/guidelines-for-reviewing-a-subledger-journal-entry.html#s20031228"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Manage Accounting Reversals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/manage-accounting-reversals.html#s20041646"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Analyze Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/analyze-journal-entry.html#s20079389"
+   }
+  ],
+  "xs-4-3": [
+   {
+    "book": "FAPPP",
+    "section": "Considerations for Closing a Payables Period",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/considerations-for-closing-a-payables-period.html#s20033092"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Cash to General Ledger Reconciliation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/cash-to-general-ledger-reconciliation-report.html#s20049130"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What happens to accounting periods during reconciliation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-to-accounting-periods-during-reconciliation.html#s20032940"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why can't I close an accounting period?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-close-an-accounting-period.html#s20035781"
+   },
+   {
+    "book": "FAALM",
+    "section": "How can I execute additional transactions after processing depreciation?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-execute-additional-transactions-after-processing.html#s20032848"
+   },
+   {
+    "book": "FAALM",
+    "section": "How Depreciation Is Calculated",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-depreciation-is-calculated.html#s20030091"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Revaluation Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/revaluation-process.html#s20030873"
+   },
+   {
+    "book": "FAUGL",
+    "section": "How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-prevent-a-general-ledger-period-from-closing-when-open.html#s20072027"
    }
   ]
  }
