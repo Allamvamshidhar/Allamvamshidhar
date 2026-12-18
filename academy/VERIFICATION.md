@@ -1201,3 +1201,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   - faitx: self-assessed taxes, the third-party profile options, and the withholding considerations, setup and configuration owner options.
 - **Citation correction:** the withholding option table appears in the PDF text under the TOC title "Taxes". Its real page, confirmed in the PDF, is 'How You Set Up Configuration Owner Tax Options for Withholding Taxes', so it's cited there.
 - The tolerance, recovery and CAD adjustment examples are Oracle's, paraphrased. The Vision India withholding example is illustrative and doesn't depict Indian TDS rules.
+
+## Tax 1F (tx-1f-1, tx-1f-2), quiz tx/1F (6 Qs)
+- **Sources (fautx):** Overview of Transaction Tax Reports, Tax Reporting Ledger, Tax Register and Financial Tax Register, Tax Reconciliation and Audit Reports, Interim Tax Register, Sales Tax Report, Tax Box Allocations, and Generate Tax Returns Based on Tax Box Allocation Rules.
+- The interim register example is Oracle's, paraphrased.
