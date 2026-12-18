@@ -145,6 +145,10 @@ mark { background: var(--warn-soft); color: inherit; }
   body { background: #fff; color: #000; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 10px; color: #555; }
 }
+.loading{display:flex;align-items:center;gap:12px;padding:48px 0;color:var(--muted);font-size:15px}
+.spin{width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spin{animation-duration:3s}}
 </style>
 </head>
 <body>
@@ -157,14 +161,13 @@ mark { background: var(--warn-soft); color: inherit; }
 </header>
 <div class="shell">
   <nav class="side" id="side" aria-label="Course"></nav>
-  <main class="main" id="main"><div class="col"><p>Loading…</p></div></main>
+  <main class="main" id="main"><div class="col"><div class="loading" role="status"><span class="spin"></span>Loading the course…</div></div></main>
 </div>
 <script>
 // Registry that every content file pushes into. See CONTENT_GUIDE.md.
 window.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [] };
 try { const t = localStorage.getItem('ffa-theme'); if (t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark'; } catch (e) {}
 </script>
-<script src="content/manifest.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

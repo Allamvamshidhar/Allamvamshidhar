@@ -20,6 +20,8 @@ Every content file pushes into one registry, `window.FFA`:
 
 **Adding a module** = create `content/<module>/`, write the files above, and add them to `manifest.js`. No change to `app.js` or `index.html`.
 
+**After any content change**, run `node academy/tools/bundle.cjs`. The site loads two generated files, not the manifest: `content/bundle.js` (everything except the Q&A banks, with `doclinks.js` cut down to the cited titles) and `content/qa-bundle.js` (the Q&A banks, loaded when a Q&A, flashcard, search or revise page opens). `check-content.cjs` fails if either is stale.
+
 ## 2. Schemas
 
 ### Module (`module.js`)

@@ -87,7 +87,7 @@ function renderSide(route) {
       const secs = m.sections.filter(s => s.path === pid);
       if (pid === 'qa') {
         h += `<h5>${plabel}</h5><ul>`;
-        if (F.qa[m.id]) h += `<li><a href="#qa--${m.id}" class="${cur === 'qa/' + m.id ? 'on' : ''}">Q&amp;A bank (${bank(m).length})</a></li><li><a href="#cards--${m.id}" class="${cur === 'cards/' + m.id ? 'on' : ''}">Flashcards</a></li>`;
+        if (F.qaCount[m.id]) h += `<li><a href="#qa--${m.id}" class="${cur === 'qa/' + m.id ? 'on' : ''}">Q&amp;A bank (${F.qaCount[m.id]})</a></li><li><a href="#cards--${m.id}" class="${cur === 'cards/' + m.id ? 'on' : ''}">Flashcards</a></li>`;
         if (F.errors[m.id]) h += `<li><a href="#errors--${m.id}" class="${cur === 'errors/' + m.id ? 'on' : ''}">Errors and solutions (${F.errors[m.id].length})</a></li>`;
         h += '</ul>';
       }
@@ -139,7 +139,7 @@ function modulePage(m) {
     if (!secs.length && pid !== 'qa') return;
     h += `<h2 style="margin-top:24px">${label}</h2>`;
     if (pid === 'qa') {
-      h += '<div class="bar">' + (F.qa[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + '</div>';
+      h += '<div class="bar">' + (F.qaCount[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + '</div>';
     }
     secs.forEach(sec => {
       h += `<h3>${esc(sec.id)}. ${esc(sec.title)}</h3><ul>`;
@@ -301,8 +301,18 @@ const notFound = () => '<h1>Page not found</h1><p><a href="#">Back to the dashbo
 // Hashes use only letters, digits and '--' separators (#t--gl--gl-1b-1) so claude.ai keeps them in the address bar.
 const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boolean);
 let searchQ = '';
+// Q&A banks are a third of the content, so they load only when a page needs them.
+const needQA = r => ['qa', 'cards', 'search', 'revise'].includes(r[0]);
+let qaReady = false, qaLoading = null;
+const loading = text => `<div class="loading" role="status"><span class="spin"></span>${text}</div>`;
 function render() {
   const r = route(); document.body.classList.remove('nav-open');
+  if (needQA(r) && !qaReady) {
+    $('#main').innerHTML = `<div class="col">${loading('Loading questions…')}</div>`;
+    qaLoading = qaLoading || loadScript('content/qa-bundle.js').then(() => { qaReady = true; });
+    qaLoading.then(() => { if (needQA(route())) render(); }, () => { $('#main').innerHTML = '<div class="col"><div class="status no">Could not load the questions. Check your connection and reload.</div></div>'; });
+    return;
+  }
   let out;
   const m = r[1] && mod(r[1]);
   switch (r[0]) {
@@ -325,14 +335,14 @@ function render() {
   if (page.after) page.after(); // errors/glossary pages scroll to their focus entry here
 }
 
-// Load every content file listed in content/manifest.js, in order, then start.
-function loadAll(files) {
-  return files.reduce((p, f) => p.then(() => new Promise(res => { const s = document.createElement('script'); s.src = f; s.onload = res; s.onerror = () => { console.error('Could not load ' + f); res(); }; document.body.appendChild(s); })), Promise.resolve());
+// Content ships as two bundles built by academy/tools/bundle.cjs from content/manifest.js.
+function loadScript(src) {
+  return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = () => rej(new Error('Could not load ' + src)); document.body.appendChild(s); });
 }
 $('#searchForm').onsubmit = e => { e.preventDefault(); const q = $('#q').value.trim(); if (!q) return; searchQ = q; if (location.hash === '#search') render(); else location.hash = '#search'; };
 $('#menuBtn').onclick = () => document.body.classList.toggle('nav-open');
 $('#themeBtn').onclick = () => { const dark = document.documentElement.dataset.theme !== 'dark'; document.documentElement.dataset.theme = dark ? 'dark' : 'light'; LS.set('ffa-theme', dark ? 'dark' : 'light'); };
 window.addEventListener('hashchange', render);
-loadAll(window.FFA_MANIFEST || []).then(() => { render(); initSync(); });
+loadScript('content/bundle.js').then(() => { render(); initSync(); }, () => { $('#main').innerHTML = '<div class="col"><div class="status no">Could not load the course. Check your connection and reload.</div></div>'; });
 window.FFA_render = render;
 })();
