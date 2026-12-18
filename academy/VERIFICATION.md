@@ -1323,3 +1323,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 
 ## Revenue Management errors library (13 entries)
 - Every cause and fix comes from the cited fafrm page: contract document errors, invalid line handling, purge, DAT load, the attention lists, reference currency, bands, residual write-off, discard eligibility, additional satisfaction events, and descriptive attribute updates. No community fixes were used.
+
+## Revenue Management Q&A (167)
+- qa.js has 167 standalone questions, cited per topic from the same fafrm pages as the topics. Duplicate check against the rm quizzes: none.
+- Two sets of invented-looking distractors were replaced with plain wrong answers before commit: lookup names on the costing question and folder paths on the upload question.
