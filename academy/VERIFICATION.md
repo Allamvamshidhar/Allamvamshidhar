@@ -1320,3 +1320,6 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Sources:** Overview of Revenue Management Integration; Guidelines for Integrating Revenue Management with Receivables; … with Order Management and Cost Management; … with Subscription Management; How Revenue Basis Import Data Is Processed; How Imported Billing Data Is Processed; Purge Unprocessed or Rejected Source Records; Guidelines for Reviewing Contracts That Require Attention; Resolve Reference Currency Errors; Revenue Contract Account Activity Report; Standalone Selling Price Report; Open Performance Obligation Report; Revenue Management Subject Areas, Folders, and Attributes.
 - The Receivables and Order Management guideline pages share a PDF heading that sec.py doesn't split. They were read straight from the extracted text, and the cited titles are in fafrm.links.tsv.
 - The file-load steps are summarized; the SQL and ODI options for generating DAT files are left out as technical.
+
+## Revenue Management errors library (13 entries)
+- Every cause and fix comes from the cited fafrm page: contract document errors, invalid line handling, purge, DAT load, the attention lists, reference currency, bands, residual write-off, discard eligibility, additional satisfaction events, and descriptive attribute updates. No community fixes were used.
