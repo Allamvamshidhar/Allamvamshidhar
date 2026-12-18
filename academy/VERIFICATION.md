@@ -1239,3 +1239,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Sources (faiex):** Options for Deciding Who Pays the Corporate Card Issuer.
 - The figures (500/700 for advances; 500/650/299 for cards) are Oracle's examples, paraphrased. The amounts on the spend authorization example are illustrative.
 - Oracle's cash advance table puts the document amounts at 500 and 700 USD, while its prose says the report is 500 USD. The app uses the table figure of 700 USD.
+
+## Expenses section 1C (ex-1c-1, ex-1c-2), quiz ex/1C (9 Qs)
+- **Sources (faiex):** Options for Configuring Expense Policies; How You Configure Approval Rules; Audit Selection Rules; How Expense Item Accounting Is Derived.
+- The rule set names, the BPM task, the profile option EXM_ALLOW_FULL_ACCT_OVERRIDE, the privilege name and the navigation are copied exactly from faiex.
+- The car rental tolerance example and the account derivation example are Oracle's, paraphrased. One slip in Oracle's own text: it labels the company segment "10", but the example account shows 01. The app uses 01.
