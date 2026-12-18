@@ -1190,3 +1190,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Tax 1C (tx-1c-1 … tx-1c-3), quiz tx/1C (10 Qs)
 - **Sources (faitx):** Party Tax Profiles, Considerations for Specifying Third-Party Tax Profile Options, Tax Registrations, Considerations for Setting Up Tax Registrations, the transaction- and product-based fiscal classification overviews, Intended Use Fiscal Classifications, Tax Exemptions, Considerations for Tax Exemptions, and How Tax Exception is Applied to a Transaction Line.
 - The US Federal Government and UK VAT examples are Oracle's, paraphrased.
+
+## Tax 1D (tx-1d-1 … tx-1d-3), quiz tx/1D (10 Qs)
+- **Sources (faitx):** Tax Rules, Tax Rules Processing Order, Tax Rule Qualifiers, Considerations for Setting Up Tax Rules, Direct Tax Rate Rules, Tax Determining Factor Sets and Condition Sets, How Tax Zones Work in Tax Rules, How You Simulate Subledger Transactions, Simulating Tax on Transaction Data, and Tax Controls and Defaults.
+- The Vision county-zone and simulator debugging examples are illustrative.
