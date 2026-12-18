@@ -1,0 +1,18 @@
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, topic, level, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src, scenario });
+FFA.quizzes['la/1E'] = [
+  Q('q-la-1e-001', 'la-1e-1', 'basic', 'How are Lease Accounting features delivered?', ['Disabled; you opt in', 'Enabled', 'Half enabled', 'Only through a service request'], 0, 'Change Feature Opt In.', 'faila', 'Enable Lease Accounting Features'),
+  Q('q-la-1e-002', 'la-1e-1', 'basic', 'Which three objects does Manage Lease Accounting Configuration set up?', ['System options, discount rate indexes, payment term templates', 'Ledgers, calendars, currencies', 'Suppliers, customers, banks', 'Roles, duties, users'], 0, 'Searchable from one page.', 'faila', 'User Interface Setup'),
+  Q('q-la-1e-003', 'la-1e-1', 'intermediate', 'What must be set up before Lease Accounting system options?', ['Payables Financials Options', 'Revenue Management', 'Cash Management banks', 'Fixed Assets books'], 0, 'Stated in the road map.', 'faila', 'Set Up Payables Financials Option'),
+  Q('q-la-1e-004', 'la-1e-1', 'intermediate', 'Which values does the Primary Accounting Standard take?', ['IFRS16 or ASC842', 'IFRS15 or ASC606', 'US GAAP or Local GAAP', 'Cash or Accrual'], 0, 'Secondary only if both apply.', 'faila', 'User Interface Setup'),
+  Q('q-la-1e-005', 'la-1e-1', 'intermediate', 'Auto lease numbering needs a document sequence associated with…', ['Lease Accounting Lease Sequence Category and the business unit', 'The ledger only', 'The supplier', 'The GL calendar'], 0, 'Manage Document Sequences.', 'faila', 'Set Up Document Sequencing'),
+  Q('q-la-1e-006', 'la-1e-1', 'advanced', 'Which duty does Oracle provide for lease users?', ['Lease Contract Duty', 'Payables Invoice Duty', 'Lease Admin Duty', 'Asset Accounting Duty'], 0, 'Build a job role with it.', 'faila', 'Manage Duties'),
+  Q('q-la-1e-007', 'la-1e-1', 'intermediate', 'How does a business unit get leasing functions?', ['Assign Oracle Lease Accounting in Assign Business Unit Business Function', 'Create a new ledger', 'Enable Payables Integration', 'Load a property'], 0, 'Organization Structures.', 'faila', 'Set Up Business Functions'),
+  Q('q-la-1e-008', 'la-1e-2', 'basic', 'Where do bulk import errors show?', ['Import Exceptions tab of the dashboard', 'Payables holds', 'GL journals', 'Nowhere'], 0, 'Leases: Booking section.', 'faula', 'Bulk Leases'),
+  Q('q-la-1e-009', 'la-1e-2', 'intermediate', 'The load process finds a fundamental data error. What happens?', ['The whole CSV is rejected', 'Only that row fails', 'It is fixed automatically', 'The lease is activated anyway'], 0, 'Load Interface File for Import.', 'faula', 'Bulk Leases'),
+  Q('q-la-1e-010', 'la-1e-2', 'intermediate', 'Which report splits discounted liability into current and noncurrent?', ['Lease Liability Analysis', 'Lease Abstraction', 'Lease Impairments', 'Lease Details'], 0, 'Undiscounted flows go in buckets.', 'faula', 'Generate Lease Liability Analysis Report'),
+  Q('q-la-1e-011', 'la-1e-2', 'advanced', 'Scheduled and accounted balances differ in Transactions and Balances. What does it point to?', ['Pending user activities', 'A software bug', 'A wrong standard', 'Nothing'], 0, 'For example accounting not yet run.', 'faula', 'Generate Lease Transactions and Balances Report'),
+  Q('q-la-1e-012', 'la-1e-2', 'intermediate', 'Which report gives 5-year cash projections split into principal and interest?', ['Lease Disclosures', 'Lease Liability Analysis', 'Lease Abstraction', 'Lease Impairments'], 0, 'Built for IFRS16 / ASC842 notes.', 'faula', 'Generate Lease Disclosures Report'),
+];
+})();

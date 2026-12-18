@@ -1362,3 +1362,10 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Sources:** faula: Create Revenue Leases; Create Assets for Revenue Leases; Create Payment Terms for Revenue Leases; Generate Lease Schedules (the Process Properties and Revenue Lease Actions note); Process Payments for Property Revenue Leases; Manage Revenue Lease Payments; Process Payment Tiebacks for Property Revenue Leases; Process Accruals for Property Revenue Leases; Update Lease Status for Property Revenue Leases; Process Expirations for Property Revenue Leases; Review Properties; Import Properties.
 - **Oracle inconsistency:** the tiebacks page says to select "Import Expense Leases" from the side panel. Shown as a gotcha.
 - Oracle's sample ledger name in the revenue default-accounts table is left out. The Vision Gulf example is illustrative.
+
+## Lease Accounting section 1E (la-1e-1 … la-1e-2), quiz la/1E (12 Qs)
+- **Sources:** faila: Overview of Lease Implementation; Functional Setup Manager File Upload; User Interface Setup; Rapid Implementation; Enable Lease Accounting Features; Assign Job Roles for Lease Accounting Users; Manage Duties; Road Map for Setting Up; Set Up Payables Financials Option; Set Up General Ledger Calendars; Set Up Payables Suppliers and Sites; Set Up Document Sequencing; Set Up Payment Terms; Set Up Business Functions; Set Up Payables Integration; Set Up Subledger Accounting. faula: Import Expense Leases; Bulk Leases; Bulk Amendments; Viewing Lease Accounting Dashboard; the Liability Analysis, Transactions and Balances, Abstraction (expense) and Disclosures report pages.
+- **Login-only reference skipped:** the Security Tasks page points to a My Oracle Support article (KB2592). Not used.
+- **Oracle inconsistency:** the field is "Reclassify Liability" on the setup screen (faila) and "Reclassify Lease Liability" in the Using guide. Both names are shown.
+- The system options Import Preference list in faila repeats "Auto Approve All Leases" for two different meanings. Left out of the topic.
+- All la cross-links now resolve (linkcheck 0 broken).
