@@ -1293,3 +1293,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Advanced Collections errors library (11 entries)
 - Each cause and fix comes from the cited faofc or fairp page: the dashboard and dunning FAQs, payment, dispute, promise and case folder rules, aging method validation, the work status date rules, and the Collections Task note.
 - One entry is careful about what Oracle doesn't say: for letters sent after a dunning task is cancelled, the page only says cancelling doesn't stop them. The fix points to the documented "Exclude from dunning" option and claims nothing about stopping a run already scheduled.
+
+## Advanced Collections Q&A (159) and 20-fact check
+- **Q&A:** qa.js has 159 standalone questions, cited per topic. Duplicate check against the co quizzes: none. Distractors are plain wrong answers or real names from the same pages.
+- **20-fact check:** 20 facts sampled, at most 3 per topic, and checked against the cited page text. 19 were supported. One was corrected: co-1b-1 said "aging methods drive the aging reports", citing the Aging Methods page, which only says they group debt by time and are used in dunning plans. It now says that, and the link to aging reports is uncited cross-reference text.

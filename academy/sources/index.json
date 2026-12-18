@@ -10873,6 +10873,349 @@
     "section": "How Expense Item Accounting Is Derived",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiex/how-expense-item-accounting-is-derived.html#s20057371"
    }
+  ],
+  "co-1a-1": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Advanced Collections Work Area",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-advanced-collections-work-area.html#s20030715"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why did my collections dashboard fail to display delinquent customers?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-my-collections-dashboard-fail-to-display-delinquent.html#s20034654"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Delinquent Customers Work Status",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/delinquent-customers-work-status.html#s20051544"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Manage Customer Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-customer-data.html#s20069713"
+   }
+  ],
+  "co-1a-2": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Processing Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-processing-payments.html#s20030882"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Make Credit Card Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/make-credit-card-payments.html#s20069727"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Make Electronic Fund Transfer Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/make-electronic-fund-transfer-payments.html#s20069761"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Create a Dispute",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-a-dispute.html#s20062318"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Create an Adjustment Request",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-an-adjustment-request.html#s20062320"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How does the dispute apply to my customer's outstanding balance?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-does-the-dispute-apply-to-my-customer-s-outstanding-balance.html#s20031307"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Manage Case Folder",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-case-folder.html#s20052388"
+   }
+  ],
+  "co-1a-3": [
+   {
+    "book": "FAOFC",
+    "section": "Promise to Pay",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/promise-to-pay.html#s20044681"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Create Promise to Pay",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/create-promise-to-pay.html#s20044685"
+   },
+   {
+    "book": "FAOFC",
+    "section": "When does the customer account get updated with the promise to pay information?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/when-does-the-customer-account-get-updated-with-the-promise-to.html#s20044687"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Manage Case Folder",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-case-folder.html#s20052388"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's a case folder?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-case-folder.html#s20052384"
+   }
+  ],
+  "co-1a-4": [
+   {
+    "book": "FAOFC",
+    "section": "Overview of Dunning",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-dunning.html#s20030750"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Why did my Dunning Process end in Error?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-my-dunning-process-end-in-error.html#s20034652"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Aged or Staged Dunning",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/aged-or-staged-dunning.html#s20028680"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between an aged and staged dunning method?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-an-aged-and-staged-dunning-method.html#s20028689"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Customer Dunning Configuration Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/customer-dunning-configuration-options.html#s20028684"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between minimum dunning amount and minimum dunning invoice amount?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-minimum-dunning-amount-and-minimum.html#s20030713"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Collections Strategies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/collections-strategies.html#s20045053"
+   }
+  ],
+  "co-1b-1": [
+   {
+    "book": "FAIRP",
+    "section": "Define Collections Preferences",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-collections-preferences.html#s20030251"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between Global Preferences and Preferences?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-global-preferences-and-preferences.html#s20030250"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between customer, account, and site at the Business Level?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-customer-account-and-site-at-the.html#s20030723"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Aging Methods",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/aging-methods.html#s20028969"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create an Aging Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-an-aging-method.html#s20029032"
+   },
+   {
+    "book": "FAIRP",
+    "section": "How can I modify a predefined aging method?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-modify-a-predefined-aging-method.html#s20029008"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Guidelines for Setting Up a Collector",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/guidelines-for-setting-up-a-collector.html#s20030558"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create Collectors",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-collectors.html#s20030561"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's the difference between an employee assignment and a group assignment?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-an-employee-assignment-and-a-group.html#s20030560"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Manage Collectors",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/manage-collectors.html#s20035512"
+   }
+  ],
+  "co-1b-2": [
+   {
+    "book": "FAIRP",
+    "section": "Scoring Formulas",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/scoring-formulas.html#s20044975"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create a Scoring Formula",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-scoring-formula.html#s20045029"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Edit a Scoring Formula",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/edit-a-scoring-formula.html#s20045050"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Scoring Formula Data Points",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/scoring-formula-data-points.html#s20044976"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Predefined Data Points for Collections",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/data-points-for-collections.html#u30235177"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's a scoring formula status?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-scoring-formula-status.html#s20045001"
+   },
+   {
+    "book": "FAIRP",
+    "section": "What's a scoring formula segment?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-a-scoring-formula-segment.html#s20045211"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Processing Strategies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/processing-strategies.html#s20045075"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Collections Strategies",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/collections-strategies.html#s20045053"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create a Collections Strategy",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-collections-strategy.html#s20045067"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Create a Task",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/create-a-task.html#s20045056"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Collections Task",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/collections-task.html#s20046745"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's a Collections method set?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-collections-method-set.html#s20046746"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How can I assign a strategy to a customer?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-assign-a-strategy-to-a-customer.html#s20045074"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How do scoring engines and strategies work together?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-scoring-engines-and-strategies-work-together.html#s20045073"
+   }
+  ],
+  "co-1b-3": [
+   {
+    "book": "FAIRP",
+    "section": "Scoring and Strategy Assignments by Segment",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/scoring-and-strategy-assignments-by-segment.html#s20065710"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Define Scoring Formula and Delinquent Strategy Assignments by Segment",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-scoring-formula-and-delinquent-strategy-assignments-by.html#s20065713"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Define Predelinquent Strategy Assignments by Segment",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-predelinquent-strategy-assignments-by-segment.html#s20065714"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Enable Collections Strategy for Individual Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/enable-collections-strategy-for-individual-transactions.html#s20068129"
+   }
+  ],
+  "co-1c-1": [
+   {
+    "book": "FAOFC",
+    "section": "Collections Effectiveness Index Metrics",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/collections-effectiveness-index-metrics.html#s20035486"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Days Sales Outstanding",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/days-sales-outstanding.html#s20035468"
+   },
+   {
+    "book": "FAOFC",
+    "section": "How You Calculate Weighted Average Metrics",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-you-calculate-weighted-average-metrics.html#s20035509"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Promise Metrics",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/promise-metrics.html#s20052361"
+   },
+   {
+    "book": "FAOFC",
+    "section": "What's a metric?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-a-metric.html#s20052382"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of Collections Manager Dashboard",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-collections-manager-dashboard.html#s20035466"
+   },
+   {
+    "book": "FAIRP",
+    "section": "Define Collections Preferences",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/define-collections-preferences.html#s20030251"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Overview of Advanced Collections Work Area",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/overview-of-advanced-collections-work-area.html#s20030715"
+   }
+  ],
+  "co-1c-2": [
+   {
+    "book": "FAOFC",
+    "section": "Oracle Fusion Advanced Collections Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/oracle-fusion-advanced-collections-predefined-reports.html#s20047300"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Aging Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/aging-reports.html#s20049150"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Validate Customer Dunning Setup Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/validate-customer-dunning-setup-report.html#s20049160"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Promise Reconciliation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/promise-reconciliation-report.html#s20049167"
+   },
+   {
+    "book": "FAOFC",
+    "section": "Guidelines for Using the Receivables to General Ledger Reconciliation Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/guidelines-for-using-the-receivables-to-general-ledger.html#s20032937"
+   }
   ]
  }
 }

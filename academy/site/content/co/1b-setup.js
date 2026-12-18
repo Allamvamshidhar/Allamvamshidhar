@@ -57,7 +57,7 @@ FFA.topics['co-1b-1'] = T(['pref', 'gp', 'lvl', 'age', 'agec', 'agem', 'colg', '
     <li>Group members see the same delinquent customers and strategy tasks; activities assigned to the primary collector aren't counted for the group${c('colg')}.</li>
     <li>A backup collector can access all the primary collector's customers while the backup is active${c('mcol')}.</li>
     <li>Managers can reassign all or selected customers from one collector to another on Manage Resources${c('mcol')}.</li></ul>`,
-  reports: `<p>Aging methods drive the aging reports; see ${L('co-1c-2', 'reports')}${c('age')}.</p>`,
+  reports: `<p>Aging methods group overdue debt by time for the aging view and are used when creating dunning plans${c('age')}; the Collections aging reports use the buckets you define (see ${L('co-1c-2', 'reports')}).</p>`,
   security: `<p>Collectors need employee and resource records first${c('colg')}.</p>`,
   takeaways: `<ul><li>Global = work area; preferences = per BU.</li><li>Aging buckets: 2–7 lines, no gaps.</li><li>Collector = employee + resource.</li></ul>`,
 }));
