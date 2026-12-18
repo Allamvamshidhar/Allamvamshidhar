@@ -112,5 +112,7 @@ window.FFA_MANIFEST = [
   'content/fa/quiz-1K.js',
   'content/fa/1l-physical-inventory.js',
   'content/fa/quiz-1L.js',
+  'content/fa/1m-approvals.js',
+  'content/fa/quiz-1M.js',
   'content/fa/errors.js',
 ];

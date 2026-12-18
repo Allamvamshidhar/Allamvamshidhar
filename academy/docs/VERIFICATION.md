@@ -37,3 +37,8 @@
 ## Fixed Assets 1L (Physical inventory)
 - Sources: faalm a153–a158 (26D). Three errors come from "Physical Inventory Corrective Actions".
 - "Process Physical Inventory Data" says to search for the Manage Physical Inventory task in the Scheduled Processes work area. The comparison page says to open it from the Assets landing page Tasks panel. The topic names only the task.
+
+## Fixed Assets 1M (Approvals and Transaction Console)
+- Sources: faalm a95–a112 (26D).
+- The sample user names and book names in Oracle's rule examples are not reproduced; only the banding pattern is described.
+- fa-approval-failed combines three pages: rules must be exhaustive, the console shows failing rule conditions, and Recover restarts after the fix.
