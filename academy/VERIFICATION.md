@@ -1070,3 +1070,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 | 20 | fa-1g-2 | Reinstate from the Reinstate Assets tab; cost, reserve and depreciation return | Reinstate Assets | Supported |
 
 `sources/index.json` was regenerated (337 topics with sources).
+
+## SLA 1A (How SLA works)
+- Sources: faiac "Accounting Event Model", "Accounting Sources", "Overview of Ledger and Subledgers", "Create Accounting for Multiple Ledger Processing in Accounting Automation"; faisl "Accounting Attribute Assignments", "Accounting Method", "Subledger Accounting Options"; fausl "Overview of Subledger Journal Entry", "Review and Correct Accounting Exceptions" (Manage Accounting Errors).
+- Oracle's loan source-system example is kept generic; Vision examples only illustrate the documented behaviour (secondary ledger journals at completion, Subledger Accounting Enabled off).
+- The required-attribute table is Accounting Hub's predefined assignments; for Oracle subledgers the assignments are predefined by each application.

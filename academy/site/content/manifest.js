@@ -137,5 +137,9 @@ window.FFA_MANIFEST = [
   'content/fa/3-whatsnew.js',
   'content/fa/quiz-3.js',
   'content/fa/qa.js',
+  'content/sla/module.js',
+  'content/sla/errors.js',
+  'content/sla/1a-foundations.js',
+  'content/sla/quiz-1A.js',
   'content/fa/errors.js',
 ];

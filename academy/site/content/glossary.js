@@ -85,5 +85,6 @@ FFA.glossary.push(
   { term:'Group asset', def:'An asset that pools member assets so depreciation is set and calculated at group level; cost is tracked per member and accumulated depreciation only for the group.', source: FFA.S('faalm','Guidelines for Creating Group and Member Assets') },
   { term:'Finance lease', def:'A lease that meets any finance criterion (purchase option, major lease term, substantial present value, ownership transfer or specialized asset); Assets charges depreciation and interest on the liability separately. Otherwise the lease is an operating lease.', source: FFA.S('faalm','Overview of Asset Leases') },
   { term:'Asset category', def:'A combination of the Asset Category key flexfield that groups assets by financial information; each combination carries default accounts and depreciation rules for each book.', source: FFA.S('faias','Asset Category Key Flexfield') },
+  { term:'Accounting event class', def:'A group of related accounting event types, such as all invoice events. Subledger Accounting rules are assigned by event class and event type.', source: FFA.S('faiac','Accounting Event Model') },
 );
 })();
