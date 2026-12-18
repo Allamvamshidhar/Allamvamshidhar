@@ -1102,3 +1102,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## SLA 1C.3 (manual subledger journals, adjustments, reversals)
 - Sources: Using SLA 26D (Overview of Subledger Journal Entry, How You Create a Manual Subledger Journal Entry, How You Manage Subledger Journal Adjustments, Guidelines for Reviewing a Subledger Journal Entry, How Foreign Currency Journals are Balanced, Projected Balances, Manage Accounting Reversals, Analyze Journal Entry).
 - Oracle's sample account strings and SGD/EUR tables aren't reproduced; the rule is paraphrased and the example uses Vision US.
+
+## SLA 1C.4 (accrual reversals, multiperiod accounting)
+- Sources: Implementing SLA 26D (Accrual Reversals); Using SLA 26D (Examples of Accrual Reversal, How You Submit the Create Accrual Reversal Accounting Process, Multiperiod Accounting, Example of Multiperiod Accounting, Considerations for Multiperiod Accounting, Access the Create Multiperiod Accounting Execution Report).
+- Oracle's loan-fee example (300 over 6 months) is summarized in our own words. The Vision India service-contract example applies the same documented method. The 1,000-a-month figure is simple arithmetic.
+- The BI Publisher steps for removing a customized execution report are left out because they're technical.
+- New error: sla-accrual-reversal-incomplete.
