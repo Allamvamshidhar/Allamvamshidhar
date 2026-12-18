@@ -26,7 +26,7 @@ FFA.topics['xs-2-1'] = T(['revdiff', 'rev', 'revno', 'dmr', 'revrpt', 'man'], c 
   usecases: `<ul><li>Vision India deposited a customer cheque for INR 2,00,000, it was reconciled, and then the bank returned it unpaid.</li></ul>`,
   concept: `<p>Reverse a receipt when no money was actually received; reversal reopens the items it closed and reverses the GL entries${c('revdiff')}. A receipt that is <b>reconciled in Cash Management can't be reversed</b>${c('revno')}, so Cash Management acts first.</p>`,
   process: `<ol><li><b>Cash Management:</b> remove the reconciliation between the original deposit line and the receipt. ⚠ Unverified — field knowledge: the manual unreconcile action isn't described in the 26D guides.</li>
-    <li><b>Receivables:</b> reverse the receipt with category Reverse Payment and a reason such as insufficient funds${c('rev')}. Use a debit memo reversal instead if the receipt has a posted chargeback or other blocking activity${c('rev')}${c('dmr')}.</li>
+    <li><b>Receivables:</b> reverse the receipt, choosing a reversal category and a user-defined reason that records why (here, insufficient funds)${c('rev')}. Oracle names the Reverse Payment category for receipts with incorrect data entry${c('rev')}; ⚠ Unverified — field knowledge: the category for an insufficient-funds reversal depends on the categories your setup offers. Use a debit memo reversal instead if the receipt has a posted chargeback or other blocking activity${c('rev')}${c('dmr')}.</li>
     <li>The invoices it paid reopen and return to collections${c('rev')}.</li>
     <li><b>Cash Management:</b> reconcile the bank's returned-item line to the reversal (see ${L('cm--cm-1d-2', 'CM 1D.2')})${c('man')}.</li>
     <li>Run Create Accounting for Receivables.</li></ol>`,
@@ -69,7 +69,7 @@ FFA.topics['xs-2-3'] = T(['nsr', 'nsl', 'nrl'], c => ({
     <li>The netting manager creates the settlement and submits it, or creates it without review${c('nsr')}.</li>
     <li>Review the Netting Settlement Report that runs automatically, and send the letter${c('nsr')}${c('nsl')}.</li>
     <li>If a settlement must be undone, a Netting Reversal Letter details the reversed transactions${c('nrl')}.</li></ol>`,
-  accounting: `<p>Both sides close: the netted Payables invoices are paid and the Receivables transactions are settled by the netted amount${c('nsl')}. ⚠ Unverified — field knowledge: the clearing entries and netting bank account used come from your netting setup.</p>`,
+  accounting: `<p>The settlement records the netted amount for each Payables invoice and Receivables transaction${c('nsr')}${c('nsl')}. ⚠ Unverified — field knowledge: netting pays the netted Payables invoices and settles the Receivables transactions by those amounts; the clearing entries and netting bank account come from your netting setup.</p>`,
   flow: [['Agreement', 'Party, options'], ['Settlement', 'Select AP + AR'], ['Submit', 'Netting manager'], ['Reports', 'Report + letter'], ['Reverse', 'If needed']],
   example: `<p>Vision Gulf owes the partner AED 40,000 and is owed AED 55,000. The settlement nets AED 40,000 on each side; the partner pays the AED 15,000 balance through Receivables. The letter lists every invoice and transaction with its netted amount.</p>`,
   gotchas: `<ul><li>The report shows the agreement and settlement options as they were at settlement time${c('nsr')}.</li>
@@ -94,7 +94,7 @@ FFA.topics['xs-2-4'] = T(['apply', 'void', 'reval', 'pgl'], c => ({
   example: `<p>Rates (INR per USD): Feb 83, Mar 84, Apr 85. March revaluation books INR 10,000 unrealized gain (10,000 × 1), reversed on 1-Apr. The April receipt realizes INR 20,000 gain (10,000 × 2) in Receivables. Total gain over the cycle: INR 20,000, all realized.</p>`,
   gotchas: `<ul><li>Run revaluation before translation or remeasurement${c('reval')}.</li>
     <li>When scheduled, the revaluation period increments on each run${c('reval')}.</li>
-    <li>The Projected Gains and Losses Report is a preview; it doesn't post${c('pgl')}.</li></ul>`,
+    <li>The Projected Gains and Losses Report only reports projected unrealized gains or losses for open foreign currency items at a rate you specify${c('pgl')}.</li></ul>`,
   reports: `<p>Revaluation Execution Report and Projected Gains and Losses Report${c('reval')}${c('pgl')}.</p>`,
   security: `<p>GL revaluation and Receivables privileges.</p>`,
   takeaways: `<ul><li>Realized at settlement in the subledger.</li><li>Unrealized at period end in GL, reversed next period.</li></ul>`,

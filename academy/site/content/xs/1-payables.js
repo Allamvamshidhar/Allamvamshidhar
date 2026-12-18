@@ -47,12 +47,12 @@ FFA.topics['xs-1-1'] = T(['act', 'status', 'void', 'nocan', 'can', 'man'], c => 
 FFA.topics['xs-1-2'] = T(['act', 'void', 'voidb'], c => ({
   learn: `<ul><li>What a void books and where it is dated.</li><li>Reissuing after a void.</li></ul>`,
   usecases: `<ul><li>Vision India issued a payment in March (year-end). In May the supplier reports the check lost. March is closed.</li></ul>`,
-  concept: `<p>A void reverses the payment's accounting${c('void')}. The void carries its own <b>Void Accounting Date</b>; by default the budget date for the void equals it${c('voidb')}. So the reversal lands in the period of the void date, not in the original closed period.</p>
-    <p>⚠ Unverified — field knowledge: the void accounting date must fall in an open Payables period; the original payment's closed period isn't reopened.</p>`,
+  concept: `<p>A void reverses the payment's accounting${c('void')}. The void carries its own <b>Void Accounting Date</b>; by default the budget date for the void equals it${c('voidb')}.</p>
+    <p>⚠ Unverified — field knowledge: the reversal lands in the period of the void accounting date, which must be an open Payables period; the original payment's closed period isn't reopened.</p>`,
   process: `<ol><li>Confirm the payment status allows void: Negotiable, Issued or Stop initiated${c('act')}.</li>
-    <li>Manage Payments: void, enter a Void Accounting Date in the current open period, and choose what happens to the invoices (cancel, hold or leave available)${c('void')}${c('voidb')}.</li>
+    <li>Manage Payments: void, enter the Void Accounting Date, and choose what happens to the invoices (cancel, hold or leave available)${c('void')}${c('voidb')}.</li>
     <li>Leave the invoice available and pay it again, or for a Quick payment use Reissue, which voids and issues in one step${c('act')}${c('voidb')}.</li>
-    <li>Run Create Accounting; the reversal is dated in the open period.</li></ol>`,
+    <li>Run Create Accounting. ⚠ Unverified — field knowledge: the reversal is dated by the void accounting date, which must be in an open Payables period.</li></ol>`,
   accounting: `<p>March: Dr Liability / Cr Cash (original). May: Cr Liability / Dr Cash (void reversal), then the new payment repeats the original entry in May${c('void')}.</p>`,
   flow: [['Original payment', 'Closed period'], ['Void', 'Open-period date'], ['Invoice', 'Left available'], ['New payment', 'Open period'], ['Account', 'Create Accounting']],
   example: `<p>Vision India's March check for INR 85,000 is lost. In May the specialist records a stop, the bank confirms it, and the check is voided with a May void accounting date, leaving the invoice available. A new payment is issued in May. March's results are unchanged; May shows the void and the new payment.</p>`,
@@ -61,7 +61,7 @@ FFA.topics['xs-1-2'] = T(['act', 'void', 'voidb'], c => ({
     <li>With budgetary control, the void reverses funds using its budget date; you can change that date${c('voidb')}.</li></ul>`,
   reports: `<p>Check the void on Manage Payments and the reversal journal in SLA (see ${L('sla--sla-1c-1', 'SLA 1C.1')}).</p>`,
   security: `<p>Payables payment privileges.</p>`,
-  takeaways: `<ul><li>The void has its own accounting date.</li><li>Closed periods stay closed; the reversal goes into the open one.</li><li>Reissue only for Quick payments.</li></ul>`,
+  takeaways: `<ul><li>The void has its own accounting date.</li><li>The reversal is dated by the void, not the original payment (open-period rule: ⚠ Unverified — field knowledge).</li><li>Reissue only for Quick payments.</li></ul>`,
 }));
 
 FFA.topics['xs-1-3'] = T(['nocan', 'can', 'zero', 'cmr'], c => ({
@@ -70,7 +70,8 @@ FFA.topics['xs-1-3'] = T(['nocan', 'can', 'zero', 'cmr'], c => ({
   concept: `<p>A partially paid invoice can't be cancelled${c('nocan')}. Oracle's route: create a credit memo and reconcile it with the invoice so the invoice becomes fully paid${c('nocan')}.</p>`,
   process: `<ol><li>Create a credit memo for the unpaid amount (USD 7,000) for the same supplier and site (see ${L('ap--ap-1c-1', 'AP 1C.1')}).</li>
     <li>Validate it.</li>
-    <li>Select the invoice and credit memo together in a payment process request with <b>Apply credits up to zero amount payment</b> enabled, so the credit is applied and a 0 payment closes the invoice${c('zero')}${c('nocan')}.</li>
+    <li>Reconcile the credit memo with the invoice so it becomes fully paid${c('nocan')}. ⚠ Unverified — field knowledge: in practice this is done by selecting both in a payment process request, which nets them to a 0 payment.</li>
+    <li>If the credit were larger than the remaining balance, enable <b>Apply credits up to zero amount payment</b>: the run applies credit up to the invoice amount, makes a 0 payment and leaves the rest of the credit open${c('zero')}.</li>
     <li>Run Create Accounting.</li></ol>`,
   accounting: `<p>Credit memo: Dr Liability / Cr Expense for 7,000. Invoice liability left: 10,000 − 3,000 − 7,000 = 0.</p>`,
   flow: [['Invoice', 'Partly paid'], ['Credit memo', 'Unpaid amount'], ['Net', 'Invoice fully paid'], ['Account', 'Create Accounting']],
@@ -109,7 +110,7 @@ FFA.topics['xs-1-5'] = T(['pre', 'prepo', 'act', 'nocan'], c => ({
   learn: `<ul><li>The full advance cycle with a return.</li><li>What blocks voids and cancels while a prepayment is applied.</li></ul>`,
   usecases: `<ul><li>Vision Gulf pays a supplier an AED 20,000 advance against a PO. The AED 50,000 invoice arrives, the prepayment is applied, then AED 5,000 of goods are returned.</li></ul>`,
   concept: `<p>The prepayment must be paid in full before it can be applied${c('pre')}. A PO-matched prepayment can only be applied to an invoice with at least one line matched to the same PO${c('prepo')}. Returns after the invoice need a credit: the supplier's credit memo, or your own debit memo if they send none (see ${L('ap--ap-1c-1', 'AP 1C.1')}).</p>`,
-  process: `<ol><li>Create, validate and pay the prepayment invoice${c('pre')}.</li>
+  process: `<ol><li>Create the prepayment (invoice type Prepayment) and pay it in full; it can't be applied until fully paid${c('pre')}.</li>
     <li>When the invoice arrives, apply the prepayment (inclusive or exclusive, as the supplier billed)${c('pre')}.</li>
     <li>Pay the balance due.</li>
     <li>For the return, enter a debit memo (or the supplier's credit memo) for AED 5,000 against the same PO.</li>

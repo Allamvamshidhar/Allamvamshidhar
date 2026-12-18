@@ -1254,3 +1254,17 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Q&A:** qa.js has 156 standalone questions, cited per topic. Duplicate check against the ex quizzes: none. The distractors are plain wrong answers or real Oracle names from the same pages; none are invented.
 - **Fix found while writing the Q&A:** the 1a-2 hold gotcha now states Oracle's condition. A report on hold pays neither the employee nor the issuer only under Both Pay with Apply Hold Rule To covering both. The project-only hold opt-in was added too.
 - **20-fact check:** 20 facts sampled, at most 3 per topic, and checked against the cited 26D page text. Result: 20/20 supported. One fact needs two pages: "Cash or corporate card" in ex-1a-1 step 2 comes from the hotel itemization page [4] (card charge feed versus cash expense types), not from the work area page alone.
+
+## Checking pass: Scenarios (xs) 20-fact check and Unverified review
+- **20-fact check:** 20 facts sampled from xs-1 to xs-4, at most 2 per topic, and checked against the 26D page text. 14 were supported as written; 6 were corrected:
+  - xs-1-2: "Void Accounting Date in the current open period" was written as cited fact. The open-period rule is now inside the Unverified note, and the step only names the field. Quiz q-xs-1-004 tested that unverified claim and now tests the cited fact instead: the budget date defaults to the Void Accounting Date.
+  - xs-1-3: the "Apply credits up to zero amount payment" step claimed that an exactly netting credit gives a 0 payment. Oracle only describes the option for credits that push the payment below zero. The step now says "reconcile the credit memo with the invoice" (Why can't I cancel an invoice?) and describes the option for the larger-credit case. The PPR netting route is tagged Unverified.
+  - xs-1-5: the prepayment step said "validate", which the Prepayments page doesn't state. It now says to create it with invoice type Prepayment and pay it in full before applying.
+  - xs-2-1: the Reverse Payment category was used for insufficient funds. Oracle says it is for incorrect data entry. The step now uses a category plus a user-defined reason; the category for insufficient funds is tagged Unverified.
+  - xs-2-3: "both sides close" was cited to the letter page, which only lists the netted items. It is now tagged Unverified.
+  - xs-2-4: "preview; doesn't post" was not stated. It now says the report shows projected unrealized gains or losses at a rate you specify.
+- **Unverified items still open:** no public 26D guide page found for any of these, so each keeps its tag.
+  - CM unreconcile action for payments (xs-1-1). The Receivables guide only says that reconciled receipts must be unreconciled manually before an automatic reversal.
+  - Netting agreement setup (xs-2-3).
+  - Void period rule (xs-1-2).
+  - AR versus CM close order (xs-4-3).
