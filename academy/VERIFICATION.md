@@ -1181,3 +1181,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   - Links were built from each guide's public toc.htm; fetch.sh is updated.
 - **Scope:** country localization guides, such as India GST, aren't used. Vision tax rates are illustrative.
 - **1A (tx-1a-1, tx-1a-2) and quiz tx/1A (10 Qs):** facts come from Tax Calculation on Transactions, Tax Determination, Tax Point Basis, Tax Point Basis Determination on Transactions and Tax Point Basis Hierarchy (fautx), and Minimum Tax Configuration (faitx). The UK VAT place-of-supply example is Oracle's own, paraphrased.
+
+## Tax 1B (tx-1b-1 … tx-1b-4), quiz tx/1B (11 Qs)
+- **Sources:** faitx pages Tax Regimes, Tax Controls and Defaults, Tax Rate Setup, Overview of Tax Rates, Tax Recovery, Considerations for Tax Recovery, Minimum Tax Configuration, Overview of Define Taxes for Rapid Implementation, Tax Configuration Options, Inclusive Taxes and Tax Amount Rounding.
+- **Citation correction:** the PDF's sub-headings "Tax Statuses", "Tax Jurisdictions" and "Tax Rates" sit inside the 'Tax Rate Setup' page, so those facts are cited to 'Tax Rate Setup'. The PDF text under the TOC title "Taxes" is withholding options, so it isn't cited for taxes.
+- The Canada HST and US sales tax examples are Oracle's, paraphrased. The Vision Gulf 5% rate is illustrative.

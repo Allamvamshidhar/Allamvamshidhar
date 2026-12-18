@@ -166,5 +166,7 @@ window.FFA_MANIFEST = [
   'content/tx/module.js',
   'content/tx/1a-basics.js',
   'content/tx/quiz-1A.js',
+  'content/tx/1b-regime-rate.js',
+  'content/tx/quiz-1B.js',
   'content/fa/errors.js',
 ];
