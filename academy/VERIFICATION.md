@@ -1081,3 +1081,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - The map planned a Vision US "Contractor" supplier type example. Oracle's own example uses supplier types Services, Consulting and Manufacturing, so the topic uses those values rather than inventing one.
 - The cost-center override for one business unit is the mechanism Oracle describes (segment rule with conditions overrides the account rule). Which business unit source can be used in the condition isn't stated: tagged Unverified.
 - Errors sla-map-no-account and sla-invalid-account use only the remedies on those pages.
+
+## SLA 1B.5–1B.7 (description rules, formulas, supporting references, accounting attributes)
+- Sources: Implementing SLA 26D (Description Rules, Create Description Rules and a User-Defined Formula, Examples of Creating Condition, Create/Manage User-Defined Formulas, Supporting References and assignment pages, Accounting Attribute Assignments, Accounting Class Usages) and Using SLA 26D (Considerations for Supporting Reference Assignments, Adjust Supporting Reference Initial Balances).
+- Oracle's sample ledger name, account values and customer data in the initial-balance example are not reproduced; Vision Group scenarios used instead.
+- Checked against source text: control reference empty values treated as zero; initial-balance journals Final and not transferred to GL with null offset references; balances not migrated by configuration packages; entered currency code as gain or loss reference gives one line per currency.
+- New errors: sla-no-gain-loss-line, sla-control-ref-error (Oracle-documented causes and fixes only).
