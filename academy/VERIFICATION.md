@@ -1154,3 +1154,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   - Standard debit and credit entries for refunds and prepayments.
   - Advice on cash when the bank never returns the funds.
 - Invoice, check and amount figures in examples are invented for Vision Group.
+
+## Scenarios (xs) section 2: Receivables and cash scenarios
+- Sources: Using Receivables 26D (receipt reversal pages, Debit Memo Reversals, Guidelines for Applying Receipts and On-Account Credit Memos, How You Issue Manual Refunds, Projected Gains and Losses overview); Using Payables 26D (Invoice Types, void FAQ, manual reconciliation); Using GL 26D (Revaluation Process); Using Analytics and Reports 26D (Netting Settlement Report, Letter, Reversal Letter).
+- Key evidence for 2.1: a receipt reconciled in Cash Management can't be reversed.
+- No 26D Financials guide covers netting agreement setup. The 26D book list was checked, and netting appears only in report pages. Agreement setup and netting accounting are tagged Unverified. Netting Agreement, Netting Settlement, netting manager and Generate Netting Letter are all named in the report pages.
+- The 2.4 example rates (83/84/85 INR per USD) are illustrative arithmetic, not sourced rates.

@@ -157,5 +157,7 @@ window.FFA_MANIFEST = [
   'content/xs/module.js',
   'content/xs/1-payables.js',
   'content/xs/quiz-1.js',
+  'content/xs/2-receivables.js',
+  'content/xs/quiz-2.js',
   'content/fa/errors.js',
 ];
