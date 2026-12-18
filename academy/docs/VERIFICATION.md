@@ -61,3 +61,6 @@
 
 ## Fixed Assets 2F (Depreciation methods)
 - Sources: faias i34–i42 (26D). The annuity figures are Oracle's example, quoted without company names.
+
+## Fixed Assets 2G (Categories, CGUs, price indexes)
+- Sources: faias i43–i51, i65, i66 (26D). The book and account values in Oracle's category examples are not reproduced.
