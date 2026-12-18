@@ -73,3 +73,8 @@
 ### FA 2I.1 — Assets security (oafrm, faser, faalm)
 - Duty comparison built from the 26D Security Reference role hierarchies (Asset Accountant p.582ff, Asset Accounting Manager p.616ff). Only duties listed in those tables are shown.
 - Book data-access steps from faalm "Access Requirements for Transferring Assets to Another Book" (Manage Asset Book Data Access for Users, spreadsheet, LDAP processes). Oracle's sample user name in faser "Data Access" not reproduced.
+
+### FA 3.1 — What's New 26A–27A (readiness pages, public)
+- Features taken from the Financials What's New TOCs 26A–27A (Assets and related Lease Accounting entries) and each feature page, fetched from docs.oracle.com readiness (no login). Enablement paraphrased from each page's "Steps to enable and configure".
+- Opt-in expirations: optin.html (current Opt-In Expirations) lists Assets entries only up to the annuity depreciation method (introduced 24C, expired 25B). Lease Accounting "No Longer Optional From" dates come from the feature pages.
+- Idea Lab references on feature pages point to Customer Connect (login) — not followed.
