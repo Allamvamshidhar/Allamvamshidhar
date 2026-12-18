@@ -1351,3 +1351,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Oracle inconsistency:** the Using guide lists 5 lease event classes; Implementing lists 6 (adds Lease Impairment, and calls one "Lease Pay Approval"). Both are shown with a gotcha.
 - The 7% → 0.00018538 figure is Oracle's; the 8% → 0.00021087 example is computed with Oracle's formula.
 - Removed before commit: two claims not in the text (that Sweep runs Review before Update, and a wording on the accruals period). Both reworded to Oracle's wording.
+
+## Lease Accounting section 1C (la-1c-1 … la-1c-2), quiz la/1C (12 Qs)
+- **Sources:** faula: Create Lease Amendment; Resume Changes; Review Changes; Discard Changes; Cancel Options; Exercise Options; Terminate a Lease or an Asset; Lease Supplier Amendments; Overview of Lease Landing Page; Bulk Impairments; Generate Lease Impairments Report; Overview of the Lease Processes. faila: Enable Lease Accounting Features.
+- **Oracle wording:** the Review Changes page says to select "View Changes" from the Actions menu; the landing page lists the action as View Changes. The topic uses View Changes.
+- **Gap:** Oracle has no separate page on the single-lease Impair Lease flow. The topic covers only what the landing page, Bulk Impairments and the impairments report state.
+- **Oracle inconsistency:** the Bulk Impairments page tells you to pick Import Type "Lease Terminations", while the Bulk Leases import types list "Lease Impairments". Not used in the quiz.

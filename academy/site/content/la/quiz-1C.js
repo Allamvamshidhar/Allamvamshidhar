@@ -1,0 +1,18 @@
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, topic, level, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src, scenario });
+FFA.quizzes['la/1C'] = [
+  Q('q-la-1c-001', 'la-1c-1', 'basic', 'How do you change an active lease?', ['Amend Lease from the Actions menu', 'Edit it directly', 'Cancel Lease', 'Import it again'], 0, 'Active leases change only by amendment.', 'faula', 'Create Lease Amendment'),
+  Q('q-la-1c-002', 'la-1c-1', 'intermediate', 'Which amendment subtype generates the Lease Revision event with gain or loss?', ['Scope Decrease', 'Scope Increase', 'No Scope Change', 'Edit Nonfinancial Data'], 0, 'Reduced balances are compared.', 'faula', 'Create Lease Amendment'),
+  Q('q-la-1c-003', 'la-1c-1', 'intermediate', 'Which amendment commencement date is allowed?', ['A past date after the last amendment\'s date', 'A future date', 'A date before an earlier amendment', 'Any date'], 0, 'No future or out-of-order dates.', 'faula', 'Create Lease Amendment'),
+  Q('q-la-1c-004', 'la-1c-1', 'advanced', 'Which discount rate is used when an amendment changes scope?', ['The rate on the amendment commencement date', 'The original rate', 'The rate at lease end', 'A zero rate'], 0, 'Used for all recalculations.', 'faula', 'Create Lease Amendment'),
+  Q('q-la-1c-005', 'la-1c-1', 'advanced', 'Where do you compare old and new balances before activating an amendment?', ['Modification Summary subtab of the Schedules tab', 'Payables invoice workbench', 'The Lease Disclosures report', 'The Milestones tab'], 0, 'Exportable until activation.', 'faula', 'Review Changes'),
+  Q('q-la-1c-006', 'la-1c-1', 'intermediate', 'What must happen to payments dated before the amendment commencement date?', ['They must be processed or held', 'They are deleted', 'Nothing', 'They are reversed in Payables'], 0, 'Required to process the amendment.', 'faula', 'Create Lease Amendment'),
+  Q('q-la-1c-007', 'la-1c-2', 'intermediate', 'Cancelling a renewal option results in…', ['A Scope Decrease', 'A Scope Increase', 'No change', 'A new lease'], 0, 'The option stops amortizing.', 'faula', 'Cancel Options'),
+  Q('q-la-1c-008', 'la-1c-2', 'intermediate', 'What does exercising an option create?', ['An option payment, with no scope change', 'A scope decrease', 'A new lease', 'An impairment'], 0, 'The payment can become a Payables invoice.', 'faula', 'Exercise Options'),
+  Q('q-la-1c-009', 'la-1c-2', 'basic', 'Which termination types can you choose?', ['Lease or Asset', 'Full or Partial', 'Early or Late', 'Lessor or Lessee'], 0, 'On the Terminate Leases page.', 'faula', 'Terminate a Lease or an Asset'),
+  Q('q-la-1c-010', 'la-1c-2', 'advanced', 'After a termination, what happens to later payments?', ['They are truncated', 'They stay unchanged', 'They move to a new lease', 'They are paid at once'], 0, 'Negative contraction payments can be updated.', 'faula', 'Terminate a Lease or an Asset'),
+  Q('q-la-1c-011', 'la-1c-2', 'advanced', 'A supplier changes with a backdated amendment. What happens to invoices dated before the amendment commencement date?', ['Regenerated with debit memos for the prior invoices', 'Deleted', 'Left unchanged', 'Moved to the lessor'], 0, 'The lessor can\'t change in this flow.', 'faula', 'Lease Supplier Amendments'),
+  Q('q-la-1c-012', 'la-1c-2', 'intermediate', 'Which impairment type does bulk FBDI support?', ['No Scope Change', 'Scope Increase', 'Scope Decrease', 'Termination'], 0, 'Mass impairments of leases or assets.', 'faula', 'Bulk Impairments'),
+];
+})();
