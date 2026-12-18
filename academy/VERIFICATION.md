@@ -1098,3 +1098,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Sources: Using SLA 26D (How You Submit Accounting Process, Create Accounting Execution Report, Post Subledger Transactions to the General Ledger, Online Accounting Engine, Overview of Sequencing of Accounting Entries, Diagnose Subledger Accounting Event Data, Review and Correct Accounting Exceptions, Resolve Issues with Transferring Journal Entries to General Ledger).
 - The predefined online-engine user name and ESS security object names on the engine page are not reproduced as setup steps. They are admin detail, and the user-facing fix needs neither.
 - New errors: sla-final-not-transferred, sla-online-engine-error.
+
+## SLA 1C.3 (manual subledger journals, adjustments, reversals)
+- Sources: Using SLA 26D (Overview of Subledger Journal Entry, How You Create a Manual Subledger Journal Entry, How You Manage Subledger Journal Adjustments, Guidelines for Reviewing a Subledger Journal Entry, How Foreign Currency Journals are Balanced, Projected Balances, Manage Accounting Reversals, Analyze Journal Entry).
+- Oracle's sample account strings and SGD/EUR tables aren't reproduced; the rule is paraphrased and the example uses Vision US.
