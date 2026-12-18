@@ -1233,3 +1233,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Expenses module: section 1A (ex-1a-1 … ex-1a-3), quiz ex/1A (9 Qs)
 - **Sources:** Using Expenses (fawde) 26D. Pages: the work area overview, the expense template and type FAQs, the hotel itemization example, splitting, duplicate detection, approval, audit overview, audit actions, the short-pay FAQ, missing receipts, payment hold rules, and payment request processing.
 - The Vision examples are illustrative. Oracle's hotel example is paraphrased.
+
+## Expenses section 1B (ex-1b-1 … ex-1b-3), quiz ex/1B (10 Qs)
+- **Sources (fawde):** Cash Advances; Apply Cash Advances Manually to Expense Report; How Accounting Entries for Cash Advances Are Distributed; How Corporate Card Transaction Files Are Processed; How Corporate Card Issuer Payment Requests for Company Pay Transactions Are Processed; How Accounting Entries for Corporate Card Transactions Are Distributed; How can I enforce corporate card usage policies?; Overview of Spend Authorizations; Release Funds from Unused Spend Authorization Reservations.
+- **Sources (faiex):** Options for Deciding Who Pays the Corporate Card Issuer.
+- The figures (500/700 for advances; 500/650/299 for cards) are Oracle's examples, paraphrased. The amounts on the spend authorization example are illustrative.
+- Oracle's cash advance table puts the document amounts at 500 and 700 USD, while its prose says the report is 500 USD. The app uses the table figure of 700 USD.

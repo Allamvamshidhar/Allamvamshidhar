@@ -1,0 +1,16 @@
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, topic, level, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src, scenario });
+FFA.quizzes['ex/1B'] = [
+  Q('q-ex-1b-001', 'ex-1b-1', 'basic', 'Who approves a cash advance after the manager?', ['The expense auditor', 'The payables manager', 'Nobody', 'The card issuer'], 0, 'The auditor also sets the due date for applying it.', 'fawde', 'Cash Advances'),
+  Q('q-ex-1b-002', 'ex-1b-1', 'intermediate', 'Which account tracks an unapplied cash advance?', ['Cash Advance Clearing', 'Employee expense', 'Card issuer liability', 'Suspense'], 0, 'Reversed when the advance is applied.', 'fawde', 'How Accounting Entries for Cash Advances Are Distributed'),
+  Q('q-ex-1b-003', 'ex-1b-1', 'advanced', 'Which advances are listed for manual application?', ['Same business unit and reimbursement currency only', 'All advances', 'Only overdue ones', 'Only foreign currency ones'], 0, 'Others are not shown.', 'fawde', 'Apply Cash Advances Manually to Expense Report'),
+  Q('q-ex-1b-004', 'ex-1b-1', 'advanced', 'An employee chooses not to apply any advance. What is required?', ['A justification', 'Auditor approval first', 'Nothing', 'A new advance'], 0, 'The Justification field.', 'fawde', 'Apply Cash Advances Manually to Expense Report'),
+  Q('q-ex-1b-005', 'ex-1b-2', 'basic', 'Under Both Pay, who pays personal card charges?', ['The employee', 'The company', 'The issuer', 'Payables'], 0, 'The company pays business charges.', 'faiex', 'Options for Deciding Who Pays the Corporate Card Issuer'),
+  Q('q-ex-1b-006', 'ex-1b-2', 'intermediate', 'When is Create Corporate Card Issuer Payment Requests run?', ['Any time, for Company Pay cards', 'Only after each report', 'Only for Individual Pay', 'At year end'], 0, 'It is not tied to report submission.', 'fawde', 'How Corporate Card Issuer Payment Requests for Company Pay Transactions Are Processed'),
+  Q('q-ex-1b-007', 'ex-1b-2', 'advanced', 'Cash 500, business card 650, personal card 299, Company Pay. What is due the employee?', ['201', '500', '1,150', '0'], 0, '500 minus the 299 personal charges the company paid.', 'fawde', 'How Accounting Entries for Corporate Card Transactions Are Distributed'),
+  Q('q-ex-1b-008', 'ex-1b-2', 'intermediate', 'What happens when a cash expense exceeds a corporate card usage cash limit?', ['A warning or an error, per the policy', 'It is auto-rejected by Payables', 'Nothing', 'The card is blocked'], 0, 'Errors prevent submission.', 'fawde', 'How can I enforce corporate card usage policies?'),
+  Q('q-ex-1b-009', 'ex-1b-3', 'basic', 'Where does an employee request a spend authorization?', ['The Authorizations infotile', 'The Payables work area', 'The GL journal page', 'The card file upload'], 0, 'In the Expenses work area.', 'fawde', 'Overview of Spend Authorizations'),
+  Q('q-ex-1b-010', 'ex-1b-3', 'intermediate', 'How are unused spend authorization funds released?', ['Close the authorization', 'Delete the expense report', 'Run period close', 'They expire automatically'], 0, 'Close from the Actions menu.', 'fawde', 'Release Funds from Unused Spend Authorization Reservations'),
+];
+})();
