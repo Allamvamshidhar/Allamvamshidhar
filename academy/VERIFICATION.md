@@ -1160,3 +1160,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Key evidence for 2.1: a receipt reconciled in Cash Management can't be reversed.
 - No 26D Financials guide covers netting agreement setup. The 26D book list was checked, and netting appears only in report pages. Agreement setup and netting accounting are tagged Unverified. Netting Agreement, Netting Settlement, netting manager and Generate Netting Letter are all named in the report pages.
 - The 2.4 example rates (83/84/85 INR per USD) are illustrative arithmetic, not sourced rates.
+
+## Scenarios section 3 (xs-3-1 … xs-3-3), quiz xs/3 (10 Qs)
+- All facts come from Using Assets (faalm) 26D: How Payables Source Lines Are Imported, Adjustments, Change Categories, How can I change the asset category?, How can I execute additional transactions after processing depreciation?, Mass Additions, How Posted Mass Additions Are Processed, and How Depreciation Is Calculated.
+- The amounts and the Vision US server and Vision India vehicle cases are illustrative.
+- No Unverified items in this section.
