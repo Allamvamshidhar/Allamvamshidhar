@@ -24,7 +24,7 @@ FFA.topics['ex-1a-1'] = T(['wa', 'tmpl', 'typ', 'item', 'split', 'dup'], c => ({
   usecases: `<ul><li>A Vision US employee back from a trip with a hotel bill that includes a personal movie.</li></ul>`,
   concept: `<p>An <b>expense template</b> groups expense types for a purpose; you pick one when entering expenses${c('tmpl')}. An <b>expense type</b> is a potential expense defined in setup; an <b>expense item</b> is the actual expense, always tied to a type${c('typ')}.</p>`,
   process: `<ol><li>Me › Expenses opens the Expenses work area; create the report${c('wa')}.</li>
-    <li>Enter expense items (cash or corporate card) against the template's types${c('wa')}${c('typ')}.</li>
+    <li>Enter expense items (cash or corporate card) against the template's types${c('wa')}${c('typ')}${c('item')}.</li>
     <li>Itemize mixed bills into business and personal lines; card charges may arrive as one line or already itemized, depending on setup${c('item')}.</li>
     <li>Split shared costs across projects or accounts by percentage or amount, at item or itemization level, if your privileges allow${c('split')}.</li>
     <li>Submit${c('wa')}.</li></ol>`,
