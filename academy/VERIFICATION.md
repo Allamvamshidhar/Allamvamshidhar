@@ -1369,3 +1369,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Oracle inconsistency:** the field is "Reclassify Liability" on the setup screen (faila) and "Reclassify Lease Liability" in the Using guide. Both names are shown.
 - The system options Import Preference list in faila repeats "Auto Approve All Leases" for two different meanings. Left out of the topic.
 - All la cross-links now resolve (linkcheck 0 broken).
+
+## Lease Accounting errors (13) and Q&A bank (165)
+- **Errors:** each cause and fix is stated on the cited faula/faila page. One draft entry (PO-matched payments not exported) was dropped because Oracle states the limit but gives no fix.
+- **Q&A:** 165 standalone questions over the 12 topics, each citing one page from the topic's source list. Dup check against the la quizzes: none. Distractors are generic, not invented Oracle names.
