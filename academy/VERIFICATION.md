@@ -1289,3 +1289,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   - Sales Weighted DSO: the operands and the stated subtotals don't match.
   - Weighted Average Days Late: "21,000 + 15 = 1,015", and a receipt dated before its invoice.
   - The formulas are kept; the app uses only the DSO, Best Possible DSO, Average Days Delinquent and promise examples, which do add up.
+
+## Advanced Collections errors library (11 entries)
+- Each cause and fix comes from the cited faofc or fairp page: the dashboard and dunning FAQs, payment, dispute, promise and case folder rules, aging method validation, the work status date rules, and the Collections Task note.
+- One entry is careful about what Oracle doesn't say: for letters sent after a dunning task is cancelled, the page only says cancelling doesn't stop them. The fix points to the documented "Exclude from dunning" option and claims nothing about stopping a run already scheduled.
