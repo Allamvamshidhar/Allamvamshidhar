@@ -130,5 +130,7 @@ window.FFA_MANIFEST = [
   'content/fa/quiz-2F.js',
   'content/fa/2g-categories.js',
   'content/fa/quiz-2G.js',
+  'content/fa/2h-profile-options.js',
+  'content/fa/quiz-2H.js',
   'content/fa/errors.js',
 ];

@@ -64,3 +64,8 @@
 
 ## Fixed Assets 2G (Categories, CGUs, price indexes)
 - Sources: faias i43–i51, i65, i66 (26D). The book and account values in Oracle's category examples are not reproduced.
+
+### FA 2H.1 — profile options, segregation of duties, enablement, aliases (faias)
+- All six profile options, defaults and ranges paraphrased from "Assets Profile Options" (26D). The Default Book "effect" text is truncated in the PDF extraction; only "book shown by default" is stated.
+- Role-copy steps, privilege codes, lookup types ORA_FA_ALLOW_OVERRIDE / ORA_FA_ALLOW_REVAL and profile code FA_IMPAIRMENT_PREPARER are taken verbatim as identifiers (names, not prose).
+- Oracle's example alias "HQ" replaced with a Vision alias in use cases; no unverified claims added.
