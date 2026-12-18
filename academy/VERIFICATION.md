@@ -1345,3 +1345,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Map:** docs/LEASE_ACCOUNTING_TOPIC_MAP.md. Fixed Assets leased assets (fa-1j) stay separate.
 - **Sources for 1A:** Overview of Lease Accounting; Key Features; Overview of Lease Landing Page; Overview of Lease Creation; Cancel Leases; Create Expense Leases; Create Assets for Expense Leases; Create Payment Terms for Expense Leases; Create Payment Increase Agreements for Expense Leases (read from the extracted text, since sec.py doesn't split it); Create Options…; Create Milestones…; Create Rights…; Create Obligations for Expense Leases.
 - Oracle's sample ledger name in the default-accounts table is left out. The 100,000 / 10,000 migrated-lease figures are Oracle's. The Vision examples are illustrative.
+
+## Lease Accounting section 1B (la-1b-1 … la-1b-3), quiz la/1B (12 Qs)
+- **Sources:** faula: Overview of the Lease Processes; Validate Leases; Generate Lease Schedules; Activate Leases; Process Expense Lease Payments; Manage Expense Payments; Process Index-based Assessments; Process Expense Lease Accruals (includes the short-term/long-term liability text); Create Accounting; Create Adjustment Journal; Review Journal Entries; Manage Accounting Errors; Sweep Lease Transactions; Create Payment Terms for Expense Leases (event classes). faila: Set Up Subledger Accounting.
+- **Oracle inconsistency:** the Using guide lists 5 lease event classes; Implementing lists 6 (adds Lease Impairment, and calls one "Lease Pay Approval"). Both are shown with a gotcha.
+- The 7% → 0.00018538 figure is Oracle's; the 8% → 0.00021087 example is computed with Oracle's formula.
+- Removed before commit: two claims not in the text (that Sweep runs Review before Update, and a wording on the accruals period). Both reworded to Oracle's wording.
