@@ -1223,3 +1223,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 
 ## Budgetary Control errors library (9 entries)
 - Every cause and fix comes from 'Budgetary Control Validation Failures and Corrective Actions' (faups 26D), paraphrased.
+
+## Budgetary Control Q&A bank (152) and 20-fact check
+- **Q&A:** standalone questions, each tied to one cited source. The duplicate check against the BC quizzes found none.
+- **Extra pages cited for Q&A depth:** Budgetary Control Journal Exceptions, Revenue and Cash Controls, Change Budgetary Control Validations, the spreadsheet budget import page, Budgetary Control Validation of Receivables Receipts, Budgetary Control Exception Analysis Report, Surplus Funds to Carry Forward, and Accounts and Transactions That Should Not Be Carried Forward. Each is also cited in its topic.
+- **20-fact check:** 20 statements sampled across all 9 BC topics and checked against the extracted 26D text. Result: 20/20 supported.
+- **Sampler fix:** the sampler allows 3 per topic, because the module has only 9 topics.

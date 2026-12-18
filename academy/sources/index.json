@@ -10541,6 +10541,179 @@
     "section": "Generate Tax Returns Based on Tax Box Allocation Rules",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/generate-tax-returns-based-on-tax-box-allocation-rules.html#s20046237"
    }
+  ],
+  "bc-1a-1": [
+   {
+    "book": "FAUPS",
+    "section": "Overview of Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budgetary-control-and-encumbrance-accounting.html#s20080759"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Difference between Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/difference-between-budgetary-control-and-encumbrance-accounting.html#s20080766"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Deciding Between Budgetary Control and Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/deciding-between-budgetary-control-and-encumbrance-accounting.html#s20080769"
+   }
+  ],
+  "bc-1a-2": [
+   {
+    "book": "FAUPS",
+    "section": "Enable Budgetary Control",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-budgetary-control.html#s20051428"
+   },
+   {
+    "book": "FAUPS",
+    "section": "How You Determine Applicable Control Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/how-you-determine-applicable-control-budgets.html#s20051564"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Journal Exceptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-journal-exceptions.html#u30243193"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Revenue and Cash Controls",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/revenue-and-cash-controls.html#u30230949"
+   }
+  ],
+  "bc-1b-1": [
+   {
+    "book": "FAUPS",
+    "section": "Control Budget Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budget-options.html#s20051651"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Control Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/control-budgets.html#s20052265"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Change Budgetary Control Validations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/change-budgetary-control-validations.html#s20051647"
+   }
+  ],
+  "bc-1b-2": [
+   {
+    "book": "FAUPS",
+    "section": "How You Determine Applicable Control Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/how-you-determine-applicable-control-budgets.html#s20051564"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budget Period Status Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-period-status-options.html#u30239941"
+   }
+  ],
+  "bc-1c-1": [
+   {
+    "book": "FAUPS",
+    "section": "Load Budgets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/load-budgets.html#s20065799"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budget Transfer",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-transfer.html#s20077412"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Import Budget Data from a Spreadsheet for Budgetary Control",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/import-budget-data-from-a-spreadsheet-for-budgetary-control.html#s20072232"
+   }
+  ],
+  "bc-1c-2": [
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Validation Failures and Corrective Actions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-validation-failures-and-corrective-actions.html#u30239176"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Validation of Payables Payments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-validation-of-payables-payments.html#u30239936"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Results",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-results.html#s20044693"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Validation of Receivables Receipts",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-validation-of-receivables-receipts.html#u30239910"
+   }
+  ],
+  "bc-1d-1": [
+   {
+    "book": "FAUPS",
+    "section": "Enable Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/enable-encumbrance-accounting.html#s20051429"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Overview of Invoice Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-invoice-encumbrance-accounting.html#s20077509"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Setting Up Invoice Encumbrance Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/setting-up-invoice-encumbrance-accounting.html#s20077527"
+   }
+  ],
+  "bc-1d-2": [
+   {
+    "book": "FAUPS",
+    "section": "Budget Monitor",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budget-monitor.html#u30216934"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Oracle Fusion Budgetary Control Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/oracle-fusion-budgetary-control-predefined-reports.html#s20047349"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Analysis Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-analysis-report.html#s20049429"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Results",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-results.html#s20044693"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Budgetary Control Exception Analysis Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/budgetary-control-exception-analysis-report.html#s20049430"
+   }
+  ],
+  "bc-1d-3": [
+   {
+    "book": "FAUPS",
+    "section": "Overview of Budget End Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/overview-of-budget-end-process.html#u30009224"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Purchase Order Carry Forward",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/purchase-order-carry-forward.html#u30010062"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Surplus Funds to Carry Forward",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/surplus-funds-to-carry-forward.html#u30010047"
+   },
+   {
+    "book": "FAUPS",
+    "section": "Accounts and Transactions That Should Not Be Carried Forward",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faups/accounts-and-transactions-that-should-not-be-carried-forward.html#u30010046"
+   }
   ]
  }
 }

@@ -16,10 +16,15 @@ const SRC = {
   ana: P('Budgetary Control Analysis Report'),
   end: P('Overview of Budget End Process'),
   pocf: P('Purchase Order Carry Forward'),
+  sprd: P('Import Budget Data from a Spreadsheet for Budgetary Control'),
+  rcpt: P('Budgetary Control Validation of Receivables Receipts'),
+  exc: P('Budgetary Control Exception Analysis Report'),
+  surp: P('Surplus Funds to Carry Forward'),
+  notcf: P('Accounts and Transactions That Should Not Be Carried Forward'),
 };
 const L = (h, t) => `<a href="#t--${h}">${t}</a>`;
 
-FFA.topics['bc-1c-1'] = T(['load', 'xfer'], c => ({
+FFA.topics['bc-1c-1'] = T(['load', 'xfer', 'sprd'], c => ({
   learn: `<ul><li>Loading budgets to GL and to Budgetary Control.</li><li>Transferring budget between accounts.</li></ul>`,
   usecases: `<ul><li>Loading the annual expense budget; moving funds from supplies to travel mid-year.</li></ul>`,
   concept: `<p>Load the enterprise budget to GL for reporting; with Budgetary Control, also load the expense budget to Budgetary Control. Budget account combinations differ from transaction combinations${c('load')}. How you load depends on the control budget's source budget type; some can be synchronized to GL${c('load')}.</p>`,
@@ -29,13 +34,14 @@ FFA.topics['bc-1c-1'] = T(['load', 'xfer'], c => ({
   flow: [['Source type', 'EPM, file, spreadsheet'], ['Load', 'BC (+ GL)'], ['Results report', 'Check'], ['Transfer', 'Between accounts']],
   example: `<p>Vision US (illustrative) transfers USD 20,000 from supplies to travel, spread over all remaining periods equally.</p>`,
   gotchas: `<ul><li>To transfer annual budget broken down by month, search year to date and last period first to get annual amounts${c('xfer')}.</li>
-    <li>Budget usage and scenario on the transfer form update both BC and GL budgets where both are used${c('xfer')}.</li></ul>`,
+    <li>Budget usage and scenario on the transfer form update both BC and GL budgets where both are used${c('xfer')}.</li>
+    <li>In the spreadsheet, enter at the control budget's budget account (the labeled parent if a tree is used); retrieve a new spreadsheet for each entry; use file-based import for detail-level amounts that roll up${c('sprd')}.</li></ul>`,
   reports: `<p>Budget Import Results Report${c('xfer')}.</p>`,
   security: `<p>Budget entry access for the segment values you load${c('load')}.</p>`,
   takeaways: `<ul><li>Method depends on source budget type.</li><li>Transfers from Review Budgetary Control Balances.</li></ul>`,
 }));
 
-FFA.topics['bc-1c-2'] = T(['fail', 'pay', 'res'], c => ({
+FFA.topics['bc-1c-2'] = T(['fail', 'pay', 'res', 'rcpt'], c => ({
   learn: `<ul><li>Common funds check failures and Oracle's corrective actions.</li><li>How payments are controlled.</li></ul>`,
   usecases: `<ul><li>A requisition fails for insufficient funds.</li></ul>`,
   concept: `<p>A funds check compares the transaction with funds available for its budget account and period; results show on the Budgetary Control Results window and report${c('fail')}${c('res')}.</p>`,
@@ -48,7 +54,8 @@ FFA.topics['bc-1c-2'] = T(['fail', 'pay', 'res'], c => ({
   accounting: `<p>Payables payments are controlled in Payables: the budget account uses the invoice distribution segments with the natural account replaced by the bank's cash account. Their journals show Reserved in Subledger in GL${c('pay')}.</p>`,
   flow: [['Submit', 'Funds check'], ['Result', 'Pass / fail'], ['Fail', 'Read reason'], ['Fix', 'Reduce, request, override']],
   example: `<p>A Vision US requisition fails with Pending lines exceeds funds available; the buyer resubmits ten minutes later and it passes${c('fail')}.</p>`,
-  gotchas: `<ul><li>Some payment types, such as manual payments, aren't supported for cash controls in Payables; their funds are consumed when GL reserves the journals${c('pay')}.</li></ul>`,
+  gotchas: `<ul><li>Some payment types, such as manual payments, aren't supported for cash controls in Payables; their funds are consumed when GL reserves the journals${c('pay')}.</li>
+    <li>Receivables standard receipts with an application and miscellaneous receipts are controlled when saved and closed, updating the cash budget${c('rcpt')}.</li></ul>`,
   reports: `<p>Budgetary Control Results Report (by transaction type and number)${c('res')}.</p>`,
   security: `<p>Override needs the right access, or a request to someone who has it${c('fail')}.</p>`,
   takeaways: `<ul><li>Read the failure; the fix is on Oracle's table.</li><li>Pending-lines failures are temporary.</li></ul>`,
@@ -70,13 +77,14 @@ FFA.topics['bc-1d-1'] = T(['enc', 'inv', 'invset'], c => ({
   takeaways: `<ul><li>Accrual with encumbrance = PO journals.</li><li>Invoice encumbrance moves expense to payment.</li></ul>`,
 }));
 
-FFA.topics['bc-1d-2'] = T(['mon', 'rep', 'ana', 'res'], c => ({
+FFA.topics['bc-1d-2'] = T(['mon', 'rep', 'ana', 'res', 'exc'], c => ({
   learn: `<ul><li>The Budget Monitor.</li><li>Which predefined report answers which question.</li></ul>`,
   usecases: `<ul><li>Department heads watching budget use.</li></ul>`,
   concept: `<p>The Budget Monitor on the Budgetary Control Dashboard tracks consumption for chosen accounts, drills down hierarchies, colour-codes lines running low and drills to entries. Budget account groups can be private, or public from an administrator${c('mon')}.</p>`,
   reports: `<table><tr><th>Report</th><th>Shows</th></tr>
     <tr><td>Budget Import Analysis</td><td>Budgets, accounts and periods affected by imported lines${c('rep')}</td></tr>
     <tr><td>Budgetary Control Results Report by Transaction</td><td>Control budget, account and period affected by one transaction${c('rep')}</td></tr>
+    <tr><td>Budgetary Control Exception Analysis</td><td>Funds reservation failures, filterable by period and failure type${c('exc')}</td></tr>
     <tr><td>Budgetary Control Analysis: Funds Available Trend, View Funds Available, Account Activities</td><td>Budget and consumption over periods; funds available by account; activity detail${c('ana')}</td></tr></table>`,
   process: `<ol><li>Build budget account groups in the Budget Monitor.</li><li>Set colour thresholds (for example red above 90%)${c('mon')}.</li><li>Run the analysis reports for detail${c('ana')}.</li></ol>`,
   flow: [['Monitor', 'Groups'], ['Drill', 'Hierarchy'], ['Report', 'Detail']],
@@ -86,7 +94,7 @@ FFA.topics['bc-1d-2'] = T(['mon', 'rep', 'ana', 'res'], c => ({
   takeaways: `<ul><li>Monitor for overview; reports for detail.</li></ul>`,
 }));
 
-FFA.topics['bc-1d-3'] = T(['end', 'pocf'], c => ({
+FFA.topics['bc-1d-3'] = T(['end', 'pocf', 'surp', 'notcf'], c => ({
   learn: `<ul><li>The budget end steps.</li><li>Carrying forward open purchase orders.</li></ul>`,
   usecases: `<ul><li>Year-end: unused funds and open POs.</li></ul>`,
   concept: `<p>At the end of a budget cycle you define next cycle's control budget and decide whether surplus funds and open transactions carry forward; rules vary by jurisdiction${c('end')}.</p>`,
@@ -95,7 +103,9 @@ FFA.topics['bc-1d-3'] = T(['end', 'pocf'], c => ({
   flow: [['Decide', 'What not to carry'], ['Surplus', 'Lapse or carry'], ['Carry forward', 'PO process'], ['Review', 'Impact'], ['Encumbrance', 'If used']],
   example: `<p>Vision US (illustrative) carries open POs into the new year and lets surplus lapse.</p>`,
   gotchas: `<ul><li>The prior-year obligation is zeroed unless Default Date Rule is system date${c('pocf')}.</li>
-    <li>Make sure all invoices are accounted; closing and reopening a matched PO before accounting causes an accounting error${c('pocf')}.</li></ul>`,
+    <li>Make sure all invoices are accounted; closing and reopening a matched PO before accounting causes an accounting error${c('pocf')}.</li>
+    <li>Commitments aren't carried forward automatically: cancel open requisitions or convert them to POs${c('notcf')}.</li>
+    <li>Before measuring surplus, commitments should be zero and obligations should equal what will carry forward${c('surp')}.</li></ul>`,
   reports: `<p>Carry Forward Purchase Orders reports.</p>`,
   security: `<p>Budget manager access.</p>`,
   takeaways: `<ul><li>Report first, then carry forward.</li><li>Account all invoices before PO carry forward.</li></ul>`,

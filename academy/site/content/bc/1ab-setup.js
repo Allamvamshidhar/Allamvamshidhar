@@ -11,6 +11,9 @@ const SRC = {
   opt: P('Control Budget Options'),
   appl: P('How You Determine Applicable Control Budgets'),
   per: P('Budget Period Status Options'),
+  jex: P('Budgetary Control Journal Exceptions'),
+  cash: P('Revenue and Cash Controls'),
+  chg: P('Change Budgetary Control Validations'),
 };
 const L = (h, t) => `<a href="#t--${h}">${t}</a>`;
 
@@ -34,7 +37,7 @@ FFA.topics['bc-1a-1'] = T(['ov', 'diff', 'dec'], c => ({
   takeaways: `<ul><li>Budgetary Control = stop overspending.</li><li>Encumbrance = obligations in GL.</li></ul>`,
 }));
 
-FFA.topics['bc-1a-2'] = T(['en', 'appl'], c => ({
+FFA.topics['bc-1a-2'] = T(['en', 'appl', 'jex', 'cash'], c => ({
   learn: `<ul><li>Where Budgetary Control is enabled.</li><li>The Control Budget Filter and failure options.</li></ul>`,
   usecases: `<ul><li>Controlling by ledger accounts, by project, or both.</li></ul>`,
   concept: `<p>Enable Budgetary Control for ledgers, business units assigned to a ledger, projects, transaction types, and journal sources and categories${c('en')}. Key options: Control Budget Filter; Fail Budgetary Control for Budget Dates Not in Valid Budget Date Range; Default Date Rule${c('en')}.</p>`,
@@ -47,13 +50,15 @@ FFA.topics['bc-1a-2'] = T(['en', 'appl'], c => ({
     <tr><td>Transaction budget date falls outside of date range across all budgets</td><td>Yes fails such transactions; default lets them pass${c('en')}</td></tr></table>`,
   flow: [['Ledger / BU', 'Enable'], ['Filter', 'Ledger, project or both'], ['Failure options', 'Dates outside'], ['Transactions', 'Types, sources']],
   example: `<p>Vision US (illustrative) uses Ledger only and sets out-of-range budget dates to fail, so nothing slips through outside the fiscal year's budgets.</p>`,
-  gotchas: `<ul><li>The options have critical effects on how transactions are handled; decide before go-live${c('en')}.</li></ul>`,
+  gotchas: `<ul><li>The options have critical effects on how transactions are handled; decide before go-live${c('en')}.</li>
+    <li>Exclude a journal source and category from validation with the Journal Source and Category Exceptions table, or disable it for all journal sources and categories${c('jex')}.</li>
+    <li>Cash controls fund a cash control budget from receipts and allow invoice payment only when cash funds are available${c('cash')}.</li></ul>`,
   reports: `<p>Budgetary Control and Encumbrance Accounting Enablement Diagnostic Test.</p>`,
   security: `<p>Setup access.</p>`,
   takeaways: `<ul><li>Filter decides ledger vs project control.</li><li>Out-of-range dates pass unless you say otherwise.</li></ul>`,
 }));
 
-FFA.topics['bc-1b-1'] = T(['opt', 'cb'], c => ({
+FFA.topics['bc-1b-1'] = T(['opt', 'cb', 'chg'], c => ({
   learn: `<ul><li>Control levels, tolerance, override and supplemental rules.</li><li>When control budgets need trees.</li></ul>`,
   usecases: `<ul><li>Hard stop for travel, warning only for supplies.</li></ul>`,
   concept: `<table><tr><th>Control level</th><th>Effect</th></tr>
@@ -67,7 +72,8 @@ FFA.topics['bc-1b-1'] = T(['opt', 'cb'], c => ({
     <li>Set control level, tolerance, override and supplemental rules${c('opt')}.</li></ol>`,
   flow: [['Segments', 'Control by'], ['Tree + label', 'If parent level'], ['Level', 'Absolute…None'], ['Tolerance', 'Over budget'], ['Rules', 'Exceptions']],
   example: `<p>Vision US (illustrative): Absolute for travel with 0 tolerance, Advisory for supplies with 5%.</p>`,
-  gotchas: `<ul><li>Each detail value under control must roll up to exactly one parent with the label in each control budget${c('cb')}.</li></ul>`,
+  gotchas: `<ul><li>Each detail value under control must roll up to exactly one parent with the label in each control budget${c('cb')}.</li>
+    <li>Changes to validations (level, tolerance, overrides, rules) affect only new transactions; what you can change depends on the control budget status${c('chg')}.</li></ul>`,
   reports: `<p>Control Budget Validation Diagnostic.</p>`,
   security: `<p>Control budget definitions can be secured.</p>`,
   takeaways: `<ul><li>Absolute stops; Advisory warns; Track reports; None skips.</li><li>Trees for parent-level budgets.</li></ul>`,
