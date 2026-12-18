@@ -1220,3 +1220,6 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 
 ## Budgetary Control 1C–1D (bc-1c-1 … bc-1d-3), quiz bc/1CD (10 Qs)
 - **Sources (faups):** Load Budgets, Budget Transfer, Budgetary Control Validation Failures and Corrective Actions, Budgetary Control Validation of Payables Payments, Budgetary Control Results, Enable Encumbrance Accounting, invoice encumbrance overview and setup, Budget Monitor, the predefined reports, Budgetary Control Analysis Report, Overview of Budget End Process, and Purchase Order Carry Forward.
+
+## Budgetary Control errors library (9 entries)
+- Every cause and fix comes from 'Budgetary Control Validation Failures and Corrective Actions' (faups 26D), paraphrased.
