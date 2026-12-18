@@ -1075,3 +1075,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Sources: faiac "Accounting Event Model", "Accounting Sources", "Overview of Ledger and Subledgers", "Create Accounting for Multiple Ledger Processing in Accounting Automation"; faisl "Accounting Attribute Assignments", "Accounting Method", "Subledger Accounting Options"; fausl "Overview of Subledger Journal Entry", "Review and Correct Accounting Exceptions" (Manage Accounting Errors).
 - Oracle's loan source-system example is kept generic; Vision examples only illustrate the documented behaviour (secondary ledger journals at completion, Subledger Accounting Enabled off).
 - The required-attribute table is Accounting Hub's predefined assignments; for Oracle subledgers the assignments are predefined by each application.
+
+## SLA 1B.1–1B.4 (Methods, rule sets, line rules, account rules, mapping sets)
+- Sources: faisl "Accounting Method", "Create an Accounting Method", "Subledger Journal Entry Rule Set", "Create a Journal Entry Rule Set", "Journal Line Rules", "Create a Journal Line Rule", "Account Rules", "How You Define Account Rules", "Create Account Rules and Mapping Set", "Mapping Sets", "How You Define Mapping Sets", "Import Subledger Accounting Mappings"; faiac "How can I use a mapping set across subledger applications?".
+- The map planned a Vision US "Contractor" supplier type example. Oracle's own example uses supplier types Services, Consulting and Manufacturing, so the topic uses those values rather than inventing one.
+- The cost-center override for one business unit is the mechanism Oracle describes (segment rule with conditions overrides the account rule). Which business unit source can be used in the condition isn't stated: tagged Unverified.
+- Errors sla-map-no-account and sla-invalid-account use only the remedies on those pages.

@@ -86,5 +86,6 @@ FFA.glossary.push(
   { term:'Finance lease', def:'A lease that meets any finance criterion (purchase option, major lease term, substantial present value, ownership transfer or specialized asset); Assets charges depreciation and interest on the liability separately. Otherwise the lease is an operating lease.', source: FFA.S('faalm','Overview of Asset Leases') },
   { term:'Asset category', def:'A combination of the Asset Category key flexfield that groups assets by financial information; each combination carries default accounts and depreciation rules for each book.', source: FFA.S('faias','Asset Category Key Flexfield') },
   { term:'Accounting event class', def:'A group of related accounting event types, such as all invoice events. Subledger Accounting rules are assigned by event class and event type.', source: FFA.S('faiac','Accounting Event Model') },
+  { term:'Mapping set', def:'A Subledger Accounting table that turns one or more source values, such as supplier type, into an output account, segment or value set value. Used through an account rule.', source: FFA.S('faisl','Mapping Sets') },
 );
 })();
