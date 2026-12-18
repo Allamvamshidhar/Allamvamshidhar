@@ -3,6 +3,7 @@
 const S = FFA.S, T = (keys, fn) => FFA.topic(SRC, keys, fn);
 const U = t => S('faofc', t), I = t => S('fairp', t);
 const SRC = {
+  rmar: S('fafrm', 'Guidelines for Integrating Revenue Management with Receivables'),
   rsr: U('How Revenue Scheduling Rules Are Used'),
   rr: U('How You Recognize Revenue on Transactions'),
   defx: U('Examples of Deferred and Non-Deferred Revenue Scheduling Rules'),
@@ -30,7 +31,7 @@ const SRC = {
   whenr: I('When do I create revenue contingency assignment rules?'),
 };
 
-FFA.topics['ar-1k-1'] = T(['rsr', 'rr', 'defx', 'manual', 'impl', 'sched', 'accdt', 'xfer', 'scaa', 'nonrev', 'scupd'], c => ({
+FFA.topics['ar-1k-1'] = T(['rsr', 'rr', 'defx', 'manual', 'impl', 'sched', 'accdt', 'xfer', 'scaa', 'nonrev', 'scupd', 'rmar'], c => ({
   learn: `<ul><li>The four revenue scheduling rule types.</li><li>What Recognize Revenue does and how to read its report.</li><li>Deferred rules, and sales credits.</li></ul>`,
   usecases: `<ul><li>Vision US invoices a 12-month support contract up front and recognizes it monthly.</li><li>Vision India defers revenue until a project is signed off.</li></ul>`,
   concept: `<p>Revenue scheduling rules decide which periods revenue lands in, line by line. Invoicing rules (In Advance, In Arrears) decide when the receivable is recognized${c('rsr')}${c('rr')}.</p>
@@ -51,7 +52,7 @@ FFA.topics['ar-1k-1'] = T(['rsr', 'rr', 'defx', 'manual', 'impl', 'sched', 'accd
     <tr><td>Deferred Revenue option on the rule</td><td>Only with the In Advance invoicing rule${c('defx')}</td></tr>
     <tr><td>AutoAccounting from Salesperson (revenue account)</td><td>Needed for sales credit transfers to have accounting impact${c('scaa')}</td></tr></table>`,
   example: `<p>Vision US bills USD 1,200 for a 90-day service from 14 January to 13 April. With Daily Revenue Rate, All Periods, the rate is 1,200 / 90, about 13.33 a day: January gets 18 days, February 28, March 31 and April 13, with rounding caught up in April. With a Fixed Schedule over four periods, each month gets 300${c('rsr')}.</p>`,
-  gotchas: `<ul><li>When a transaction source is enabled for Oracle Revenue Management, revenue for its transactions is managed there instead; see <a href="#t--rm--rm-1d-1">Revenue Management integration</a>.</li><li>Recognize Revenue puts amounts for Closed or Close Pending periods into the next Open, Future or Not Open period${c('rr')}.</li>
+  gotchas: `<ul><li>When a transaction source is enabled for Oracle Revenue Management, revenue for its transactions is managed there${c('rmar')}; see <a href="#t--rm--rm-1d-1">Revenue Management integration</a>.</li><li>Recognize Revenue puts amounts for Closed or Close Pending periods into the next Open, Future or Not Open period${c('rr')}.</li>
     <li>Changing the accounting date resets the revenue start only with no rule or a single-period rule${c('accdt')}.</li>
     <li>If AutoAccounting uses Standard Line, lines must be inventory items or standard memo lines${c('impl')}.</li>
     <li>After posting, or after revenue recognition on rule-based transactions, change sales credits only on Manage Revenue Adjustments${c('scupd')}${c('scaa')}.</li>

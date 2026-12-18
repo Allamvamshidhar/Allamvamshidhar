@@ -6757,6 +6757,11 @@
     "book": "FAOFC",
     "section": "Can I update sales credits on the transaction?",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-update-sales-credits-on-the-transaction.html#s20029756"
+   },
+   {
+    "book": "FAFRM",
+    "section": "Guidelines for Integrating Revenue Management with Receivables",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fafrm/guidelines-for-integrating-revenue-management-with-receivables.html#s20076268"
    }
   ],
   "ar-1k-2": [
