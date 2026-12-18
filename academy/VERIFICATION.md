@@ -1205,3 +1205,6 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Tax 1F (tx-1f-1, tx-1f-2), quiz tx/1F (6 Qs)
 - **Sources (fautx):** Overview of Transaction Tax Reports, Tax Reporting Ledger, Tax Register and Financial Tax Register, Tax Reconciliation and Audit Reports, Interim Tax Register, Sales Tax Report, Tax Box Allocations, and Generate Tax Returns Based on Tax Box Allocation Rules.
 - The interim register example is Oracle's, paraphrased.
+
+## Tax errors library (10 entries)
+- Each entry comes from a Using Tax 26D FAQ page, or from Tax Overrides and Tolerances on Payables Transactions for the override hold. Only the fixes those pages state are included.
