@@ -1120,3 +1120,27 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - The case-study user names, data access set names and business unit names on the segment value security page are not reproduced.
 - Worker and unit-size numbers are Oracle's published guidance and are quoted as guidance only.
 - Not used: the summarization FAQ (its text did not extract cleanly; the options page covers the same behavior).
+
+## SLA 20-fact self-check (seeded sample of cited sentences, at most 2 per topic, since the module has 17 topics)
+- Result: 20/20 match the cited 26D page. #1 paraphrases "a different method to each related ledger". #15 and #20 were confirmed against the Accounting Hub copy of the same pages.
+- Q&A bank: 151 questions. One was wrong before commit and is now fixed: mapping sets can't be shared across subledger applications (Accounting Hub FAQ). One exact duplicate of a quiz question was reworded.
+  1. sla-1a-2: Assign an accounting method to each primary and secondary ledger[2].
+  2. sla-1b-4: Vision US creates a mapping set on Supplier Type with output type Account Combination, using Oracle's rows (Services, Consulting) and a defa
+  3. sla-1b-9: The secondary ledger's journal uses the mapped target account; amounts are copied from the source ledger[1].
+  4. sla-1b-6: With balances: balances by account plus reference values. Balance sheet balances carry forward to the first period of the year; profit and l
+  5. sla-2a-1: Enable Posting from Subledger: on by default; off means transfer only[1].
+  6. sla-1c-1: From a transaction page, Account in Draft or Post to Ledger uses the background online accounting engine[4].
+  7. sla-1b-3: Each rule line gets its value from a Source (an account source), a Constant (simplest), a Mapping set, or another Account rule[2].
+  8. sla-1b-8: Transaction account types (predefined) group the accounts a transaction needs. Accounts that need the same derivation everywhere share one t
+  9. sla-1b-8: Manage Payables Invoice Options: Account Derivation Method = Transaction Account Definition[5]
+  10. sla-1b-9: Add segment rules for broad, segment-by-segment mapping[3].
+  11. sla-1c-4: A reversal dated in a closed period moves to the next open or future period; it may be Incomplete or in error depending on the end date and 
+  12. sla-1b-6: Without balances: up to 30 per journal line[1].
+  13. sla-1b-4: A mapping set turns input values into an output account, segment or value set value. It is simpler than complex account rule conditions[1].
+  14. sla-1c-5: Restrict GL Manual Journals: blocks GL manual journals but doesn't require party information[1].
+  15. sla-1b-3: Manage Account Rules > Create: name, short name, chart of accounts and rule type[3].
+  16. sla-1c-4: Accrual: Dr Accrual Expense / Cr Accrual Liability on the 30th; the reversal swaps them on the first day of the next period[2].
+  17. sla-1c-3: Analyze Journal Entry shows current rules and source values, which may differ from when the journal was created[8].
+  18. sla-1c-5: Customer Control Account / Supplier Control Account / Third Party Control Account: subledger lines must carry that party[1].
+  19. sla-2a-1: Dependent setup such as ledgers must be imported before accounting rules[7].
+  20. sla-1a-1: User transaction identifiers (up to ten) let you recognise the transaction in event inquiries and reports, even before it is accounted[1].
