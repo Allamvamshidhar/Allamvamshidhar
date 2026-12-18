@@ -27,3 +27,9 @@
 - The lessor, lease number and description in Oracle's "Create a Leased Asset" example are not reproduced. The example uses Vision US with Oracle's amounts (60 months, 1,000, 5%, 800).
 - The termination example (250,000 at 6.33%, and so on) is generic, with no company names, and is quoted as Oracle's.
 - The 26D text says the lease liability to be retired is "minus the increase in the termination penalty" in the formula but "plus" in the worked example. The topic gives the formula as written.
+
+## Fixed Assets 1K (Impairment and revaluation)
+- Sources: faalm a159–a177 (26D).
+- The company name in Oracle's CGU example is not reproduced. Its figures are applied to Vision Gulf and labelled as Oracle's.
+- Conflict: "How can I roll back an impairment transaction?" says the status changes to Deleted after rollback, but "How Impairment Status Is Set" lists Rollback Complete. The topic shows only the status table.
+- Conflict: "How can I delete an impairment transaction?" names Depreciation Failed and Posting Failed statuses, while the status table uses Preview Failed and Post Failed. The topic quotes the delete rule as written.
