@@ -9299,6 +9299,475 @@
     "section": "Current Opt-In Expirations",
     "url": "https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html"
    }
+  ],
+  "sla-1a-1": [
+   {
+    "book": "FAIAC",
+    "section": "Accounting Event Model",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accounting-event-model.html#s20060599"
+   },
+   {
+    "book": "FAIAC",
+    "section": "Accounting Sources",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/accounting-sources.html#s20031133"
+   },
+   {
+    "book": "FAISL",
+    "section": "Accounting Attribute Assignments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-attribute-assignments.html#s20060657"
+   },
+   {
+    "book": "FAISL",
+    "section": "Accounting Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-method.html#s20031093"
+   }
+  ],
+  "sla-1a-2": [
+   {
+    "book": "FAIAC",
+    "section": "Overview of Ledger and Subledgers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/overview-of-ledger-and-subledgers.html#s20067188"
+   },
+   {
+    "book": "FAISL",
+    "section": "Accounting Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-method.html#s20031093"
+   },
+   {
+    "book": "FAISL",
+    "section": "Subledger Accounting Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-accounting-options.html#s20041571"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Overview of Subledger Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/overview-of-subledger-journal-entry.html#s20030245"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Review and Correct Accounting Exceptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/review-and-correct-accounting-exceptions.html#s20076285"
+   },
+   {
+    "book": "FAIAC",
+    "section": "Create Accounting for Multiple Ledger Processing in Accounting Automation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/create-accounting-for-multiple-ledgers-in-accounting-automation.html#u30260210"
+   }
+  ],
+  "sla-1b-1": [
+   {
+    "book": "FAISL",
+    "section": "Accounting Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-method.html#s20031093"
+   },
+   {
+    "book": "FAISL",
+    "section": "Create an Accounting Method",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-an-accounting-method.html#s20062183"
+   }
+  ],
+  "sla-1b-2": [
+   {
+    "book": "FAISL",
+    "section": "Subledger Journal Entry Rule Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-journal-entry-rule-set.html#s20031081"
+   },
+   {
+    "book": "FAISL",
+    "section": "Create a Journal Entry Rule Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-journal-entry-rule-set.html#s20062180"
+   },
+   {
+    "book": "FAISL",
+    "section": "Journal Line Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/journal-line-rules.html#s20030802"
+   },
+   {
+    "book": "FAISL",
+    "section": "Create a Journal Line Rule",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-a-journal-line-rule.html#s20062175"
+   }
+  ],
+  "sla-1b-3": [
+   {
+    "book": "FAISL",
+    "section": "Account Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/account-rules.html#s20030741"
+   },
+   {
+    "book": "FAISL",
+    "section": "How You Define Account Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/how-you-define-account-rules.html#s20031777"
+   },
+   {
+    "book": "FAISL",
+    "section": "Create Account Rules and Mapping Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-account-rules-and-mapping-set.html#s20062176"
+   }
+  ],
+  "sla-1b-4": [
+   {
+    "book": "FAISL",
+    "section": "Mapping Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/mapping-sets.html#s20034399"
+   },
+   {
+    "book": "FAISL",
+    "section": "How You Define Mapping Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/how-you-define-mapping-sets.html#s20034400"
+   },
+   {
+    "book": "FAISL",
+    "section": "Import Subledger Accounting Mappings",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/import-subledger-accounting-mappings.html#s20069015"
+   },
+   {
+    "book": "FAIAC",
+    "section": "How can I use a mapping set across subledger applications?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/how-can-i-use-a-mapping-set-across-subledger-applications.html#s20074823"
+   },
+   {
+    "book": "FAISL",
+    "section": "Create Account Rules and Mapping Set",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-account-rules-and-mapping-set.html#s20062176"
+   }
+  ],
+  "sla-1b-5": [
+   {
+    "book": "FAISL",
+    "section": "Description Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/description-rules.html#s20031105"
+   },
+   {
+    "book": "FAISL",
+    "section": "Create Description Rules and a User-Defined Formula",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-description-rules-and-a-user-defined-formula.html#s20062177"
+   },
+   {
+    "book": "FAISL",
+    "section": "Examples of Creating Condition",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/examples-of-creating-condition.html#s20030798"
+   },
+   {
+    "book": "FAISL",
+    "section": "Create a User-Defined Formula",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-a-user-defined-formula.html#s20062187"
+   },
+   {
+    "book": "FAISL",
+    "section": "Manage User-Defined Formulas",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/manage-user-defined-formulas.html#s20051983"
+   }
+  ],
+  "sla-1b-6": [
+   {
+    "book": "FAISL",
+    "section": "Supporting References",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/supporting-references.html#s20031102"
+   },
+   {
+    "book": "FAISL",
+    "section": "Create Supporting References",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/create-supporting-references.html#s20062178"
+   },
+   {
+    "book": "FAISL",
+    "section": "Assign Supporting References",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/assign-supporting-references.html#s20077555"
+   },
+   {
+    "book": "FAISL",
+    "section": "View and Delete Supporting Reference Assignments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/view-and-delete-supporting-reference-assignments.html#s20077557"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Considerations for Supporting Reference Assignments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/considerations-for-supporting-reference-assignments.html#s20030270"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Adjust Supporting Reference Initial Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/adjust-supporting-reference-initial-balances.html#s20035471"
+   }
+  ],
+  "sla-1b-7": [
+   {
+    "book": "FAISL",
+    "section": "Accounting Attribute Assignments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-attribute-assignments.html#s20060657"
+   },
+   {
+    "book": "FAISL",
+    "section": "Accounting Class Usages",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accounting-class-usages.html#s20035482"
+   }
+  ],
+  "sla-1b-8": [
+   {
+    "book": "FAISL",
+    "section": "Transaction Account Builder",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/transaction-account-builder.html#s20034972"
+   },
+   {
+    "book": "FAUGL",
+    "section": "Example of Setting Up Transaction Account Definition for Intercompany",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/example-of-setting-up-transaction-account-definition-for.html#s20064439"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Overview of Transaction Account Definition",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/overview-of-transaction-account-definition.html#u30243657"
+   },
+   {
+    "book": "FAPPP",
+    "section": "Transaction Account Definition vs. Intelligent Account Combination Defaulting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/transaction-accout-definition-vs--intelligent-account-combination-defaulting.html#u30243659"
+   },
+   {
+    "book": "FAIPP",
+    "section": "Activating Transaction Account Definition",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/activating-transaction-account-definition.html#u30243664"
+   }
+  ],
+  "sla-1b-9": [
+   {
+    "book": "FAIAC",
+    "section": "Segment Rules and Account Rules for Chart of Accounts Mapping",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/segment-rules-and-account-rules-for-chart-of-accounts-mapping.html#s20034181"
+   },
+   {
+    "book": "FAIAC",
+    "section": "What's the difference between mapping with segment rules and mapping with account rules?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/what-s-the-difference-between-mapping-with-segment-rules-and.html#s20032050"
+   },
+   {
+    "book": "FAIAC",
+    "section": "When do account rules override segment rules in a chart of accounts mapping?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faiac/when-do-account-rules-override-segment-rules-in-a-chart-of.html#s20032148"
+   }
+  ],
+  "sla-1c-1": [
+   {
+    "book": "FAUSL",
+    "section": "How You Submit Accounting Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-you-submit-accounting-process.html#s20033619"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Create Accounting Execution Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/create-accounting-execution-report.html#s20033839"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Post Subledger Transactions to the General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/post-subledger-transactions-to-the-general-ledger.html#s20034678"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Online Accounting Engine",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/online-accounting-engine.html#u30231201"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Overview of Sequencing of Accounting Entries",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/overview-of-sequencing-of-accounting-entries.html#s20035479"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Resolve Issues with Transferring Journal Entries to General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/resolving-issues-with-transferring-journal-entries-to-general-ledger.html#u30248913"
+   }
+  ],
+  "sla-1c-2": [
+   {
+    "book": "FAUSL",
+    "section": "Review and Correct Accounting Exceptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/review-and-correct-accounting-exceptions.html#s20076285"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Diagnose Subledger Accounting Event Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/diagnose-subledger-accounting-event-data.html#s20034401"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Resolve Issues with Transferring Journal Entries to General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/resolving-issues-with-transferring-journal-entries-to-general-ledger.html#u30248913"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Post Subledger Transactions to the General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/post-subledger-transactions-to-the-general-ledger.html#s20034678"
+   }
+  ],
+  "sla-1c-3": [
+   {
+    "book": "FAUSL",
+    "section": "Overview of Subledger Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/overview-of-subledger-journal-entry.html#s20030245"
+   },
+   {
+    "book": "FAUSL",
+    "section": "How You Create a Manual Subledger Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-you-create-a-manual-subledger-journal-entry.html#s20030252"
+   },
+   {
+    "book": "FAUSL",
+    "section": "How You Manage Subledger Journal Adjustments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-you-manage-subledger-journal-adjustments.html#s20030272"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Guidelines for Reviewing a Subledger Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/guidelines-for-reviewing-a-subledger-journal-entry.html#s20031228"
+   },
+   {
+    "book": "FAUSL",
+    "section": "How Foreign Currency Journals are Balanced",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-foreign-currency-journals-are-balanced.html#u30239870"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Projected Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/projected-balances.html#s20031239"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Manage Accounting Reversals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/manage-accounting-reversals.html#s20041646"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Analyze Journal Entry",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/analyze-journal-entry.html#s20079389"
+   }
+  ],
+  "sla-1c-4": [
+   {
+    "book": "FAISL",
+    "section": "Accrual Reversals",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/accrual-reversals.html#s20058366"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Examples of Accrual Reversal",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/examples-of-accrual-reversal.html#s20058383"
+   },
+   {
+    "book": "FAUSL",
+    "section": "How You Submit the Create Accrual Reversal Accounting Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-you-submit-the-create-accrual-reversal-accounting-process.html#s20058386"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Multiperiod Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/multiperiod-accounting.html#s20056451"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Example of Multiperiod Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/example-of-multiperiod-accounting.html#s20056452"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Considerations for Multiperiod Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/Considerations-for-Multiperiod-Accounting.html#u30229709"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Access the Create Multiperiod Accounting Execution Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/access-the-create-multiperiod-accounting-execution-report.html#s20058129"
+   }
+  ],
+  "sla-1c-5": [
+   {
+    "book": "FAUSL",
+    "section": "How to Enable Third Party Control Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/how-to-enable-third-party-control-account.html#u30239899"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Guidelines for Validating a Third-Party Control Account",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/guidelines-for-validating-a-third-party-control-account.html#s20030337"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Adjust Control Balances",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/adjust-control-balances.html#s20079388"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Third-Party Control Account Balances Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/third-party-control-account-balances-report.html#s20049283"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Update Subledger Accounting Balances Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/update-subledger-accounting-balances-process.html#s20035470"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Carry Forward Subledger Accounting Balances Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/carry-forward-subledger-accounting-balances-process.html#s20035668"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Subledger Accounting Predefined Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/oracle-fusion-subledger-accounting-predefined-reports.html#s20047329"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Account Analysis Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/account-analysis-reports.html#s20046623"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Journal Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/journal-reports.html#s20046625"
+   },
+   {
+    "book": "FAUSL",
+    "section": "Third-Party Detail and Balances Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fausl/third-party-detail-and-balances-reports.html#s20046619"
+   }
+  ],
+  "sla-2a-1": [
+   {
+    "book": "FAISL",
+    "section": "Subledger Accounting Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-accounting-options.html#s20041571"
+   },
+   {
+    "book": "FAISL",
+    "section": "Tips to Improve Accounting Performance",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/tips-to-improve-accounting-performance.html#s20080352"
+   },
+   {
+    "book": "FAISL",
+    "section": "Security for Subledger Accounting",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/security-for-subledger-accounting.html#s20035005"
+   },
+   {
+    "book": "FAISL",
+    "section": "Disable Posting Subledger Transactions to General Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/disable-posting-subledger-transactions-to-the-general-ledger.html#s20034676"
+   },
+   {
+    "book": "FAISL",
+    "section": "Subledger Accounting-Specific Considerations for Segment Value Security",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/overview-of-subledger-accounting-security.html#u30251915"
+   },
+   {
+    "book": "FAISL",
+    "section": "Subledger Accounting Profile Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/subledger-accounting-profile-options.html#s20041639"
+   },
+   {
+    "book": "FAISL",
+    "section": "Considerations for Migrating Accounting Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faisl/considerations-for-migrating-accounting-rules.html#s20034053"
+   }
   ]
  }
 }
