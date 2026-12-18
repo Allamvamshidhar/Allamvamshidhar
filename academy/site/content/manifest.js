@@ -177,5 +177,6 @@ window.FFA_MANIFEST = [
   'content/tx/1f-reporting.js',
   'content/tx/quiz-1F.js',
   'content/tx/errors.js',
+  'content/tx/qa.js',
   'content/fa/errors.js',
 ];

@@ -82,6 +82,14 @@
   "OCUAR": {
    "title": "Using Analytics and Reports for Financials",
    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/ocuar/index.html"
+  },
+  "FAUTX": {
+   "title": "Using Tax",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/index.html"
+  },
+  "FAITX": {
+   "title": "Implementing Tax",
+   "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/index.html"
   }
  },
  "topics": {
@@ -10166,6 +10174,372 @@
     "book": "FAUGL",
     "section": "How to Prevent a General Ledger Period from Closing When Open Subledger Periods Exist",
     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-to-prevent-a-general-ledger-period-from-closing-when-open.html#s20072027"
+   }
+  ],
+  "tx-1a-1": [
+   {
+    "book": "FAUTX",
+    "section": "Tax Calculation on Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-calculation-on-transactions.html#s20026783"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Determination",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-determination.html#s20031822"
+   },
+   {
+    "book": "FAUTX",
+    "section": "How You Use Tax Setup Components in Tax Determination Process",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-you-use-tax-setup-components-in-tax-determination-process.html#s20032626"
+   },
+   {
+    "book": "FAITX",
+    "section": "Minimum Tax Configuration",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/minimum-tax-configuration.html#s20030897"
+   }
+  ],
+  "tx-1a-2": [
+   {
+    "book": "FAUTX",
+    "section": "Tax Point Basis",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-point-basis.html#s20046172"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Point Basis Determination on Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-point-basis-determination-on-transactions.html#s20046687"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Point Basis Hierarchy",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-point-basis-hierarchy.html#s20046708"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Calculation on Payables Transactions Using Tax Point Basis",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-calculation-on-payables-transactions-using-tax-point-basis.html#s20046688"
+   }
+  ],
+  "tx-1b-1": [
+   {
+    "book": "FAITX",
+    "section": "Tax Regimes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-regimes.html#s20053443"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Controls and Defaults",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-controls-and-defaults.html#s20032648"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Rate Setup",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rate-setup.html#s20032474"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Configuration Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-configuration-options.html#s20028911"
+   }
+  ],
+  "tx-1b-2": [
+   {
+    "book": "FAITX",
+    "section": "Tax Rate Setup",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rate-setup.html#s20032474"
+   },
+   {
+    "book": "FAITX",
+    "section": "Overview of Tax Rates",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-tax-rates.html#s20032472"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Recovery",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-recovery.html#s20030958"
+   },
+   {
+    "book": "FAITX",
+    "section": "Considerations for Tax Recovery",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-tax-recovery.html#s20030810"
+   }
+  ],
+  "tx-1b-3": [
+   {
+    "book": "FAITX",
+    "section": "Minimum Tax Configuration",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/minimum-tax-configuration.html#s20030897"
+   },
+   {
+    "book": "FAITX",
+    "section": "Overview of Define Taxes for Rapid Implementation",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-define-taxes-for-rapid-implementation.html#s20034997"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Regimes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-regimes.html#s20053443"
+   }
+  ],
+  "tx-1b-4": [
+   {
+    "book": "FAITX",
+    "section": "Tax Configuration Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-configuration-options.html#s20028911"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Controls and Defaults",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-controls-and-defaults.html#s20032648"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Amount Rounding",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-amount-rounding.html#s20032144"
+   },
+   {
+    "book": "FAITX",
+    "section": "Inclusive Taxes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/inclusive-taxes.html#s20031865"
+   }
+  ],
+  "tx-1c-1": [
+   {
+    "book": "FAITX",
+    "section": "Party Tax Profiles",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/party-tax-profiles.html#s20029805"
+   },
+   {
+    "book": "FAITX",
+    "section": "Considerations for Specifying Third-Party Tax Profile Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-specifying-third-party-tax-profile-options.html#s20030353"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Registrations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-registrations.html#s20030474"
+   },
+   {
+    "book": "FAITX",
+    "section": "Considerations for Setting Up Tax Registrations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-up-tax-registrations.html#s20030533"
+   }
+  ],
+  "tx-1c-2": [
+   {
+    "book": "FAITX",
+    "section": "Overview of Transaction-Based Fiscal Classifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-transaction-based-fiscal-classifications.html#s20031545"
+   },
+   {
+    "book": "FAITX",
+    "section": "Overview of Product-Based Fiscal Classifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/overview-of-product-based-fiscal-classifications.html#s20031597"
+   },
+   {
+    "book": "FAITX",
+    "section": "Intended Use Fiscal Classifications",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/intended-use-fiscal-classifications.html#s20031541"
+   }
+  ],
+  "tx-1c-3": [
+   {
+    "book": "FAITX",
+    "section": "Tax Exemptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-exemptions.html#s20030589"
+   },
+   {
+    "book": "FAITX",
+    "section": "Considerations for Tax Exemptions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-tax-exemptions.html#s20028217"
+   },
+   {
+    "book": "FAITX",
+    "section": "How Tax Exception is Applied to a Transaction Line",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-tax-exception-is-applied-to-a-transaction-line.html#s20027865"
+   }
+  ],
+  "tx-1d-1": [
+   {
+    "book": "FAITX",
+    "section": "Tax Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rules.html#s20031898"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Rules Processing Order",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rules-processing-order.html#s20031932"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Rule Qualifiers",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-rule-qualifiers.html#s20031529"
+   },
+   {
+    "book": "FAITX",
+    "section": "Considerations for Setting Up Tax Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-up-tax-rules.html#s20031962"
+   },
+   {
+    "book": "FAITX",
+    "section": "Direct Tax Rate Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/direct-tax-rate-rules.html#s20032476"
+   }
+  ],
+  "tx-1d-2": [
+   {
+    "book": "FAITX",
+    "section": "Tax Determining Factor Sets and Condition Sets",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-determining-factor-sets-and-condition-sets.html#s20031923"
+   },
+   {
+    "book": "FAITX",
+    "section": "How Tax Zones Work in Tax Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-tax-zones-work-in-tax-rules.html#s20031256"
+   }
+  ],
+  "tx-1d-3": [
+   {
+    "book": "FAITX",
+    "section": "Simulating Tax on Transaction Data",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/simulating-tax-on-transaction-data.html#s20032253"
+   },
+   {
+    "book": "FAITX",
+    "section": "How You Simulate Subledger Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-simulate-subledger-transactions.html#s20026802"
+   },
+   {
+    "book": "FAITX",
+    "section": "Tax Controls and Defaults",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/tax-controls-and-defaults.html#s20032648"
+   }
+  ],
+  "tx-1e-1": [
+   {
+    "book": "FAUTX",
+    "section": "Examples of Tax Handling on Payables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-tax-handling-on-payables-transactions.html#s20026803"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Overrides and Tolerances on Payables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-overrides-and-tolerances-on-payables-transactions.html#s20032856"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Recovery Distributions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-recovery-distributions.html#s20028360"
+   },
+   {
+    "book": "FAITX",
+    "section": "How Self-Assessed Taxes Are Processed",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-self-assessed-taxes-are-processed.html#s20032387"
+   },
+   {
+    "book": "FAITX",
+    "section": "Considerations for Specifying Third-Party Tax Profile Options",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-specifying-third-party-tax-profile-options.html#s20030353"
+   }
+  ],
+  "tx-1e-2": [
+   {
+    "book": "FAUTX",
+    "section": "Examples of Tax Handling on Receivables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/examples-of-tax-handling-on-receivables-transactions.html#s20026804"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Example of Tax Treatment on Receivables Adjustments",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/example-of-tax-treatment-on-receivables-adjustments.html#s20032916"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Accounting for Tax on Receivables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/accounting-for-tax-on-receivables-transactions.html#s20032954"
+   }
+  ],
+  "tx-1e-3": [
+   {
+    "book": "FAITX",
+    "section": "Considerations for Setting Up Withholding Tax",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/considerations-for-setting-up-withholding-tax.html#s20046196"
+   },
+   {
+    "book": "FAITX",
+    "section": "Define Tax Configuration Setup for Withholding Tax",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/define-tax-configuration-setup-for-withholding-tax.html#s20046600"
+   },
+   {
+    "book": "FAITX",
+    "section": "How You Set Up Configuration Owner Tax Options for Withholding Taxes",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faitx/how-you-set-up-configuration-owner-tax-options-for-withholding.html#s20045825"
+   },
+   {
+    "book": "FAUTX",
+    "section": "How can I review withholding taxes?",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/how-can-i-review-withholding-taxes.html#s20046526"
+   }
+  ],
+  "tx-1e-4": [
+   {
+    "book": "FAUTX",
+    "section": "Tax Account Configuration",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-account-configuration.html#s20032939"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Accounting for Tax on Payables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/accounting-for-tax-on-payables-transactions.html#s20032946"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Accounting for Tax on Receivables Transactions",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/accounting-for-tax-on-receivables-transactions.html#s20032954"
+   }
+  ],
+  "tx-1f-1": [
+   {
+    "book": "FAUTX",
+    "section": "Overview of Transaction Tax Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/overview-of-transaction-tax-reports.html#s20046265"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Reporting Ledger",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-reporting-ledger.html#s20046507"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Register and Financial Tax Register",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-register-and-financial-tax-register.html#s20046270"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Tax Reconciliation and Audit Reports",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-reconciliation-and-audit-reports.html#s20028624"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Interim Tax Register",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/interim-tax-register.html#s20046321"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Sales Tax Report",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/sales-tax-report.html#s20034027"
+   }
+  ],
+  "tx-1f-2": [
+   {
+    "book": "FAUTX",
+    "section": "Tax Box Allocations",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/tax-box-allocations.html#s20046231"
+   },
+   {
+    "book": "FAUTX",
+    "section": "Generate Tax Returns Based on Tax Box Allocation Rules",
+    "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/generate-tax-returns-based-on-tax-box-allocation-rules.html#s20046237"
    }
   ]
  }

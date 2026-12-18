@@ -1208,3 +1208,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 
 ## Tax errors library (10 entries)
 - Each entry comes from a Using Tax 26D FAQ page, or from Tax Overrides and Tolerances on Payables Transactions for the override hold. Only the fixes those pages state are included.
+
+## Tax Q&A bank (153) and 20-fact check
+- **Q&A:** standalone questions, each tied to one cited source of its topic. The duplicate check against the Tax quizzes found none.
+- **20-fact check:** sampled 20 cited statements across 14 Tax topics and checked each against the 26D page text extracted in this session. Result: 20/20 supported. Topics sampled: tx-1a-1, 1b-1 (×2), 1b-2, 1b-4, 1c-1 (×2), 1c-2 (×2), 1c-3, 1d-1, 1d-2, 1e-1 (×2), 1e-2, 1e-4 (×2), 1f-1, 1f-2 (×2).
