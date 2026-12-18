@@ -1244,3 +1244,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Sources (faiex):** Options for Configuring Expense Policies; How You Configure Approval Rules; Audit Selection Rules; How Expense Item Accounting Is Derived.
 - The rule set names, the BPM task, the profile option EXM_ALLOW_FULL_ACCT_OVERRIDE, the privilege name and the navigation are copied exactly from faiex.
 - The car rental tolerance example and the account derivation example are Oracle's, paraphrased. One slip in Oracle's own text: it labels the company segment "10", but the example account shows 01. The app uses 01.
+
+## Expenses errors library (15 entries)
+- **Sources:** faiex Card Processing Validation Errors; fawde Expense Report Rejection Reasons; Fix Expense Account Issues; How can I fix the expense account error?; How can I resolve a corporate card dispute?; Upload dual currency corporate card transactions.
+- Every fix is a corrective action stated on those pages. Message code EXM-630424 and the rejection codes are copied exactly.
+- Left out: the rejection codes whose fix is checking AP tables directly, because that is technical.
