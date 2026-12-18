@@ -1087,3 +1087,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Oracle's sample ledger name, account values and customer data in the initial-balance example are not reproduced; Vision Group scenarios used instead.
 - Checked against source text: control reference empty values treated as zero; initial-balance journals Final and not transferred to GL with null offset references; balances not migrated by configuration packages; entered currency code as gain or loss reference gives one line per currency.
 - New errors: sla-no-gain-loss-line, sla-control-ref-error (Oracle-documented causes and fixes only).
+
+## SLA 1B.8–1B.9 (Transaction Account Builder, chart of accounts mapping) — section 1B complete
+- Sources: Implementing SLA 26D (Transaction Account Builder); Using GL 26D (Example of Setting Up Transaction Account Definition for Intercompany); Payables pages on TAD (fappp, faipp); Implementing Accounting Hub 26D (COA mapping page and two FAQs).
+- Oracle's sample organization names and account combinations from the intercompany example are not reproduced; Vision US / Vision India used.
+- ⚠ Unverified — field knowledge: in 1B.8, whether the subledger journal reuses the derived distribution account depends on the journal line rule's account rule. No 26D page states this.
+- New error: sla-tad-no-distribution.
