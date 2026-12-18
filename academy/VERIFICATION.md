@@ -1186,3 +1186,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Sources:** faitx pages Tax Regimes, Tax Controls and Defaults, Tax Rate Setup, Overview of Tax Rates, Tax Recovery, Considerations for Tax Recovery, Minimum Tax Configuration, Overview of Define Taxes for Rapid Implementation, Tax Configuration Options, Inclusive Taxes and Tax Amount Rounding.
 - **Citation correction:** the PDF's sub-headings "Tax Statuses", "Tax Jurisdictions" and "Tax Rates" sit inside the 'Tax Rate Setup' page, so those facts are cited to 'Tax Rate Setup'. The PDF text under the TOC title "Taxes" is withholding options, so it isn't cited for taxes.
 - The Canada HST and US sales tax examples are Oracle's, paraphrased. The Vision Gulf 5% rate is illustrative.
+
+## Tax 1C (tx-1c-1 … tx-1c-3), quiz tx/1C (10 Qs)
+- **Sources (faitx):** Party Tax Profiles, Considerations for Specifying Third-Party Tax Profile Options, Tax Registrations, Considerations for Setting Up Tax Registrations, the transaction- and product-based fiscal classification overviews, Intended Use Fiscal Classifications, Tax Exemptions, Considerations for Tax Exemptions, and How Tax Exception is Applied to a Transaction Line.
+- The US Federal Government and UK VAT examples are Oracle's, paraphrased.
