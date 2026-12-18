@@ -1108,3 +1108,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Oracle's loan-fee example (300 over 6 months) is summarized in our own words. The Vision India service-contract example applies the same documented method. The 1,000-a-month figure is simple arithmetic.
 - The BI Publisher steps for removing a customized execution report are left out because they're technical.
 - New error: sla-accrual-reversal-incomplete.
+
+## SLA 1C.5 (third-party control accounts, SLA balances, reports) — section 1C complete
+- Sources: Using SLA 26D (How to Enable Third Party Control Account, Guidelines for Validating a Third-Party Control Account, Adjust Control Balances, Third-Party Control Account Balances Report, Update/Carry Forward Subledger Accounting Balances Process, Subledger Accounting Predefined Reports, Account Analysis Reports, Journal Reports, Third-Party Detail and Balances Reports).
+- Oracle's party-merge and initialization examples use sample company, site and ledger names and account strings. None of these are reproduced; only the documented behavior is paraphrased.
+- Not cited, not read in detail: Use the Supporting References Report, and Subledger Accounting Subject Areas, Folders, and Attributes.
+- New errors: sla-gl-manual-control-account, sla-balances-not-updated.
