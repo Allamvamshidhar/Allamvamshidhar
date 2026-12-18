@@ -1093,3 +1093,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Oracle's sample organization names and account combinations from the intercompany example are not reproduced; Vision US / Vision India used.
 - ⚠ Unverified — field knowledge: in 1B.8, whether the subledger journal reuses the derived distribution account depends on the journal line rule's account rule. No 26D page states this.
 - New error: sla-tad-no-distribution.
+
+## SLA 1C.1–1C.2 (running accounting, exceptions, transfer)
+- Sources: Using SLA 26D (How You Submit Accounting Process, Create Accounting Execution Report, Post Subledger Transactions to the General Ledger, Online Accounting Engine, Overview of Sequencing of Accounting Entries, Diagnose Subledger Accounting Event Data, Review and Correct Accounting Exceptions, Resolve Issues with Transferring Journal Entries to General Ledger).
+- The predefined online-engine user name and ESS security object names on the engine page are not reproduced as setup steps. They are admin detail, and the user-facing fix needs neither.
+- New errors: sla-final-not-transferred, sla-online-engine-error.
