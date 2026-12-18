@@ -1339,3 +1339,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Bug:** 22 in-topic links in Collections (4), Expenses (3) and Revenue Management (15) used `#t--<id>` instead of the router's `#t--<module>--<id>`, so they opened "not found". All are fixed.
 - A new link check renders every topic and error and resolves each internal link against the module maps: 83 links, 0 broken. A click test on rm-1b-1 → rm-1a-2 opened the right page.
 - ar-1k-1 now notes that sources enabled for Revenue Management are managed there, and links to rm-1d-1. The note restates the cited fafrm Receivables guideline, which the rm topic cites.
+
+## Lease Accounting module: sources, map and section 1A (la-1a-1 … la-1a-4), quiz la/1A (12 Qs)
+- **New books:** Using Lease Accounting (faula, 74 page titles) and Implementing Lease Accounting (faila, 26), 26D, from the Oracle Help Center. Added to fetch.sh, the links.tsv files and doclinks.js.
+- **Map:** docs/LEASE_ACCOUNTING_TOPIC_MAP.md. Fixed Assets leased assets (fa-1j) stay separate.
+- **Sources for 1A:** Overview of Lease Accounting; Key Features; Overview of Lease Landing Page; Overview of Lease Creation; Cancel Leases; Create Expense Leases; Create Assets for Expense Leases; Create Payment Terms for Expense Leases; Create Payment Increase Agreements for Expense Leases (read from the extracted text, since sec.py doesn't split it); Create Options…; Create Milestones…; Create Rights…; Create Obligations for Expense Leases.
+- Oracle's sample ledger name in the default-accounts table is left out. The 100,000 / 10,000 migrated-lease figures are Oracle's. The Vision examples are illustrative.

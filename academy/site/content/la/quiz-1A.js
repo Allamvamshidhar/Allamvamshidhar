@@ -1,0 +1,18 @@
+(function () {
+const S = FFA.S;
+const Q = (id, topic, level, q, options, answer, explain, book, src, scenario) => ({ id, topic, level, q, options, answer, explain, source: typeof src === 'string' ? S(book, src) : src, scenario });
+FFA.quizzes['la/1A'] = [
+  Q('q-la-1a-001', 'la-1a-1', 'basic', 'Which standards does Lease Accounting apply to expense leases?', ['IFRS 16 and ASC 842', 'IFRS 15 and ASC 606', 'IAS 16 only', 'IAS 21 only'], 0, 'ROU and lease liability amortization.', 'faula', 'Overview of Lease Accounting'),
+  Q('q-la-1a-002', 'la-1a-1', 'intermediate', 'Which lease and version status allow accounting, accruals and Payables invoices?', ['Active and Finalized', 'Draft and Completed', 'Active and Booked', 'Draft and Validated'], 0, 'Finalized means the Lease Details report is attached.', 'faula', 'Overview of Lease Creation'),
+  Q('q-la-1a-003', 'la-1a-1', 'basic', 'Which leases can you edit directly?', ['Draft leases only', 'Active leases', 'Any lease', 'Finalized leases'], 0, 'Active leases change through amendments.', 'faula', 'Overview of Lease Landing Page'),
+  Q('q-la-1a-004', 'la-1a-1', 'intermediate', 'The Attach Lease Details Report button is disabled. What do you enable?', ['The ORA_FLA_OPTIN_OPTIONS lookup', 'Payables integration', 'A new ledger', 'The Cancel Lease feature'], 0, 'Per the lease statuses note.', 'faula', 'Overview of Lease Creation'),
+  Q('q-la-1a-005', 'la-1a-2', 'basic', 'Which is NOT a primary accounting classification for an expense lease?', ['Sales-type Lease', 'Exempt', 'Finance Lease', 'Operating Lease'], 0, 'Three choices: Exempt, Finance, Operating.', 'faula', 'Create Expense Leases'),
+  Q('q-la-1a-006', 'la-1a-2', 'intermediate', 'Which cash flows make up the lease liability?', ['Those flagged Liability, due on or after the amortization start date', 'All payments', 'Only option payments', 'Only payments already invoiced'], 0, 'Discounted with the index rate.', 'faula', 'Create Expense Leases'),
+  Q('q-la-1a-007', 'la-1a-2', 'advanced', 'For a migrated lease, what do you supply and what does the system calculate?', ['You supply ROU carrying values; it calculates the liability', 'You supply the liability; it calculates ROU', 'You supply both', 'It calculates both'], 0, 'Amortized going forward.', 'faula', 'Create Expense Leases'),
+  Q('q-la-1a-008', 'la-1a-3', 'intermediate', 'A payment term has both an end date and a number of payments. Allowed?', ['No, only one of them', 'Yes', 'Only for monthly', 'Only for one-time'], 0, 'One or the other drives the schedule.', 'faula', 'Create Payment Terms for Expense Leases'),
+  Q('q-la-1a-009', 'la-1a-3', 'advanced', 'How do you capitalize an initial direct cost without creating a liability?', ['Tick only Right-of-Use on its payment term', 'Tick only Liability', 'Tick Intercompany', 'Make it an option'], 0, 'ROU without liability.', 'faula', 'Create Payment Terms for Expense Leases'),
+  Q('q-la-1a-010', 'la-1a-3', 'intermediate', 'Equipment lease with a partial last month: where is the stub?', ['In the last payment period', 'In the first period', 'Both', 'No stub'], 0, 'Property leases can stub first, last or both.', 'faula', 'Create Payment Terms for Expense Leases'),
+  Q('q-la-1a-011', 'la-1a-4', 'basic', 'Default notification frequency for a milestone?', ['One Time', 'Daily', 'Weekly', 'Monthly'], 0, 'First notice defaults to the milestone date.', 'faula', 'Create Milestones for Expense Leases'),
+  Q('q-la-1a-012', 'la-1a-4', 'intermediate', 'Who can be the Paid By party on an obligation?', ['Lessee or Manager', 'Lessor or Bank', 'Customer or Supplier', 'Anyone'], 0, 'Needed when the obligation has a cost.', 'faula', 'Create Obligations for Expense Leases'),
+];
+})();
