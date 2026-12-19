@@ -37,7 +37,7 @@ const written = Object.keys(F.topics).length, total = topicIds.size;
 console.log(`${written}/${total} topics written · ${F.glossary.length} glossary terms · ${qids.size} questions · ${Object.values(F.errors).flat().length} errors`);
 { // The site loads the bundles, not the files in the manifest: they must match.
   const B = require('../tools/bundle.cjs'), b = B.build();
-  for (const k of ['main', 'qa']) if (!fs.existsSync(B.out[k]) || fs.readFileSync(B.out[k], 'utf8') !== b[k]) problems.push(`${path.basename(B.out[k])} is stale: run node academy/tools/bundle.cjs`);
+  for (const k of Object.keys(B.out)) if (!fs.existsSync(B.out[k]) || fs.readFileSync(B.out[k], 'utf8') !== b[k]) problems.push(`${path.basename(B.out[k])} is stale: run node academy/tools/bundle.cjs`);
 }
 if (problems.length) { console.error(problems.map(p => ' ✗ ' + p).join('\n')); process.exit(1); }
 console.log('content check passed');

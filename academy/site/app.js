@@ -303,10 +303,11 @@ const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boo
 let searchQ = '';
 // Q&A banks are a third of the content, so they load only when a page needs them.
 const needQA = r => ['qa', 'cards', 'search', 'revise'].includes(r[0]);
-let qaReady = false, qaLoading = null;
+let qaReady = Object.keys(F.qa).length > 0, qaLoading = null; // the offline file has them inline
 const loading = text => `<div class="loading" role="status"><span class="spin"></span>${text}</div>`;
 function render() {
   const r = route(); document.body.classList.remove('nav-open');
+  $('#backBtn').hidden = !r.length && depth() === 0;
   if (needQA(r) && !qaReady) {
     $('#main').innerHTML = `<div class="col">${loading('Loading questions…')}</div>`;
     qaLoading = qaLoading || loadScript('content/qa-bundle.js').then(() => { qaReady = true; });
@@ -342,7 +343,14 @@ function loadScript(src) {
 $('#searchForm').onsubmit = e => { e.preventDefault(); const q = $('#q').value.trim(); if (!q) return; searchQ = q; if (location.hash === '#search') render(); else location.hash = '#search'; };
 $('#menuBtn').onclick = () => document.body.classList.toggle('nav-open');
 $('#themeBtn').onclick = () => { const dark = document.documentElement.dataset.theme !== 'dark'; document.documentElement.dataset.theme = dark ? 'dark' : 'light'; LS.set('ffa-theme', dark ? 'dark' : 'light'); };
-window.addEventListener('hashchange', render);
-loadScript('content/bundle.js').then(() => { render(); initSync(); }, () => { $('#main').innerHTML = '<div class="col"><div class="status no">Could not load the course. Check your connection and reload.</div></div>'; });
+// Back button: history.state.d counts steps taken inside the app, so Back never leaves it.
+const depth = () => (history.state && history.state.d) || 0;
+try { if (!history.state) history.replaceState({ d: 0 }, ''); } catch (e) { /* history API blocked */ }
+let lastDepth = depth();
+window.addEventListener('hashchange', () => { try { if (!history.state) history.replaceState({ d: lastDepth + 1 }, ''); } catch (e) { /* history API blocked */ } lastDepth = depth(); render(); });
+$('#backBtn').onclick = () => { if (depth() > 0) history.back(); else location.hash = ''; };
+(F.modules.length ? Promise.resolve() : loadScript('content/bundle.js')).then(() => { render(); initSync(); }, () => { $('#main').innerHTML = '<div class="col"><div class="status no">Could not load the course. Check your connection and reload.</div></div>'; });
 window.FFA_render = render;
+// Installable app: cache the site for offline use when served from a web address (not the offline file, not inside the Claude artifact frame).
+try { if ('serviceWorker' in navigator && location.protocol !== 'file:' && window.top === window) navigator.serviceWorker.register('sw.js'); } catch (e) { /* not available here */ }
 })();
