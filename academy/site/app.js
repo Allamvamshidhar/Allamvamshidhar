@@ -571,5 +571,10 @@ $('#backBtn').onclick = () => { if (depth() > 0) history.back(); else location.h
 (F.modules.length ? Promise.resolve() : loadScript('content/bundle.js')).then(() => { render(); initSync(); }, () => { $('#main').innerHTML = '<div class="col"><div class="status no">Could not load the course. Check your connection and reload.</div></div>'; });
 window.FFA_render = render;
 // Installable app: cache the site for offline use when served from a web address (not the offline file, not inside the Claude artifact frame).
-try { if ('serviceWorker' in navigator && location.protocol !== 'file:' && window.top === window) navigator.serviceWorker.register('sw.js'); } catch (e) { /* not available here */ }
+try { if ('serviceWorker' in navigator && location.protocol !== 'file:' && window.top === window) {
+  // The app opens from its offline copy; when a newer version has downloaded and taken over, reload once to show it.
+  const had = !!navigator.serviceWorker.controller; let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had && !reloaded) { reloaded = true; location.reload(); } });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
+} } catch (e) { /* not available here */ }
 })();
