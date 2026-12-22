@@ -156,7 +156,8 @@ mark { background: var(--warn-soft); color: inherit; }
 .reader-bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--bg);padding:6px 0}
 @media (max-width:600px){.reader-bar b{flex-basis:100%}}.reader-bar .grow{flex:1}.reader-bar input{width:64px;padding:5px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--ink)}
 .reader{position:relative;overflow:auto;background:var(--sunk);border-radius:var(--r);padding:1px}.reader canvas{display:block;background:#fff}
-.rhl{position:absolute;background:rgba(255,200,0,.35);outline:2px solid #e0a800;border-radius:3px;pointer-events:none}
+.rhl{position:absolute;border-radius:3px;pointer-events:none}.rhl{mix-blend-mode:multiply}.rhl.head{background:#fff6cc;outline:1px dashed #e0a800;outline-offset:1px}.rhl.line{background:#ffe066;outline:2px solid #e0a800;outline-offset:2px}
+.cite-ctx mark{background:rgba(255,200,0,.4);color:inherit;font-weight:600;padding:0 2px;border-radius:2px}
 table.guides{width:100%;border-collapse:collapse;font-size:14px}table.guides td,table.guides th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
 ol.steps li{margin:6px 0}
 </style>
@@ -20422,12 +20423,22 @@ function citeCard(a) {
   const url = a.href, code = docCode(url), g = guideOf(code);
   const label = a.getAttribute('title') || a.textContent, title = (label.split(' › ')[1] || '').trim();
   const page = g && title && (F.guidePages[code] || {})[title];
-  const ctx = a.classList.contains('cite') ? strip(a.closest('li, p, td, dd')?.innerHTML || '').replace(/\[\d+\]/g, '').replace(/\s+([.,;:)])/g, '$1').trim() : '';
+  // The text a source supports: for a [n] marker, the sentence it ends; for an answer's source, the answer's explanation.
+  let ctx = '', sent = '';
+  const tidy = t => t.replace(/\[\d+\]/g, '').replace(/\s+([.,;:)])/g, '$1').replace(/\s+/g, ' ').trim();
+  if (a.classList.contains('cite')) {
+    const blk = a.closest('li, p, td, dd'), mark = '\u0001';
+    if (blk) { const c = blk.cloneNode(true); c.querySelectorAll('a.cite').forEach(x => { x.replaceWith(x.href === a.href && x.textContent === a.textContent ? mark : ' '); });
+      const t = tidy(c.textContent), i = t.indexOf(mark), before = t.slice(0, i), j = Math.max(before.search(/[.!?;:]\s[^.!?;:]*$/) + 1, 0);
+      sent = before.slice(j).trim(); ctx = i < 0 ? tidy(t) : [before.slice(0, j), '\u0002', sent, '\u0003', t.slice(i + 1)].join('').replace(mark, ''); }
+  } else { const ex = a.closest('.exp, .side'); if (ex) { sent = tidy(ex.textContent.split('Source:')[0].replace(/^Answer:/, '')); ctx = '\u0002' + sent + '\u0003'; } }
+  const ctxHtml = () => { let t = ctx; if (t.length > 360) { const k = t.indexOf('\u0002'); t = (k > 120 ? '…' + t.slice(k - 60) : t); if (t.length > 360) t = t.slice(0, 360) + '…'; if (!t.includes('\u0003') && t.includes('\u0002')) t += '\u0003'; }
+    return esc(t).replace('\u0002', '<mark>').replace('\u0003', '</mark>'); };
   const have = saved.has(code), online = navigator.onLine;
   const box = document.createElement('div'); box.className = 'card-wrap';
   box.innerHTML = `<div class="cite-card" role="dialog" aria-modal="true" aria-label="Source">
     <div class="side-label">Source</div><b>${esc(title || label)}</b><div style="color:var(--muted)">${esc(g ? g.title : label.split(' › ')[0])}${page ? ` · PDF page ${page}` : ''}</div>
-    ${ctx ? `<p class="cite-ctx">${esc(ctx.length > 320 ? ctx.slice(0, 320) + '…' : ctx)}</p>` : ''}
+    ${ctx ? `<p class="cite-ctx">${ctxHtml()}</p>` : ''}
     <div class="bar">${page && have && !fromFile ? `<a class="btn primary" href="#guide--${code}--${page}" data-title="${esc(title)}">Open in guide</a>` : ''}
     <a class="btn" href="${esc(url)}" target="_blank" rel="noopener" data-raw>Open Oracle page</a><button class="btn" data-close>Close</button></div>
     ${!online ? `<div class="status ${have ? 'info' : 'no'}">You're offline. ${have ? 'The saved guide works offline.' : `The Oracle page needs internet${g ? `, and ${esc(g.title)} isn't saved on this device. <a href="#guides">Add guides</a>` : ''}.`}</div>`
@@ -20436,7 +20447,7 @@ function citeCard(a) {
   const esc_ = e => { if (e.key === 'Escape') close(); };
   box.onclick = e => {
     if (e.target === box || e.target.closest('[data-close]')) return close();
-    const go = e.target.closest('[data-title]'); if (go) { readerTitle = go.dataset.title; close(); return; }
+    const go = e.target.closest('[data-title]'); if (go) { readerTitle = go.dataset.title; readerLine = sent; close(); return; }
     if (e.target.closest('a')) close();
   };
   document.addEventListener('keydown', esc_);
@@ -20449,14 +20460,35 @@ document.addEventListener('click', e => {
 }, true);
 
 // Reader: #guide--<code>--<page>. readerTitle, set by the card, is the heading to find and highlight.
-let readerTitle = '';
+let readerTitle = '', readerLine = '';
+// Best-matching lines for a sentence: content words shared with the section's lines, rarer words weigh more.
+const STOP = new Set('the and for are you your can that this with from when what which into each than then them they their its not but all any use used using also has have had was were will would should could may must only such other more most some been being does how why who where there these those our out per via set sets one two'.split(' '));
+const words = t => (t.toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length > 2 && !STOP.has(w)).map(w => w.replace(/(ies|es|s|ed|ing)$/, ''));
+function bestLines(lines, sentence) {
+  const want = new Set(words(sentence)); if (want.size < 3) return null; // too few words to tell lines apart
+  const df = {}; lines.forEach(l => new Set(l.w).forEach(w => { df[w] = (df[w] || 0) + 1; }));
+  const wt = w => 1 / Math.sqrt(df[w] || 1), total = [...want].reduce((s, w) => s + wt(w), 0);
+  let best = null;
+  for (let i = 0; i < lines.length; i++) for (let n = 1; n <= 3 && i + n <= lines.length; n++) {
+    const got = new Set(lines.slice(i, i + n).flatMap(l => l.w).filter(w => want.has(w)));
+    const sc = [...got].reduce((s, w) => s + wt(w), 0) / total - 0.04 * n; // prefer the tightest span
+    if (got.size >= 2 && (!best || sc > best.sc)) best = { i, n, sc, got: got.size };
+  }
+  // Thresholds from a 40-citation check: a wrong highlight misleads, so weak matches fall back to the heading.
+  return best && best.sc >= 0.45 && best.got / want.size >= 0.55 ? Object.assign(lines.slice(best.i, best.i + best.n), { sc: best.sc, got: best.got, of: want.size }) : null;
+}
+// Lines of a page: text items grouped by baseline, with their font height.
+const pageLines = async (doc, p) => { const by = {};
+  (await pageText(doc, p)).forEach(it => { if (!it.str.trim()) return; const y = Math.round(it.transform[5]); (by[y] = by[y] || []).push(it); });
+  return Object.entries(by).sort((a, b) => b[0] - a[0]).map(([, items]) => ({ p, items, h: Math.max(...items.map(i => Math.hypot(i.transform[2], i.transform[3]))), text: items.map(i => i.str).join(' ') }))
+    .map(l => Object.assign(l, { w: words(l.text) })); };
 function readerPage(code, n) {
   const g = guideOf(code); if (!g) return notFound();
-  const want = readerTitle; readerTitle = '';
+  const want = readerTitle, line = readerLine; readerTitle = readerLine = '';
   const h = `<div class="reader-bar"><b>${esc(g.title)}</b><span class="grow"></span><button class="btn" id="rprev" aria-label="Previous page">◀</button>
     <input id="rnum" type="number" min="1" value="${+n || 1}" aria-label="Page"><span id="rtot"></span><button class="btn" id="rnext" aria-label="Next page">▶</button>
     <button class="btn" id="rout" aria-label="Zoom out">−</button><button class="btn" id="rin" aria-label="Zoom in">+</button></div>
-    <div id="rmsg" class="status info">Opening the guide…</div><div class="reader" id="rbody"><canvas id="rcv"></canvas><div id="rhl" class="rhl" hidden></div></div>`;
+    <div id="rmsg" class="status info">Opening the guide…</div><div class="reader" id="rbody"><canvas id="rcv"></canvas><div id="rhl"></div></div>`;
   return { html: h, async after() {
     let doc, task, page = +n || 1, zoom = 1, lib;
     const msg = (t, k = 'info') => { const m = $('#rmsg'); if (!m) return; m.hidden = !t; m.className = 'status ' + k; m.textContent = t; };
@@ -20473,6 +20505,23 @@ function readerPage(code, n) {
       if (!at) { msg('Finding the page in this edition…'); for (let p = 1; p <= doc.numPages && !at; p++) if (await has(p, t)) at = p; }
       if (at) page = at; else msg('This heading wasn\'t found in your copy; showing the expected page.', 'no');
     }
+    // Lines to highlight: the heading, and the lines in its section that match the cited sentence.
+    const marks = {}; // page -> [{items, kind}]
+    const addMark = (l, kind) => { (marks[l.p] = marks[l.p] || []).push({ items: l.items, kind, text: l.text }); };
+    if (want) try {
+      const t = squash(want), sec = []; let head = null;
+      for (let p = page; p <= Math.min(page + 3, doc.numPages); p++) {
+        let stop = false;
+        for (const l of await pageLines(doc, p)) {
+          if (!head) { if (t.startsWith(squash(l.text)) && squash(l.text).length > 2) { head = l; addMark(l, 'head'); } continue; }
+          if (l.h >= head.h * 0.97 && !t.includes(squash(l.text))) { stop = true; break; } // next heading of the same level: section ends
+          if (l.h < head.h * 0.97 && !/^(oracle fusion|chapter \d|\d+)$/i.test(l.text.trim())) sec.push(l);
+        }
+        if (stop || (!head && p === page)) break;
+      }
+      const hit = line && bestLines(sec, line);
+      if (hit) { hit.forEach(l => addMark(l, 'line')); page = hit[0].p; }
+    } catch (e) { /* highlighting is a nicety; the page still shows */ }
     const show = async () => {
       if (!$('#rcv')) return; // left the page
       page = Math.min(Math.max(1, page), doc.numPages); $('#rnum').value = page;
@@ -20483,12 +20532,15 @@ function readerPage(code, n) {
       if (task) task.cancel();
       task = pg.render({ canvasContext: cv.getContext('2d'), viewport: vp, transform: dpr !== 1 ? [dpr, 0, 0, dpr, 0, 0] : null });
       try { await task.promise; } catch (e) { return; } // cancelled by a newer render
-      const hl = $('#rhl'); hl.hidden = true;
-      if (want) {
-        const t = squash(want), it = (await pg.getTextContent()).items.find(i => i.str.trim().length > 2 && t.startsWith(squash(i.str)));
-        if (it) { const m = lib.Util.transform(vp.transform, it.transform), fh = Math.hypot(m[2], m[3]);
-          Object.assign(hl.style, { left: m[4] - 4 + 'px', top: m[5] - fh - 3 + 'px', width: it.width * vp.scale + 8 + 'px', height: fh + 8 + 'px' }); hl.hidden = false; hl.scrollIntoView({ block: 'center' }); }
+      const hl = $('#rhl'); hl.innerHTML = '';
+      const mks = marks[page] || [], lineItems = mks.filter(m => m.kind === 'line').flatMap(m => m.items); // matched lines: one box
+      for (const mk of mks.filter(m => m.kind !== 'line').concat(lineItems.length ? [{ kind: 'line', items: lineItems, text: mks.filter(m => m.kind === 'line').map(m => m.text).join(' / ') }] : [])) {
+        const r = mk.items.map(it => { const m = lib.Util.transform(vp.transform, it.transform), fh = Math.hypot(m[2], m[3]); return [m[4], m[5] - fh, m[4] + it.width * vp.scale, m[5]]; });
+        const d = document.createElement('div'); d.className = 'rhl ' + mk.kind; d.dataset.text = mk.text;
+        const x0 = Math.min(...r.map(q => q[0])), y0 = Math.min(...r.map(q => q[1])), x1 = Math.max(...r.map(q => q[2])), y1 = Math.max(...r.map(q => q[3]));
+        Object.assign(d.style, { left: x0 - 3 + 'px', top: y0 - 3 + 'px', width: x1 - x0 + 6 + 'px', height: y1 - y0 + 6 + 'px' }); hl.appendChild(d);
       }
+      const focus = hl.querySelector('.line') || hl.querySelector('.head'); if (focus) focus.scrollIntoView({ block: 'center' });
       if (!/Finding|wasn't/.test($('#rmsg').textContent)) msg('');
     };
     $('#rprev').onclick = () => { page--; show(); }; $('#rnext').onclick = () => { page++; show(); };
