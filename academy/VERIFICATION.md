@@ -1374,3 +1374,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - **Errors:** each cause and fix is stated on the cited faula/faila page. One draft entry (PO-matched payments not exported) was dropped because Oracle states the limit but gives no fix.
 - **Q&A:** 165 standalone questions over the 12 topics, each citing one page from the topic's source list. Dup check against the la quizzes: none. Distractors are generic, not invented Oracle names.
 - **20-fact check (seed 47, at most 2 per topic):** 20/20 supported by the cited page. Re-checked this pass: schedule types on Generate Lease Schedules, annual/semiannual assessment frequency, rights grant type and key date, obligations responsibility type and paid by, default accounts for payment terms and options per primary and secondary ledger.
+
+## Guide page map (26D PDFs)
+- `tools/pagemap.cjs` mapped 1733 of 1733 cited titles to a PDF page; where a guide's contents pages parsed, every heading page matched the contents page. Two guides' contents (Implementing Tax, Using Analytics and Reports for Financials) didn't parse; their pages come from the headings alone.
+- Spot check: 20 random titles (4 from those two guides) opened in the real PDFs: 20/20 on the mapped page.

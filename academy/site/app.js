@@ -79,7 +79,7 @@ const tagChip = t => t === 'community' ? '<span class="chip tag">⚠ Community-s
 // ---------- sidebar ----------
 function renderSide(route) {
   const cur = route.join('/');
-  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a></div>`;
+  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
   mods().forEach(m => {
     const st = modStats(m), open = route[1] === m.id ? ' open' : '';
     h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#m--${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
@@ -297,6 +297,172 @@ function revisePage() {
 }
 const notFound = () => '<h1>Page not found</h1><p><a href="#">Back to the dashboard</a></p>';
 
+// ---------- Oracle guides: PDFs saved on this device, citation cards, built-in reader ----------
+// The guides come from Oracle to the learner's own device; the site never hosts them (Oracle copyright).
+const GUIDES = () => F.guides || [];
+const guideOf = code => GUIDES().find(g => g.code === code);
+const docCode = url => (String(url).match(/docs\.oracle\.com\/en\/cloud\/saas\/[^/]+\/26d\/([a-z]+)\//) || [])[1];
+const squash = s => String(s).toLowerCase().replace(/[‘’`]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-').replace(/\s+/g, '');
+const fromFile = location.protocol === 'file:';
+let idbP;
+const idb = () => idbP || (idbP = new Promise((res, rej) => {
+  const r = indexedDB.open('ffa-guides', 1);
+  r.onupgradeneeded = () => r.result.createObjectStore('guides');
+  r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+}));
+const store = (mode, fn) => idb().then(db => new Promise((res, rej) => {
+  const t = db.transaction('guides', mode), req = fn(t.objectStore('guides'));
+  t.oncomplete = () => res(req && req.result); t.onerror = () => rej(t.error); t.onabort = () => rej(t.error);
+}));
+const savedCodes = () => store('readonly', s => s.getAllKeys()).catch(() => null); // null: storage unavailable here
+let saved = new Set(); // codes saved on this device, refreshed by refreshSaved()
+const refreshSaved = () => savedCodes().then(k => { saved = new Set(k || []); return k; });
+let pdfjsP;
+const pdfjs = () => pdfjsP || (pdfjsP = import(new URL('vendor/pdfjs/pdf.min.js', location.href).href).then(m => {
+  m.GlobalWorkerOptions.workerSrc = new URL('vendor/pdfjs/pdf.worker.min.js', location.href).href; return m;
+}));
+const pageText = async (doc, n) => (await (await doc.getPage(n)).getTextContent()).items;
+
+// Which guide is this file? Oracle's file name first (copies like "using-tax (1).pdf" too), then the cover title.
+async function identify(file) {
+  const key = file.name.toLowerCase().replace(/\.pdf$/, '').replace(/\s*\(\d+\)$/, '').trim().replace(/[\s_]+/g, '-');
+  const byName = GUIDES().find(g => g.file === key + '.pdf'); if (byName) return byName;
+  try {
+    const doc = await (await pdfjs()).getDocument({ data: await file.arrayBuffer() }).promise;
+    const cover = squash((await pageText(doc, 1)).map(i => i.str).join(' ')); await doc.destroy();
+    return GUIDES().filter(g => cover.includes(squash(g.cover))).sort((a, b) => b.cover.length - a.cover.length)[0];
+  } catch (e) { return undefined; }
+}
+async function addGuides(files) {
+  const done = [], unknown = [];
+  for (const f of files) {
+    const g = await identify(f);
+    if (!g) { unknown.push(f.name); continue; }
+    await store('readwrite', s => s.put({ blob: f, name: f.name, size: f.size, at: Date.now() }, g.code)); done.push(g.title);
+  }
+  try { if (navigator.storage && navigator.storage.persist) await navigator.storage.persist(); } catch (e) { /* best effort */ }
+  await refreshSaved();
+  return { done, unknown };
+}
+
+function guidesPage() {
+  const n = GUIDES().length;
+  const h = `<h1>Oracle guides on this device</h1>
+    <p class="lede">Every citation points to a page in one of ${n} Oracle guides. Save the guides here once and citations open inside the app at the right page, with no internet.</p>
+    <div id="gstat"></div>
+    <ol class="steps"><li><b>Download</b> each guide from Oracle with the links below (free, about 86 MB in all). The app can't fetch them for you: Oracle's site doesn't allow it, and the guides are Oracle's, so they aren't part of this site.</li>
+    <li><b>Add guides</b> and select all the downloaded PDFs at once (long-press to multi-select on Android; "Select" in Files on iPhone).</li>
+    <li>On iPhone, use the app from the Home Screen, or iOS may clear saved files after a few weeks unused.</li></ol>
+    <div class="bar"><label class="btn primary" id="gaddl">Add guides<input type="file" id="gadd" accept=".pdf,application/pdf" multiple hidden></label><span id="gmsg" style="color:var(--muted)"></span></div>
+    <div id="glist"></div>`;
+  return { html: h, async after() {
+    const draw = async () => {
+      const keys = await refreshSaved();
+      if (fromFile || keys === null) {
+        $('#gstat').innerHTML = `<div class="status info">${fromFile ? 'This offline file can\'t keep guides.' : 'This browser view can\'t keep guides.'} Use the installed app at <a href="https://allamvamshidhar.github.io/Allamvamshidhar/#guides" target="_blank" rel="noopener">allamvamshidhar.github.io/Allamvamshidhar</a>.</div>`;
+        $('#gaddl').hidden = true;
+      } else {
+        let use = ''; try { const e = await navigator.storage.estimate(); use = ` · ${(e.usage / 1e6).toFixed(0)} MB used`; } catch (e) { /* no estimate */ }
+        $('#gstat').innerHTML = `<div class="status ${saved.size === n ? 'ok' : 'info'}"><b>${saved.size} of ${n}</b> guides saved on this device${use}.</div>`;
+      }
+      $('#glist').innerHTML = `<table class="guides"><tr><th>Guide</th><th>On this device</th><th></th></tr>${GUIDES().map(g => `<tr><td>${esc(g.title)}<br><small>${esc(g.file)}</small></td><td>${saved.has(g.code) ? '✓ Saved' : '—'}</td><td><a href="${esc(g.url)}" target="_blank" rel="noopener" data-raw>Get PDF</a>${saved.has(g.code) ? ` · <a href="#guides" data-del="${g.code}">Remove</a>` : ''}</td></tr>`).join('')}</table>`;
+      $('#glist').querySelectorAll('[data-del]').forEach(a => { a.onclick = async e => { e.preventDefault(); await store('readwrite', s => s.delete(a.dataset.del)); draw(); }; });
+    };
+    $('#gadd').onchange = async e => {
+      const files = [...e.target.files]; if (!files.length) return;
+      $('#gmsg').textContent = `Saving ${files.length} file${files.length === 1 ? '' : 's'}…`;
+      try {
+        const r = await addGuides(files);
+        $('#gmsg').innerHTML = `Saved ${r.done.length}.` + (r.unknown.length ? ` <b>Not recognised:</b> ${esc(r.unknown.join(', '))}` : '');
+      } catch (err) { $('#gmsg').textContent = 'Could not save: ' + (err && err.message || err) + '. The device may be out of space.'; }
+      e.target.value = ''; draw();
+    };
+    await draw();
+  } };
+}
+
+// Citation card: what the source is, and where to read it.
+function citeCard(a) {
+  const url = a.href, code = docCode(url), g = guideOf(code);
+  const label = a.getAttribute('title') || a.textContent, title = (label.split(' › ')[1] || '').trim();
+  const page = g && title && (F.guidePages[code] || {})[title];
+  const ctx = a.classList.contains('cite') ? strip(a.closest('li, p, td, dd')?.innerHTML || '').replace(/\[\d+\]/g, '').replace(/\s+([.,;:)])/g, '$1').trim() : '';
+  const have = saved.has(code), online = navigator.onLine;
+  const box = document.createElement('div'); box.className = 'card-wrap';
+  box.innerHTML = `<div class="cite-card" role="dialog" aria-modal="true" aria-label="Source">
+    <div class="side-label">Source</div><b>${esc(title || label)}</b><div style="color:var(--muted)">${esc(g ? g.title : label.split(' › ')[0])}${page ? ` · PDF page ${page}` : ''}</div>
+    ${ctx ? `<p class="cite-ctx">${esc(ctx.length > 320 ? ctx.slice(0, 320) + '…' : ctx)}</p>` : ''}
+    <div class="bar">${page && have && !fromFile ? `<a class="btn primary" href="#guide--${code}--${page}" data-title="${esc(title)}">Open in guide</a>` : ''}
+    <a class="btn" href="${esc(url)}" target="_blank" rel="noopener" data-raw>Open Oracle page</a><button class="btn" data-close>Close</button></div>
+    ${!online ? `<div class="status ${have ? 'info' : 'no'}">You're offline. ${have ? 'The saved guide works offline.' : `The Oracle page needs internet${g ? `, and ${esc(g.title)} isn't saved on this device. <a href="#guides">Add guides</a>` : ''}.`}</div>`
+      : (g && !have ? `<small>Read it offline: <a href="#guides">save ${esc(g.title)} on this device</a>.</small>` : '')}</div>`;
+  const close = () => { box.remove(); document.removeEventListener('keydown', esc_); };
+  const esc_ = e => { if (e.key === 'Escape') close(); };
+  box.onclick = e => {
+    if (e.target === box || e.target.closest('[data-close]')) return close();
+    const go = e.target.closest('[data-title]'); if (go) { readerTitle = go.dataset.title; close(); return; }
+    if (e.target.closest('a')) close();
+  };
+  document.addEventListener('keydown', esc_);
+  document.body.appendChild(box); box.querySelector('.btn').focus();
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href*="docs.oracle.com"]');
+  if (!a || a.hasAttribute('data-raw') || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault(); citeCard(a);
+}, true);
+
+// Reader: #guide--<code>--<page>. readerTitle, set by the card, is the heading to find and highlight.
+let readerTitle = '';
+function readerPage(code, n) {
+  const g = guideOf(code); if (!g) return notFound();
+  const want = readerTitle; readerTitle = '';
+  const h = `<div class="reader-bar"><b>${esc(g.title)}</b><span class="grow"></span><button class="btn" id="rprev" aria-label="Previous page">◀</button>
+    <input id="rnum" type="number" min="1" value="${+n || 1}" aria-label="Page"><span id="rtot"></span><button class="btn" id="rnext" aria-label="Next page">▶</button>
+    <button class="btn" id="rout" aria-label="Zoom out">−</button><button class="btn" id="rin" aria-label="Zoom in">+</button></div>
+    <div id="rmsg" class="status info">Opening the guide…</div><div class="reader" id="rbody"><canvas id="rcv"></canvas><div id="rhl" class="rhl" hidden></div></div>`;
+  return { html: h, async after() {
+    let doc, task, page = +n || 1, zoom = 1, lib;
+    const msg = (t, k = 'info') => { const m = $('#rmsg'); if (!m) return; m.hidden = !t; m.className = 'status ' + k; m.textContent = t; };
+    try {
+      const rec = await store('readonly', s => s.get(code));
+      if (!rec) { $('#rmsg').innerHTML = `${esc(g.title)} isn't saved on this device. <a href="#guides">Add guides</a>`; return; }
+      lib = await pdfjs(); doc = await lib.getDocument({ data: await rec.blob.arrayBuffer() }).promise;
+    } catch (e) { msg('Could not open the guide here. Use the installed app, or open the Oracle page online.', 'no'); return; }
+    $('#rtot').textContent = '/ ' + doc.numPages;
+    const has = async (p, t) => { const items = await pageText(doc, p), all = items.map(i => i.str).join(''); return !/\.{8,}/.test(all) && squash(all).includes(t); };
+    if (want) { // The PDF may be a newer edition: confirm the heading, else search the guide for it.
+      const t = squash(want); let at = 0;
+      for (const p of [page, page + 1, page - 1, page + 2, page - 2]) if (p >= 1 && p <= doc.numPages && await has(p, t)) { at = p; break; }
+      if (!at) { msg('Finding the page in this edition…'); for (let p = 1; p <= doc.numPages && !at; p++) if (await has(p, t)) at = p; }
+      if (at) page = at; else msg('This heading wasn\'t found in your copy; showing the expected page.', 'no');
+    }
+    const show = async () => {
+      if (!$('#rcv')) return; // left the page
+      page = Math.min(Math.max(1, page), doc.numPages); $('#rnum').value = page;
+      try { history.replaceState(history.state, '', `#guide--${code}--${page}`); } catch (e) { /* history API blocked */ }
+      const pg = await doc.getPage(page), body = $('#rbody'), cv = $('#rcv');
+      const vp = pg.getViewport({ scale: Math.max(0.3, (body.clientWidth - 2) / pg.getViewport({ scale: 1 }).width * zoom) }), dpr = window.devicePixelRatio || 1;
+      cv.width = Math.floor(vp.width * dpr); cv.height = Math.floor(vp.height * dpr); cv.style.width = vp.width + 'px'; cv.style.height = vp.height + 'px';
+      if (task) task.cancel();
+      task = pg.render({ canvasContext: cv.getContext('2d'), viewport: vp, transform: dpr !== 1 ? [dpr, 0, 0, dpr, 0, 0] : null });
+      try { await task.promise; } catch (e) { return; } // cancelled by a newer render
+      const hl = $('#rhl'); hl.hidden = true;
+      if (want) {
+        const t = squash(want), it = (await pg.getTextContent()).items.find(i => i.str.trim().length > 2 && t.startsWith(squash(i.str)));
+        if (it) { const m = lib.Util.transform(vp.transform, it.transform), fh = Math.hypot(m[2], m[3]);
+          Object.assign(hl.style, { left: m[4] - 4 + 'px', top: m[5] - fh - 3 + 'px', width: it.width * vp.scale + 8 + 'px', height: fh + 8 + 'px' }); hl.hidden = false; hl.scrollIntoView({ block: 'center' }); }
+      }
+      if (!/Finding|wasn't/.test($('#rmsg').textContent)) msg('');
+    };
+    $('#rprev').onclick = () => { page--; show(); }; $('#rnext').onclick = () => { page++; show(); };
+    $('#rnum').onchange = () => { page = +$('#rnum').value || 1; show(); };
+    $('#rin').onclick = () => { zoom = Math.min(4, zoom * 1.25); show(); }; $('#rout').onclick = () => { zoom = Math.max(0.5, zoom / 1.25); show(); };
+    await show(); if (/Finding/.test($('#rmsg')?.textContent || '')) msg('');
+  } };
+}
+refreshSaved();
+
 // ---------- router ----------
 // Hashes use only letters, digits and '--' separators (#t--gl--gl-1b-1) so claude.ai keeps them in the address bar.
 const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boolean);
@@ -327,6 +493,8 @@ function render() {
     case 'glossary': out = glossaryPage(r[1]); break;
     case 'search': out = searchQ ? searchPage(searchQ) : '<h1>Search</h1><p>Type in the search box above.</p>'; break;
     case 'revise': out = revisePage(); break;
+    case 'guides': out = guidesPage(); break;
+    case 'guide': out = readerPage(r[1], r[2]); break;
     default: out = notFound();
   }
   const page = typeof out === 'string' ? { html: out } : out;

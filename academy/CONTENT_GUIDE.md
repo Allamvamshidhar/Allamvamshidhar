@@ -136,3 +136,8 @@ Add new accounts to this table when a module needs them, and keep amounts realis
 - Every `[[Term]]` resolves (no "coming soon" tooltips).
 - Every topic id in `errors.js` and in quizzes exists in `module.js`.
 - Spot-check facts against their cited source and log the result in `VERIFICATION.md`.
+
+## Oracle guides (offline reader)
+- `site/content/guides.js` lists the cited guides (Oracle's PDF link) and the PDF page of every cited title. Rebuild it after adding citations: `bash sources/fetch.sh && node tools/pagemap.cjs`, then `node tools/bundle.cjs`. It holds page numbers only, no Oracle text.
+- Learners download the PDFs from Oracle and add them on the "Oracle guides" page; they're stored in the browser (IndexedDB) on that device and never uploaded. The site never hosts the PDFs.
+- The reader is pdf.js (`site/vendor/pdfjs`, Apache 2.0). It checks the heading is on the mapped page and searches the guide if a newer PDF moved it.
