@@ -190,6 +190,7 @@ window.FFA_MANIFEST = [
   'content/ex/quiz-1A.js','content/ex/1b-advances-cards.js','content/ex/quiz-1B.js','content/ex/1c-setup.js','content/ex/quiz-1C.js','content/ex/errors.js','content/ex/qa.js','content/co/module.js','content/co/1a-work.js','content/co/quiz-1A.js','content/co/1b-setup.js','content/co/quiz-1B.js','content/co/1c-measure.js','content/co/quiz-1C.js','content/co/errors.js','content/co/qa.js','content/rm/module.js','content/rm/1a-concepts.js','content/rm/quiz-1A.js','content/rm/1b-accounting.js','content/rm/quiz-1B.js','content/rm/1c-setup.js','content/rm/quiz-1C.js','content/rm/1d-integrate.js','content/rm/quiz-1D.js','content/rm/errors.js','content/rm/qa.js','content/la/module.js','content/la/1a-expense.js','content/la/quiz-1A.js','content/la/1b-process.js','content/la/quiz-1B.js','content/la/1c-lifecycle.js','content/la/quiz-1C.js','content/la/1d-revenue.js','content/la/quiz-1D.js','content/la/1e-setup.js','content/la/quiz-1E.js','content/la/errors.js','content/la/qa.js',
   'content/fa/errors.js',
   'content/insights/batch-01.js',
+  'content/insights/batch-02.js',
   'content/flows/ar.js',
   'content/flows/ap.js',
   'content/flows/cm.js',

@@ -81,7 +81,7 @@ const tagChip = t => t === 'community' ? '<span class="chip tag">⚠ Community-s
 // ---------- sidebar ----------
 function renderSide(route) {
   const cur = route.join('/');
-  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#flows" class="${/^flows?$/.test(route[0]) ? 'on' : ''}">Flow lab</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
+  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#flows" class="${/^flows?$/.test(route[0]) ? 'on' : ''}">Flow lab</a><a href="#tricks" class="${route[0] === 'tricks' ? 'on' : ''}">Consultant tricks</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
   mods().forEach(m => {
     const st = modStats(m), open = route[1] === m.id ? ' open' : '';
     h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#m--${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
@@ -545,13 +545,19 @@ function insightPage(id) {
   h += `<div class="pager"><span><a href="#insight--${prev.id}">← Previous</a></span><span><a class="btn primary" href="#insight--${next.id}">Next insight →</a></span></div>`;
   return h;
 }
+function tricksPage() {
+  const by = {}; INS().filter(x => x.trick).forEach(x => x.modules.forEach(m => (by[m] = by[m] || []).push(x)));
+  let h = `<h1>Consultant tricks</h1><p class="lede">Results you can get from configuration Oracle already ships: sweeps, netting, switches and run orders that save rework at close. Each is cited; they also appear in the daily insights.</p>`;
+  mods().filter(m => by[m.id]).forEach(m => { h += `<h2>${esc(m.title)}</h2><ul>${by[m.id].map(x => `<li>${P.ins.seen[x.id] ? '✓ ' : ''}<a href="#insight--${x.id}">${esc(x.title)}</a></li>`).join('')}</ul>`; });
+  return h;
+}
 function insightsPage() {
   const all = INS(), t = todayIns(), seen = all.filter(x => P.ins.seen[x.id]).length;
   let h = `<h1>Daily insights</h1><p class="lede">One detail a day that changes the result: the step that unlocks an option, the date Oracle uses, the setting behind a behaviour, the flow across modules. Each is cited; unconfirmed points are tagged.</p>`;
   if (t) h += `<div class="card"><div class="side-label">Today${insNew() ? ' · new' : ''}</div><h3><a href="#insight--${t.id}">${esc(t.title)}</a></h3><p>${esc(insMods(t))}</p><a class="btn primary" href="#insight--${t.id}">Read today's insight</a></div>`;
   h += `<p>${seen} of ${all.length} read.</p><div class="bar"><button class="btn" id="xSeen">Excel: insights I've read</button><button class="btn" id="xAll">Excel: all insights</button></div>
     <h2>Reminders</h2><div id="notif"></div>
-    <h2>All insights</h2><ol class="ins-list">${all.map(x => `<li>${P.ins.seen[x.id] ? '✓ ' : ''}<a href="#insight--${x.id}">${esc(x.title)}</a> <small style="color:var(--muted)">${esc(insMods(x))}</small></li>`).join('')}</ol>`;
+    <h2>All insights</h2><ol class="ins-list">${all.map(x => `<li>${P.ins.seen[x.id] ? '✓ ' : ''}<a href="#insight--${x.id}">${esc(x.title)}</a> <small style="color:var(--muted)">${esc(insMods(x))}${x.trick ? ' · trick' : ''}</small></li>`).join('')}</ol>`;
   return { html: h, after() {
     $('#xSeen').onclick = () => exportInsights(all.filter(x => P.ins.seen[x.id]).sort((a, b) => P.ins.seen[a.id] - P.ins.seen[b.id]), 'fusion-insights-read.xlsx');
     $('#xAll').onclick = () => exportInsights(all, 'fusion-insights-all.xlsx');
@@ -694,6 +700,7 @@ function render() {
     case 'guides': out = guidesPage(); break;
     case 'insights': out = insightsPage(); break;
     case 'flows': out = flowsPage(); break;
+    case 'tricks': out = tricksPage(); break;
     case 'flow': out = flowPage(r[1], r[2]); break;
     case 'insight': out = insightPage(r[1]); break;
     case 'guide': out = readerPage(r[1], r[2]); break;
