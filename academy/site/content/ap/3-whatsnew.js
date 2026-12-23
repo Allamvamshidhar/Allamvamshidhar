@@ -1,7 +1,7 @@
 // Section 3: What's New 26A–27A for Payables and Payments (ap-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   pa26a: W('26a', 'f44034', 'Payables Agent for Invoice Ingestion, Compliance, and Control'),
   proj: W('26a', 'f41830', 'Project Details Capture on Purchase Order Matched Invoices'),

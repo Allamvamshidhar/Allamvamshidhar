@@ -3445,7 +3445,7 @@ FFA.topics['gl-2j-3'] = T(['ap', 'aphow', 'apbef', 'appol', 'apen', 'apval', 'ap
 // Section 3: What's New 26A–27A (gl-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   la26a: W('26a', 'f44033', 'Ledger Agent for Agentic AI-Powered General Ledger Experience'),
   cash: W('26a', 'f42086', 'Cash Basis Accounting Method for Payables and Receivables Subledgers'),
@@ -3464,7 +3464,7 @@ const SRC = {
   lapp26d: W('26d', 'f51915', 'Ledger Agentic Application'),
   baap: W('26d', 'f51221', 'Budget Adjustment Assistant with policy and approvals'),
   fed: W('26d', 'f50778', 'Budget-level control budget management using Oracle Visual Builder Add-in for Excel'),
-  optin: { label: "Financials What's New 26D › Optional Uptake of New Features (Opt In)", url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-t78612.htm' },
+  optin: { label: "Financials What's New 26D › Optional Uptake of New Features (Opt In)", url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-t78612.htm' },
   exp: { label: 'Oracle Cloud Applications › Current Opt-In Expirations', url: 'https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html' },
 };
 
@@ -3989,7 +3989,7 @@ FFA.quizzes['gl/2J'] = [
 // content/gl/quiz-3.js
 // Section quiz for 3 What's New.
 (function () {
-const R = 'https://docs.oracle.com/en/cloud/saas/readiness/erp/';
+const R = 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html';
 const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: R + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const Q = (id, level, q, options, answer, explain, source) => ({ id, type: 'mcq', level, topic: 'gl-3-1', q, options, answer, explain, source });
 FFA.quizzes['gl/3'] = [
@@ -6179,7 +6179,7 @@ FFA.topics['ap-2i-1'] = T(['spec', 'sup', 'isup', 'psup', 'mgr'], c => ({
 // Section 3: What's New 26A–27A for Payables and Payments (ap-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   pa26a: W('26a', 'f44034', 'Payables Agent for Invoice Ingestion, Compliance, and Control'),
   proj: W('26a', 'f41830', 'Project Details Capture on Purchase Order Matched Invoices'),
@@ -6542,7 +6542,7 @@ FFA.quizzes['ap/2I'] = [
 // content/ap/quiz-3.js
 // Section quiz for AP 3 What's New.
 (function () {
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const Q = (id, topic, level, q, options, answer, explain, src) => ({ id, type: 'mcq', level, topic, q, options, answer, explain, source: src });
 FFA.quizzes['ap/3'] = [
   Q('q-ap-3-001', 'ap-3-1', 'intermediate', 'How is the 26D ISO positive pay file for voided checks produced?', ['Automatically on void', 'Submit Create Positive Pay File after the void', 'Opt-in needed', 'Service request'], 1, 'No enablement step, but reporting voids is manual.', W('26d', 'f50872', 'ISO Positive Pay File for Voided Checks')),
@@ -7773,7 +7773,7 @@ FFA.quizzes['cm/2G'] = [
 // Section 3: What's New 26A–27A for Cash Management and treasury (cm-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   sepa: W('26a', 'f42542', 'Bank of America SEPA Payment Processing'),
   par: W('26a', 'f42530', 'Parallel Approval Workflows for Bank Account Transfers and Ad Hoc Payments'),
@@ -7826,7 +7826,7 @@ FFA.topics['cm-3-1'] = T(Object.keys(SRC), c => ({
 // Section quiz for CM 3.
 (function () {
 const Q = (id, topic, level, q, options, answer, explain, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: src });
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 FFA.quizzes['cm/3'] = [
   Q('q-cm-3-001', 'cm-3-1', 'intermediate', 'Do intraday CAMT.052 statements from Embedded Banking start automatic reconciliation?', ['Yes', 'No', 'Only with opt-in', 'Only for some banks'], 1, 'Use prior-day statements for final reconciliation.', W('26d', 'f51247', 'Embedded Banking Services - Intraday bank statement processing')),
   Q('q-cm-3-002', 'cm-3-1', 'intermediate', 'The 26D reconciliation agent shows no insights. What is a documented reason?', ['Opt-in missing', 'No unreconciled statements imported in the past 3 days', 'Wrong ledger', 'Profile option'], 1, 'Lines must also have been processed by autoreconciliation.', W('26d', 'f51246', 'Cash Processing Agent for bank statement reconciliation')),
@@ -10719,7 +10719,7 @@ FFA.quizzes['ar/2I'] = [
 // Section 3: What's New 26A–27A for Receivables, billing and credit (ar-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   fbc: W('26a', 'f41919', 'Fulfillment-Based Consolidated Invoices with Charges from Multiple Sources'),
   self: W('26a', 'f42202', 'Prevention of Self-Review and Completion of Receivables Transactions'),
@@ -10771,7 +10771,7 @@ FFA.topics['ar-3-1'] = T(Object.keys(SRC), c => ({
 // Section quiz for AR 3.
 (function () {
 const Q = (id, topic, level, q, options, answer, explain, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: src });
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 FFA.quizzes['ar/3'] = [
   Q('q-ar-3-001', 'ar-3-1', 'intermediate', 'How do you stop users approving their own Receivables transactions (26A)?', ['Opt-in', 'Set ORA_AR_ALLOW_SELF_APPROVAL to No at site level', 'Service request', 'Remove the approver role'], 1, 'Applies even to force-approve roles.', W('26a', 'f42202', 'Prevention of Self-Review and Completion of Receivables Transactions')),
   Q('q-ar-3-002', 'ar-3-1', 'basic', 'Which transactions can be picked in Rebill Source Transaction (26C)?', ['Any class', 'Completed Invoice-class transactions', 'Credit memos', 'Drafts'], 1, 'It becomes read-only after the rebill is completed.', W('26c', 'f49248', 'Original Invoice and Credit Memo References for Rebill Invoices')),
@@ -13245,7 +13245,7 @@ FFA.quizzes['fa/2I'] = [
 // Section 3: What's New 26A–27A for Assets (fa-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   auto: W('26a', 'f41827', 'Automated Asset Creation from Payables Invoices'),
   sec: W('26a', 'f41861', 'Direct Asset Transactions in Secondary Ledger Tax Books with Different Currency'),
@@ -13295,7 +13295,7 @@ FFA.topics['fa-3-1'] = T(Object.keys(SRC), c => ({
 // Section quiz for FA 3.
 (function () {
 const Q = (id, topic, level, q, options, answer, explain, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: src });
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const t = 'fa-3-1';
 FFA.quizzes['fa/3'] = [
   Q('q-fa-3-001', t, 'intermediate', 'Which book options enable automated asset creation from Payables invoices (26A)?', ['Allow revaluation and Allow impairment', 'Default status to Post for Payables invoice lines and Second balancing', 'Allow transfer to another book', 'Allow depreciation override'], 1, 'Set in Manage Asset Books.', W('26a', 'f41827', 'Automated Asset Creation from Payables Invoices')),
@@ -19302,6 +19302,109 @@ const SRC = { rec: T('Example of Tax Recovery Distributions'), ar: O('Receivable
     sale: { title: 'Sell the goods', did: 'Complete a Receivables invoice for ₹15,000 + ₹2,700 tax.',
       entries: [['Receivables', 17700, 0], ['Revenue', 0, 15000], ['Tax', 0, 2700]],
       note: `Output tax is credited to the Tax account on the invoice ${c('ar')}. In general accounting terms, when you settle with the tax authority the input tax reclaimed (₹1,800) is offset against this output tax. The ₹900 nonrecoverable tax stays in cost.`, end: true },
+  },
+})));
+})();
+
+;
+// content/flows/la.js
+// Flow lab: Lease Accounting, expense lease lifecycle. Process flow: 26D faula names the accounting events but prints no journal lines.
+(function () {
+const S = FFA.S, U = t => S('faula', t);
+const SRC = { proc: U('Overview of the Lease Processes'), val: U('Validate Leases'), gen: U('Generate Lease Schedules'), act: U('Activate Leases'), pay: U('Process Expense Lease Payments'),
+  accr: U('Process Expense Lease Accruals'), ca: U('Create Accounting'), swp: U('Sweep Lease Transactions'), pt: U('Create Payment Terms for Expense Leases') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, ['proc', 'val', 'gen', 'act', 'pay', 'accr', 'ca', 'swp', 'pt'], c => ({
+  id: 'la-expense-lease', module: 'la', title: 'Lease Accounting: book an expense lease, pay it, accrue it, amend it', process: true,
+  intro: `Vision India leases a warehouse. Follow the lease from entry to month-end, and see which accounting event each step creates ${c('pt')}.`,
+  topics: ['la-1b-1', 'la-1b-2', 'la-1b-3', 'la-1c-1'],
+  start: 'v',
+  steps: {
+    v: { title: 'Validate the lease', did: `Actions › Validate. Errors and warnings show on the Validations tab; fix and validate again ${c('val')}.`, entries: [],
+      note: `Status becomes Validated ${c('val')}.`, choices: [['Generate schedules', 'g']] },
+    g: { title: 'Generate schedules', did: `Actions › Generate Schedules. The Schedules tab shows amortization, payment and accrued schedules ${c('gen')}.`, entries: [],
+      note: `Liability and right-of-use are amortized daily, using a daily compounding rate derived from the annual rate ${c('gen')}.`, choices: [['Activate', 'a']] },
+    a: { title: 'Activate', did: `Actions › Activate, then Attach Lease Details Report to finalize the version ${c('act')}.`, entries: [], event: 'Lease Booking event (unprocessed until accounting runs)',
+      note: `Activation creates a Lease Booking accounting event ${c('act')}.`, choices: [['Run Create Accounting', 'ca1']] },
+    ca1: { title: 'Create Accounting', did: `Run Create Accounting with Lease Accounting as the source ${c('ca')}.`, entries: [], event: 'Lease Booking journal created',
+      note: `It accounts Lease Booking and Lease Expense transactions ${c('ca')}.`, choices: [['Pay this month\'s rent', 'p']] },
+    p: { title: 'Approve and export the payment', did: `Process Expense Lease Payments: approve, export to Payables and import the invoices; then Create Accounting ${c('pay')}.`, entries: [], event: 'Lease Payments Approval event: lease liability reduced',
+      note: `Approving a payment with Lease Liability enabled creates an event that reduces the liability ${c('pay')}. The invoice is then paid in Payables.`, choices: [['Close the month', 'ac']] },
+    ac: { title: 'Period-end accruals', did: `Process Expense Lease Accruals for the period, then Create Accounting ${c('accr')}.`, entries: [], event: 'Lease Expense event: amortization and interest; liability reclassified short/long term',
+      note: `Accruals record amortization and interest, and reclassify the liability into short term (next 12 months) and long term if Reclassify Lease Liability is set ${c('accr')} ${c('act')}.`,
+      choices: [['Amend the lease (rent changes)', 'am'], ['The GL period closed with entries unaccounted', 'sw'], ['Done for this month', 'done']] },
+    am: { title: 'Amend, then rerun the three actions', did: `Amend the lease, then Validate, Generate Schedules and Activate again ${c('proc')}.`, entries: [], event: 'Lease Revision event',
+      note: `Rerun the actions after every amendment, termination, impairment and option change ${c('proc')}. Scope decreases create the Lease Revision event with gain or loss ${c('pt')}.`, choices: [['Close the month', 'done']] },
+    sw: { title: 'Sweep lease transactions', did: `Run Sweep Lease Transactions in Review mode, then Update mode; then Create Accounting ${c('swp')}.`, entries: [], event: 'Stuck transactions moved to the next open period',
+      note: `Update mode moves transaction dates in the closed period to the next open period ${c('swp')}.`, choices: [['Done', 'done']] },
+    done: { title: 'Month closed', did: 'All lease events for the period are accounted and transferred.', entries: [], note: `Repeat payments and accruals every period ${c('accr')}.`, end: true },
+  },
+})));
+})();
+
+;
+// content/flows/bc.js
+// Flow lab: Budgetary Control, from funds check to payment with invoice encumbrance. Process flow: 26D names the events but prints no journal lines.
+(function () {
+const S = FFA.S, B = t => S('faups', t), P = t => S('fappp', t);
+const SRC = { fail: B('Budgetary Control Validation Failures and Corrective Actions'), res: B('Budgetary Control Results'), inv: B('Overview of Invoice Encumbrance Accounting'),
+  enc: B('Enable Encumbrance Accounting'), cm: P('What happens when I validate a credit memo that requires budgetary control?'), poenc: P('When does the encumbrance on a purchase order get reversed?') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, ['fail', 'res', 'enc', 'inv', 'cm', 'poenc'], c => ({
+  id: 'bc-funds-to-payment', module: 'bc', title: 'Budgetary Control: funds check, failure fixes and invoice encumbrance to payment', process: true,
+  intro: `Vision US runs budgetary control with encumbrance accounting. A department buys laptops. Follow the funds check and the encumbrance from PO to payment ${c('enc')} ${c('inv')}.`,
+  topics: ['bc-1c-2', 'bc-1d-1', 'bc-1a-1'],
+  start: 'chk',
+  steps: {
+    chk: { title: 'Submit the purchase order: funds check', did: `Submitting or approving the transaction runs the funds check against the budget account and period ${c('fail')}.`, entries: [],
+      note: `Read the result in Budgetary Control Results ${c('res')}.`, choices: [['It passes', 'po'], ['Insufficient funds', 'f1'], ['Pending lines exceeds funds available', 'f2']] },
+    f1: { title: 'Fails: insufficient funds', did: `Reduce the amount below funds available, ask the budget manager for funds, or override if you're allowed to ${c('fail')}.`, entries: [],
+      note: `Override needs the right access; otherwise request one from someone who has it ${c('fail')}.`, choices: [['Funds added: resubmit', 'po']] },
+    f2: { title: 'Fails: pending lines exceed funds', did: `Temporary: another transaction is still processing. Resubmit after it finishes ${c('fail')}.`, entries: [], note: `No change to the budget is needed ${c('fail')}.`,
+      choices: [['Resubmit', 'po']] },
+    po: { title: 'PO reserved', did: 'The PO passes and funds are reserved.', entries: [], event: 'PO encumbrance (obligation) recorded',
+      note: `With Accrual with encumbrance accounting on the ledger, purchase orders create encumbrance journals ${c('enc')}.`, choices: [['Supplier invoice is matched and validated', 'iv']] },
+    iv: { title: 'Invoice validated', did: 'The invoice is matched to the PO and validated.', entries: [], event: 'PO obligation liquidated; invoice encumbrance created (no expense yet)',
+      note: `With invoice encumbrance, no expense is recorded at invoice. Validation liquidates the PO obligation and creates an invoice encumbrance ${c('inv')}. If you accrue at period end instead, the PO encumbrance reverses when the matched invoice is accounted ${c('poenc')}.`,
+      choices: [['Pay the invoice', 'pay'], ['The supplier sends a credit memo first', 'cm']] },
+    cm: { title: 'Credit memo validated', did: 'A credit memo against the invoice is validated.', entries: [], event: 'Available funds increase',
+      note: `The credit memo reverses the invoice's charges, so validating it increases available funds ${c('cm')}.`, choices: [['Pay the net invoice', 'pay']] },
+    pay: { title: 'Payment', did: 'The invoice is paid.', entries: [], event: 'Invoice encumbrance liquidated; expense recorded',
+      note: `At payment the invoice encumbrance is liquidated and the expense recorded ${c('inv')}.`, end: true },
+  },
+})));
+})();
+
+;
+// content/flows/co.js
+// Flow lab: Advanced Collections, a delinquent customer from dunning to dispute, promise and adjustment. Process flow; the only accounting is in Receivables.
+(function () {
+const S = FFA.S, U = t => S('faofc', t), I = t => S('fairp', t);
+const SRC = { wa: U('Overview of Advanced Collections Work Area'), dun: U('Overview of Dunning'), ags: I('Aged or Staged Dunning'), cptp: U('Create Promise to Pay'), ptp: U('Promise to Pay'),
+  ptpu: U('When does the customer account get updated with the promise to pay information?'), disp: U('Create a Dispute'), dbal: U("How does the dispute apply to my customer's outstanding balance?"),
+  adj: U('Create an Adjustment Request'), cc: U('Make Credit Card Payments') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, ['wa', 'dun', 'ags', 'cptp', 'ptp', 'ptpu', 'disp', 'dbal', 'adj', 'cc'], c => ({
+  id: 'co-delinquent-customer', module: 'co', title: 'Advanced Collections: a delinquent customer, from dunning letter to dispute, promise or payment', process: true,
+  intro: `A Vision US customer is 45 days late on a 1,000 USD invoice. Collections creates no journals itself; disputes, adjustments and payments are recorded in Receivables ${c('dbal')} ${c('adj')}.`,
+  topics: ['co-1a-1', 'co-1a-2', 'co-1a-3', 'co-1a-4'],
+  start: 'dl',
+  steps: {
+    dl: { title: 'Delinquency identified', did: `Delinquency Identification marks the overdue transaction; the customer appears under Delinquent Customers ${c('ags')} ${c('wa')}.`, entries: [],
+      event: 'Customer listed as delinquent', note: `You see it only if you're set up as a collector and assigned to the customer ${c('wa')}.`, choices: [['Send a dunning letter', 'dn']] },
+    dn: { title: 'Dunning letter', did: `The dunning process sends the letter by email, fax or print using the customer's dunning contact and template ${c('dun')}.`, entries: [], event: 'Dunning event recorded; follow-up call may be assigned',
+      note: `Aged dunning follows the oldest overdue item; staged dunning follows days since the last letter ${c('ags')}.`,
+      choices: [['The customer calls: freight was overcharged', 'ds'], ['The customer promises to pay next week', 'pr'], ['The customer pays now by card', 'pc']] },
+    ds: { title: 'Dispute the freight', did: `Select the transaction, Dispute, choose the section and reason, enter the amount, and submit; a dispute number is returned ${c('disp')}.`, entries: [], event: 'Dispute submitted for approval',
+      note: `One dispute per section; the amount can't exceed the current value ${c('disp')}.`, choices: [['Dispute approved', 'dsa']] },
+    dsa: { title: 'Dispute approved', did: 'Approval in Receivables creates a credit memo.', entries: [], event: 'Receivables credit memo applied to the invoice',
+      note: `The balance drops only when approval creates the credit memo ${c('dbal')}. Accounting: see the Receivables Flow lab.`, choices: [['Write off a small remainder', 'adj'], ['Customer promises the rest', 'pr']] },
+    adj: { title: 'Adjustment request', did: `Adjust: choose the Receivables Activity, type, reason and amount, and submit ${c('adj')}.`, entries: [], event: 'Receivables adjustment (approved automatically within your limit)',
+      note: `Within your approval limit for the currency it's approved at once; above it, it goes for approval ${c('adj')}.`, end: true },
+    pr: { title: 'Promise to pay', did: `Select the transaction, Promise, enter a future date and amount, and submit ${c('cptp')}.`, entries: [], event: 'Promise recorded on the account',
+      note: `The account updates immediately ${c('ptpu')}.`, choices: [['Paid on time', 'prk'], ['Not paid by the date', 'prb']] },
+    prk: { title: 'Promise kept', did: `After cash application, Promise Reconciliation runs ${c('ptp')}.`, entries: [], event: 'Promise status: Fulfilled', note: `Fulfilled means paid on the promised date ${c('ptp')}.`, end: true },
+    prb: { title: 'Promise broken', did: `Promise Reconciliation finds no payment ${c('ptp')}.`, entries: [], event: 'Promise broken; back to collection',
+      note: `Schedule Promise Reconciliation after cash application so statuses are current ${c('ptpu')}.`, choices: [['Send the next dunning letter', 'dn']] },
+    pc: { title: 'Card payment', did: `Choose credit card on the transaction; the full amount defaults and can be reduced ${c('cc')}.`, entries: [], event: 'Receivables receipt created and applied',
+      note: `One transaction and one payment type at a time ${c('cc')}.`, end: true },
   },
 })));
 })();

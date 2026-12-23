@@ -211,5 +211,8 @@ window.FFA_MANIFEST = [
   'content/flows/ex.js',
   'content/flows/rm.js',
   'content/flows/tx.js',
+  'content/flows/la.js',
+  'content/flows/bc.js',
+  'content/flows/co.js',
   'content/ask.js',
 ];

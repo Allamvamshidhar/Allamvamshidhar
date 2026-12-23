@@ -165,7 +165,7 @@ ol.steps li{margin:6px 0}
 .flow-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;align-items:start}@media (max-width:900px){.flow-grid{grid-template-columns:1fr}}
 .flow-ledger{position:sticky;top:8px}.choices{display:flex;flex-direction:column;gap:8px;margin:8px 0}.choices .btn{text-align:left}
 table.je{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}table.je th,table.je td{border-bottom:1px solid var(--line);padding:6px;text-align:left}table.je td:nth-child(n+2),table.je th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
-p.tag-warn{background:rgba(255,170,0,.15);border-left:3px solid #e0a000;padding:6px 10px;font-size:14px}table.je tr.hit td{background:rgba(255,200,0,.18)}table.je tr.tot td{font-weight:600;border-top:2px solid var(--line)}
+p.tag-warn{background:rgba(255,170,0,.15);border-left:3px solid #e0a000;padding:6px 10px;font-size:14px}table.je tr.hit td,.flow-ledger li.hit{background:rgba(255,200,0,.18)}table.je tr.tot td{font-weight:600;border-top:2px solid var(--line)}
 </style>
 </head>
 <body>
@@ -3634,7 +3634,7 @@ FFA.topics['gl-2j-3'] = T(['ap', 'aphow', 'apbef', 'appol', 'apen', 'apval', 'ap
 // Section 3: What's New 26A–27A (gl-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   la26a: W('26a', 'f44033', 'Ledger Agent for Agentic AI-Powered General Ledger Experience'),
   cash: W('26a', 'f42086', 'Cash Basis Accounting Method for Payables and Receivables Subledgers'),
@@ -3653,7 +3653,7 @@ const SRC = {
   lapp26d: W('26d', 'f51915', 'Ledger Agentic Application'),
   baap: W('26d', 'f51221', 'Budget Adjustment Assistant with policy and approvals'),
   fed: W('26d', 'f50778', 'Budget-level control budget management using Oracle Visual Builder Add-in for Excel'),
-  optin: { label: "Financials What's New 26D › Optional Uptake of New Features (Opt In)", url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-t78612.htm' },
+  optin: { label: "Financials What's New 26D › Optional Uptake of New Features (Opt In)", url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-t78612.htm' },
   exp: { label: 'Oracle Cloud Applications › Current Opt-In Expirations', url: 'https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html' },
 };
 
@@ -4178,7 +4178,7 @@ FFA.quizzes['gl/2J'] = [
 // content/gl/quiz-3.js
 // Section quiz for 3 What's New.
 (function () {
-const R = 'https://docs.oracle.com/en/cloud/saas/readiness/erp/';
+const R = 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html';
 const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: R + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const Q = (id, level, q, options, answer, explain, source) => ({ id, type: 'mcq', level, topic: 'gl-3-1', q, options, answer, explain, source });
 FFA.quizzes['gl/3'] = [
@@ -6368,7 +6368,7 @@ FFA.topics['ap-2i-1'] = T(['spec', 'sup', 'isup', 'psup', 'mgr'], c => ({
 // Section 3: What's New 26A–27A for Payables and Payments (ap-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   pa26a: W('26a', 'f44034', 'Payables Agent for Invoice Ingestion, Compliance, and Control'),
   proj: W('26a', 'f41830', 'Project Details Capture on Purchase Order Matched Invoices'),
@@ -6731,7 +6731,7 @@ FFA.quizzes['ap/2I'] = [
 // content/ap/quiz-3.js
 // Section quiz for AP 3 What's New.
 (function () {
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const Q = (id, topic, level, q, options, answer, explain, src) => ({ id, type: 'mcq', level, topic, q, options, answer, explain, source: src });
 FFA.quizzes['ap/3'] = [
   Q('q-ap-3-001', 'ap-3-1', 'intermediate', 'How is the 26D ISO positive pay file for voided checks produced?', ['Automatically on void', 'Submit Create Positive Pay File after the void', 'Opt-in needed', 'Service request'], 1, 'No enablement step, but reporting voids is manual.', W('26d', 'f50872', 'ISO Positive Pay File for Voided Checks')),
@@ -7962,7 +7962,7 @@ FFA.quizzes['cm/2G'] = [
 // Section 3: What's New 26A–27A for Cash Management and treasury (cm-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   sepa: W('26a', 'f42542', 'Bank of America SEPA Payment Processing'),
   par: W('26a', 'f42530', 'Parallel Approval Workflows for Bank Account Transfers and Ad Hoc Payments'),
@@ -8015,7 +8015,7 @@ FFA.topics['cm-3-1'] = T(Object.keys(SRC), c => ({
 // Section quiz for CM 3.
 (function () {
 const Q = (id, topic, level, q, options, answer, explain, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: src });
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 FFA.quizzes['cm/3'] = [
   Q('q-cm-3-001', 'cm-3-1', 'intermediate', 'Do intraday CAMT.052 statements from Embedded Banking start automatic reconciliation?', ['Yes', 'No', 'Only with opt-in', 'Only for some banks'], 1, 'Use prior-day statements for final reconciliation.', W('26d', 'f51247', 'Embedded Banking Services - Intraday bank statement processing')),
   Q('q-cm-3-002', 'cm-3-1', 'intermediate', 'The 26D reconciliation agent shows no insights. What is a documented reason?', ['Opt-in missing', 'No unreconciled statements imported in the past 3 days', 'Wrong ledger', 'Profile option'], 1, 'Lines must also have been processed by autoreconciliation.', W('26d', 'f51246', 'Cash Processing Agent for bank statement reconciliation')),
@@ -10908,7 +10908,7 @@ FFA.quizzes['ar/2I'] = [
 // Section 3: What's New 26A–27A for Receivables, billing and credit (ar-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   fbc: W('26a', 'f41919', 'Fulfillment-Based Consolidated Invoices with Charges from Multiple Sources'),
   self: W('26a', 'f42202', 'Prevention of Self-Review and Completion of Receivables Transactions'),
@@ -10960,7 +10960,7 @@ FFA.topics['ar-3-1'] = T(Object.keys(SRC), c => ({
 // Section quiz for AR 3.
 (function () {
 const Q = (id, topic, level, q, options, answer, explain, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: src });
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 FFA.quizzes['ar/3'] = [
   Q('q-ar-3-001', 'ar-3-1', 'intermediate', 'How do you stop users approving their own Receivables transactions (26A)?', ['Opt-in', 'Set ORA_AR_ALLOW_SELF_APPROVAL to No at site level', 'Service request', 'Remove the approver role'], 1, 'Applies even to force-approve roles.', W('26a', 'f42202', 'Prevention of Self-Review and Completion of Receivables Transactions')),
   Q('q-ar-3-002', 'ar-3-1', 'basic', 'Which transactions can be picked in Rebill Source Transaction (26C)?', ['Any class', 'Completed Invoice-class transactions', 'Credit memos', 'Drafts'], 1, 'It becomes read-only after the rebill is completed.', W('26c', 'f49248', 'Original Invoice and Credit Memo References for Rebill Invoices')),
@@ -13434,7 +13434,7 @@ FFA.quizzes['fa/2I'] = [
 // Section 3: What's New 26A–27A for Assets (fa-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   auto: W('26a', 'f41827', 'Automated Asset Creation from Payables Invoices'),
   sec: W('26a', 'f41861', 'Direct Asset Transactions in Secondary Ledger Tax Books with Different Currency'),
@@ -13484,7 +13484,7 @@ FFA.topics['fa-3-1'] = T(Object.keys(SRC), c => ({
 // Section quiz for FA 3.
 (function () {
 const Q = (id, topic, level, q, options, answer, explain, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: src });
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const t = 'fa-3-1';
 FFA.quizzes['fa/3'] = [
   Q('q-fa-3-001', t, 'intermediate', 'Which book options enable automated asset creation from Payables invoices (26A)?', ['Allow revaluation and Allow impairment', 'Default status to Post for Payables invoice lines and Second balancing', 'Allow transfer to another book', 'Allow depreciation override'], 1, 'Set in Manage Asset Books.', W('26a', 'f41827', 'Automated Asset Creation from Payables Invoices')),
@@ -19496,6 +19496,109 @@ const SRC = { rec: T('Example of Tax Recovery Distributions'), ar: O('Receivable
 })();
 
 ;
+// content/flows/la.js
+// Flow lab: Lease Accounting, expense lease lifecycle. Process flow: 26D faula names the accounting events but prints no journal lines.
+(function () {
+const S = FFA.S, U = t => S('faula', t);
+const SRC = { proc: U('Overview of the Lease Processes'), val: U('Validate Leases'), gen: U('Generate Lease Schedules'), act: U('Activate Leases'), pay: U('Process Expense Lease Payments'),
+  accr: U('Process Expense Lease Accruals'), ca: U('Create Accounting'), swp: U('Sweep Lease Transactions'), pt: U('Create Payment Terms for Expense Leases') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, ['proc', 'val', 'gen', 'act', 'pay', 'accr', 'ca', 'swp', 'pt'], c => ({
+  id: 'la-expense-lease', module: 'la', title: 'Lease Accounting: book an expense lease, pay it, accrue it, amend it', process: true,
+  intro: `Vision India leases a warehouse. Follow the lease from entry to month-end, and see which accounting event each step creates ${c('pt')}.`,
+  topics: ['la-1b-1', 'la-1b-2', 'la-1b-3', 'la-1c-1'],
+  start: 'v',
+  steps: {
+    v: { title: 'Validate the lease', did: `Actions › Validate. Errors and warnings show on the Validations tab; fix and validate again ${c('val')}.`, entries: [],
+      note: `Status becomes Validated ${c('val')}.`, choices: [['Generate schedules', 'g']] },
+    g: { title: 'Generate schedules', did: `Actions › Generate Schedules. The Schedules tab shows amortization, payment and accrued schedules ${c('gen')}.`, entries: [],
+      note: `Liability and right-of-use are amortized daily, using a daily compounding rate derived from the annual rate ${c('gen')}.`, choices: [['Activate', 'a']] },
+    a: { title: 'Activate', did: `Actions › Activate, then Attach Lease Details Report to finalize the version ${c('act')}.`, entries: [], event: 'Lease Booking event (unprocessed until accounting runs)',
+      note: `Activation creates a Lease Booking accounting event ${c('act')}.`, choices: [['Run Create Accounting', 'ca1']] },
+    ca1: { title: 'Create Accounting', did: `Run Create Accounting with Lease Accounting as the source ${c('ca')}.`, entries: [], event: 'Lease Booking journal created',
+      note: `It accounts Lease Booking and Lease Expense transactions ${c('ca')}.`, choices: [['Pay this month\'s rent', 'p']] },
+    p: { title: 'Approve and export the payment', did: `Process Expense Lease Payments: approve, export to Payables and import the invoices; then Create Accounting ${c('pay')}.`, entries: [], event: 'Lease Payments Approval event: lease liability reduced',
+      note: `Approving a payment with Lease Liability enabled creates an event that reduces the liability ${c('pay')}. The invoice is then paid in Payables.`, choices: [['Close the month', 'ac']] },
+    ac: { title: 'Period-end accruals', did: `Process Expense Lease Accruals for the period, then Create Accounting ${c('accr')}.`, entries: [], event: 'Lease Expense event: amortization and interest; liability reclassified short/long term',
+      note: `Accruals record amortization and interest, and reclassify the liability into short term (next 12 months) and long term if Reclassify Lease Liability is set ${c('accr')} ${c('act')}.`,
+      choices: [['Amend the lease (rent changes)', 'am'], ['The GL period closed with entries unaccounted', 'sw'], ['Done for this month', 'done']] },
+    am: { title: 'Amend, then rerun the three actions', did: `Amend the lease, then Validate, Generate Schedules and Activate again ${c('proc')}.`, entries: [], event: 'Lease Revision event',
+      note: `Rerun the actions after every amendment, termination, impairment and option change ${c('proc')}. Scope decreases create the Lease Revision event with gain or loss ${c('pt')}.`, choices: [['Close the month', 'done']] },
+    sw: { title: 'Sweep lease transactions', did: `Run Sweep Lease Transactions in Review mode, then Update mode; then Create Accounting ${c('swp')}.`, entries: [], event: 'Stuck transactions moved to the next open period',
+      note: `Update mode moves transaction dates in the closed period to the next open period ${c('swp')}.`, choices: [['Done', 'done']] },
+    done: { title: 'Month closed', did: 'All lease events for the period are accounted and transferred.', entries: [], note: `Repeat payments and accruals every period ${c('accr')}.`, end: true },
+  },
+})));
+})();
+
+;
+// content/flows/bc.js
+// Flow lab: Budgetary Control, from funds check to payment with invoice encumbrance. Process flow: 26D names the events but prints no journal lines.
+(function () {
+const S = FFA.S, B = t => S('faups', t), P = t => S('fappp', t);
+const SRC = { fail: B('Budgetary Control Validation Failures and Corrective Actions'), res: B('Budgetary Control Results'), inv: B('Overview of Invoice Encumbrance Accounting'),
+  enc: B('Enable Encumbrance Accounting'), cm: P('What happens when I validate a credit memo that requires budgetary control?'), poenc: P('When does the encumbrance on a purchase order get reversed?') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, ['fail', 'res', 'enc', 'inv', 'cm', 'poenc'], c => ({
+  id: 'bc-funds-to-payment', module: 'bc', title: 'Budgetary Control: funds check, failure fixes and invoice encumbrance to payment', process: true,
+  intro: `Vision US runs budgetary control with encumbrance accounting. A department buys laptops. Follow the funds check and the encumbrance from PO to payment ${c('enc')} ${c('inv')}.`,
+  topics: ['bc-1c-2', 'bc-1d-1', 'bc-1a-1'],
+  start: 'chk',
+  steps: {
+    chk: { title: 'Submit the purchase order: funds check', did: `Submitting or approving the transaction runs the funds check against the budget account and period ${c('fail')}.`, entries: [],
+      note: `Read the result in Budgetary Control Results ${c('res')}.`, choices: [['It passes', 'po'], ['Insufficient funds', 'f1'], ['Pending lines exceeds funds available', 'f2']] },
+    f1: { title: 'Fails: insufficient funds', did: `Reduce the amount below funds available, ask the budget manager for funds, or override if you're allowed to ${c('fail')}.`, entries: [],
+      note: `Override needs the right access; otherwise request one from someone who has it ${c('fail')}.`, choices: [['Funds added: resubmit', 'po']] },
+    f2: { title: 'Fails: pending lines exceed funds', did: `Temporary: another transaction is still processing. Resubmit after it finishes ${c('fail')}.`, entries: [], note: `No change to the budget is needed ${c('fail')}.`,
+      choices: [['Resubmit', 'po']] },
+    po: { title: 'PO reserved', did: 'The PO passes and funds are reserved.', entries: [], event: 'PO encumbrance (obligation) recorded',
+      note: `With Accrual with encumbrance accounting on the ledger, purchase orders create encumbrance journals ${c('enc')}.`, choices: [['Supplier invoice is matched and validated', 'iv']] },
+    iv: { title: 'Invoice validated', did: 'The invoice is matched to the PO and validated.', entries: [], event: 'PO obligation liquidated; invoice encumbrance created (no expense yet)',
+      note: `With invoice encumbrance, no expense is recorded at invoice. Validation liquidates the PO obligation and creates an invoice encumbrance ${c('inv')}. If you accrue at period end instead, the PO encumbrance reverses when the matched invoice is accounted ${c('poenc')}.`,
+      choices: [['Pay the invoice', 'pay'], ['The supplier sends a credit memo first', 'cm']] },
+    cm: { title: 'Credit memo validated', did: 'A credit memo against the invoice is validated.', entries: [], event: 'Available funds increase',
+      note: `The credit memo reverses the invoice's charges, so validating it increases available funds ${c('cm')}.`, choices: [['Pay the net invoice', 'pay']] },
+    pay: { title: 'Payment', did: 'The invoice is paid.', entries: [], event: 'Invoice encumbrance liquidated; expense recorded',
+      note: `At payment the invoice encumbrance is liquidated and the expense recorded ${c('inv')}.`, end: true },
+  },
+})));
+})();
+
+;
+// content/flows/co.js
+// Flow lab: Advanced Collections, a delinquent customer from dunning to dispute, promise and adjustment. Process flow; the only accounting is in Receivables.
+(function () {
+const S = FFA.S, U = t => S('faofc', t), I = t => S('fairp', t);
+const SRC = { wa: U('Overview of Advanced Collections Work Area'), dun: U('Overview of Dunning'), ags: I('Aged or Staged Dunning'), cptp: U('Create Promise to Pay'), ptp: U('Promise to Pay'),
+  ptpu: U('When does the customer account get updated with the promise to pay information?'), disp: U('Create a Dispute'), dbal: U("How does the dispute apply to my customer's outstanding balance?"),
+  adj: U('Create an Adjustment Request'), cc: U('Make Credit Card Payments') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, ['wa', 'dun', 'ags', 'cptp', 'ptp', 'ptpu', 'disp', 'dbal', 'adj', 'cc'], c => ({
+  id: 'co-delinquent-customer', module: 'co', title: 'Advanced Collections: a delinquent customer, from dunning letter to dispute, promise or payment', process: true,
+  intro: `A Vision US customer is 45 days late on a 1,000 USD invoice. Collections creates no journals itself; disputes, adjustments and payments are recorded in Receivables ${c('dbal')} ${c('adj')}.`,
+  topics: ['co-1a-1', 'co-1a-2', 'co-1a-3', 'co-1a-4'],
+  start: 'dl',
+  steps: {
+    dl: { title: 'Delinquency identified', did: `Delinquency Identification marks the overdue transaction; the customer appears under Delinquent Customers ${c('ags')} ${c('wa')}.`, entries: [],
+      event: 'Customer listed as delinquent', note: `You see it only if you're set up as a collector and assigned to the customer ${c('wa')}.`, choices: [['Send a dunning letter', 'dn']] },
+    dn: { title: 'Dunning letter', did: `The dunning process sends the letter by email, fax or print using the customer's dunning contact and template ${c('dun')}.`, entries: [], event: 'Dunning event recorded; follow-up call may be assigned',
+      note: `Aged dunning follows the oldest overdue item; staged dunning follows days since the last letter ${c('ags')}.`,
+      choices: [['The customer calls: freight was overcharged', 'ds'], ['The customer promises to pay next week', 'pr'], ['The customer pays now by card', 'pc']] },
+    ds: { title: 'Dispute the freight', did: `Select the transaction, Dispute, choose the section and reason, enter the amount, and submit; a dispute number is returned ${c('disp')}.`, entries: [], event: 'Dispute submitted for approval',
+      note: `One dispute per section; the amount can't exceed the current value ${c('disp')}.`, choices: [['Dispute approved', 'dsa']] },
+    dsa: { title: 'Dispute approved', did: 'Approval in Receivables creates a credit memo.', entries: [], event: 'Receivables credit memo applied to the invoice',
+      note: `The balance drops only when approval creates the credit memo ${c('dbal')}. Accounting: see the Receivables Flow lab.`, choices: [['Write off a small remainder', 'adj'], ['Customer promises the rest', 'pr']] },
+    adj: { title: 'Adjustment request', did: `Adjust: choose the Receivables Activity, type, reason and amount, and submit ${c('adj')}.`, entries: [], event: 'Receivables adjustment (approved automatically within your limit)',
+      note: `Within your approval limit for the currency it's approved at once; above it, it goes for approval ${c('adj')}.`, end: true },
+    pr: { title: 'Promise to pay', did: `Select the transaction, Promise, enter a future date and amount, and submit ${c('cptp')}.`, entries: [], event: 'Promise recorded on the account',
+      note: `The account updates immediately ${c('ptpu')}.`, choices: [['Paid on time', 'prk'], ['Not paid by the date', 'prb']] },
+    prk: { title: 'Promise kept', did: `After cash application, Promise Reconciliation runs ${c('ptp')}.`, entries: [], event: 'Promise status: Fulfilled', note: `Fulfilled means paid on the promised date ${c('ptp')}.`, end: true },
+    prb: { title: 'Promise broken', did: `Promise Reconciliation finds no payment ${c('ptp')}.`, entries: [], event: 'Promise broken; back to collection',
+      note: `Schedule Promise Reconciliation after cash application so statuses are current ${c('ptpu')}.`, choices: [['Send the next dunning letter', 'dn']] },
+    pc: { title: 'Card payment', did: `Choose credit card on the transaction; the full amount defaults and can be reduced ${c('cc')}.`, entries: [], event: 'Receivables receipt created and applied',
+      note: `One transaction and one payment type at a time ${c('cc')}.`, end: true },
+  },
+})));
+})();
+
+;
 // content/ask.js
 // Ask: answer a free-text question from the course itself, offline.
 // FFA.askIndex(F) splits topics, insights, errors, Q&A, glossary and flows into passages ({text, cites, title, kind, href}).
@@ -19801,7 +19904,7 @@ FFA.qa.gl = [
   {"id": "qa-gl-206", "type": "mcq", "level": "basic", "topic": "gl-2j-2", "tags": [], "q": "How do you make bulk changes for one setup task?", "options": ["FBDI", "Configuration package", "Actions → Export to CSV File, then Import from CSV File", "Rapid implementation"], "answer": 2, "explain": "Useful for single tasks.", "source": {"label": "Using Functional Setup Manager 26D › Export and Import CSV File Packages", "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/oafsm/export-and-import-csv-file-packages.html#s20062601"}},
   {"id": "qa-gl-207", "type": "mcq", "level": "intermediate", "topic": "gl-2j-3", "tags": ["easy-to-miss"], "q": "What do you do for archiving when you add a new fiscal year?", "options": ["Close all periods", "Nothing", "Enable for Archive", "Purge old years"], "answer": 2, "explain": "Do it when you add the year.", "source": {"label": "Implementing General Ledger 26D › (Optional) Enable Archiving for a New Fiscal Year", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248054"}},
   {"id": "qa-gl-208", "type": "mcq", "level": "basic", "topic": "gl-2j-3", "tags": [], "q": "Which privilege is needed to archive accounting data?", "options": ["Archive Financials Business Objects", "Define Conversion Rate Type", "Manage Journal Sources", "Override Subledger Journal Entry"], "answer": 0, "explain": "The Financial Application Administrator has it.", "source": {"label": "Implementing General Ledger 26D › Before You Archive and Purge Accounting Data", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-you-archive-and-purge-accounting-data.html#u30248047"}},
-  {"id": "qa-gl-209", "type": "mcq", "level": "basic", "topic": "gl-3-1", "tags": ["interview"], "q": "How do you opt in to a new feature delivered disabled?", "options": ["Edit the ledger", "Set a profile option", "Raise a service request", "Navigator → My Enterprise → New Features, with the Review Applications Offering and Configure Oracle Fusion Applications Offering privileges"], "answer": 3, "explain": "Some features are enabled automatically.", "source": {"label": "Financials What's New 26D › Optional Uptake of New Features (Opt In)", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-t78612.htm"}},
+  {"id": "qa-gl-209", "type": "mcq", "level": "basic", "topic": "gl-3-1", "tags": ["interview"], "q": "How do you opt in to a new feature delivered disabled?", "options": ["Edit the ledger", "Set a profile option", "Raise a service request", "Navigator → My Enterprise → New Features, with the Review Applications Offering and Configure Oracle Fusion Applications Offering privileges"], "answer": 3, "explain": "Some features are enabled automatically.", "source": {"label": "Financials What's New 26D › Optional Uptake of New Features (Opt In)", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-t78612.htm"}},
 ];
 })();
 
@@ -19998,9 +20101,9 @@ FFA.qa.ap = [
   {"id": "qa-ap-186", "type": "mcq", "level": "intermediate", "topic": "ap-2h-2", "tags": ["easy-to-miss"], "q": "Do Payables business events fire for SOAP web services?", "options": ["Only for invoices", "No", "Yes", "Only for payments"], "answer": 1, "explain": "UI and REST only.", "source": {"label": "Implementing Payables Invoice to Pay 26D › Business Events for Payables", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/business-events-for-payables.html#s20071648"}},
   {"id": "qa-ap-187", "type": "mcq", "level": "intermediate", "topic": "ap-2h-2", "tags": ["interview"], "q": "Which profile option enables the Payment File Created event?", "options": ["IBY: Enable Business Events", "CE: Enable Events", "AP: Enable Business Events", "None"], "answer": 0, "explain": "Set Yes at site level.", "source": {"label": "Implementing Payables Invoice to Pay 26D › Business Events for Payments", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/business-events-for-payments.html#s20071753"}},
   {"id": "qa-ap-188", "type": "mcq", "level": "intermediate", "topic": "ap-2i-1", "tags": ["interview"], "q": "Which job role includes the Disbursement Process Management duty?", "options": ["Accounts Payable Payment Supervisor", "Accounts Payable Invoice Supervisor", "Accounts Payable Specialist", "General Accountant"], "answer": 0, "explain": "It also includes Disbursement Data Management.", "source": {"label": "Security Reference for Financials 26D › Accounts Payable Payment Supervisor (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Accounts_Payable_Payment_Supervisor_job_roles.html#Accounts_Payable_Payment_Supervisor_job_roles"}},
-  {"id": "qa-ap-189", "type": "mcq", "level": "advanced", "topic": "ap-3-1", "tags": ["interview"], "q": "How is 26C split installments for Japan enabled?", "options": ["Service request", "Automatic", "Opt In (Financials) plus split payment method setup", "Profile option"], "answer": 2, "explain": "The PPR splits installments above a threshold.", "source": {"label": "Financials What's New 26C › Split Installments Based on Payment Threshold Amount for Japan Supplier Payments", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49476.htm"}},
-  {"id": "qa-ap-190", "type": "mcq", "level": "advanced", "topic": "ap-3-1", "tags": ["easy-to-miss"], "q": "How is the 26D landed cost charge association in FBDI enabled?", "options": ["Automatic", "Opt In UI", "Profile option", "Lookup code AP_39450994 in ORA_ERP_CONTROLLED_CONFIG"], "answer": 3, "explain": "It invokes the landed cost charges job from invoice import.", "source": {"label": "Financials What's New 26D › Landed cost charge association to invoice lines using file-based data import", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50875.htm"}},
-  {"id": "qa-ap-191", "type": "mcq", "level": "intermediate", "topic": "ap-3-1", "tags": ["interview"], "q": "What does the 26D IRIS feature do?", "options": ["Pays suppliers", "Imports invoices", "Files 1099-MISC, NEC, G and INT through the IRS Information Returns Intake System", "Validates bank accounts"], "answer": 2, "explain": "No enablement needed.", "source": {"label": "Financials What's New 26D › Electronic Filing of Forms 1099-MISC, 1099-NEC, 1099-G, and 1099-INT using Information Returns Intake System", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50748.htm"}},
+  {"id": "qa-ap-189", "type": "mcq", "level": "advanced", "topic": "ap-3-1", "tags": ["interview"], "q": "How is 26C split installments for Japan enabled?", "options": ["Service request", "Automatic", "Opt In (Financials) plus split payment method setup", "Profile option"], "answer": 2, "explain": "The PPR splits installments above a threshold.", "source": {"label": "Financials What's New 26C › Split Installments Based on Payment Threshold Amount for Japan Supplier Payments", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26c/fins26c/26C-fin-wn-f49476.htm"}},
+  {"id": "qa-ap-190", "type": "mcq", "level": "advanced", "topic": "ap-3-1", "tags": ["easy-to-miss"], "q": "How is the 26D landed cost charge association in FBDI enabled?", "options": ["Automatic", "Opt In UI", "Profile option", "Lookup code AP_39450994 in ORA_ERP_CONTROLLED_CONFIG"], "answer": 3, "explain": "It invokes the landed cost charges job from invoice import.", "source": {"label": "Financials What's New 26D › Landed cost charge association to invoice lines using file-based data import", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-f50875.htm"}},
+  {"id": "qa-ap-191", "type": "mcq", "level": "intermediate", "topic": "ap-3-1", "tags": ["interview"], "q": "What does the 26D IRIS feature do?", "options": ["Pays suppliers", "Imports invoices", "Files 1099-MISC, NEC, G and INT through the IRS Information Returns Intake System", "Validates bank accounts"], "answer": 2, "explain": "No enablement needed.", "source": {"label": "Financials What's New 26D › Electronic Filing of Forms 1099-MISC, 1099-NEC, 1099-G, and 1099-INT using Information Returns Intake System", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-f50748.htm"}},
 ];
 })();
 
@@ -20170,14 +20273,14 @@ FFA.qa.cm = [
   {"id": "qa-cm-159", "type": "mcq", "level": "intermediate", "topic": "cm-2g-1", "tags": ["interview"], "q": "Which duty reviews autoreconciliation exceptions and matching recommendations?", "options": ["Cash Position Inquiry Assistant", "Payments Disbursement Administration", "Bank Statement Reconciliation Assistant", "Bank Balance Transfer Assistant"], "answer": 2, "explain": "Bank Statement and Reconciliation manages the setup.", "source": {"label": "Security Reference for Financials 26D › Cash Manager (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Cash_Manager_job_roles.html#Cash_Manager_job_roles"}},
   {"id": "qa-cm-160", "type": "mcq", "level": "advanced", "topic": "cm-2g-1", "tags": ["easy-to-miss"], "q": "Which duty covers Predictive Cash Forecasting data setup?", "options": ["Cash Management Administration", "Cash Management Transaction Analysis", "Cash Position Administration", "Import Bank Statement"], "answer": 2, "explain": "It's inherited through Cash Management Administration.", "source": {"label": "Security Reference for Financials 26D › Cash Manager (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Cash_Manager_job_roles.html#Cash_Manager_job_roles"}},
   {"id": "qa-cm-161", "type": "mcq", "level": "intermediate", "topic": "cm-2g-1", "tags": ["interview"], "q": "Which duty allows uploading a data file to import bank statements?", "options": ["Cash Management Transaction Analysis", "Upload data for Bank Statement Import", "Download data for Cash Management Export", "Bank Balance Transfer Assistant"], "answer": 1, "explain": "Import Bank Statement allows the import itself.", "source": {"label": "Security Reference for Financials 26D › Cash Manager (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Cash_Manager_job_roles.html#Cash_Manager_job_roles"}},
-  {"id": "qa-cm-162", "type": "mcq", "level": "advanced", "topic": "cm-3-1", "tags": ["easy-to-miss"], "q": "How was cash processing from bank statements and remittance advices available in 26B?", "options": ["Opt In page", "Enabled by default", "Profile option", "Early adoption program only, through a service request"], "answer": 3, "explain": "It was configured per bank account.", "source": {"label": "Financials What's New 26B › Cash Processing from Bank Statements and Remittance Advices", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f44411.htm"}},
-  {"id": "qa-cm-163", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["interview"], "q": "How is the 26C Cash Processing Agent for receipts enabled?", "options": ["Enabled by default. Configure security access", "Not available", "Service request", "Opt-in"], "answer": 0, "explain": "Users access it from a new navigation menu entry.", "source": {"label": "Financials What's New 26C › Cash Processing Agent for Receipt Processing and Cash Application", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f50544.htm"}},
-  {"id": "qa-cm-164", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["support"], "q": "What must you define for intraday shortfall monitoring in the 26C cash positioning agent?", "options": ["Tolerance rules", "Target or minimum balances on the bank accounts", "Parse rules", "Payment terms"], "answer": 1, "explain": "Intraday statement data is also needed.", "source": {"label": "Financials What's New 26C › Cash Processing Agent for Cash Positioning and Improved Liquidity", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f50616.htm"}},
-  {"id": "qa-cm-165", "type": "mcq", "level": "advanced", "topic": "cm-3-1", "tags": ["support"], "q": "A custom Cash Manager role can't see reconciliation agent insights. Which duty is needed?", "options": ["CE_MANAGE_BANK_ACCOUNT_PRIV", "ORA_CE_CASH_MANAGER_JOB", "ORA_AR_CASH_PROCESSING_INSIGHTS_DUTY", "ORA_AR_REMITTANCE_BATCH_APPROVAL_ASSISTANT_DUTY"], "answer": 2, "explain": "Legal entity access is also needed.", "source": {"label": "Financials What's New 26D › Cash Processing Agent for bank statement reconciliation", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51246.htm"}},
-  {"id": "qa-cm-166", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["interview"], "q": "How does the 26D positioning agent default payment attributes for a recommended transfer?", "options": ["From the ledger", "From the BU", "From the most recent transfer from the same bank account", "It doesn't"], "answer": 2, "explain": "For a first transfer, users enter them.", "source": {"label": "Financials What's New 26D › Cash Processing Agent for cash positioning and improved liquidity", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51245.htm"}},
-  {"id": "qa-cm-167", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["easy-to-miss"], "q": "What file encoding does the 26D Zengin upload handle natively?", "options": ["UTF-16", "Shift-JIS", "ASCII only", "EBCDIC"], "answer": 1, "explain": "You no longer convert to UTF-8 first.", "source": {"label": "Financials What's New 26D › Automated Zengin master data upload for bulk maintenance of banks and bank branches in Japan", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f51248.htm"}},
-  {"id": "qa-cm-168", "type": "mcq", "level": "advanced", "topic": "cm-3-1", "tags": ["interview"], "q": "In what order are approvals done by the 27A Remittance Batch Approval Assistant, when the policy requires them?", "options": ["Accounting, Treasury, Supervisory", "Supervisory, Centralized Accounting, Treasury", "Any order", "Treasury, Supervisory, Accounting"], "answer": 1, "explain": "Policies depend on BU, currency and batch amount.", "source": {"label": "Financials What's New 27A › Remittance Batch Approval Assistant", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52860.htm"}},
-  {"id": "qa-cm-169", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["easy-to-miss"], "q": "Does the 27A Partner File Processing Status Assistant reprocess failed files?", "options": ["Yes", "No, it monitors and recommends actions only", "Only bank statements", "Only payment files"], "answer": 1, "explain": "Files in the wrong SFTP folder aren't detected.", "source": {"label": "Financials What's New 27A › Partner File Processing Status Assistant", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52561.htm"}},
+  {"id": "qa-cm-162", "type": "mcq", "level": "advanced", "topic": "cm-3-1", "tags": ["easy-to-miss"], "q": "How was cash processing from bank statements and remittance advices available in 26B?", "options": ["Opt In page", "Enabled by default", "Profile option", "Early adoption program only, through a service request"], "answer": 3, "explain": "It was configured per bank account.", "source": {"label": "Financials What's New 26B › Cash Processing from Bank Statements and Remittance Advices", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26b/fins26b/26B-fin-wn-f44411.htm"}},
+  {"id": "qa-cm-163", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["interview"], "q": "How is the 26C Cash Processing Agent for receipts enabled?", "options": ["Enabled by default. Configure security access", "Not available", "Service request", "Opt-in"], "answer": 0, "explain": "Users access it from a new navigation menu entry.", "source": {"label": "Financials What's New 26C › Cash Processing Agent for Receipt Processing and Cash Application", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26c/fins26c/26C-fin-wn-f50544.htm"}},
+  {"id": "qa-cm-164", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["support"], "q": "What must you define for intraday shortfall monitoring in the 26C cash positioning agent?", "options": ["Tolerance rules", "Target or minimum balances on the bank accounts", "Parse rules", "Payment terms"], "answer": 1, "explain": "Intraday statement data is also needed.", "source": {"label": "Financials What's New 26C › Cash Processing Agent for Cash Positioning and Improved Liquidity", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26c/fins26c/26C-fin-wn-f50616.htm"}},
+  {"id": "qa-cm-165", "type": "mcq", "level": "advanced", "topic": "cm-3-1", "tags": ["support"], "q": "A custom Cash Manager role can't see reconciliation agent insights. Which duty is needed?", "options": ["CE_MANAGE_BANK_ACCOUNT_PRIV", "ORA_CE_CASH_MANAGER_JOB", "ORA_AR_CASH_PROCESSING_INSIGHTS_DUTY", "ORA_AR_REMITTANCE_BATCH_APPROVAL_ASSISTANT_DUTY"], "answer": 2, "explain": "Legal entity access is also needed.", "source": {"label": "Financials What's New 26D › Cash Processing Agent for bank statement reconciliation", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-f51246.htm"}},
+  {"id": "qa-cm-166", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["interview"], "q": "How does the 26D positioning agent default payment attributes for a recommended transfer?", "options": ["From the ledger", "From the BU", "From the most recent transfer from the same bank account", "It doesn't"], "answer": 2, "explain": "For a first transfer, users enter them.", "source": {"label": "Financials What's New 26D › Cash Processing Agent for cash positioning and improved liquidity", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-f51245.htm"}},
+  {"id": "qa-cm-167", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["easy-to-miss"], "q": "What file encoding does the 26D Zengin upload handle natively?", "options": ["UTF-16", "Shift-JIS", "ASCII only", "EBCDIC"], "answer": 1, "explain": "You no longer convert to UTF-8 first.", "source": {"label": "Financials What's New 26D › Automated Zengin master data upload for bulk maintenance of banks and bank branches in Japan", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-f51248.htm"}},
+  {"id": "qa-cm-168", "type": "mcq", "level": "advanced", "topic": "cm-3-1", "tags": ["interview"], "q": "In what order are approvals done by the 27A Remittance Batch Approval Assistant, when the policy requires them?", "options": ["Accounting, Treasury, Supervisory", "Supervisory, Centralized Accounting, Treasury", "Any order", "Treasury, Supervisory, Accounting"], "answer": 1, "explain": "Policies depend on BU, currency and batch amount.", "source": {"label": "Financials What's New 27A › Remittance Batch Approval Assistant", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html27a/fins27a/27A-fin-wn-f52860.htm"}},
+  {"id": "qa-cm-169", "type": "mcq", "level": "intermediate", "topic": "cm-3-1", "tags": ["easy-to-miss"], "q": "Does the 27A Partner File Processing Status Assistant reprocess failed files?", "options": ["Yes", "No, it monitors and recommends actions only", "Only bank statements", "Only payment files"], "answer": 1, "explain": "Files in the wrong SFTP folder aren't detected.", "source": {"label": "Financials What's New 27A › Partner File Processing Status Assistant", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html27a/fins27a/27A-fin-wn-f52561.htm"}},
 ];
 })();
 
@@ -20366,10 +20469,10 @@ FFA.qa.ar = [
   {"id": "qa-ar-178", "type": "mcq", "level": "basic", "topic": "ar-2i-1", "tags": ["interview"], "q": "Which role manages all receivables activity including policy and controls?", "options": ["AR Specialist", "Credit Manager", "Accounts Receivable Manager", "Billing Specialist Segregated Role"], "answer": 2, "explain": "Also analyses balances and reports.", "source": {"label": "Security Reference for Financials 26D › Accounts Receivable Manager (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Accounts_Receivable_Manager_job_roles.html#Accounts_Receivable_Manager_job_roles"}},
   {"id": "qa-ar-179", "type": "mcq", "level": "intermediate", "topic": "ar-2i-1", "tags": ["interview"], "q": "Which segregated role covers revenue management tasks along with transactions?", "options": ["Credit Manager", "Billing Manager Segregated Role", "AR Specialist Segregated Role", "AR Manager Segregated Role"], "answer": 1, "explain": "Revenue Management itself is outside this course.", "source": {"label": "Security Reference for Financials 26D › Billing Manager Segregated Role (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Billing_Manager_Segregated_Role_job_roles.html#Billing_Manager_Segregated_Role_job_roles"}},
   {"id": "qa-ar-180", "type": "mcq", "level": "intermediate", "topic": "ar-2i-1", "tags": ["interview"], "q": "Who authorizes credit exceptions?", "options": ["Billing Specialist", "Credit Manager", "Collector", "AR Specialist"], "answer": 1, "explain": "Also sets credit limits.", "source": {"label": "Security Reference for Financials 26D › Credit Manager (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Credit_Manager_job_roles.html#Credit_Manager_job_roles"}},
-  {"id": "qa-ar-181", "type": "mcq", "level": "intermediate", "topic": "ar-3-1", "tags": ["easy-to-miss"], "q": "Is the 26C Rebill Source Transaction supported through Receivables SOAP services?", "options": ["Yes", "Only after completion", "No", "Only for imports"], "answer": 2, "explain": "UI, AutoInvoice and REST are supported.", "source": {"label": "Financials What's New 26C › Original Invoice and Credit Memo References for Rebill Invoices", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49248.htm"}},
-  {"id": "qa-ar-182", "type": "mcq", "level": "basic", "topic": "ar-3-1", "tags": ["interview"], "q": "Where is the 26C Customer Billing Agent available?", "options": ["Only by service request", "In Billing work area only", "Not yet released", "Under ERP Agents, by default, after security setup"], "answer": 3, "explain": "Include identifiers in questions.", "source": {"label": "Financials What's New 26C › Customer Billing Agent", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f50502.htm"}},
-  {"id": "qa-ar-183", "type": "mcq", "level": "intermediate", "topic": "ar-3-1", "tags": ["easy-to-miss"], "q": "Which Receivables objects can the 27A audit history track?", "options": ["Only receipts", "Customers", "Transactions, lines, receipts, receipt applications and payment schedules", "Only invoices"], "answer": 2, "explain": "Enable each object and attribute.", "source": {"label": "Financials What's New 27A › Receivables transaction attribute audit history", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52418.htm"}},
-  {"id": "qa-ar-184", "type": "mcq", "level": "advanced", "topic": "ar-3-1", "tags": ["interview"], "q": "In what order do 27A remittance batch approvals run when policy requires all?", "options": ["Treasury first", "Accounting first", "Any order", "Supervisory, Centralized Accounting, Treasury"], "answer": 3, "explain": "For online receipts with physical cash.", "source": {"label": "Financials What's New 27A › Remittance Batch Approval Assistant", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52860.htm"}},
+  {"id": "qa-ar-181", "type": "mcq", "level": "intermediate", "topic": "ar-3-1", "tags": ["easy-to-miss"], "q": "Is the 26C Rebill Source Transaction supported through Receivables SOAP services?", "options": ["Yes", "Only after completion", "No", "Only for imports"], "answer": 2, "explain": "UI, AutoInvoice and REST are supported.", "source": {"label": "Financials What's New 26C › Original Invoice and Credit Memo References for Rebill Invoices", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26c/fins26c/26C-fin-wn-f49248.htm"}},
+  {"id": "qa-ar-182", "type": "mcq", "level": "basic", "topic": "ar-3-1", "tags": ["interview"], "q": "Where is the 26C Customer Billing Agent available?", "options": ["Only by service request", "In Billing work area only", "Not yet released", "Under ERP Agents, by default, after security setup"], "answer": 3, "explain": "Include identifiers in questions.", "source": {"label": "Financials What's New 26C › Customer Billing Agent", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26c/fins26c/26C-fin-wn-f50502.htm"}},
+  {"id": "qa-ar-183", "type": "mcq", "level": "intermediate", "topic": "ar-3-1", "tags": ["easy-to-miss"], "q": "Which Receivables objects can the 27A audit history track?", "options": ["Only receipts", "Customers", "Transactions, lines, receipts, receipt applications and payment schedules", "Only invoices"], "answer": 2, "explain": "Enable each object and attribute.", "source": {"label": "Financials What's New 27A › Receivables transaction attribute audit history", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html27a/fins27a/27A-fin-wn-f52418.htm"}},
+  {"id": "qa-ar-184", "type": "mcq", "level": "advanced", "topic": "ar-3-1", "tags": ["interview"], "q": "In what order do 27A remittance batch approvals run when policy requires all?", "options": ["Treasury first", "Accounting first", "Any order", "Supervisory, Centralized Accounting, Treasury"], "answer": 3, "explain": "For online receipts with physical cash.", "source": {"label": "Financials What's New 27A › Remittance Batch Approval Assistant", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html27a/fins27a/27A-fin-wn-f52860.htm"}},
   {"id": "qa-ar-185", "type": "mcq", "level": "basic", "topic": "ar-3-1", "tags": ["interview"], "q": "Do any Receivables opt-in features currently expire?", "options": ["None are listed", "Yes, several", "Only credit features", "All of them"], "answer": 0, "explain": "Checked against Current Opt-In Expirations.", "source": {"label": "Oracle Cloud Applications › Current Opt-In Expirations", "url": "https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html"}},
 ];
 })();
@@ -20556,9 +20659,9 @@ FFA.qa.fa = [
   {"id": "qa-fa-175", "type": "mcq", "level": "intermediate", "topic": "fa-2i-1", "tags": ["interview"], "q": "Which Assets role includes Functional Setups?", "options": ["Asset Accountant", "Asset Accounting Manager", "Neither", "Both"], "answer": 1, "explain": "Managers maintain setup.", "source": {"label": "Security Reference for Financials 26D › Asset Accounting Manager (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Asset_Accounting_Manager_job_roles.html#Asset_Accounting_Manager_job_roles"}},
   {"id": "qa-fa-176", "type": "mcq", "level": "intermediate", "topic": "fa-2i-1", "tags": ["support"], "q": "Where do you grant a user an asset book?", "options": ["Manage Categories", "Manage Asset Book Data Access for Users", "Profile options", "Manage Asset Books"], "answer": 1, "explain": "Then run the LDAP and import processes.", "source": {"label": "Using Assets 26D › Access Requirements for Transferring Assets to Another Book", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/access-requirements-for-transferring-assets-to-another-book.html#u30258142"}},
   {"id": "qa-fa-177", "type": "mcq", "level": "intermediate", "topic": "fa-2i-1", "tags": ["easy-to-miss"], "q": "Can an Asset Accountant add assets in a book they aren't authorized for?", "options": ["Only CIP", "Yes", "Only expensed", "No"], "answer": 3, "explain": "Policies are scoped to authorized books.", "source": {"label": "Security Reference for Financials 26D › Asset Accountant (Job Role)", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/oafrm/Asset_Accountant_job_roles.html#Asset_Accountant_job_roles"}},
-  {"id": "qa-fa-178", "type": "mcq", "level": "intermediate", "topic": "fa-3-1", "tags": ["interview"], "q": "In 26A, where can the asset location default from for drop-ship invoices?", "options": ["The ledger", "The legal entity", "The customer location", "The supplier site"], "answer": 2, "explain": "Via location mapping.", "source": {"label": "Financials What's New 26A › Automated Asset Creation from Payables Invoices", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26a/fins26a/26A-fin-wn-f41827.htm"}},
-  {"id": "qa-fa-179", "type": "mcq", "level": "advanced", "topic": "fa-3-1", "tags": ["interview"], "q": "Which transaction type loads a prior-year tax depreciation adjustment (26D)?", "options": ["It can't be done by import", "TAX", "Any type with a prior-year date", "Leave the type blank"], "answer": 1, "explain": "Via Fixed Asset Mass Adjustments Import.", "source": {"label": "Financials What's New 26D › Depreciation adjustment for tax book", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-f50297.htm"}},
-  {"id": "qa-fa-180", "type": "mcq", "level": "advanced", "topic": "fa-3-1", "tags": ["easy-to-miss"], "q": "Which methods does the 27A partial book transfer offer?", "options": ["Fair value", "Gross and Net book value", "Price index", "Cost only"], "answer": 1, "explain": "Distribution-based only.", "source": {"label": "Financials What's New 27A › Partial transfer of asset from one book to another book", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f53088.htm"}},
+  {"id": "qa-fa-178", "type": "mcq", "level": "intermediate", "topic": "fa-3-1", "tags": ["interview"], "q": "In 26A, where can the asset location default from for drop-ship invoices?", "options": ["The ledger", "The legal entity", "The customer location", "The supplier site"], "answer": 2, "explain": "Via location mapping.", "source": {"label": "Financials What's New 26A › Automated Asset Creation from Payables Invoices", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26a/fins26a/26A-fin-wn-f41827.htm"}},
+  {"id": "qa-fa-179", "type": "mcq", "level": "advanced", "topic": "fa-3-1", "tags": ["interview"], "q": "Which transaction type loads a prior-year tax depreciation adjustment (26D)?", "options": ["It can't be done by import", "TAX", "Any type with a prior-year date", "Leave the type blank"], "answer": 1, "explain": "Via Fixed Asset Mass Adjustments Import.", "source": {"label": "Financials What's New 26D › Depreciation adjustment for tax book", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-f50297.htm"}},
+  {"id": "qa-fa-180", "type": "mcq", "level": "advanced", "topic": "fa-3-1", "tags": ["easy-to-miss"], "q": "Which methods does the 27A partial book transfer offer?", "options": ["Fair value", "Gross and Net book value", "Price index", "Cost only"], "answer": 1, "explain": "Distribution-based only.", "source": {"label": "Financials What's New 27A › Partial transfer of asset from one book to another book", "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html27a/fins27a/27A-fin-wn-f53088.htm"}},
   {"id": "qa-fa-181", "type": "mcq", "level": "intermediate", "topic": "fa-3-1", "tags": ["interview"], "q": "Is any Assets opt-in pending expiry in 26A–27A?", "options": ["Yes, segregation of duties", "Yes, leases", "No; the latest expired in 25B", "Yes, aliases"], "answer": 2, "explain": "The annuity depreciation method expired in 25B.", "source": {"label": "Oracle Cloud Applications › Current Opt-In Expirations", "url": "https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html"}},
 ];
 })();
@@ -22379,15 +22482,15 @@ function flowPage(id, pathStr) {
     <ol class="flow-path">${path.map((s, i) => `<li>${i < path.length - 1 ? `<a href="#flow--${id}--${path.slice(0, i + 1).join('.')}">${esc(f.steps[s].title)}</a>` : `<b>${esc(f.steps[s].title)}</b>`}</li>`).join('')}</ol>
     <div class="flow-grid"><section class="block b-process flow-step"><h2>Step ${path.length}: ${esc(cur.title)}</h2><p><b>What you do:</b> ${rich(cur.did)}</p>
     ${cur.tag === 'derived' ? `<p class="tag-warn">⚠ Unverified — field knowledge: Oracle describes this event but doesn't print its journal. The entry shown is the standard pattern; check it in your instance's subledger journal.</p>` : ''}
-    ${cur.entries.length ? `<table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>${cur.entries.map(([a, d, c]) => `<tr><td>${c && !d ? '&emsp;' : ''}${esc(a)}</td><td>${money(d)}</td><td>${money(c)}</td></tr>`).join('')}</table>` : '<p><i>No accounting entry at this step.</i></p>'}
+    ${f.process ? (cur.event ? `<p><b>Recorded:</b> ${rich(cur.event)}</p>` : '<p><i>Nothing is recorded at this step.</i></p>') : cur.entries.length ? `<table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>${cur.entries.map(([a, d, c]) => `<tr><td>${c && !d ? '&emsp;' : ''}${esc(a)}</td><td>${money(d)}</td><td>${money(c)}</td></tr>`).join('')}</table>` : '<p><i>No accounting entry at this step.</i></p>'}
     <p>${rich(cur.note)}</p>
     ${cur.end ? `<div class="status ok">End of this path. Go back to any step above and try another branch, or <a href="#flow--${id}">start again</a>.</div>` : ''}
     ${(cur.choices || []).length ? `<div class="side-label">${cur.end ? 'Or continue:' : 'What happens next?'}</div><div class="choices">${cur.choices.map(([label, s]) => `<a class="btn" href="${go(s)}">${esc(label)}</a>`).join('')}</div>` : ''}
     ${path.length > 1 ? `<p><a href="#flow--${id}--${path.slice(0, -1).join('.')}">← Undo this step</a></p>` : ''}</section>
-    <section class="block b-accounting flow-ledger"><h2>Account balances so far</h2><table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>
+    ${f.process ? `<section class="block b-accounting flow-ledger"><h2>Recorded so far</h2><ol>${path.map(s => f.steps[s].event ? `<li class="${s === path[path.length - 1] ? 'hit' : ''}">${rich(f.steps[s].event)}</li>` : '').join('')}</ol><small>Oracle's 26D guides name these events but print no journal lines, so this flow shows what each step records, not amounts.</small></section></div>` : `<section class="block b-accounting flow-ledger"><h2>Account balances so far</h2><table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>
     ${order.map(a => `<tr class="${cur.entries.some(e => e[0] === a) ? 'hit' : ''}"><td>${esc(a)}</td><td>${bal[a] > 0 ? money(bal[a]) : ''}</td><td>${bal[a] < 0 ? money(-bal[a]) : ''}</td></tr>`).join('')}
     <tr class="tot"><td>Total</td><td>${money(order.reduce((s, a) => s + Math.max(bal[a], 0), 0))}</td><td>${money(order.reduce((s, a) => s + Math.max(-bal[a], 0), 0))}</td></tr></table>
-    <small>Highlighted rows changed in this step. Zero balances are blank.</small></section></div>`;
+    <small>Highlighted rows changed in this step. Zero balances are blank.</small></section></div>`}`;
   const links = (f.topics || []).map(tid => { const r = m && topicRefs(m).find(r => r.id === tid); return r && F.topics[tid] ? `<a href="#t--${m.id}--${tid}">${esc(r.title)}</a>` : ''; }).filter(Boolean);
   if (links.length) h += `<section class="block b-learn"><h2>Learn the topics</h2>${links.join(' · ')}</section>`;
   h += `<section class="block b-sources"><h2>Sources</h2><ol>${f.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ol></section>`;

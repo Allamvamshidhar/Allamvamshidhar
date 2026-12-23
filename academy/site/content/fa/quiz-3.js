@@ -1,7 +1,7 @@
 // Section quiz for FA 3.
 (function () {
 const Q = (id, topic, level, q, options, answer, explain, src, scenario) => ({ id, type: scenario ? 'scenario' : 'mcq', level, topic, scenario, q, options, answer, explain, source: src });
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const t = 'fa-3-1';
 FFA.quizzes['fa/3'] = [
   Q('q-fa-3-001', t, 'intermediate', 'Which book options enable automated asset creation from Payables invoices (26A)?', ['Allow revaluation and Allow impairment', 'Default status to Post for Payables invoice lines and Second balancing', 'Allow transfer to another book', 'Allow depreciation override'], 1, 'Set in Manage Asset Books.', W('26a', 'f41827', 'Automated Asset Creation from Payables Invoices')),

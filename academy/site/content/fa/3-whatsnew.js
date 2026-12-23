@@ -1,7 +1,7 @@
 // Section 3: What's New 26A–27A for Assets (fa-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   auto: W('26a', 'f41827', 'Automated Asset Creation from Payables Invoices'),
   sec: W('26a', 'f41861', 'Direct Asset Transactions in Secondary Ledger Tax Books with Different Currency'),

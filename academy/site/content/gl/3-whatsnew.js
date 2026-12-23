@@ -1,7 +1,7 @@
 // Section 3: What's New 26A–27A (gl-3-1). Sources: Financials What's New readiness pages.
 (function () {
 const T = (keys, fn) => FFA.topic(SRC, keys, fn);
-const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
+const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html' + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const SRC = {
   la26a: W('26a', 'f44033', 'Ledger Agent for Agentic AI-Powered General Ledger Experience'),
   cash: W('26a', 'f42086', 'Cash Basis Accounting Method for Payables and Receivables Subledgers'),
@@ -20,7 +20,7 @@ const SRC = {
   lapp26d: W('26d', 'f51915', 'Ledger Agentic Application'),
   baap: W('26d', 'f51221', 'Budget Adjustment Assistant with policy and approvals'),
   fed: W('26d', 'f50778', 'Budget-level control budget management using Oracle Visual Builder Add-in for Excel'),
-  optin: { label: "Financials What's New 26D › Optional Uptake of New Features (Opt In)", url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/26D-fin-wn-t78612.htm' },
+  optin: { label: "Financials What's New 26D › Optional Uptake of New Features (Opt In)", url: 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html26d/fins26d/26D-fin-wn-t78612.htm' },
   exp: { label: 'Oracle Cloud Applications › Current Opt-In Expirations', url: 'https://docs.oracle.com/en/cloud/saas/readiness/common/opt-in-features/optincurrent.html' },
 };
 

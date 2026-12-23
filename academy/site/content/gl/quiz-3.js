@@ -1,6 +1,6 @@
 // Section quiz for 3 What's New.
 (function () {
-const R = 'https://docs.oracle.com/en/cloud/saas/readiness/erp/';
+const R = 'https://docs.oracle.com/en/cloud/saas/readiness/erp-all.html';
 const W = (rel, id, t) => ({ label: "Financials What's New " + rel.toUpperCase() + ' › ' + t, url: R + rel + '/fins' + rel + '/' + rel.toUpperCase() + '-fin-wn-' + id + '.htm' });
 const Q = (id, level, q, options, answer, explain, source) => ({ id, type: 'mcq', level, topic: 'gl-3-1', q, options, answer, explain, source });
 FFA.quizzes['gl/3'] = [
