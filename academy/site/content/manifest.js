@@ -195,4 +195,5 @@ window.FFA_MANIFEST = [
   'content/flows/cm.js',
   'content/flows/fa.js',
   'content/flows/gl.js',
+  'content/flows/xs.js',
 ];

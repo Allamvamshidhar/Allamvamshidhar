@@ -178,6 +178,8 @@ function topicPage(m, id) {
   });
   const ins = INS().filter(x => (x.topics || []).includes(id));
   if (ins.length) h += `<section class="block b-errors"><h2>Details people miss</h2><ul>${ins.map(x => `<li><a href="#insight--${x.id}">${esc(x.title)}</a>${x.modules.length > 1 ? ` <small>(${esc(insMods(x))})</small>` : ''}</li>`).join('')}</ul></section>`;
+  const fl = (F.flows || []).filter(f => (f.topics || []).includes(id));
+  if (fl.length) h += `<section class="block b-accounting"><h2>Try it in the Flow lab</h2><ul>${fl.map(f => `<li><a href="#flow--${f.id}">${esc(f.title)}</a></li>`).join('')}</ul></section>`;
   const avail = written(m), i = avail.findIndex(r => r.id === id), prev = avail[i - 1], next = avail[i + 1];
   h += `<div class="bar"><button class="btn ${P.done[id] ? '' : 'primary'}" id="doneBtn">${P.done[id] ? '✓ Completed (undo)' : 'Mark as complete'}</button>${window.self === window.top ? '<button class="btn" onclick="print()">Print</button>' : ''}`;
   if (F.quizzes[quizKey(m, ref.section)]) h += `<a class="btn" href="#quiz--${m.id}--${ref.section.id}">Section quiz</a>`;
