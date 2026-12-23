@@ -17754,4 +17754,80 @@ add({
 }));
 })();
 
+;
+// content/flows/ar.js
+// Flow lab: Receivables, invoice to cash with every branch Oracle documents an entry for.
+// Entries follow 26D "Receivables Accrual Accounting Entries"; amounts are an illustrative Vision India example (INR).
+// Each step: title, what you do, entries [[account, debit, credit]], notes, choices [[label, next step]].
+(function () {
+const S = FFA.S, O = t => S('faofc', t), I = t => S('fairp', t);
+const SRC = { acc: O('Receivables Accrual Accounting Entries') };
+(FFA.flows = FFA.flows || []).push(Object.assign(FFA.topic(SRC, ['acc'], c => ({
+  id: 'ar-invoice-to-cash', module: 'ar', title: 'Receivables: invoice to cash, with credit memos, debit memos, adjustments and remittance',
+  intro: `Vision India Pvt Ltd bills a customer ₹11,800 (₹10,000 revenue + ₹1,800 tax). Pick what happens next at each step and watch the accounts move. Receivables is shown as one account; Oracle tracks it per transaction ${c('acc')}.`,
+  topics: ['ar-1c-1', 'ar-1e-2', 'ar-1e-1', 'ar-1f-1', 'ar-1f-2', 'ar-1h-2'],
+  start: 'inv',
+  steps: {
+    inv: { title: 'Complete the invoice', did: 'Create and complete a standard invoice: ₹10,000 line + ₹1,800 tax.',
+      entries: [['Receivables', 11800, 0], ['Revenue', 0, 10000], ['Tax', 0, 1800]],
+      note: `A standard invoice debits Receivables and credits Revenue, Tax and Freight ${c('acc')}. The accounts come from AutoAccounting.`,
+      choices: [['Customer pays in full (cash receipt, no remittance)', 'rcpt'], ['Customer disputes ₹1,180: issue a credit memo', 'cm'], ['We under-billed late charges: issue a ₹500 debit memo', 'dm'],
+        ['Customer pays by cheque that must be remitted to the bank', 'conf'], ['Customer pays ₹11,700; write off ₹100', 'adjneg'], ['Customer takes a ₹236 early-payment discount', 'disc']] },
+    rcpt: { title: 'Enter the receipt', did: 'Create a ₹11,800 receipt (receipt method with No Remittance, clearance Directly).',
+      entries: [['Cash', 11800, 0], ['Unapplied Cash', 0, 11800]],
+      note: `Until it's applied, the money sits in Unapplied Cash. Cash, Unapplied, Unidentified, On-Account and discount accounts default from the remittance bank of the receipt class ${c('acc')}.`,
+      choices: [['Apply it to the invoice', 'apply'], ['Keep it on account (no invoice yet)', 'onacct']] },
+    apply: { title: 'Apply the receipt to the invoice', did: 'Apply ₹11,800 to the invoice.',
+      entries: [['Unapplied Cash', 11800, 0], ['Receivables', 0, 11800]],
+      note: `Fully applying a receipt moves the amount out of Unapplied Cash and closes the receivable ${c('acc')}.`, end: true },
+    onacct: { title: 'Put the receipt on account', did: 'Apply the receipt to On-Account instead of an invoice.',
+      entries: [['Unapplied Cash', 11800, 0], ['On-Account', 0, 11800]],
+      note: `An on-account receipt debits Cash, then moves the amount from Unapplied to On-Account ${c('acc')}. The invoice stays open until you apply the money to it.`, end: true },
+    cm: { title: 'Credit ₹1,180 against the invoice', did: 'Create a credit memo for ₹1,000 + ₹180 tax against the invoice.',
+      entries: [['Revenue', 1000, 0], ['Tax', 180, 0], ['Receivables', 0, 1180]],
+      note: `Crediting an invoice debits Revenue, Tax and Freight and credits the credit memo's receivable, which is then offset against the invoice's receivable ${c('acc')}. If the profile option <b>Invoice Accounting Used for Credit Memos</b> is Yes, the credit memo uses the invoice's accounts; if No, AutoAccounting decides ${c('acc')}.`,
+      choices: [['Customer pays the remaining ₹10,620', 'rcptcm'], ['Oops, wrong invoice: unapply the credit memo', 'cmun']] },
+    cmun: { title: 'Unapply the credit memo', did: 'Unapply the credit memo from the invoice.',
+      entries: [['Receivables', 1180, 0], ['Receivables (On-Account Credit)', 0, 1180]],
+      note: `Unapplying reverses the credit memo's application and turns it into an on-account credit ${c('acc')}. With the profile option set to No, you must enter a Receivable account when you unapply ${c('acc')}.`,
+      choices: [['Apply the on-account credit to the right invoice later', 'cmre']] },
+    cmre: { title: 'Apply the on-account credit to an invoice', did: 'Apply the ₹1,180 on-account credit to the correct invoice.',
+      entries: [['Receivables (On-Account Credit)', 1180, 0], ['Receivables', 0, 1180]],
+      note: `Applying an on-account credit debits its own receivable and credits the invoice's ${c('acc')}.`, end: true },
+    rcptcm: { title: 'Receive and apply ₹10,620', did: 'Create the receipt and apply it to the invoice balance.',
+      entries: [['Cash', 10620, 0], ['Receivables', 0, 10620]],
+      note: `Receipt and application together: Cash up, Receivables down (the Unapplied Cash legs net to zero) ${c('acc')}.`, end: true },
+    dm: { title: 'Complete a ₹500 debit memo', did: 'Create a debit memo for late charges.',
+      entries: [['Receivables', 500, 0], ['Late Charges', 0, 500]],
+      note: `A debit memo debits Receivables; for late charges the credit goes to Late Charges (line amounts go to Revenue, tax to Tax) ${c('acc')}.`,
+      choices: [['Customer pays invoice + debit memo (₹12,300)', 'rcptdm']] },
+    rcptdm: { title: 'Receive and apply ₹12,300', did: 'Apply one receipt to both the invoice and the debit memo.',
+      entries: [['Cash', 12300, 0], ['Receivables', 0, 12300]], note: `Cash up, both receivables closed ${c('acc')}.`, end: true },
+    adjneg: { title: 'Receive ₹11,700 and write off ₹100', did: 'Apply the receipt and create a ₹100 negative adjustment on the invoice.',
+      entries: [['Cash', 11700, 0], ['Receivables', 0, 11700], ['Write-Off', 100, 0], ['Receivables', 0, 100]],
+      note: `A negative adjustment debits the Write-Off account and credits the invoice's receivable. The Write-Off account comes from the <b>receivables activity</b> you pick ${c('acc')}.`, end: true },
+    disc: { title: 'Receive ₹11,564 with a ₹236 discount', did: 'Apply the receipt; the discount closes the rest.',
+      entries: [['Cash', 11564, 0], ['Receivables', 0, 11564], ['Earned Discount', 236, 0], ['Receivables', 0, 236]],
+      note: `A receipt with a discount credits Receivables for the cash and debits Earned or Unearned Discount for the rest ${c('acc')}.`, end: true },
+    conf: { title: 'Enter the cheque receipt (confirmation)', did: 'Create a ₹11,800 receipt whose receipt method requires remittance, and apply it.',
+      entries: [['Confirmation', 11800, 0], ['Receivables', 0, 11800]],
+      note: `When a receipt must be remitted, Receivables debits Confirmation instead of Cash ${c('acc')}.`,
+      choices: [['Remit it to the bank: Standard', 'remstd'], ['Remit it to the bank: Factoring', 'remfac']] },
+    remstd: { title: 'Standard remittance', did: 'Create a standard remittance batch for the cheque.',
+      entries: [['Remittance', 11800, 0], ['Confirmation', 0, 11800]], note: `Standard remittance moves the amount from Confirmation to Remittance ${c('acc')}.`,
+      choices: [['The bank clears it, charging ₹50', 'clr']] },
+    clr: { title: 'Clear the receipt', did: 'The bank confirms the cheque and the receipt is cleared.',
+      entries: [['Cash', 11750, 0], ['Bank Charges', 50, 0], ['Remittance', 0, 11800]], note: `Clearing debits Cash and Bank Charges and credits Remittance ${c('acc')}.`, end: true },
+    remfac: { title: 'Factoring remittance', did: 'Remit the receipt to the bank using factoring.',
+      entries: [['Factor', 11800, 0], ['Confirmation', 0, 11800]], note: `Factoring moves the amount from Confirmation to Factor ${c('acc')}.`,
+      choices: [['The bank pays early, charging ₹50', 'facclr']] },
+    facclr: { title: 'Clear the factored receipt', did: 'The bank advances the money before the maturity date.',
+      entries: [['Cash', 11750, 0], ['Bank Charges', 50, 0], ['Short-Term Debt', 0, 11800]],
+      note: `Until the customer pays at maturity you're liable for the amount, so clearing creates Short-Term Debt ${c('acc')}.`, choices: [['Maturity date passes', 'facmat']] },
+    facmat: { title: 'Maturity date', did: 'The customer pays the bank at maturity; Receivables reverses the liability.',
+      entries: [['Short-Term Debt', 11800, 0], ['Factor', 0, 11800]], note: `On the maturity date the short-term liability is reversed against Factor ${c('acc')}.`, end: true },
+  },
+})), {}));
+})();
+
 ;FFA.qaCount={"gl":209,"ap":191,"cm":169,"ar":185,"fa":181,"sla":151,"tx":153,"bc":152,"ex":156,"co":159,"rm":167,"la":165};

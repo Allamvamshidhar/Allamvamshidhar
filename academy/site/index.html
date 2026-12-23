@@ -168,6 +168,11 @@ mark { background: var(--warn-soft); color: inherit; }
 table.guides{width:100%;border-collapse:collapse;font-size:14px}table.guides td,table.guides th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
 ol.steps li{margin:6px 0}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);vertical-align:middle;margin-left:4px}.ins-list li{margin:4px 0}
+.flow-path{display:flex;flex-wrap:wrap;gap:4px 0;padding:0;list-style:none;font-size:14px}.flow-path li:not(:last-child)::after{content:"→";margin:0 8px;color:var(--muted)}
+.flow-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;align-items:start}@media (max-width:900px){.flow-grid{grid-template-columns:1fr}}
+.flow-ledger{position:sticky;top:8px}.choices{display:flex;flex-direction:column;gap:8px;margin:8px 0}.choices .btn{text-align:left}
+table.je{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}table.je th,table.je td{border-bottom:1px solid var(--line);padding:6px;text-align:left}table.je td:nth-child(n+2),table.je th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
+table.je tr.hit td{background:rgba(255,200,0,.18)}table.je tr.tot td{font-weight:600;border-top:2px solid var(--line)}
 </style>
 </head>
 <body>
@@ -185,7 +190,7 @@ ol.steps li{margin:6px 0}
 </div>
 <script>
 // Registry that every content file pushes into. See CONTENT_GUIDE.md.
-window.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [] };
+window.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [], flows: [] };
 try { const t = localStorage.getItem('ffa-theme'); if (t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark'; } catch (e) {}
 </script>
 <script src="app.js"></script>

@@ -161,6 +161,11 @@ mark { background: var(--warn-soft); color: inherit; }
 table.guides{width:100%;border-collapse:collapse;font-size:14px}table.guides td,table.guides th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
 ol.steps li{margin:6px 0}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);vertical-align:middle;margin-left:4px}.ins-list li{margin:4px 0}
+.flow-path{display:flex;flex-wrap:wrap;gap:4px 0;padding:0;list-style:none;font-size:14px}.flow-path li:not(:last-child)::after{content:"→";margin:0 8px;color:var(--muted)}
+.flow-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;align-items:start}@media (max-width:900px){.flow-grid{grid-template-columns:1fr}}
+.flow-ledger{position:sticky;top:8px}.choices{display:flex;flex-direction:column;gap:8px;margin:8px 0}.choices .btn{text-align:left}
+table.je{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}table.je th,table.je td{border-bottom:1px solid var(--line);padding:6px;text-align:left}table.je td:nth-child(n+2),table.je th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
+table.je tr.hit td{background:rgba(255,200,0,.18)}table.je tr.tot td{font-weight:600;border-top:2px solid var(--line)}
 </style>
 </head>
 <body>
@@ -178,7 +183,7 @@ ol.steps li{margin:6px 0}
 </div>
 <script>
 // Registry that every content file pushes into. See CONTENT_GUIDE.md.
-window.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [] };
+window.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [], flows: [] };
 try { const t = localStorage.getItem('ffa-theme'); if (t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark'; } catch (e) {}
 </script>
 <script>
@@ -17938,6 +17943,82 @@ add({
 }));
 })();
 
+;
+// content/flows/ar.js
+// Flow lab: Receivables, invoice to cash with every branch Oracle documents an entry for.
+// Entries follow 26D "Receivables Accrual Accounting Entries"; amounts are an illustrative Vision India example (INR).
+// Each step: title, what you do, entries [[account, debit, credit]], notes, choices [[label, next step]].
+(function () {
+const S = FFA.S, O = t => S('faofc', t), I = t => S('fairp', t);
+const SRC = { acc: O('Receivables Accrual Accounting Entries') };
+(FFA.flows = FFA.flows || []).push(Object.assign(FFA.topic(SRC, ['acc'], c => ({
+  id: 'ar-invoice-to-cash', module: 'ar', title: 'Receivables: invoice to cash, with credit memos, debit memos, adjustments and remittance',
+  intro: `Vision India Pvt Ltd bills a customer ₹11,800 (₹10,000 revenue + ₹1,800 tax). Pick what happens next at each step and watch the accounts move. Receivables is shown as one account; Oracle tracks it per transaction ${c('acc')}.`,
+  topics: ['ar-1c-1', 'ar-1e-2', 'ar-1e-1', 'ar-1f-1', 'ar-1f-2', 'ar-1h-2'],
+  start: 'inv',
+  steps: {
+    inv: { title: 'Complete the invoice', did: 'Create and complete a standard invoice: ₹10,000 line + ₹1,800 tax.',
+      entries: [['Receivables', 11800, 0], ['Revenue', 0, 10000], ['Tax', 0, 1800]],
+      note: `A standard invoice debits Receivables and credits Revenue, Tax and Freight ${c('acc')}. The accounts come from AutoAccounting.`,
+      choices: [['Customer pays in full (cash receipt, no remittance)', 'rcpt'], ['Customer disputes ₹1,180: issue a credit memo', 'cm'], ['We under-billed late charges: issue a ₹500 debit memo', 'dm'],
+        ['Customer pays by cheque that must be remitted to the bank', 'conf'], ['Customer pays ₹11,700; write off ₹100', 'adjneg'], ['Customer takes a ₹236 early-payment discount', 'disc']] },
+    rcpt: { title: 'Enter the receipt', did: 'Create a ₹11,800 receipt (receipt method with No Remittance, clearance Directly).',
+      entries: [['Cash', 11800, 0], ['Unapplied Cash', 0, 11800]],
+      note: `Until it's applied, the money sits in Unapplied Cash. Cash, Unapplied, Unidentified, On-Account and discount accounts default from the remittance bank of the receipt class ${c('acc')}.`,
+      choices: [['Apply it to the invoice', 'apply'], ['Keep it on account (no invoice yet)', 'onacct']] },
+    apply: { title: 'Apply the receipt to the invoice', did: 'Apply ₹11,800 to the invoice.',
+      entries: [['Unapplied Cash', 11800, 0], ['Receivables', 0, 11800]],
+      note: `Fully applying a receipt moves the amount out of Unapplied Cash and closes the receivable ${c('acc')}.`, end: true },
+    onacct: { title: 'Put the receipt on account', did: 'Apply the receipt to On-Account instead of an invoice.',
+      entries: [['Unapplied Cash', 11800, 0], ['On-Account', 0, 11800]],
+      note: `An on-account receipt debits Cash, then moves the amount from Unapplied to On-Account ${c('acc')}. The invoice stays open until you apply the money to it.`, end: true },
+    cm: { title: 'Credit ₹1,180 against the invoice', did: 'Create a credit memo for ₹1,000 + ₹180 tax against the invoice.',
+      entries: [['Revenue', 1000, 0], ['Tax', 180, 0], ['Receivables', 0, 1180]],
+      note: `Crediting an invoice debits Revenue, Tax and Freight and credits the credit memo's receivable, which is then offset against the invoice's receivable ${c('acc')}. If the profile option <b>Invoice Accounting Used for Credit Memos</b> is Yes, the credit memo uses the invoice's accounts; if No, AutoAccounting decides ${c('acc')}.`,
+      choices: [['Customer pays the remaining ₹10,620', 'rcptcm'], ['Oops, wrong invoice: unapply the credit memo', 'cmun']] },
+    cmun: { title: 'Unapply the credit memo', did: 'Unapply the credit memo from the invoice.',
+      entries: [['Receivables', 1180, 0], ['Receivables (On-Account Credit)', 0, 1180]],
+      note: `Unapplying reverses the credit memo's application and turns it into an on-account credit ${c('acc')}. With the profile option set to No, you must enter a Receivable account when you unapply ${c('acc')}.`,
+      choices: [['Apply the on-account credit to the right invoice later', 'cmre']] },
+    cmre: { title: 'Apply the on-account credit to an invoice', did: 'Apply the ₹1,180 on-account credit to the correct invoice.',
+      entries: [['Receivables (On-Account Credit)', 1180, 0], ['Receivables', 0, 1180]],
+      note: `Applying an on-account credit debits its own receivable and credits the invoice's ${c('acc')}.`, end: true },
+    rcptcm: { title: 'Receive and apply ₹10,620', did: 'Create the receipt and apply it to the invoice balance.',
+      entries: [['Cash', 10620, 0], ['Receivables', 0, 10620]],
+      note: `Receipt and application together: Cash up, Receivables down (the Unapplied Cash legs net to zero) ${c('acc')}.`, end: true },
+    dm: { title: 'Complete a ₹500 debit memo', did: 'Create a debit memo for late charges.',
+      entries: [['Receivables', 500, 0], ['Late Charges', 0, 500]],
+      note: `A debit memo debits Receivables; for late charges the credit goes to Late Charges (line amounts go to Revenue, tax to Tax) ${c('acc')}.`,
+      choices: [['Customer pays invoice + debit memo (₹12,300)', 'rcptdm']] },
+    rcptdm: { title: 'Receive and apply ₹12,300', did: 'Apply one receipt to both the invoice and the debit memo.',
+      entries: [['Cash', 12300, 0], ['Receivables', 0, 12300]], note: `Cash up, both receivables closed ${c('acc')}.`, end: true },
+    adjneg: { title: 'Receive ₹11,700 and write off ₹100', did: 'Apply the receipt and create a ₹100 negative adjustment on the invoice.',
+      entries: [['Cash', 11700, 0], ['Receivables', 0, 11700], ['Write-Off', 100, 0], ['Receivables', 0, 100]],
+      note: `A negative adjustment debits the Write-Off account and credits the invoice's receivable. The Write-Off account comes from the <b>receivables activity</b> you pick ${c('acc')}.`, end: true },
+    disc: { title: 'Receive ₹11,564 with a ₹236 discount', did: 'Apply the receipt; the discount closes the rest.',
+      entries: [['Cash', 11564, 0], ['Receivables', 0, 11564], ['Earned Discount', 236, 0], ['Receivables', 0, 236]],
+      note: `A receipt with a discount credits Receivables for the cash and debits Earned or Unearned Discount for the rest ${c('acc')}.`, end: true },
+    conf: { title: 'Enter the cheque receipt (confirmation)', did: 'Create a ₹11,800 receipt whose receipt method requires remittance, and apply it.',
+      entries: [['Confirmation', 11800, 0], ['Receivables', 0, 11800]],
+      note: `When a receipt must be remitted, Receivables debits Confirmation instead of Cash ${c('acc')}.`,
+      choices: [['Remit it to the bank: Standard', 'remstd'], ['Remit it to the bank: Factoring', 'remfac']] },
+    remstd: { title: 'Standard remittance', did: 'Create a standard remittance batch for the cheque.',
+      entries: [['Remittance', 11800, 0], ['Confirmation', 0, 11800]], note: `Standard remittance moves the amount from Confirmation to Remittance ${c('acc')}.`,
+      choices: [['The bank clears it, charging ₹50', 'clr']] },
+    clr: { title: 'Clear the receipt', did: 'The bank confirms the cheque and the receipt is cleared.',
+      entries: [['Cash', 11750, 0], ['Bank Charges', 50, 0], ['Remittance', 0, 11800]], note: `Clearing debits Cash and Bank Charges and credits Remittance ${c('acc')}.`, end: true },
+    remfac: { title: 'Factoring remittance', did: 'Remit the receipt to the bank using factoring.',
+      entries: [['Factor', 11800, 0], ['Confirmation', 0, 11800]], note: `Factoring moves the amount from Confirmation to Factor ${c('acc')}.`,
+      choices: [['The bank pays early, charging ₹50', 'facclr']] },
+    facclr: { title: 'Clear the factored receipt', did: 'The bank advances the money before the maturity date.',
+      entries: [['Cash', 11750, 0], ['Bank Charges', 50, 0], ['Short-Term Debt', 0, 11800]],
+      note: `Until the customer pays at maturity you're liable for the amount, so clearing creates Short-Term Debt ${c('acc')}.`, choices: [['Maturity date passes', 'facmat']] },
+    facmat: { title: 'Maturity date', did: 'The customer pays the bank at maturity; Receivables reverses the liability.',
+      entries: [['Short-Term Debt', 11800, 0], ['Factor', 0, 11800]], note: `On the maturity date the short-term liability is reversed against Factor ${c('acc')}.`, end: true },
+  },
+})), {}));
+})();
+
 ;FFA.qaCount={"gl":209,"ap":191,"cm":169,"ar":185,"fa":181,"sla":151,"tx":153,"bc":152,"ex":156,"co":159,"rm":167,"la":165};
 
 </script>
@@ -20187,7 +20268,7 @@ const tagChip = t => t === 'community' ? '<span class="chip tag">⚠ Community-s
 // ---------- sidebar ----------
 function renderSide(route) {
   const cur = route.join('/');
-  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
+  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#flows" class="${/^flows?$/.test(route[0]) ? 'on' : ''}">Flow lab</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
   mods().forEach(m => {
     const st = modStats(m), open = route[1] === m.id ? ' open' : '';
     h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#m--${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
@@ -20248,7 +20329,7 @@ function modulePage(m) {
     if (!secs.length && pid !== 'qa') return;
     h += `<h2 style="margin-top:24px">${label}</h2>`;
     if (pid === 'qa') {
-      h += '<div class="bar">' + (F.qaCount[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + '</div>';
+      h += '<div class="bar">' + (F.qaCount[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + FLOWS().filter(f => f.module === m.id).map(f => `<a class="btn primary" href="#flow--${f.id}">Flow lab: ${esc(f.title.split(':')[0])}</a>`).join('') + '</div>';
     }
     secs.forEach(sec => {
       h += `<h3>${esc(sec.id)}. ${esc(sec.title)}</h3><ul>`;
@@ -20730,6 +20811,40 @@ async function notifPanel() {
   if (test) test.onclick = () => { const t = todayIns(); if (t) reg.showNotification('Fusion insight of the day', { body: t.title, icon: 'icons/icon-192.png', data: '#insight--' + t.id, tag: 'ffa-daily' }); };
 }
 
+// ---------- Flow lab: pick what happens next; each step's journal entry posts to a running T-account ledger ----------
+const FLOWS = () => F.flows || [];
+const money = n => n ? n.toLocaleString('en-IN') : '';
+function flowsPage() {
+  const by = {}; FLOWS().forEach(f => (by[f.module] = by[f.module] || []).push(f));
+  let h = `<h1>Flow lab</h1><p class="lede">Walk a business flow step by step. At each step pick what happens next, see the journal entry Oracle creates, and watch the account balances change. Every entry is cited.</p>`;
+  mods().filter(m => by[m.id]).forEach(m => { h += `<h2>${esc(m.title)}</h2><ul>${by[m.id].map(f => `<li><a href="#flow--${f.id}">${esc(f.title)}</a></li>`).join('')}</ul>`; });
+  return h;
+}
+function flowPage(id, pathStr) {
+  const f = FLOWS().find(x => x.id === id); if (!f) return notFound();
+  const path = (pathStr ? pathStr.split('.') : [f.start]).filter(s => f.steps[s]);
+  if (!path.length) path.push(f.start);
+  const bal = {}, order = [];
+  path.forEach(s => f.steps[s].entries.forEach(([a, d, c]) => { if (!(a in bal)) { bal[a] = 0; order.push(a); } bal[a] += d - c; }));
+  const cur = f.steps[path[path.length - 1]], go = s => `#flow--${id}--${path.concat(s).join('.')}`, m = mod(f.module);
+  let h = `<div class="crumb"><a href="#flows">Flow lab</a> › ${esc(m ? m.title : f.module)}</div><h1>${esc(f.title)}</h1><p class="lede">${rich(f.intro)}</p>
+    <ol class="flow-path">${path.map((s, i) => `<li>${i < path.length - 1 ? `<a href="#flow--${id}--${path.slice(0, i + 1).join('.')}">${esc(f.steps[s].title)}</a>` : `<b>${esc(f.steps[s].title)}</b>`}</li>`).join('')}</ol>
+    <div class="flow-grid"><section class="block b-process flow-step"><h2>Step ${path.length}: ${esc(cur.title)}</h2><p><b>What you do:</b> ${rich(cur.did)}</p>
+    <table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>${cur.entries.map(([a, d, c]) => `<tr><td>${c && !d ? '&emsp;' : ''}${esc(a)}</td><td>${money(d)}</td><td>${money(c)}</td></tr>`).join('')}</table>
+    <p>${rich(cur.note)}</p>
+    ${cur.end ? `<div class="status ok">End of this path. Go back to any step above and try another branch, or <a href="#flow--${id}">start again</a>.</div>`
+      : `<div class="side-label">What happens next?</div><div class="choices">${cur.choices.map(([label, s]) => `<a class="btn" href="${go(s)}">${esc(label)}</a>`).join('')}</div>`}
+    ${path.length > 1 ? `<p><a href="#flow--${id}--${path.slice(0, -1).join('.')}">← Undo this step</a></p>` : ''}</section>
+    <section class="block b-accounting flow-ledger"><h2>Account balances so far</h2><table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>
+    ${order.map(a => `<tr class="${cur.entries.some(e => e[0] === a) ? 'hit' : ''}"><td>${esc(a)}</td><td>${bal[a] > 0 ? money(bal[a]) : ''}</td><td>${bal[a] < 0 ? money(-bal[a]) : ''}</td></tr>`).join('')}
+    <tr class="tot"><td>Total</td><td>${money(order.reduce((s, a) => s + Math.max(bal[a], 0), 0))}</td><td>${money(order.reduce((s, a) => s + Math.max(-bal[a], 0), 0))}</td></tr></table>
+    <small>Highlighted rows changed in this step. Zero balances are blank.</small></section></div>`;
+  const links = (f.topics || []).map(tid => { const r = m && topicRefs(m).find(r => r.id === tid); return r && F.topics[tid] ? `<a href="#t--${m.id}--${tid}">${esc(r.title)}</a>` : ''; }).filter(Boolean);
+  if (links.length) h += `<section class="block b-learn"><h2>Learn the topics</h2>${links.join(' · ')}</section>`;
+  h += `<section class="block b-sources"><h2>Sources</h2><ol>${f.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ol></section>`;
+  return h;
+}
+
 // ---------- router ----------
 // Hashes use only letters, digits and '--' separators (#t--gl--gl-1b-1) so claude.ai keeps them in the address bar.
 const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boolean);
@@ -20762,6 +20877,8 @@ function render() {
     case 'revise': out = revisePage(); break;
     case 'guides': out = guidesPage(); break;
     case 'insights': out = insightsPage(); break;
+    case 'flows': out = flowsPage(); break;
+    case 'flow': out = flowPage(r[1], r[2]); break;
     case 'insight': out = insightPage(r[1]); break;
     case 'guide': out = readerPage(r[1], r[2]); break;
     default: out = notFound();

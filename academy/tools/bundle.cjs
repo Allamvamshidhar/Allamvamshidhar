@@ -9,7 +9,7 @@ const content = path.join(__dirname, '../site/content');
 const read = f => fs.readFileSync(path.join(content, '..', f), 'utf8');
 
 function build() {
-  const ctx = { window: {}, console }; ctx.window.FFA = ctx.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [] };
+  const ctx = { window: {}, console }; ctx.window.FFA = ctx.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [], flows: [] };
   vm.createContext(ctx);
   vm.runInContext(read('content/manifest.js'), ctx);
   const files = ctx.window.FFA_MANIFEST, used = {};

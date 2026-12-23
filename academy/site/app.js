@@ -81,7 +81,7 @@ const tagChip = t => t === 'community' ? '<span class="chip tag">⚠ Community-s
 // ---------- sidebar ----------
 function renderSide(route) {
   const cur = route.join('/');
-  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
+  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#flows" class="${/^flows?$/.test(route[0]) ? 'on' : ''}">Flow lab</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
   mods().forEach(m => {
     const st = modStats(m), open = route[1] === m.id ? ' open' : '';
     h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#m--${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
@@ -142,7 +142,7 @@ function modulePage(m) {
     if (!secs.length && pid !== 'qa') return;
     h += `<h2 style="margin-top:24px">${label}</h2>`;
     if (pid === 'qa') {
-      h += '<div class="bar">' + (F.qaCount[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + '</div>';
+      h += '<div class="bar">' + (F.qaCount[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + FLOWS().filter(f => f.module === m.id).map(f => `<a class="btn primary" href="#flow--${f.id}">Flow lab: ${esc(f.title.split(':')[0])}</a>`).join('') + '</div>';
     }
     secs.forEach(sec => {
       h += `<h3>${esc(sec.id)}. ${esc(sec.title)}</h3><ul>`;
@@ -624,6 +624,40 @@ async function notifPanel() {
   if (test) test.onclick = () => { const t = todayIns(); if (t) reg.showNotification('Fusion insight of the day', { body: t.title, icon: 'icons/icon-192.png', data: '#insight--' + t.id, tag: 'ffa-daily' }); };
 }
 
+// ---------- Flow lab: pick what happens next; each step's journal entry posts to a running T-account ledger ----------
+const FLOWS = () => F.flows || [];
+const money = n => n ? n.toLocaleString('en-IN') : '';
+function flowsPage() {
+  const by = {}; FLOWS().forEach(f => (by[f.module] = by[f.module] || []).push(f));
+  let h = `<h1>Flow lab</h1><p class="lede">Walk a business flow step by step. At each step pick what happens next, see the journal entry Oracle creates, and watch the account balances change. Every entry is cited.</p>`;
+  mods().filter(m => by[m.id]).forEach(m => { h += `<h2>${esc(m.title)}</h2><ul>${by[m.id].map(f => `<li><a href="#flow--${f.id}">${esc(f.title)}</a></li>`).join('')}</ul>`; });
+  return h;
+}
+function flowPage(id, pathStr) {
+  const f = FLOWS().find(x => x.id === id); if (!f) return notFound();
+  const path = (pathStr ? pathStr.split('.') : [f.start]).filter(s => f.steps[s]);
+  if (!path.length) path.push(f.start);
+  const bal = {}, order = [];
+  path.forEach(s => f.steps[s].entries.forEach(([a, d, c]) => { if (!(a in bal)) { bal[a] = 0; order.push(a); } bal[a] += d - c; }));
+  const cur = f.steps[path[path.length - 1]], go = s => `#flow--${id}--${path.concat(s).join('.')}`, m = mod(f.module);
+  let h = `<div class="crumb"><a href="#flows">Flow lab</a> › ${esc(m ? m.title : f.module)}</div><h1>${esc(f.title)}</h1><p class="lede">${rich(f.intro)}</p>
+    <ol class="flow-path">${path.map((s, i) => `<li>${i < path.length - 1 ? `<a href="#flow--${id}--${path.slice(0, i + 1).join('.')}">${esc(f.steps[s].title)}</a>` : `<b>${esc(f.steps[s].title)}</b>`}</li>`).join('')}</ol>
+    <div class="flow-grid"><section class="block b-process flow-step"><h2>Step ${path.length}: ${esc(cur.title)}</h2><p><b>What you do:</b> ${rich(cur.did)}</p>
+    <table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>${cur.entries.map(([a, d, c]) => `<tr><td>${c && !d ? '&emsp;' : ''}${esc(a)}</td><td>${money(d)}</td><td>${money(c)}</td></tr>`).join('')}</table>
+    <p>${rich(cur.note)}</p>
+    ${cur.end ? `<div class="status ok">End of this path. Go back to any step above and try another branch, or <a href="#flow--${id}">start again</a>.</div>`
+      : `<div class="side-label">What happens next?</div><div class="choices">${cur.choices.map(([label, s]) => `<a class="btn" href="${go(s)}">${esc(label)}</a>`).join('')}</div>`}
+    ${path.length > 1 ? `<p><a href="#flow--${id}--${path.slice(0, -1).join('.')}">← Undo this step</a></p>` : ''}</section>
+    <section class="block b-accounting flow-ledger"><h2>Account balances so far</h2><table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>
+    ${order.map(a => `<tr class="${cur.entries.some(e => e[0] === a) ? 'hit' : ''}"><td>${esc(a)}</td><td>${bal[a] > 0 ? money(bal[a]) : ''}</td><td>${bal[a] < 0 ? money(-bal[a]) : ''}</td></tr>`).join('')}
+    <tr class="tot"><td>Total</td><td>${money(order.reduce((s, a) => s + Math.max(bal[a], 0), 0))}</td><td>${money(order.reduce((s, a) => s + Math.max(-bal[a], 0), 0))}</td></tr></table>
+    <small>Highlighted rows changed in this step. Zero balances are blank.</small></section></div>`;
+  const links = (f.topics || []).map(tid => { const r = m && topicRefs(m).find(r => r.id === tid); return r && F.topics[tid] ? `<a href="#t--${m.id}--${tid}">${esc(r.title)}</a>` : ''; }).filter(Boolean);
+  if (links.length) h += `<section class="block b-learn"><h2>Learn the topics</h2>${links.join(' · ')}</section>`;
+  h += `<section class="block b-sources"><h2>Sources</h2><ol>${f.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ol></section>`;
+  return h;
+}
+
 // ---------- router ----------
 // Hashes use only letters, digits and '--' separators (#t--gl--gl-1b-1) so claude.ai keeps them in the address bar.
 const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boolean);
@@ -656,6 +690,8 @@ function render() {
     case 'revise': out = revisePage(); break;
     case 'guides': out = guidesPage(); break;
     case 'insights': out = insightsPage(); break;
+    case 'flows': out = flowsPage(); break;
+    case 'flow': out = flowPage(r[1], r[2]); break;
     case 'insight': out = insightPage(r[1]); break;
     case 'guide': out = readerPage(r[1], r[2]); break;
     default: out = notFound();

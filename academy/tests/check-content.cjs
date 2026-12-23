@@ -1,7 +1,7 @@
 // Content checks: run `node academy/tests/check-content.cjs`. Exits non-zero on any problem.
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const site = path.join(__dirname, '../site');
-const ctx = { window: {}, console }; ctx.window.FFA = ctx.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [] };
+const ctx = { window: {}, console }; ctx.window.FFA = ctx.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [], flows: [] };
 vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(site, 'content/manifest.js'), 'utf8'), ctx);
 for (const f of ctx.window.FFA_MANIFEST) vm.runInContext(fs.readFileSync(path.join(site, f), 'utf8'), ctx, { filename: f });
@@ -45,8 +45,26 @@ for (const [mod, list] of Object.entries(F.errors)) for (const e of list) {
     scan(w, JSON.stringify(x));
   });
 }
+{ // Flow lab: every step reachable target exists, every entry balances, every flow cited.
+  const fids = new Set();
+  (F.flows || []).forEach(f => {
+    const w = `flow ${f.id}`; if (fids.has(f.id)) problems.push(`${w}: duplicate id`); fids.add(f.id);
+    if (!F.modules.some(m => m.id === f.module)) problems.push(`${w}: unknown module`);
+    if (!f.steps[f.start]) problems.push(`${w}: start step missing`);
+    if (!(f.sources || []).length) problems.push(`${w}: no sources`);
+    (f.topics || []).forEach(t => { if (!F.topics[t]) problems.push(`${w}: topic not written: ${t}`); });
+    const seen = new Set(), todo = [f.start];
+    while (todo.length) { const k = todo.pop(); if (seen.has(k)) continue; seen.add(k); const st = f.steps[k]; if (!st) { problems.push(`${w}: step ${k} missing`); continue; }
+      const d = st.entries.reduce((x, e) => x + e[1], 0), c = st.entries.reduce((x, e) => x + e[2], 0);
+      if (Math.abs(d - c) > 0.001) problems.push(`${w}: step ${k} doesn't balance (${d} vs ${c})`);
+      if (!st.end && !(st.choices || []).length) problems.push(`${w}: step ${k} has no choices and isn't an end`);
+      (st.choices || []).forEach(([, n]) => todo.push(n)); }
+    Object.keys(f.steps).forEach(k => { if (!seen.has(k)) problems.push(`${w}: step ${k} unreachable`); });
+    scan(w, f.intro); Object.values(f.steps).forEach(st => { scan(w, st.did); scan(w, st.note); });
+  });
+}
 const written = Object.keys(F.topics).length, total = topicIds.size;
-console.log(`${written}/${total} topics written · ${F.glossary.length} glossary terms · ${qids.size} questions · ${Object.values(F.errors).flat().length} errors · ${F.insights.length} insights`);
+console.log(`${written}/${total} topics written · ${F.glossary.length} glossary terms · ${qids.size} questions · ${Object.values(F.errors).flat().length} errors · ${F.insights.length} insights · ${(F.flows || []).length} flows`);
 { // The site loads the bundles, not the files in the manifest: they must match.
   const B = require('../tools/bundle.cjs'), b = B.build();
   for (const k of Object.keys(B.out)) if (!fs.existsSync(B.out[k]) || fs.readFileSync(B.out[k], 'utf8') !== b[k]) problems.push(`${path.basename(B.out[k])} is stale: run node academy/tools/bundle.cjs`);

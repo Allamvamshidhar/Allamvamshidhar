@@ -1378,3 +1378,9 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Guide page map (26D PDFs)
 - `tools/pagemap.cjs` mapped 1733 of 1733 cited titles to a PDF page; where a guide's contents pages parsed, every heading page matched the contents page. Two guides' contents (Implementing Tax, Using Analytics and Reports for Financials) didn't parse; their pages come from the headings alone.
 - Spot check: 20 random titles (4 from those two guides) opened in the real PDFs: 20/20 on the mapped page.
+
+## Other official sources (checked 2026-12-23)
+- blogs.oracle.com: allowed in the environment, but the site refuses automated requests (403 firewall page). Skipped.
+- YouTube (Oracle channels): pages load, but video transcripts aren't in what the site serves to this environment, so spoken content can't be read or cited. Skipped.
+- education.oracle.com: reachable; usable for course outlines (topic coverage), not for facts.
+- Flow lab entries (Receivables) come from 26D "Receivables Accrual Accounting Entries"; amounts are illustrative.
