@@ -142,7 +142,7 @@ function modulePage(m) {
     if (!secs.length && pid !== 'qa') return;
     h += `<h2 style="margin-top:24px">${label}</h2>`;
     if (pid === 'qa') {
-      h += '<div class="bar">' + (F.qaCount[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + FLOWS().filter(f => f.module === m.id).map(f => `<a class="btn primary" href="#flow--${f.id}">Flow lab: ${esc(f.title.split(':')[0])}</a>`).join('') + '</div>';
+      h += '<div class="bar">' + (F.qaCount[m.id] ? `<a class="btn" href="#qa--${m.id}">Q&amp;A bank</a><a class="btn" href="#cards--${m.id}">Flashcards</a>` : '') + (F.errors[m.id] ? `<a class="btn" href="#errors--${m.id}">Errors and solutions</a>` : '') + FLOWS().filter(f => f.module === m.id).map(f => `<a class="btn primary" href="#flow--${f.id}">Flow lab: ${esc(f.title.split(':')[1].split(',')[0].trim())}</a>`).join('') + '</div>';
     }
     secs.forEach(sec => {
       h += `<h3>${esc(sec.id)}. ${esc(sec.title)}</h3><ul>`;
@@ -643,10 +643,11 @@ function flowPage(id, pathStr) {
   let h = `<div class="crumb"><a href="#flows">Flow lab</a> › ${esc(m ? m.title : f.module)}</div><h1>${esc(f.title)}</h1><p class="lede">${rich(f.intro)}</p>
     <ol class="flow-path">${path.map((s, i) => `<li>${i < path.length - 1 ? `<a href="#flow--${id}--${path.slice(0, i + 1).join('.')}">${esc(f.steps[s].title)}</a>` : `<b>${esc(f.steps[s].title)}</b>`}</li>`).join('')}</ol>
     <div class="flow-grid"><section class="block b-process flow-step"><h2>Step ${path.length}: ${esc(cur.title)}</h2><p><b>What you do:</b> ${rich(cur.did)}</p>
-    <table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>${cur.entries.map(([a, d, c]) => `<tr><td>${c && !d ? '&emsp;' : ''}${esc(a)}</td><td>${money(d)}</td><td>${money(c)}</td></tr>`).join('')}</table>
+    ${cur.tag === 'derived' ? `<p class="tag-warn">⚠ Unverified — field knowledge: Oracle describes this event but doesn't print its journal. The entry shown is the standard pattern; check it in your instance's subledger journal.</p>` : ''}
+    ${cur.entries.length ? `<table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>${cur.entries.map(([a, d, c]) => `<tr><td>${c && !d ? '&emsp;' : ''}${esc(a)}</td><td>${money(d)}</td><td>${money(c)}</td></tr>`).join('')}</table>` : '<p><i>No accounting entry at this step.</i></p>'}
     <p>${rich(cur.note)}</p>
-    ${cur.end ? `<div class="status ok">End of this path. Go back to any step above and try another branch, or <a href="#flow--${id}">start again</a>.</div>`
-      : `<div class="side-label">What happens next?</div><div class="choices">${cur.choices.map(([label, s]) => `<a class="btn" href="${go(s)}">${esc(label)}</a>`).join('')}</div>`}
+    ${cur.end ? `<div class="status ok">End of this path. Go back to any step above and try another branch, or <a href="#flow--${id}">start again</a>.</div>` : ''}
+    ${(cur.choices || []).length ? `<div class="side-label">${cur.end ? 'Or continue:' : 'What happens next?'}</div><div class="choices">${cur.choices.map(([label, s]) => `<a class="btn" href="${go(s)}">${esc(label)}</a>`).join('')}</div>` : ''}
     ${path.length > 1 ? `<p><a href="#flow--${id}--${path.slice(0, -1).join('.')}">← Undo this step</a></p>` : ''}</section>
     <section class="block b-accounting flow-ledger"><h2>Account balances so far</h2><table class="je"><tr><th>Account</th><th>Debit</th><th>Credit</th></tr>
     ${order.map(a => `<tr class="${cur.entries.some(e => e[0] === a) ? 'hit' : ''}"><td>${esc(a)}</td><td>${bal[a] > 0 ? money(bal[a]) : ''}</td><td>${bal[a] < 0 ? money(-bal[a]) : ''}</td></tr>`).join('')}

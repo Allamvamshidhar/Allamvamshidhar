@@ -17830,4 +17830,103 @@ const SRC = { acc: O('Receivables Accrual Accounting Entries') };
 })), {}));
 })();
 
+;
+// content/flows/ap.js
+// Flow lab: Payables. Entries follow the 26D Payables guides; amounts are an illustrative Vision India example (INR).
+// Where Oracle describes the result but doesn't print the journal (credit/debit memos, prepayment application),
+// the step is tagged 'derived' and says so.
+(function () {
+const S = FFA.S, U = t => S('fappp', t), I = t => S('faipp', t);
+const SRC = {
+  opt: I('Guidelines for Payment Accounting Options'), dist: I('Default Distributions'), xcur: U('How Cross-Currency Payments Are Accounted'),
+  val: U('How Invoices Are Validated'), types: U('Invoice Types'), ev: U('How Invoices and Payments Are Accounted'),
+  voidq: U('What happens if I void a payment?'), acts: U('Payment Actions, Types, and Statuses'), cancel: U('What happens if I cancel an invoice?'),
+  nocancel: U("Why can't I cancel an invoice?"), pp: U('Prepayments'), ppopt: I('Guidelines For Invoice Options'),
+};
+const push = (keys, fn) => (FFA.flows = FFA.flows || []).push(FFA.topic(SRC, keys, fn));
+
+push(['xcur', 'val', 'opt', 'dist', 'voidq', 'acts', 'cancel', 'nocancel', 'types', 'ev'], c => ({
+  id: 'ap-invoice-to-payment', module: 'ap', title: 'Payables: invoice to payment, with credit and debit memos, discounts, cancel and void',
+  intro: `Vision India Pvt Ltd receives a ₹50,000 office supplies invoice. Choose what happens and see the accounting. When payments are accounted depends on the business unit's payment accounting option, so you'll pick that at the payment step ${c('opt')}.`,
+  topics: ['ap-1c-1', 'ap-1d-1', 'ap-1f-1', 'ap-1f-10', 'ap-1g-1'],
+  start: 'inv',
+  steps: {
+    inv: { title: 'Validate and account the invoice', did: 'Enter the ₹50,000 invoice, validate it, and create accounting.',
+      entries: [['Expense', 50000, 0], ['Liability', 0, 50000]],
+      note: `An invoice debits the item expense and credits Liability ${c('xcur')}. You must validate an invoice before you can pay it or account it ${c('val')}. The Liability account defaults from the supplier site or the common options ${c('dist')}.`,
+      choices: [['Pay it (your BU accounts payments at payment issue)', 'payi'], ['Pay it (your BU accounts at issue and clearing)', 'payic'], ['Pay it (your BU accounts at clearing only)', 'payc'],
+        ['Pay it and take a 2% early-payment discount', 'disc'], ['Supplier sends a ₹5,000 credit memo', 'cm'], ['Supplier sends no credit memo, so you raise a ₹5,000 debit memo', 'dm'], ['It was entered by mistake: cancel it (unpaid)', 'cancel']] },
+    payi: { title: 'Pay: accounted at payment issue', did: 'Create the payment.',
+      entries: [['Liability', 50000, 0], ['Cash', 0, 50000]],
+      note: `With <b>At payment issue</b>, Liability is debited and Cash credited when the payment is created ${c('opt')}. Change this option only at first implementation; Oracle warns that changing it later leaves accounting stuck ${c('opt')}.`,
+      choices: [['The supplier says the invoice was wrong: try to cancel the paid invoice', 'nocan'], ['Void the payment', 'voidi']], end: true },
+    nocan: { title: 'Cancel is refused', did: 'Try Cancel Invoice on the paid invoice.', entries: [],
+      note: `You can't cancel an invoice that's fully or partially paid, on hold, selected for payment, corrected by a credit or debit memo, or has a prepayment applied ${c('nocancel')}. Void the payment first; the void itself lets you cancel the invoice ${c('voidq')}.`,
+      choices: [['Void the payment and choose Cancel invoices', 'voidi']] },
+    voidi: { title: 'Void the payment', did: 'Void the payment. In the void, choose what happens to the invoice.',
+      entries: [['Cash', 50000, 0], ['Liability', 0, 50000]],
+      note: `Voiding reverses the payment's accounting for the invoices it paid, including realized gains or losses ${c('voidq')}. In the void you choose to cancel the invoices, hold them, or leave them available for payment ${c('voidq')}.`,
+      choices: [['Cancel the invoice (option in the void)', 'canafter'], ['Leave it available and pay again later', 'payi2']] },
+    canafter: { title: 'Invoice canceled', did: 'The invoice is canceled as part of the void.',
+      entries: [['Liability', 50000, 0], ['Expense', 0, 50000]],
+      note: `Canceling sets the invoice amounts to zero, reverses its distributions and its purchase order matches ${c('cancel')}. Everything is back to zero.`, end: true },
+    payi2: { title: 'Pay again', did: 'Include the invoice in a new payment.', entries: [['Liability', 50000, 0], ['Cash', 0, 50000]], note: `Same entry as the first payment ${c('opt')}.`, end: true },
+    payic: { title: 'Pay: accounted at issue and clearing (issue)', did: 'Create the payment.',
+      entries: [['Liability', 50000, 0], ['Cash Clearing', 0, 50000]],
+      note: `With <b>At payment issue and clearing</b>, issue debits Liability and credits Cash Clearing ${c('opt')}.`, choices: [['The bank clears the payment', 'clric']] },
+    clric: { title: 'Payment clears', did: 'The payment is cleared, for example through bank statement reconciliation in Cash Management.',
+      entries: [['Cash Clearing', 50000, 0], ['Cash', 0, 50000]], note: `At clearing, Cash Clearing is debited and Cash credited ${c('opt')}. Clearing creates the Payment Cleared event ${c('ev')}.`, end: true },
+    payc: { title: 'Pay: accounted at clearing only (issue)', did: 'Create the payment.', entries: [],
+      note: `With <b>At payment clearing</b>, nothing is accounted when the payment is created ${c('opt')}.`, choices: [['The bank clears the payment', 'clrc']] },
+    clrc: { title: 'Payment clears', did: 'The payment is cleared.', entries: [['Liability', 50000, 0], ['Cash', 0, 50000]],
+      note: `Liability is debited and Cash credited when the payment clears; realized gain or loss is calculated then too ${c('opt')}.`, end: true },
+    disc: { title: 'Pay with a ₹1,000 discount', did: 'Pay within the discount period.',
+      entries: [['Liability', 50000, 0], ['Cash', 0, 49000], ['Discount Taken', 0, 1000]],
+      note: `The discount goes to the Discount Taken distribution when the Discount Allocation Method is Single distribution ${c('dist')}.`, end: true },
+    cm: { title: 'Validate the ₹5,000 credit memo', did: 'Enter the supplier credit memo (a negative amount) and validate it.', tag: 'derived',
+      entries: [['Liability', 5000, 0], ['Expense', 0, 5000]],
+      note: `A credit memo is the supplier's document crediting goods or services ${c('types')}; it's validated and accounted as its own event ${c('ev')}. Because its amount is negative, it reverses the invoice's pattern.`,
+      choices: [['Pay the net ₹45,000', 'paynet']] },
+    dm: { title: 'Validate the ₹5,000 debit memo', did: 'Enter a debit memo (a negative amount) and validate it.', tag: 'derived',
+      entries: [['Liability', 5000, 0], ['Expense', 0, 5000]],
+      note: `A debit memo is what you enter when the supplier doesn't send a credit memo ${c('types')}; it has its own validated event ${c('ev')}. The accounting mirrors a credit memo.`,
+      choices: [['Pay the net ₹45,000', 'paynet']] },
+    paynet: { title: 'Pay ₹45,000', did: 'One payment covers the invoice and the memo.', entries: [['Liability', 45000, 0], ['Cash', 0, 45000]],
+      note: `Payment accounted at issue ${c('opt')}. Note: once a credit or debit memo corrects an invoice, that invoice can no longer be canceled ${c('nocancel')}.`, end: true },
+    cancel: { title: 'Cancel the unpaid invoice', did: 'Cancel Invoice.', entries: [['Liability', 50000, 0], ['Expense', 0, 50000]],
+      note: `Canceling sets the amounts to zero and reverses the distributions ${c('cancel')}. It's refused if the invoice is paid, on hold, selected for payment or already corrected ${c('nocancel')}.`, end: true },
+  },
+}));
+
+push(['dist', 'pp', 'types', 'ppopt', 'opt', 'acts', 'voidq', 'xcur', 'ev'], c => ({
+  id: 'ap-prepayment', module: 'ap', title: 'Payables: prepayment, invoice, application, unapply and void',
+  intro: `Vision India pays a supplier a ₹20,000 advance, then receives a ₹50,000 invoice. Payments here are accounted at payment issue ${c('opt')}.`,
+  topics: ['ap-1c-8', 'ap-1f-10'],
+  start: 'pp',
+  steps: {
+    pp: { title: 'Validate the prepayment', did: 'Enter a ₹20,000 Prepayment-type invoice with Allow prepayment application on, and validate it.',
+      entries: [['Prepayment', 20000, 0], ['Liability', 0, 20000]],
+      note: `The prepayment is charged to the Prepayment distribution (prepaid expenses) from the supplier site or common options ${c('dist')}; after validation its status is Unpaid ${c('types')}. Allow prepayment application makes it temporary; without it, it's permanent, like a lease deposit ${c('pp')}.`,
+      choices: [['Pay the prepayment', 'pppay']] },
+    pppay: { title: 'Pay the prepayment', did: 'Pay the ₹20,000 prepayment.', entries: [['Liability', 20000, 0], ['Cash', 0, 20000]],
+      note: `Paid like any invoice ${c('opt')}. Now the prepayment sits as an asset in the Prepayment account.`, choices: [['The supplier invoice for ₹50,000 arrives', 'inv']] },
+    inv: { title: 'Validate the supplier invoice', did: 'Enter and validate the ₹50,000 invoice.', entries: [['Expense', 50000, 0], ['Liability', 0, 50000]],
+      note: `Standard invoice accounting ${c('xcur')}.`, choices: [['Apply the prepayment to the invoice', 'apply']] },
+    apply: { title: 'Apply the ₹20,000 prepayment', did: 'Apply the prepayment on the invoice.', tag: 'derived',
+      entries: [['Liability', 20000, 0], ['Prepayment', 0, 20000]],
+      note: `Applying adds a prepayment application line with its distributions to the invoice and reduces the unpaid amount ${c('pp')}; it's accounted as the Prepayment Applied event ${c('ev')}. You can't apply before the prepayment's settlement date ${c('ppopt')}.`,
+      choices: [['Pay the remaining ₹30,000', 'paybal'], ['The supplier refunds the advance instead: void the prepayment\'s payment', 'novoid']] },
+    paybal: { title: 'Pay the balance', did: 'Pay ₹30,000.', entries: [['Liability', 30000, 0], ['Cash', 0, 30000]], note: `Payment accounted at issue ${c('opt')}. Liability and Prepayment are both back to zero.`, end: true },
+    novoid: { title: 'Void is refused', did: 'Try to void the prepayment\'s payment.', entries: [],
+      note: `You can't void a payment for an <b>applied</b> prepayment; unapply it first ${c('acts')}.`, choices: [['Unapply the prepayment', 'unapply']] },
+    unapply: { title: 'Unapply the prepayment', did: 'Unapply it from the invoice.', tag: 'derived',
+      entries: [['Prepayment', 20000, 0], ['Liability', 0, 20000]], note: `Unapplying is accounted as the Prepayment Unapplied event ${c('ev')}, reversing the application.`,
+      choices: [['Void the prepayment\'s payment', 'void']] },
+    void: { title: 'Void the prepayment\'s payment', did: 'Void the ₹20,000 payment and cancel the prepayment in the void.',
+      entries: [['Cash', 20000, 0], ['Liability', 0, 20000], ['Liability', 20000, 0], ['Prepayment', 0, 20000]],
+      note: `The void reverses the payment's accounting ${c('voidq')}, and choosing Cancel invoices cancels the prepayment ${c('voidq')}. The ₹50,000 invoice is open again for full payment.`, end: true },
+  },
+}));
+})();
+
 ;FFA.qaCount={"gl":209,"ap":191,"cm":169,"ar":185,"fa":181,"sla":151,"tx":153,"bc":152,"ex":156,"co":159,"rm":167,"la":165};

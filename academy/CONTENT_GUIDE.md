@@ -151,3 +151,4 @@ Add new accounts to this table when a module needs them, and keep amounts realis
 ## Flow lab
 - Files: `site/content/flows/<module>.js`. A flow has `id`, `module`, `title`, `intro`, `topics`, `start` and `steps`; each step has `title`, `did`, `entries` ([account, debit, credit]), `note`, and either `choices` ([label, step]) or `end: true`. Built with `FFA.topic` so citations work.
 - check-content fails on a missing or unreachable step, a step whose debits and credits differ, or a missing source. The route `#flow--<id>--<step.step…>` keeps the chosen path in the address, so Back and links work.
+- A step whose event Oracle documents but whose journal it doesn't print gets `tag: 'derived'`; the page shows "⚠ Unverified — field knowledge" on it. A step may have `end: true` and still offer optional `choices`; a step with no entry uses `entries: []`.

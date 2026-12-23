@@ -1384,3 +1384,4 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - YouTube (Oracle channels): pages load, but video transcripts aren't in what the site serves to this environment, so spoken content can't be read or cited. Skipped.
 - education.oracle.com: reachable; usable for course outlines (topic coverage), not for facts.
 - Flow lab entries (Receivables) come from 26D "Receivables Accrual Accounting Entries"; amounts are illustrative.
+- Flow lab (Payables): invoice, payment (issue / issue and clearing / clearing), discount, void and cancel entries are from 26D fappp/faipp pages cited in content/flows/ap.js. Credit memo, debit memo, prepayment application and unapplication journals are not printed in 26D; those steps are tagged ⚠ Unverified — field knowledge.
