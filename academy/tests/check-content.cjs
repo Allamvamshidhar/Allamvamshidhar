@@ -1,7 +1,7 @@
 // Content checks: run `node academy/tests/check-content.cjs`. Exits non-zero on any problem.
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const site = path.join(__dirname, '../site');
-const ctx = { window: {}, console }; ctx.window.FFA = ctx.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [] };
+const ctx = { window: {}, console }; ctx.window.FFA = ctx.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [] };
 vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(site, 'content/manifest.js'), 'utf8'), ctx);
 for (const f of ctx.window.FFA_MANIFEST) vm.runInContext(fs.readFileSync(path.join(site, f), 'utf8'), ctx, { filename: f });
@@ -33,8 +33,20 @@ for (const [mod, list] of Object.entries(F.errors)) for (const e of list) {
   for (const t of e.topics) if (!topicIds.has(t)) problems.push(`error ${e.id}: unknown topic ${t}`);
   if (!e.sources.length) problems.push(`error ${e.id}: no source`);
 }
+{ // Daily insights: unique ids, known modules and topics, cited, required parts present.
+  const modIds = new Set(F.modules.map(m => m.id)), seen = new Set();
+  F.insights.forEach((x, i) => {
+    const w = `insight ${x.id || '#' + i}`;
+    if (!x.id || seen.has(x.id)) problems.push(`${w}: missing or duplicate id`); seen.add(x.id);
+    ['title', 'problem', 'flow', 'resolution'].forEach(k => { if (!x[k] || !String(x[k]).trim()) problems.push(`${w}: missing ${k}`); });
+    (x.modules || []).forEach(m => { if (!modIds.has(m)) problems.push(`${w}: unknown module ${m}`); }); if (!(x.modules || []).length) problems.push(`${w}: no modules`);
+    (x.topics || []).forEach(t => { if (!F.topics[t]) problems.push(`${w}: topic not written: ${t}`); });
+    if (!(x.sources || []).length) problems.push(`${w}: no sources`);
+    scan(w, JSON.stringify(x));
+  });
+}
 const written = Object.keys(F.topics).length, total = topicIds.size;
-console.log(`${written}/${total} topics written · ${F.glossary.length} glossary terms · ${qids.size} questions · ${Object.values(F.errors).flat().length} errors`);
+console.log(`${written}/${total} topics written · ${F.glossary.length} glossary terms · ${qids.size} questions · ${Object.values(F.errors).flat().length} errors · ${F.insights.length} insights`);
 { // The site loads the bundles, not the files in the manifest: they must match.
   const B = require('../tools/bundle.cjs'), b = B.build();
   for (const k of Object.keys(B.out)) if (!fs.existsSync(B.out[k]) || fs.readFileSync(B.out[k], 'utf8') !== b[k]) problems.push(`${path.basename(B.out[k])} is stale: run node academy/tools/bundle.cjs`);

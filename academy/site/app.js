@@ -14,8 +14,9 @@ const BLOCKS = [['learn', "What you'll learn"], ['concept', 'Concept'], ['proces
   ['errors', 'Common errors and fixes'], ['reports', 'Reports and spreadsheets'], ['security', 'Security'], ['whatsnew', "What's New"], ['takeaways', 'Key takeaways'], ['sources', 'Sources']];
 
 // ---------- progress: localStorage, synced to the viewer's claude.ai account when available ----------
-let P = { done: {}, quiz: {}, wrong: {}, at: 0 };
+let P = { done: {}, quiz: {}, wrong: {}, ins: { seen: {} }, at: 0 };
 try { const s = JSON.parse(LS.get('ffa-progress') || 'null'); if (s) P = Object.assign(P, s); } catch (e) { /* ignore corrupt progress */ }
+if (!P.ins || !P.ins.seen) P.ins = { seen: {} };
 let remote = null, syncTimer = null, syncState = 'local';
 function save() {
   P.at = Date.now(); LS.set('ffa-progress', JSON.stringify(P));
@@ -32,6 +33,7 @@ function merge(o) {
   const before = JSON.stringify(P);
   Object.keys(o.done || {}).forEach(id => { if (!P.done[id]) P.done[id] = o.done[id]; });
   Object.keys(o.quiz || {}).forEach(k => { const a = P.quiz[k], b = o.quiz[k]; if (!a || b.best > a.best) P.quiz[k] = b; });
+  Object.entries((o.ins || {}).seen || {}).forEach(([id, t]) => { if (!P.ins.seen[id] || t < P.ins.seen[id]) P.ins.seen[id] = t; });
   if ((o.at || 0) > (P.at || 0)) { P.wrong = Object.assign({}, o.wrong || {}); P.at = o.at; }
   return JSON.stringify(P) !== before;
 }
@@ -79,7 +81,7 @@ const tagChip = t => t === 'community' ? '<span class="chip tag">⚠ Community-s
 // ---------- sidebar ----------
 function renderSide(route) {
   const cur = route.join('/');
-  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
+  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
   mods().forEach(m => {
     const st = modStats(m), open = route[1] === m.id ? ' open' : '';
     h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#m--${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
@@ -116,6 +118,7 @@ function renderSide(route) {
 // ---------- pages ----------
 function dashboard() {
   let h = `<h1>Fusion Financials Academy</h1><p class="lede">Oracle Fusion Cloud Financials from zero, process and configuration, checked against Oracle Help Center. Every module follows the same path: <b>How to use → Configuration → What's New → Q&amp;A</b>.</p><div class="cards">`;
+  { const t = todayIns(); if (t) h += `<div class="status ${insNew() ? 'ok' : 'info'}" style="margin-bottom:14px"><b>${insNew() ? 'New today' : 'Today'}: </b><a href="#insight--${t.id}">${esc(t.title)}</a> <small>(${esc(insMods(t))})</small> · <a href="#insights">All insights</a></div>`; }
   mods().forEach(m => {
     const s = modStats(m), quizzes = m.sections.map(x => P.quiz[quizKey(m, x)]).filter(Boolean);
     const avg = quizzes.length ? Math.round(quizzes.reduce((a, q) => a + q.best / q.total, 0) / quizzes.length * 100) : null;
@@ -173,6 +176,8 @@ function topicPage(m, id) {
     else body = rich(body);
     h += `<section class="block b-${k}"><h2>${label}</h2>${body}</section>`;
   });
+  const ins = INS().filter(x => (x.topics || []).includes(id));
+  if (ins.length) h += `<section class="block b-errors"><h2>Details people miss</h2><ul>${ins.map(x => `<li><a href="#insight--${x.id}">${esc(x.title)}</a>${x.modules.length > 1 ? ` <small>(${esc(insMods(x))})</small>` : ''}</li>`).join('')}</ul></section>`;
   const avail = written(m), i = avail.findIndex(r => r.id === id), prev = avail[i - 1], next = avail[i + 1];
   h += `<div class="bar"><button class="btn ${P.done[id] ? '' : 'primary'}" id="doneBtn">${P.done[id] ? '✓ Completed (undo)' : 'Mark as complete'}</button>${window.self === window.top ? '<button class="btn" onclick="print()">Print</button>' : ''}`;
   if (F.quizzes[quizKey(m, ref.section)]) h += `<a class="btn" href="#quiz--${m.id}--${ref.section.id}">Section quiz</a>`;
@@ -514,6 +519,111 @@ function readerPage(code, n) {
 }
 refreshSaved();
 
+// ---------- daily insights: one detail a day, the same one in the app, the phone notification and the Claude push ----------
+// Day n (local time) since INS_START shows insight n in list order; new insights are appended so earlier days keep theirs.
+// shortcut: after the last insight the cycle wraps to the first; keep adding insights faster than days pass.
+const INS_START = new Date(2026, 11, 24);
+const INS = () => F.insights || [];
+const dayNo = (d = new Date()) => Math.floor((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - INS_START) / 864e5);
+const todayIns = () => { const n = INS().length; return n ? INS()[((dayNo() % n) + n) % n] : null; };
+const insMods = i => i.modules.map(id => (mod(id) || { title: id }).title).join(' + ');
+const insNew = () => { const t = todayIns(); return !!t && !P.ins.seen[t.id]; };
+const INS_BLOCKS = [['problem', 'The situation'], ['flow', 'How it works'], ['config', 'Settings that change it'], ['resolution', 'What to do'], ['why', 'Why it matters']];
+function insightPage(id) {
+  const all = INS(), i = all.findIndex(x => x.id === id), t = all[i];
+  if (!t) return notFound();
+  if (!P.ins.seen[id]) { P.ins.seen[id] = Date.now(); save(); }
+  const today = todayIns(), next = all[(i + 1) % all.length], prev = all[(i - 1 + all.length) % all.length];
+  let h = `<div class="crumb"><a href="#insights">Daily insights</a>${today && today.id === id ? ' › Today' : ''}</div><h1>${esc(t.title)}</h1>
+    <p>${levelChip(t.level)}<span class="chip rel">${esc(insMods(t))}</span>${tagChip(t.tag)}</p>`;
+  INS_BLOCKS.forEach(([k, label]) => { if (t[k]) h += `<section class="block b-${k === 'resolution' ? 'process' : 'concept'}"><h2>${label}</h2>${k === 'flow' && Array.isArray(t.flow) ? flowHtml(t.flow) : rich(t[k])}</section>`; });
+  const links = (t.topics || []).map(tid => { const m = mods().find(m => topicRefs(m).some(r => r.id === tid)); const r = m && topicRefs(m).find(r => r.id === tid); return r && F.topics[tid] ? `<a href="#t--${m.id}--${tid}">${esc(r.title)}</a>` : ''; }).filter(Boolean);
+  if (links.length) h += `<section class="block b-learn"><h2>Learn the topic</h2>${links.join(' · ')}</section>`;
+  h += `<section class="block b-sources"><h2>Sources</h2><ol>${t.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ol></section>`;
+  h += `<div class="pager"><span><a href="#insight--${prev.id}">← Previous</a></span><span><a class="btn primary" href="#insight--${next.id}">Next insight →</a></span></div>`;
+  return h;
+}
+function insightsPage() {
+  const all = INS(), t = todayIns(), seen = all.filter(x => P.ins.seen[x.id]).length;
+  let h = `<h1>Daily insights</h1><p class="lede">One detail a day that changes the result: the step that unlocks an option, the date Oracle uses, the setting behind a behaviour, the flow across modules. Each is cited; unconfirmed points are tagged.</p>`;
+  if (t) h += `<div class="card"><div class="side-label">Today${insNew() ? ' · new' : ''}</div><h3><a href="#insight--${t.id}">${esc(t.title)}</a></h3><p>${esc(insMods(t))}</p><a class="btn primary" href="#insight--${t.id}">Read today's insight</a></div>`;
+  h += `<p>${seen} of ${all.length} read.</p><div class="bar"><button class="btn" id="xSeen">Excel: insights I've read</button><button class="btn" id="xAll">Excel: all insights</button></div>
+    <h2>Reminders</h2><div id="notif"></div>
+    <h2>All insights</h2><ol class="ins-list">${all.map(x => `<li>${P.ins.seen[x.id] ? '✓ ' : ''}<a href="#insight--${x.id}">${esc(x.title)}</a> <small style="color:var(--muted)">${esc(insMods(x))}</small></li>`).join('')}</ol>`;
+  return { html: h, after() {
+    $('#xSeen').onclick = () => exportInsights(all.filter(x => P.ins.seen[x.id]).sort((a, b) => P.ins.seen[a.id] - P.ins.seen[b.id]), 'fusion-insights-read.xlsx');
+    $('#xAll').onclick = () => exportInsights(all, 'fusion-insights-all.xlsx');
+    notifPanel();
+  } };
+}
+
+// Excel: a real .xlsx built here (stored zip, inline strings), so export works offline with no library.
+const textOf = html => { const d = document.createElement('div'); d.innerHTML = Array.isArray(html) ? html.map((s, i) => `${i + 1}. ${Array.isArray(s) ? rich(s[0]) + ': ' + rich(s[1] || '') : rich(s)}`).join('<br>') : rich(html || ''); d.querySelectorAll('li').forEach(li => li.append('\n')); d.querySelectorAll('p,br').forEach(p => p.append('\n')); return d.textContent.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim(); };
+function exportInsights(list, name) {
+  if (!list.length) { alert('Nothing to export yet.'); return; }
+  const head = ['Date read', 'Module(s)', 'Title', 'Level', 'The situation', 'How it works', 'Settings that change it', 'What to do', 'Why it matters', 'Verified', 'Oracle sources'];
+  const rows = list.map(x => [P.ins.seen[x.id] ? new Date(P.ins.seen[x.id]).toLocaleDateString() : '', insMods(x), x.title, x.level || '', textOf(x.problem), textOf(x.flow), textOf(x.config), textOf(x.resolution), textOf(x.why),
+    x.tag ? strip(tagChip(x.tag)) : 'Yes, Oracle 26D', x.sources.map((s, i) => `[${i + 1}] ${s.label} ${s.url}`).join('\n')]);
+  download(xlsx([head, ...rows]), name, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+}
+function download(bytes, name, type) {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([bytes], { type })); a.download = name; a.setAttribute('data-raw', '');
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+function xlsx(rows) {
+  const x = s => String(s).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const col = n => { let s = ''; for (n++; n; n = Math.floor((n - 1) / 26)) s = String.fromCharCode(65 + (n - 1) % 26) + s; return s; };
+  const W = [12, 18, 40, 12, 50, 60, 50, 60, 40, 14, 60];
+  const sheet = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${W.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join('')}</cols><sheetData>${rows.map((r, ri) => `<row r="${ri + 1}">${r.map((v, ci) => `<c r="${col(ci)}${ri + 1}" t="inlineStr" s="${ri ? 2 : 1}"><is><t xml:space="preserve">${x(v)}</t></is></c>`).join('')}</row>`).join('')}</sheetData><autoFilter ref="A1:${col(rows[0].length - 1)}${rows.length}"/></worksheet>`;
+  const files = {
+    '[Content_Types].xml': '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>',
+    '_rels/.rels': '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>',
+    'xl/workbook.xml': '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Insights" sheetId="1" r:id="rId1"/></sheets></workbook>',
+    'xl/_rels/workbook.xml.rels': '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>',
+    'xl/styles.xml': '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>',
+    'xl/worksheets/sheet1.xml': sheet };
+  return zipStore(files);
+}
+function zipStore(files) { // ZIP with stored (uncompressed) entries
+  const enc = new TextEncoder(), crcT = [...Array(256)].map((_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; return c >>> 0; });
+  const crc = b => { let c = ~0; for (const v of b) c = crcT[(c ^ v) & 255] ^ (c >>> 8); return ~c >>> 0; };
+  const parts = [], cen = []; let off = 0;
+  const hdr = (sig, fields) => { const b = new DataView(new ArrayBuffer(fields.reduce((s, [, n]) => s + n, 4))); b.setUint32(0, sig, true); let o = 4; fields.forEach(([v, n]) => { n === 2 ? b.setUint16(o, v, true) : b.setUint32(o, v, true); o += n; }); return new Uint8Array(b.buffer); };
+  for (const [name, text] of Object.entries(files)) {
+    const nb = enc.encode(name), data = enc.encode(text), c = crc(data);
+    const common = [[20, 2], [0x0800, 2], [0, 2], [0, 2], [0x21, 2], [c, 4], [data.length, 4], [data.length, 4], [nb.length, 2], [0, 2]];
+    const loc = hdr(0x04034b50, common); parts.push(loc, nb, data);
+    cen.push(hdr(0x02014b50, [[20, 2], ...common, [0, 2], [0, 2], [0, 2], [0, 4], [off, 4]]), nb);
+    off += loc.length + nb.length + data.length;
+  }
+  const cl = cen.reduce((s, b) => s + b.length, 0), n = Object.keys(files).length;
+  return new Blob([...parts, ...cen, hdr(0x06054b50, [[0, 2], [0, 2], [n, 2], [n, 2], [cl, 4], [off, 4], [0, 2]])]);
+}
+
+// Phone notification (Android, installed app): Chrome wakes the service worker about daily; it shows that day's title.
+// The worker reads the list from the 'ffa-notify' cache, written here whenever the app runs.
+async function notifyList() {
+  try { const c = await caches.open('ffa-notify'); await c.put('list', new Response(JSON.stringify({ start: [2026, 11, 24], items: INS().map(x => [x.id, x.title]) }))); } catch (e) { /* no cache here */ }
+}
+async function notifPanel() {
+  const el = $('#notif'); if (!el) return;
+  const reg = 'serviceWorker' in navigator && await navigator.serviceWorker.getRegistration().catch(() => null);
+  const can = reg && 'periodicSync' in reg && 'Notification' in window;
+  let st = '';
+  if (can) { const tags = await reg.periodicSync.getTags().catch(() => []); st = tags.includes('ffa-daily') && Notification.permission === 'granted' ? 'on' : 'off'; }
+  el.innerHTML = `<p>${can ? (st === 'on' ? '✓ Daily phone notification is on. Chrome picks the time and may skip days if the app is rarely used.' : 'Get a daily notification with that day\'s insight.') : 'This browser can\'t schedule notifications by itself (iPhone, desktop or a browser tab). The daily Claude push covers it.'}</p>
+    ${can && st !== 'on' ? '<button class="btn primary" id="notifOn">Turn on daily notification</button>' : ''}${can && st === 'on' ? '<button class="btn" id="notifTest">Show one now</button>' : ''}<span id="notifMsg" style="color:var(--muted)"></span>`;
+  const on = $('#notifOn');
+  if (on) on.onclick = async () => {
+    const p = await Notification.requestPermission();
+    if (p !== 'granted') { $('#notifMsg').textContent = ' Notifications are blocked for this app in your phone settings.'; return; }
+    try { await reg.periodicSync.register('ffa-daily', { minInterval: 24 * 3600 * 1000 }); await notifyList(); notifPanel(); }
+    catch (e) { $('#notifMsg').textContent = ' Chrome allows this only for the app installed on the Home Screen.'; }
+  };
+  const test = $('#notifTest');
+  if (test) test.onclick = () => { const t = todayIns(); if (t) reg.showNotification('Fusion insight of the day', { body: t.title, icon: 'icons/icon-192.png', data: '#insight--' + t.id, tag: 'ffa-daily' }); };
+}
+
 // ---------- router ----------
 // Hashes use only letters, digits and '--' separators (#t--gl--gl-1b-1) so claude.ai keeps them in the address bar.
 const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boolean);
@@ -545,6 +655,8 @@ function render() {
     case 'search': out = searchQ ? searchPage(searchQ) : '<h1>Search</h1><p>Type in the search box above.</p>'; break;
     case 'revise': out = revisePage(); break;
     case 'guides': out = guidesPage(); break;
+    case 'insights': out = insightsPage(); break;
+    case 'insight': out = insightPage(r[1]); break;
     case 'guide': out = readerPage(r[1], r[2]); break;
     default: out = notFound();
   }
@@ -568,7 +680,7 @@ try { if (!history.state) history.replaceState({ d: 0 }, ''); } catch (e) { /* h
 let lastDepth = depth();
 window.addEventListener('hashchange', () => { try { if (!history.state) history.replaceState({ d: lastDepth + 1 }, ''); } catch (e) { /* history API blocked */ } lastDepth = depth(); render(); });
 $('#backBtn').onclick = () => { if (depth() > 0) history.back(); else location.hash = ''; };
-(F.modules.length ? Promise.resolve() : loadScript('content/bundle.js')).then(() => { render(); initSync(); }, () => { $('#main').innerHTML = '<div class="col"><div class="status no">Could not load the course. Check your connection and reload.</div></div>'; });
+(F.modules.length ? Promise.resolve() : loadScript('content/bundle.js')).then(() => { render(); initSync(); notifyList(); }, () => { $('#main').innerHTML = '<div class="col"><div class="status no">Could not load the course. Check your connection and reload.</div></div>'; });
 window.FFA_render = render;
 // Installable app: cache the site for offline use when served from a web address (not the offline file, not inside the Claude artifact frame).
 try { if ('serviceWorker' in navigator && location.protocol !== 'file:' && window.top === window) {

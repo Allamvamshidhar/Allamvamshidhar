@@ -167,6 +167,7 @@ mark { background: var(--warn-soft); color: inherit; }
 .cite-ctx mark{background:rgba(255,200,0,.4);color:inherit;font-weight:600;padding:0 2px;border-radius:2px}
 table.guides{width:100%;border-collapse:collapse;font-size:14px}table.guides td,table.guides th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
 ol.steps li{margin:6px 0}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);vertical-align:middle;margin-left:4px}.ins-list li{margin:4px 0}
 </style>
 </head>
 <body>
@@ -184,7 +185,7 @@ ol.steps li{margin:6px 0}
 </div>
 <script>
 // Registry that every content file pushes into. See CONTENT_GUIDE.md.
-window.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [] };
+window.FFA = { modules: [], topics: {}, quizzes: {}, qa: {}, errors: {}, glossary: [], insights: [] };
 try { const t = localStorage.getItem('ffa-theme'); if (t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark'; } catch (e) {}
 </script>
 <script src="app.js"></script>

@@ -142,3 +142,8 @@ Add new accounts to this table when a module needs them, and keep amounts realis
 - Learners download the PDFs from Oracle and add them on the "Oracle guides" page; they're stored in the browser (IndexedDB) on that device and never uploaded. The site never hosts the PDFs.
 - The reader is pdf.js (`site/vendor/pdfjs`, Apache 2.0). It checks the heading is on the mapped page and searches the guide if a newer PDF moved it.
 - Line highlight: the card bolds the sentence a [n] marker ends (or an answer's explanation); the reader highlights the PDF lines in that section that match it by shared key words. Thresholds (3+ key words, score ≥ 0.45, ≥ 55% of words matched) came from two 40-citation samples: 38 highlights, none on a wrong line; weaker matches highlight only the heading.
+
+## Daily insights
+- Files: `site/content/insights/batch-NN.js`, listed last in the manifest. Each insight: `id`, `title`, `modules`, `level`, `topics` (shown as "Details people miss" on those topics), and the parts `problem`, `flow` ([title, detail] steps), `config`, `resolution`, `why`, built with `FFA.topic` so citations work like topics. Optional `tag: 'field'` for unverified points.
+- Day n (from 24 Dec 2026, local date) shows insight n; **only append** new insights so earlier days keep theirs.
+- `bundle.cjs` writes `site/insights.json` (plain text) for the daily Claude push; the app writes the title list to the `ffa-notify` cache for the Android notification in `sw.js`. `tests/sw.test.cjs` checks the worker's daily pick.
