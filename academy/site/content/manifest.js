@@ -192,4 +192,5 @@ window.FFA_MANIFEST = [
   'content/insights/batch-01.js',
   'content/flows/ar.js',
   'content/flows/ap.js',
+  'content/flows/cm.js',
 ];
