@@ -1297,6 +1297,1110 @@
     }
    ],
    "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-enable-reval"
+  },
+  {
+   "id": "ins-ar-reverse-unapply-delete",
+   "title": "Reverse, unapply or delete a receipt: pick by what actually happened to the money",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "basic",
+   "situation": "A receipt is wrong. Reverse, unapply and delete all look like they'd fix it, but each tells a different story in the GL.",
+   "howItWorks": "1. Reverse: The customer never paid (for example, the cheque bounced). Reversal creates reversing GL entries and reopens every debit and credit item the receipt closed [1].\n2. Unapply: The money is real but sits on the wrong item, or must go back to the customer. To refund or put it on account, you also credit the original transaction the receipt closed [1].\n3. Delete: Only manual receipts not yet applied, or automatic receipts in a batch that isn't approved yet. Deleting from a batch frees its transactions for the next automatic receipt run [1].",
+   "settings": "",
+   "whatToDo": "• Ask first: did the cash arrive? No → reverse. Yes → unapply and reapply. Never applied → delete [1].",
+   "whyItMatters": "Choosing reverse for a misapplication takes real cash out of the books.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › What's the difference between reversing a receipt, unapplying a receipt, and deleting a receipt?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-reversing-a-receipt-unapplying-a.html#s20031015"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-reverse-unapply-delete"
+  },
+  {
+   "id": "ins-ar-adjustment-reversed",
+   "title": "Changing a receipt application quietly reverses the small-balance write-off",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "Vision India applied a ₹9,900 receipt to a ₹10,000 invoice and wrote off ₹100. Later someone unapplied the receipt, and the write-off disappeared too.",
+   "howItWorks": "1. Why: An adjustment made after the receipt was applied no longer applies once that application changes [1].\n2. What triggers it: Unapplying the receipt, reversing it, or changing its applied amount all reverse the adjustment on the transaction [1].",
+   "settings": "",
+   "whatToDo": "• After reapplying, create a new adjustment, on the transaction or from the receipt details, if you still need the write-off [1].",
+   "whyItMatters": "The invoice reopens for ₹100 again, and it shows on the aging and collector lists.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Why did changing the receipt application reverse an adjustment?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-changing-the-receipt-application-reverse-an-adjustment.html#s20067217"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-adjustment-reversed"
+  },
+  {
+   "id": "ins-ar-partial-credit",
+   "title": "Partial credit memos: percentages use the original balance, and sales credits follow",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "A customer gets 10% off an invoice after delivery.",
+   "howItWorks": "1. Header level: In Transaction Amounts, enter an amount or percentage for line, tax or freight. It's prorated across the matching lines [1].\n2. The base: Percentages use the transaction's original balance, not what's left after payments [1].\n3. Side effects: Receivables updates each line's balance, creates the accounting reversals, and reverses the same percentage of revenue and non-revenue sales credits [1].\n4. Mixing levels: If you credit individual lines and then change the header amounts again, let Receivables rederive the line calculations [1].",
+   "settings": "",
+   "whatToDo": "• Use the header percentage for an across-the-board discount; credit lines individually when only some items are affected [1].",
+   "whyItMatters": "On a part-paid invoice, 10% of the original balance can be more than you expected to credit.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › How can I credit only part of the balance due on a transaction?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-credit-only-part-of-the-balance-due-on-a-transaction.html#s20028922"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-partial-credit"
+  },
+  {
+   "id": "ins-ar-credit-rebill",
+   "title": "Credit and rebill: fix a posted invoice in the subledger instead of a manual GL journal",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "basic",
+   "situation": "A posted invoice has the wrong price, the wrong bill-to, or the wrong accounts.",
+   "howItWorks": "1. When to use it: Wrong price, accounting to correct in the subledger rather than through a manual GL journal, or a bill-to change on a posted transaction [1].\n2. Accounting: The credit memo reverses the original invoice's accounting; the corrected duplicate creates new accounting for GL [1].\n3. Condition: Only Complete transactions can be credited and rebilled [1].",
+   "settings": "",
+   "whatToDo": "• Review Transaction › Actions: Credit Transaction (full balance), or Submit a Dispute to run Credit Memo Rebill [1].\n• Actions › Duplicate, then correct the new transaction [1].",
+   "whyItMatters": "Subledger and GL stay in step, so the Receivables-to-GL reconciliation has nothing to explain.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › How do I credit and rebill a transaction?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-do-i-credit-and-rebill-a-transaction.html#s20028923"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-credit-rebill"
+  },
+  {
+   "id": "ins-ar-chargeback-types",
+   "title": "Chargeback vs credit card chargeback: one is a new debit item, the other is a negative receipt",
+   "modules": [
+    "Receivables",
+    "Cash Management"
+   ],
+   "level": "intermediate",
+   "situation": "Two things called \"chargeback\" behave in completely different ways.",
+   "howItWorks": "1. Chargeback: Closes an existing debit item and creates a new debit item for the customer: an open receivable on the customer balance [1].\n2. Credit card chargeback: A negative miscellaneous receipt. The card issuer credits the cardholder for a disputed amount and takes it from your bank account; the negative receipt keeps accounting and bank reconciliation right [1].",
+   "settings": "",
+   "whatToDo": "• Short payment by a customer → chargeback. Card issuer pulled money from the bank → credit card chargeback [1].",
+   "whyItMatters": "Only the credit card version moves money out of your bank account, so only it shows up in bank reconciliation.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › What's the difference between a chargeback and a credit card chargeback?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-a-chargeback-and-a-credit-card.html#s20030199"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-chargeback-types"
+  },
+  {
+   "id": "ins-ar-unconfirm",
+   "title": "Automatic receipts can't be unconfirmed: reverse and recreate",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "An automatic receipt was confirmed by mistake.",
+   "howItWorks": "1. The rule: Confirmation can't be undone. Reverse the receipt and create it again [1].\n2. Effect on selection: Transactions the confirmed receipt closed can't be picked by later automatic receipt runs; ones with a remaining balance can [1].",
+   "settings": "",
+   "whatToDo": "• Reverse the receipt, then recreate it [1].",
+   "whyItMatters": "There's no undo button, so confirm only after the customer agrees.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Can I unconfirm an automatic receipt?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-unconfirm-an-automatic-receipt.html#s20031005"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-unconfirm"
+  },
+  {
+   "id": "ins-ar-autoinvoice-fewer",
+   "title": "AutoInvoice skipped a credit memo without an error: its invoice was in the same run",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "Import AutoInvoice selected 500 lines, processed 499, and reported no error.",
+   "howItWorks": "1. Cause: The credit memo and the invoice it credits were in the same submission, and the credit memo was picked first. Its invoice didn't exist yet, so it stays unprocessed without failing [1].\n2. Recovery: It stays in the interface table and is processed on the next Import AutoInvoice run [1].",
+   "settings": "",
+   "whatToDo": "• Run Import AutoInvoice again [1].",
+   "whyItMatters": "Without this, the gap looks like data loss at month-end.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Why did AutoInvoice process fewer lines than were selected?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-did-autoinvoice-process-fewer-lines-than-were-selected.html#s20033499"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-autoinvoice-fewer"
+  },
+  {
+   "id": "ins-ar-autoinvoice-exceptions",
+   "title": "AutoInvoice exceptions vs unprocessed lines, and who can fix upstream lines",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "The Import Exceptions count and the unprocessed line count don't match.",
+   "howItWorks": "1. Exceptions: Lines that failed validation in a run. They stay in the interface tables for review [1].\n2. Unprocessed lines: Everything not transferred to Receivables: exceptions plus lines with no status that weren't picked up. Rerunning can validate and transfer those [1].\n3. Fixing them: Click the exception count in the Import Exceptions infotile to open the Manage AutoInvoice Lines workbook. Fixing lines from Oracle upstream systems (Order Management, Project Management, Subscriptions) needs the Update AutoInvoice Interface Lines privilege [1].",
+   "settings": "",
+   "whatToDo": "• Fix exceptions in the workbook, then run Import AutoInvoice again [1].",
+   "whyItMatters": "The privilege only allows updates, not purging, so plan who corrects upstream data.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › What's the difference between AutoInvoice exceptions and unprocessed lines?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-s-the-difference-between-autoinvoice-exceptions-and.html#s20077918"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-autoinvoice-exceptions"
+  },
+  {
+   "id": "ins-ar-bu-credit",
+   "title": "On-account receipts count as credit only where one business unit does both transactions and receipts",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "advanced",
+   "situation": "A customer has unapplied cash in one business unit and open invoices in another, and credit checking ignores the cash.",
+   "howItWorks": "1. The rule: Receivables counts on-account and unapplied receipts against open balances only for business units set up to process both transactions and receipts [1].",
+   "settings": "",
+   "whatToDo": "• Apply the cash where it belongs, or review the business unit design if credit exposure keeps looking wrong.",
+   "whyItMatters": "Shared-service designs that split billing and cash across business units feel this first.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Can I credit receipts against the transactions of other business units?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-credit-receipts-against-the-transactions-of-other-business.html#s20045928"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-bu-credit"
+  },
+  {
+   "id": "ins-ar-xcur-accounts",
+   "title": "Cross-currency receipts need two accounts: realized gain/loss and a rounding account",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "advanced",
+   "situation": "The first cross-currency receipt fails setup checks even though gain and loss accounts exist.",
+   "howItWorks": "1. Realized gains and losses: The ledger-currency difference between the invoice rate and the receipt rate. Example: invoice at 1.7, payment at 2.0, the difference posts as a gain [1].\n2. Cross-currency rounding: Holds rounding errors from cross-currency applications. It's required if you create cross-currency receipts [1].",
+   "settings": "",
+   "whatToDo": "• Define the rounding account before the first cross-currency receipt [1].",
+   "whyItMatters": "Rounding is small but not optional.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › What's the difference between the realized gains and losses accounts and the cross currency rounding account?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-the-realized-gains-and-losses.html#s20031611"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-xcur-accounts"
+  },
+  {
+   "id": "ins-ar-autoaccounting-sla",
+   "title": "AutoAccounting supplies defaults; Subledger Accounting can overwrite them",
+   "modules": [
+    "Receivables",
+    "Accounting Rules and Mappings (SLA)"
+   ],
+   "level": "intermediate",
+   "situation": "Invoice distributions show one account, but the GL journal shows another.",
+   "howItWorks": "1. AutoAccounting: Derives default accounts on invoices and credit memos: receivable, revenue, freight, tax, AutoInvoice clearing, unbilled receivable, unearned revenue [1].\n2. Create Receivables Accounting: Creates the subledger journals; Subledger Accounting transfers them to GL [1].\n3. Your own rules: If you define Subledger Accounting rules, they overwrite whole accounts or segments that AutoAccounting derived [1].",
+   "settings": "",
+   "whatToDo": "• When distributions and GL disagree, check the active Subledger Accounting method for custom rules first [1].",
+   "whyItMatters": "Two layers derive accounts; you need to know which one won.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › When does AutoAccounting create subledger accounting?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/when-does-autoaccounting-create-subledger-accounting.html#s20031678"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-autoaccounting-sla"
+  },
+  {
+   "id": "ins-ar-prepay-cm",
+   "title": "Prepayment credit memos: in full, in ledger currency, and the sales invoice first",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "advanced",
+   "situation": "Crediting both the prepayment invoice and the sales invoice it was applied to keeps failing.",
+   "howItWorks": "1. Rules: Apply only in full and only in ledger currency. Line amounts must match all lines of the referenced invoice [1].\n2. Order: To credit both, credit the sales invoice with prepayment applications before the prepayment invoice [1].",
+   "settings": "",
+   "whatToDo": "• Credit the sales invoice, then the prepayment invoice [1].",
+   "whyItMatters": "The order is the whole fix.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › How can I use prepayment credit memos?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-prepayment-credit-memos.html#u30251169"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-prepay-cm"
+  },
+  {
+   "id": "ins-ar-relationships",
+   "title": "Account relationship vs paying relationship: who can pay whose invoices",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "Vision US's parent wants to pay its subsidiaries' invoices with one receipt.",
+   "howItWorks": "1. Account relationship: Flat, between two accounts: one-way (one pays for the other) or reciprocal (each pays for the other) [1].\n2. Paying relationship: Uses a party hierarchy: Pay Below (pay for accounts lower in the hierarchy) or Pay Any (any account pays for any other) [1].",
+   "settings": "",
+   "whatToDo": "• Two accounts → account relationship. A group structure → paying relationship [1].",
+   "whyItMatters": "⚠ Unverified — field knowledge: without one, cross-account application is refused.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › What's the difference between an account relationship and a paying relationship?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-s-the-difference-between-an-account-relationship-and-a.html#s20031241"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-relationships"
+  },
+  {
+   "id": "ins-ar-open-period",
+   "title": "New Receivables setup: nothing works until you open a period",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "basic",
+   "situation": "A newly set up business unit won't let anyone create invoices.",
+   "howItWorks": "1. Cause: Basic Receivables activity needs an open accounting period. New installations need one opened manually after setup [1].",
+   "settings": "",
+   "whatToDo": "• Open the first period in Receivables [1].",
+   "whyItMatters": "Easy to miss after go-live.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › Why can't I create transactions or generate accounting?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-i-create-transactions-or-generate-accounting.html#s20041573"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-open-period"
+  },
+  {
+   "id": "ins-ar-grouping-hierarchy",
+   "title": "Which grouping rule AutoInvoice uses: source, site profile, customer profile, then system options",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "advanced",
+   "situation": "Imported lines are grouped into invoices differently for some customers.",
+   "howItWorks": "1. The order Oracle checks: • The line's transaction source\n• The bill-to site's profile\n• The bill-to customer's profile\n• Receivables system options\n [1]",
+   "settings": "",
+   "whatToDo": "• Find which level has a rule for the affected customer; the first one found wins [1].",
+   "whyItMatters": "A rule on one customer's profile can override your standard grouping.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › What happens if I don't enter an AutoInvoice grouping rule?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-don-t-enter-an-autoinvoice-grouping-rule.html#s20031660"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-grouping-hierarchy"
+  },
+  {
+   "id": "ins-ar-lockbox-dup-numbers",
+   "title": "Lockbox can't apply to a transaction number that appears twice for the customer",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "Lockbox left a receipt unapplied although the remittance quoted a valid invoice number.",
+   "howItWorks": "1. Cause: Transaction numbers only need to be unique within a transaction source, so a customer can have two with the same number. Lockbox can't tell which to pay [1].\n2. Status left: Unapplied if the account number or MICR number was given; Unidentified if not and no matching recommendation succeeded [1].",
+   "settings": "⚠ Unverified — field knowledge: separate numbering ranges by transaction source reduce how often this happens.",
+   "whatToDo": "• Apply these receipts manually [1].",
+   "whyItMatters": "It explains \"valid invoice, not applied\" in lockbox exceptions.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Why are there duplicate transactions in a lockbox?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-are-there-duplicate-transactions-in-a-lockbox.html#s20031016"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-lockbox-dup-numbers"
+  },
+  {
+   "id": "ins-ar-cc-refund-fx",
+   "title": "Foreign currency card refunds: fix the rate at reconciliation and Oracle books the gain or loss",
+   "modules": [
+    "Receivables",
+    "Cash Management"
+   ],
+   "level": "advanced",
+   "situation": "A USD card refund on Vision India's books came back from the bank at a different rate.",
+   "howItWorks": "1. At refund: Receivables creates a negative miscellaneous receipt in the foreign currency, at the original receipt's rate [1].\n2. At reconciliation: Once you know the bank's rate, change the rate on the negative miscellaneous receipt to match the statement [1].\n3. Accounting: Receivables creates the exchange gain or loss entries automatically. They appear on the original card payment [1].",
+   "settings": "",
+   "whatToDo": "• Adjust the rate on the negative receipt during bank reconciliation [1].",
+   "whyItMatters": "Otherwise the cash account and the bank differ by the rate difference.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › What happens if I apply a credit card refund to a receipt in a different currency?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-apply-a-credit-card-refund-to-a-receipt-in-a.html#s20030189"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-cc-refund-fx"
+  },
+  {
+   "id": "ins-ap-merge-supplier",
+   "title": "Supplier merge: clear duplicates and part-paid invoices first, because it can't be undone",
+   "modules": [
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "Two supplier records for the same vendor need merging, and both have open invoices.",
+   "howItWorks": "1. Two options: Transfer all invoices (their payments move too), or only unpaid invoices [1].\n2. Unpaid-only limit: It excludes partly paid invoices and partly applied prepayments. If you have any, transfer all, or finish the payments and apply the prepayments first [1].\n3. Duplicates: An invoice that would become a duplicate under the new supplier isn't transferred [1].",
+   "settings": "",
+   "whatToDo": "• Find and resolve duplicate invoices across both suppliers [1].\n• Settle part-paid items, or choose All invoices.\n• Merge. It can't be undone [1].",
+   "whyItMatters": "Anything left behind stays on the old supplier for good.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › What happens to an invoice when I merge a supplier?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-to-an-invoice-when-i-merge-a-supplier.html#s20032296"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-merge-supplier"
+  },
+  {
+   "id": "ins-ap-prepay-unpaid",
+   "title": "A part-paid prepayment still shows Unpaid, and can't be applied yet",
+   "modules": [
+    "Payables"
+   ],
+   "level": "basic",
+   "situation": "Half of a ₹2,00,000 advance to a contractor is paid, yet the prepayment shows Unpaid and can't be applied.",
+   "howItWorks": "1. By design: A prepayment can be paid in parts, but it can be applied to a standard invoice or expense report only when fully paid. Until then the status stays Unpaid [1].",
+   "settings": "",
+   "whatToDo": "• Pay the remaining balance, then apply [1].",
+   "whyItMatters": "It's intended behaviour, not a bug to log.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Why did the status of a prepayment invoice be displayed as unpaid?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-did-the-status-of-a-prepayment-invoice-be-displayed-as.html#s20077131"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-prepay-unpaid"
+  },
+  {
+   "id": "ins-ap-price-correction",
+   "title": "Price correction vs PO match: one offsets price variance, the other bills quantity",
+   "modules": [
+    "Payables"
+   ],
+   "level": "advanced",
+   "situation": "A supplier sends a follow-up invoice for a price increase on goods already billed.",
+   "howItWorks": "1. Price correction: Offsets the invoice price variance on amounts already billed. It doesn't change billed quantity on the PO [1].\n2. PO match: Updates billed quantity on the PO. It doesn't offset earlier price variance [1].\n3. The variance: Invoice price variance = (invoice unit price − PO unit price) × invoiced quantity [1].",
+   "settings": "",
+   "whatToDo": "• Price change on goods already billed → price correction. New quantity → match [1].",
+   "whyItMatters": "Matching a price-only invoice adds billed quantity the supplier never shipped.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › What's the difference between performing a price correction and matching to a purchase order?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-s-the-difference-between-performing-a-price-correction-and.html#s20030860"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-price-correction"
+  },
+  {
+   "id": "ins-ap-discount-override",
+   "title": "Override an installment discount and Oracle stops checking it",
+   "modules": [
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "A supplier agreed a bigger early-payment discount, so someone typed it over the calculated amount.",
+   "howItWorks": "1. What changes: Once overridden, the entered discount is no longer validated [1].",
+   "settings": "",
+   "whatToDo": "• Have someone check overridden discounts before payment. ⚠ Unverified — field knowledge: changing the payment terms is safer than overriding.",
+   "whyItMatters": "A typo in the discount pays the supplier short with no warning.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › What happens if I override the automatically generated discount amounts on an installment?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-override-the-automatically-generated-discount.html#s20033514"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-discount-override"
+  },
+  {
+   "id": "ins-ap-dup-check",
+   "title": "Catch duplicate invoices with different numbers: a lookup switches the check on",
+   "modules": [
+    "Payables"
+   ],
+   "level": "advanced",
+   "situation": "A supplier resends an invoice as \"INV-101A\" and it's paid twice.",
+   "howItWorks": "1. What the feature checks: Supplier, invoice type, amount, currency and date across all of the supplier's invoices, not only the invoice number [1].",
+   "settings": "Create and enable lookup type ADD_DUPLICATE_INV_CHECK with lookup code DUPLICATE_INVOICE_CHECK [1].",
+   "whatToDo": "• Add the lookup type and code, then test with a known duplicate [1].",
+   "whyItMatters": "Number-only checks miss the commonest duplicate payment.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › How can I find duplicate invoices without considering the invoice number as the only check?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-find-duplicate-invoices-without-considering-the.html#s20061393"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-dup-check"
+  },
+  {
+   "id": "ins-ap-freight-tolerance",
+   "title": "Matching tolerances ignore freight and miscellaneous lines",
+   "modules": [
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "A big freight charge passed validation without a tolerance hold.",
+   "howItWorks": "1. The rule: Tolerance setup for invoice matching doesn't support freight and miscellaneous lines [1].",
+   "settings": "",
+   "whatToDo": "• ⚠ Unverified — field knowledge: control unexpected freight with approval rules on line type rather than tolerances.",
+   "whyItMatters": "Tolerances guard item lines only.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › When does invoice matching include freight and miscellaneous lines as part of the tolerance?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-does-invoice-matching-include-freight-and-miscellaneous.html#s20078650"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-freight-tolerance"
+  },
+  {
+   "id": "ins-ap-rate-required",
+   "title": "Payments still demand a rate with Require conversion rate off: foreign currency plus withholding",
+   "modules": [
+    "Payables",
+    "Tax"
+   ],
+   "level": "advanced",
+   "situation": "Require conversion rate entry is off, yet a payment refuses to go through without a rate.",
+   "howItWorks": "1. When a rate is always needed: The payment is in a foreign currency, its invoice is subject to automatic withholding, and withholding happens at payment [1].\n2. Why: Withholding tax invoices are always created in ledger currency [1].",
+   "settings": "",
+   "whatToDo": "• Enter the rate, or keep daily rates loaded for the payment date.",
+   "whyItMatters": "It hits foreign suppliers with withholding at payment time.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Why did the payment require a conversion rate when the option to require a conversion rate is disabled?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-did-the-payment-require-a-conversion-rate-when-the-option-to.html#s20030853"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-rate-required"
+  },
+  {
+   "id": "ins-ap-fx-distributions",
+   "title": "Conversion rate variance vs realized gain or loss in Payables",
+   "modules": [
+    "Payables"
+   ],
+   "level": "advanced",
+   "situation": "A USD invoice shows rate variance at validation and again at payment.",
+   "howItWorks": "1. Conversion rate gain or loss: At validation, for items accrued at receipt: the rate difference between the invoice and the PO or receipt it's matched to [1].\n2. Realized gain or loss: Between invoice and payment. Timing follows Account for Payment (issue, clearing, or both); at issue, bills payable are accounted at maturity [1].\n3. Prepayments: Realized gain or loss is always calculated at foreign currency prepayment application, whatever Account for Payment says [1].",
+   "settings": "",
+   "whatToDo": "• Reconcile each variance to its own account and event.",
+   "whyItMatters": "Two separate FX lines on one invoice are expected, not a double count.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Payables Invoice to Pay 26D › What's the difference between conversion rate gain or loss distributions and realized gain or loss distributions?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-the-difference-between-conversion-rate-gain-or-loss.html#s20028903"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-fx-distributions"
+  },
+  {
+   "id": "ins-ap-rate-type-shared",
+   "title": "Conversion Rate Type is one setting shared by invoices and payments",
+   "modules": [
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "Someone changed the rate type for payments, and invoices changed too.",
+   "howItWorks": "1. Where each applies: Common Options settings affect invoices; Payment Options settings affect payments [1].\n2. Shared: Where a business unit processes both, Conversion Rate Type is the same for both and can be set on either page [1].",
+   "settings": "",
+   "whatToDo": "• Treat a rate type change as affecting both invoices and payments [1].",
+   "whyItMatters": "One field, two pages, one value.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Payables Invoice to Pay 26D › What's the difference between the currency conversion settings on the common options page and the payment options page?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faipp/what-s-the-difference-between-the-currency-conversion-settings.html#s20045543"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-rate-type-shared"
+  },
+  {
+   "id": "ins-bc-credit-memo",
+   "title": "Validating a supplier credit memo gives funds back to the budget",
+   "modules": [
+    "Payables",
+    "Budgetary Control and Encumbrance"
+   ],
+   "level": "intermediate",
+   "situation": "A department's budget shows more available funds after a credit memo.",
+   "howItWorks": "1. Why: A credit memo reverses the invoice's charges, so validating it increases available funds [1].",
+   "settings": "",
+   "whatToDo": "• Expect the increase at validation, not at payment [1].",
+   "whyItMatters": "It explains budget movements that come from Payables, not from budget entries.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › What happens when I validate a credit memo that requires budgetary control?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-when-i-validate-a-credit-memo-that-requires.html#s20045896"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-bc-credit-memo"
+  },
+  {
+   "id": "ins-bc-po-encumbrance",
+   "title": "Period-end accrual: the PO encumbrance reverses when the matched invoice is accounted",
+   "modules": [
+    "Payables",
+    "Budgetary Control and Encumbrance"
+   ],
+   "level": "advanced",
+   "situation": "A PO is fully invoiced, but its encumbrance is still on the books.",
+   "howItWorks": "1. The rule: With budgetary control on the PO and accrual at period end, the encumbrance reverses when the matched invoice is accounted [1].",
+   "settings": "",
+   "whatToDo": "• Run Create Accounting for the matched invoices [1].",
+   "whyItMatters": "Unaccounted invoices leave encumbrances overstated in budget reports.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › When does the encumbrance on a purchase order get reversed?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/when-does-the-encumbrance-on-a-purchase-order-get-reversed.html#s20045901"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-bc-po-encumbrance"
+  },
+  {
+   "id": "ins-ap-prepay-po",
+   "title": "A PO-matched prepayment applies only to invoices matched to the same PO",
+   "modules": [
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "A prepayment matched to a PO won't appear when applying to an invoice.",
+   "howItWorks": "1. The rule: The invoice needs at least one line matched to the same PO as the prepayment [1].",
+   "settings": "",
+   "whatToDo": "• Match the invoice to that PO, then apply the prepayment [1].",
+   "whyItMatters": "It keeps advances tied to the contract they were paid for.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Can I match a prepayment to a purchase order?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-match-a-prepayment-to-a-purchase-order.html#s20030725"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-prepay-po"
+  },
+  {
+   "id": "ins-gl-incomplete-unposted",
+   "title": "Incomplete vs unposted journals: every incomplete batch is unposted, not the other way round",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "The unposted journals report lists batches nobody remembers saving.",
+   "howItWorks": "1. Unposted: Any batch not Posted: Incomplete, Selected for Posting, Processing or Error [1].\n2. Incomplete: Saved but not completed. It's listed on the Incomplete tab of the Journals work area and the General Accounting dashboard [1].",
+   "settings": "",
+   "whatToDo": "• At close, clear the Incomplete tab, then deal with Error batches.",
+   "whyItMatters": "Incomplete journals are the easiest close blocker to miss.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › What's the difference between incomplete and unposted batch statuses?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-s-the-difference-between-incomplete-and-unposted-batch.html#s20029022"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-incomplete-unposted"
+  },
+  {
+   "id": "ins-gl-balancing-order",
+   "title": "How GL balances a journal: suspense first, and if it fires nothing else runs",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "advanced",
+   "situation": "An intercompany journal posted, but the difference went to suspense instead of intercompany accounts.",
+   "howItWorks": "1. The order: • Suspense posting, if enabled. If it happens, the other options don't\n• Rounding differences from currency conversion\n• Intercompany or intracompany balancing by ledger or balancing segment\n• Entered currency balancing (multicurrency journals only)\n [1]\n2. Threshold: You can set a threshold at which monetary journals are balanced [1].",
+   "settings": "",
+   "whatToDo": "• Check suspense first when intercompany lines are missing [1].",
+   "whyItMatters": "Suspense posting can hide an intercompany setup gap.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › What happens if I use suspense posting or other options to post an unbalanced journal entry?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-use-suspense-posting-or-other-options-to-post.html#s20029025"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-balancing-order"
+  },
+  {
+   "id": "ins-gl-reversible",
+   "title": "Which journals can be reversed, manually and automatically",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "intermediate",
+   "situation": "An accrual journal didn't reverse automatically on the 1st.",
+   "howItWorks": "1. Both ways: Posted and not yet reversed; reversal period open or future-enterable; not itself a reversal journal [1].\n2. Manual only: Encumbrance journals can be reversed manually, not automatically [1].\n3. Automatic only needs: The journal category enabled for automatic reversal [1].",
+   "settings": "",
+   "whatToDo": "• Check the category's reversal setting and that the next period is open or future-enterable [1].",
+   "whyItMatters": "Reversal journals can't be reversed: undo with a new journal [1].",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › When does a journal become reversible?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-does-a-journal-become-reversible.html#s20068489"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-reversible"
+  },
+  {
+   "id": "ins-gl-freeze",
+   "title": "Freeze Journals on a source keeps subledger and GL equal",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "intermediate",
+   "situation": "Someone edited an imported subledger journal in GL, and the reconciliation broke.",
+   "howItWorks": "1. Yes: Set Freeze Journals to Yes on the journal source. Journals from it can't be edited, so subledger and GL balances match [1].\n2. Partial: Partial - Allow Import Correction Only blocks edits on journal pages but allows them in the import correction spreadsheet [1].",
+   "settings": "Manage Journal Sources › Freeze Journals [1].",
+   "whatToDo": "• Freeze subledger sources; correct in the subledger [1].",
+   "whyItMatters": "It stops a reconciliation break before it happens.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › How can I prevent edits to journal entries created from journal import?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/how-can-i-prevent-edits-to-journal-entries-created-from-journal.html#s20026786"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-freeze"
+  },
+  {
+   "id": "ins-gl-batch-per-ledger",
+   "title": "One spreadsheet, three ledgers: import splits it into one batch per ledger",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "A Vision Group upload for India, US and Gulf produced three batches with odd numbered names.",
+   "howItWorks": "1. What import does: It creates a separate batch for each ledger [1].\n2. Naming: From the second ledger on, a number is added after the import process ID. The name also carries source, balance type, group ID and a budgetary control indicator [1].",
+   "settings": "",
+   "whatToDo": "• Search by your batch name prefix to find all three [1].",
+   "whyItMatters": "It explains the extra digits in batch names.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › What happens when multiple journals with the same batch name and different ledgers are uploaded into General Ledger?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-when-multiple-journals-with-the-same-batch-name-and-different-ledgers-are-uploaded-into-general-ledger.html#u30261235"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-batch-per-ledger"
+  },
+  {
+   "id": "ins-gl-rate-types",
+   "title": "Spot, Corporate, User, Fixed: pick the rate type by how the currency behaves",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "Vision India gets an occasional AED invoice from Vision Gulf. Which rate type should it use?",
+   "howItWorks": "1. Spot: Fluctuating currencies, or when an exact conversion is needed [1].\n2. Corporate: A standard rate across the organization for a stable currency [1].\n3. User: Occasional entries where no daily rates are set up. It's simple and accurate on the transaction date [1].\n4. Fixed: Two currencies with a constant rate between them [1].",
+   "settings": "",
+   "whatToDo": "• Few foreign transactions → User. Daily volume → Spot or Corporate with loaded daily rates [1].",
+   "whyItMatters": "The rate type decides whether a missing daily rate blocks the transaction.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › What's the difference between spot, corporate, user, and fixed rate types?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-spot-corporate-user-and-fixed-rate.html#s20030643"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-rate-types"
+  },
+  {
+   "id": "ins-gl-cta-change",
+   "title": "Changing the CTA account means deleting translated balances first",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "advanced",
+   "situation": "Audit wants the cumulative translation adjustment in a different equity account.",
+   "howItWorks": "1. Oracle's position: It's a major change to the accounting configuration and should be avoided [1].\n2. The condition: To prevent data corruption, the CTA account can be changed only after translated balances are deleted [1].",
+   "settings": "",
+   "whatToDo": "• If you must change it: delete translated balances, change the account, re-translate. ⚠ Unverified — field knowledge: retranslating every period since go-live takes time, so plan it for a quiet window.",
+   "whyItMatters": "Get it right at setup.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › What happens if I change the cumulative translation adjustment account?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-change-the-cumulative-translation-adjustment.html#s20032355"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-cta-change"
+  },
+  {
+   "id": "ins-gl-precision",
+   "title": "Precision, extended precision and minimum accountable unit",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "Unit prices need four decimals, but ledger amounts need two.",
+   "howItWorks": "1. Precision: Decimal places for normal transaction amounts: 2 for USD [1].\n2. Extended precision: More decimals for calculations, at least equal to precision, for example 3 or 4 [1].\n3. Minimum accountable unit: The smallest denomination: 0.01 for USD [1].",
+   "settings": "Manage Currencies, in Application Extensions in Setup and Maintenance [1].",
+   "whatToDo": "• Check the currency's real precision; some currencies have none [1].",
+   "whyItMatters": "Wrong precision causes rounding lines everywhere.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › What's the difference between precision, extended precision, and minimum accountable unit for a currency?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-s-the-difference-between-precision-extended-precision-and.html#s20029407"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-precision"
+  },
+  {
+   "id": "ins-gl-calendar-add-year",
+   "title": "Add the next year to the calendar before future periods run out",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "In February, nobody can enter April journals for Vision India's new fiscal year.",
+   "howItWorks": "1. When: Before the new periods are needed as future periods, based on your future period setting [1].\n2. How: If a full year is defined and validated, Add Year creates the next one; review the rows, especially for the Other frequency type [1].",
+   "settings": "",
+   "whatToDo": "• Add next year's periods well before your future-enterable window reaches it [1].",
+   "whyItMatters": "Vision India (April to March) and Vision US (January to December) need it at different times.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › When do I update an existing calendar?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-i-update-an-existing-calendar.html#s20030150"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-calendar-add-year"
+  },
+  {
+   "id": "ins-gl-coa-mapping",
+   "title": "Chart of accounts mapping: when rules overlap, the account rule wins",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "advanced",
+   "situation": "A secondary ledger mapping sends one account to the wrong target.",
+   "howItWorks": "1. Segment rules: Map broadly, segment by segment [1].\n2. Account rules: Map specific source combinations to specific targets [1].\n3. Overlap: When both apply, the account rule takes precedence [1].",
+   "settings": "",
+   "whatToDo": "• Look for an account rule covering the combination before changing segment rules [1].",
+   "whyItMatters": "Segment rules for the bulk and account rules for exceptions is the intended split.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › When do account rules override segment rules in a chart of accounts mapping?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/when-do-account-rules-override-segment-rules-in-a-chart-of.html#s20032148"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-coa-mapping"
+  },
+  {
+   "id": "ins-gl-set-override",
+   "title": "Reference data sets: one business unit can take different sets per data group",
+   "modules": [
+    "General Ledger",
+    "Receivables",
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "Vision Gulf should share payment terms with the group but keep its own transaction types.",
+   "howItWorks": "1. What overriding does: For one business unit, you can override the default reference data set for one or more reference data groups [1].",
+   "settings": "",
+   "whatToDo": "• Keep the common default set, and override only the groups that must differ [1].",
+   "whyItMatters": "It saves keeping a separate copy of every set.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › What happens if I override the set assignment?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-override-the-set-assignment.html#s20032357"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-set-override"
+  },
+  {
+   "id": "ins-gl-inactive-location",
+   "title": "An inactive location stops new use but keeps existing links",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "A closed office still appears on old records after inactivation.",
+   "howItWorks": "1. The rule: From the effective date it can't be linked to new structures, assignments or applications. Existing users keep it [1].",
+   "settings": "",
+   "whatToDo": "• Reassign existing records yourself if they must move.",
+   "whyItMatters": "Inactivation isn't a clean-up.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › What happens if I inactivate a location?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-inactivate-a-location.html#s20029270"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-inactive-location"
+  },
+  {
+   "id": "ins-fa-subcomponents",
+   "title": "Retiring a parent asset doesn't retire its subcomponents",
+   "modules": [
+    "Fixed Assets"
+   ],
+   "level": "intermediate",
+   "situation": "A building was sold, but its HVAC and lift subcomponents still depreciate.",
+   "howItWorks": "1. What Oracle shows: View Subcomponents on Retire Assets lists the subcomponents affected [1].\n2. What it doesn't do: Subcomponents are retired separately [1].",
+   "settings": "",
+   "whatToDo": "• Check View Subcomponents and retire each one that went with the parent [1].",
+   "whyItMatters": "Missed subcomponents keep depreciating after the parent is gone.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › What happens to subcomponent assets if I retire a parent asset?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-happens-to-subcomponent-assets-if-i-retire-a-parent-asset.html#s20032399"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-subcomponents"
+  },
+  {
+   "id": "ins-fa-reporting-currency",
+   "title": "Assets in a second currency: reporting currency first, secondary ledger only if the COA differs",
+   "modules": [
+    "Fixed Assets",
+    "General Ledger"
+   ],
+   "level": "intermediate",
+   "situation": "Vision India's group reporting needs its assets in USD.",
+   "howItWorks": "1. When: Assets converts at the journal entry level, when converted transactions are submitted [1].\n2. Which tool: If only the currency differs (same chart of accounts), use a reporting currency, not a secondary ledger [1].",
+   "settings": "",
+   "whatToDo": "• Use a reporting currency unless the chart of accounts differs [1].",
+   "whyItMatters": "A secondary ledger for a currency-only need adds work with no benefit.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › When does Oracle Assets convert transactions into the reporting currency?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/when-does-oracle-assets-convert-transactions-into-the.html#s20032389"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-reporting-currency"
+  },
+  {
+   "id": "ins-fa-expensed",
+   "title": "Expensed assets: tracked, never depreciated, and the category must be in the book",
+   "modules": [
+    "Fixed Assets"
+   ],
+   "level": "basic",
+   "situation": "Vision India wants laptops under ₹40,000 tracked but expensed.",
+   "howItWorks": "1. How: Add Asset with Asset Type Expensed and an expensed category [1].\n2. Category: Expensed categories have Capitalize unchecked; their assets don't depreciate. The category must be assigned to the asset book first [1].",
+   "settings": "",
+   "whatToDo": "• Assign the expensed category to the book, then add assets [1].",
+   "whyItMatters": "You get tracking without depreciation.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › How can I add an expensed asset?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-add-an-expensed-asset.html#s20035712"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-expensed"
+  },
+  {
+   "id": "ins-fa-after-depreciation",
+   "title": "Run depreciation without closing, and late changes roll it back per asset",
+   "modules": [
+    "Fixed Assets"
+   ],
+   "level": "intermediate",
+   "situation": "Depreciation ran on the 2nd, and a cost adjustment arrived on the 4th.",
+   "howItWorks": "1. Normal: Close the period after depreciation [1].\n2. When more is coming: Run depreciation without closing. A new transaction on an asset rolls back that asset's depreciation [1].\n3. Finish: When all transactions are in, run depreciation and close [1].",
+   "settings": "",
+   "whatToDo": "• Run depreciation with close only once the period's transactions are complete [1].",
+   "whyItMatters": "You can preview depreciation and still take late changes.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › How can I execute additional transactions after processing depreciation?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-execute-additional-transactions-after-processing.html#s20032848"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-after-depreciation"
+  },
+  {
+   "id": "ins-fa-create-accounting",
+   "title": "Create Accounting for Assets: transfer and post now or later",
+   "modules": [
+    "Fixed Assets"
+   ],
+   "level": "basic",
+   "situation": "Asset journals exist in Assets but not in GL.",
+   "howItWorks": "1. What it does: Creates journal entries for Assets transaction events. Transfer and post to GL in the same run, or later [1].",
+   "settings": "",
+   "whatToDo": "• Check whether the run transferred and posted; if not, run the transfer [1].",
+   "whyItMatters": "Accounting created isn't the same as posted.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › What happens when I run the Create Accounting for Assets process?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/what-happens-when-i-run-the-create-accounting-for-assets-process.html#s20032847"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-create-accounting"
+  },
+  {
+   "id": "ins-tx-ar-recalc",
+   "title": "Receivables tax recalculates on every save, edit or complete",
+   "modules": [
+    "Tax",
+    "Receivables"
+   ],
+   "level": "basic",
+   "situation": "Tax on an invoice changed after someone only edited the description.",
+   "howItWorks": "1. When: Tax is calculated on save, edit or complete, and recalculated every time after that [1].\n2. Complete transactions: Tax lines can only be viewed: open Detail Tax Lines from the tax amount [1].",
+   "settings": "",
+   "whatToDo": "• Fix the tax setup or the line attributes; the next save recalculates [1].",
+   "whyItMatters": "A setup change takes effect on the next save of an incomplete transaction.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Tax 26D › When does tax get calculated or recalculated on a Receivables transaction?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/when-does-tax-get-calculated-or-recalculated-on-a-receivables.html#s20032901"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-tx-ar-recalc"
+  },
+  {
+   "id": "ins-tx-account-rules",
+   "title": "Changing a distribution account can change tax: Enforce tax from account",
+   "modules": [
+    "Tax",
+    "Payables"
+   ],
+   "level": "advanced",
+   "situation": "Recoding a line to another cost centre changed its tax.",
+   "howItWorks": "1. Why: Tax rules can use the Accounting determining factor class, so a new or changed distribution can change tax [1].\n2. Control: Enforce tax from account (per configuration owner and event class) uses only the line's tax account information, and account-based direct tax rate rules take precedence [1].",
+   "settings": "",
+   "whatToDo": "• Decide whether account should drive tax; if so, enable Enforce tax from account [1].",
+   "whyItMatters": "It explains tax that moves with accounting changes.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Tax 26D › Why is the tax different for a transaction line of another accounting segment?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-is-the-tax-different-for-a-transaction-line-of-another.html#s20027850"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-tx-account-rules"
+  },
+  {
+   "id": "ins-tx-inclusive-locked",
+   "title": "Inclusive tax: when you can't change it on a Payables line",
+   "modules": [
+    "Tax",
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "A supplier's price includes GST, but the line won't take an inclusive tax line.",
+   "howItWorks": "1. Prerequisite: Allow override and entry of inclusive tax lines must be enabled [1].\n2. Locked when: Prepayment applied; invoice part or fully paid; withholding applied; encumbered; matched to a PO or receipt; type Expense Report or Intercompany; credit or debit memo applied; tax line is self-assessed offset or canceled [1].",
+   "settings": "",
+   "whatToDo": "• Set inclusiveness before matching, paying or applying [1].",
+   "whyItMatters": "Most of the locks arrive soon after entry.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Tax 26D › Why isn't the tax amount included in the line amount of a transaction line?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-isn-t-the-tax-amount-included-in-the-line-amount-of-a.html#s20052285"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-tx-inclusive-locked"
+  },
+  {
+   "id": "ins-ex-employee-paid",
+   "title": "Business - Employee Paid: who pays the card issuer decides who gets reimbursed",
+   "modules": [
+    "Expenses"
+   ],
+   "level": "intermediate",
+   "situation": "An employee paid their corporate card bill personally and expects reimbursement.",
+   "howItWorks": "1. Business: The company pays the issuer for business card expenses [1].\n2. Business - Employee Paid: The employee paid the issuer, so the company reimburses the employee [1].\n3. Visibility: Shown at entry only when Both Pay is enabled in corporate card setup [1].",
+   "settings": "",
+   "whatToDo": "• Enable Both Pay if employees may pay the issuer themselves [1].",
+   "whyItMatters": "The wrong classification pays the issuer twice or the employee never.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Expenses 26D › What's the difference between Business and Business - Employee Paid?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/what-s-the-difference-between-business-and-business-employee.html#s20028756"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ex-employee-paid"
+  },
+  {
+   "id": "ins-ex-account-error",
+   "title": "EXM-630424 missing expense account: the help desk runs Expense Distribution Diagnostics",
+   "modules": [
+    "Expenses"
+   ],
+   "level": "intermediate",
+   "situation": "Submitting an expense report fails with EXM-630424: no valid expense account for an item.",
+   "howItWorks": "1. Who fixes it: Someone with a diagnostics role, such as Application Diagnostics Administrator, runs the Expense Distribution Diagnostics test from Settings and Actions › Run Diagnostic Tests [1].\n2. Then: They review the account combinations and correct the setup [1].",
+   "settings": "",
+   "whatToDo": "• Remove the item to submit the rest, and raise the error with the help desk [1].",
+   "whyItMatters": "The employee can't fix it.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Expenses 26D › How can I fix the expense account error?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/how-can-i-fix-the-expense-account-error.html#s20078725"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ex-account-error"
+  },
+  {
+   "id": "ins-ex-short-pay",
+   "title": "Short pay splits an expense report: approved lines pay, the rest go back",
+   "modules": [
+    "Expenses"
+   ],
+   "level": "intermediate",
+   "situation": "One questionable hotel line is holding up a ₹60,000 travel claim.",
+   "howItWorks": "1. How: On Audit Expense Report, tick Short Pay and choose an Audit Issue for each questionable item [1].\n2. Result: Complete Audit splits it in two: the approved lines go to payment; the short-paid lines go back to the employee to fix and resubmit, or delete [1].",
+   "settings": "",
+   "whatToDo": "• Short-pay the lines in question instead of rejecting the whole report [1].",
+   "whyItMatters": "The employee isn't left waiting for the whole claim.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Expenses 26D › Can I reject part of an expense report?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fawde/can-i-reject-part-of-an-expense-report.html#s20034111"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ex-short-pay"
   }
  ]
 }
