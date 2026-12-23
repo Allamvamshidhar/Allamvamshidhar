@@ -410,6 +410,893 @@
     }
    ],
    "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--trick-cm-recon-diff"
+  },
+  {
+   "id": "ins-ar-unapply-date",
+   "title": "Unapplying a receipt: which accounting date Oracle uses, and what blocks it",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "A ₹50,000 receipt was applied to the wrong invoice in March. It's now May, and March is closed. When you unapply it, which period does the reversal land in?",
+   "howItWorks": "1. What unapplying does: Each transaction the receipt had closed is reopened, and Receivables gives each a reversal accounting date [1].\n2. The date rule: The reversal date is the original application's accounting date. If that falls in a closed period, it's the system date. If the system date isn't in an open period either, it's the last date of the most recent open period [1].\n3. What blocks it: You can't unapply if the receipt has adjustments (readjust the transaction to its original amount first), or if a chargeback against the transaction has activity. A receipt-to-receipt application can be unapplied only if neither receipt goes negative [1].",
+   "settings": "",
+   "whatToDo": "• Unapply, then apply to the correct transactions. This works before or after posting to GL [1].\n• Expect the reversal in the current open period when the original period is closed [1].",
+   "whyItMatters": "It explains why a \"March\" correction shows up in May's GL.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › How can I reapply a receipt applied in error?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-reapply-a-receipt-applied-in-error.html#s20030194"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-unapply-date"
+  },
+  {
+   "id": "ins-ar-reverse-blocked",
+   "title": "A receipt that won't reverse: reconciled in Cash Management is the usual reason",
+   "modules": [
+    "Receivables",
+    "Cash Management"
+   ],
+   "level": "intermediate",
+   "situation": "A customer's cheque bounced, but Reverse is refused on the receipt.",
+   "howItWorks": "1. Receipt reversal is blocked when: • The receipt is already reconciled in Cash Management.\n• A chargeback against it has a receipt, adjustment or credit memo, or the chargeback is posted.\n• A credit card refund was issued and its negative miscellaneous receipt is remitted.\n• It's applied to another receipt and reversing would make that receipt negative.\n• A descriptive flexfield segment on it was disabled or removed.\n [1]\n2. Debit memo reversal is blocked when: The receipt is reconciled, or it's a miscellaneous receipt [1].",
+   "settings": "",
+   "whatToDo": "• If it's reconciled, unreconcile it in Cash Management first, then reverse it in Receivables [1].",
+   "whyItMatters": "The fix lives in a different module from the error, so the Receivables user can't solve it alone.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Why can't I reverse a receipt?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-reverse-a-receipt.html#s20034941"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-reverse-blocked"
+  },
+  {
+   "id": "ins-ar-credit-paid",
+   "title": "Crediting a paid invoice: unapply the receipt first, then decide where the money goes",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "basic",
+   "situation": "An invoice is paid in full, and now the customer is owed a credit for damaged goods.",
+   "howItWorks": "1. The order: Unapply the receipt from the transaction and create a credit memo for the unapplied amount [1].\n2. The money: Put the freed receipt amount on account for later use against another transaction, or refund the customer [1].",
+   "settings": "",
+   "whatToDo": "• Manage Receipts: unapply the application [1].\n• Credit the invoice.\n• Place the remainder on account, or refund it [1].",
+   "whyItMatters": "A credit memo can't take a paid invoice below zero, so the receipt has to come off first.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › How can I credit a transaction that was already paid?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/how-can-i-credit-a-transaction-that-was-already-paid.html#s20028919"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-credit-paid"
+  },
+  {
+   "id": "ins-ar-unapply-cm",
+   "title": "Unapplying a credit memo: you choose the accounting date, and one profile option decides the account",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "A credit memo was applied to the wrong invoice last quarter.",
+   "howItWorks": "1. What happens: Unapplying turns it into an on-account credit memo. It removes its debit items and reverses its accounting in the period you choose [1].\n2. The date: Enter an accounting date in an open or future-enterable period [1].\n3. The account: If Use Invoice Accounting For Credit Memos is No, you must enter a receivable account; if Yes, nothing else is needed [1].",
+   "settings": "",
+   "whatToDo": "• Unapply with a date in the current open period, then apply the on-account credit to the right invoice.",
+   "whyItMatters": "Unlike receipts, here you pick the date yourself.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Can I unapply a standard credit memo?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/can-i-unapply-a-standard-credit-memo.html#s20061068"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-unapply-cm"
+  },
+  {
+   "id": "ins-ar-incomplete",
+   "title": "Why Incomplete is greyed out on an invoice",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "basic",
+   "situation": "An invoice has a wrong line, but Incomplete isn't available.",
+   "howItWorks": "1. Activity blocks it: Fully paid, posted, printed, has receipt applications, or has active revenue contingencies [1].\n2. Sequencing blocks it: If the primary ledger enables document sequencing at legal entity level and enforces chronological order by accounting date, a completed and numbered transaction can't be made incomplete. That would leave a gap in the sequence [1].",
+   "settings": "",
+   "whatToDo": "• Use a credit memo and rebill instead of editing.",
+   "whyItMatters": "With chronological sequencing on, every completed invoice is final, so check carefully before you complete.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Why can't I incomplete the transaction?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-incomplete-the-transaction.html#s20056150"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-incomplete"
+  },
+  {
+   "id": "ins-ar-overapply",
+   "title": "Overapplying a receipt is decided on the transaction type, not the receipt",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "A customer paid twice for one invoice. You try to apply the second payment to the already-closed invoice and it's refused.",
+   "howItWorks": "1. The rule: The debit item's transaction type decides. If it allows overapplication, you can apply to a closed item. If it allows natural application only, you can only move the balance toward zero, never reverse its sign [1].",
+   "settings": "",
+   "whatToDo": "• Put the second receipt on account or refund it. Or, if your policy allows, set the transaction type to allow overapplication [1].",
+   "whyItMatters": "Natural application keeps invoice balances from going negative by accident.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Why can't I apply a receipt amount to a closed debit item?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-apply-a-receipt-amount-to-a-closed-debit-item.html#s20030201"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-overapply"
+  },
+  {
+   "id": "ins-ar-acctdate-revenue",
+   "title": "Changing an invoice's accounting date can move its revenue start, but only with no rule or a one-period rule",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "advanced",
+   "situation": "You change the accounting date on an invoice with a 12-month revenue scheduling rule, but the revenue schedule doesn't move.",
+   "howItWorks": "1. Rule: A changed accounting date becomes the new revenue start date only if the line has no revenue scheduling rule, or a single-period rule. With a multi-period rule, Receivables keeps the original start date and schedule [1].",
+   "settings": "",
+   "whatToDo": "• For multi-period rules, change the rule start date on the line, not the accounting date.",
+   "whyItMatters": "Otherwise deferred revenue ends up in the wrong months.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › What happens if I change the accounting date?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/what-happens-if-i-change-the-accounting-date.html#s20029762"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-acctdate-revenue"
+  },
+  {
+   "id": "ins-ar-close-exceptions",
+   "title": "Receivables won't close: set Close Pending and run one report",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "basic",
+   "situation": "The Receivables period close fails with no clear reason.",
+   "howItWorks": "1. The approach: Set the period to Close Pending and run the Subledger Period Close Exceptions report. It lists what's blocking the close [1].",
+   "settings": "",
+   "whatToDo": "• Close Pending, then the report, then clear the exceptions, then close [1].",
+   "whyItMatters": "Close Pending stops new transactions while you clean up.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Why can't I close an accounting period?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-close-an-accounting-period.html#s20035781"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-close-exceptions"
+  },
+  {
+   "id": "ins-ar-remit-bank-seq",
+   "title": "Remittance bank locked on a receipt? Document sequencing by legal entity is why",
+   "modules": [
+    "Receivables",
+    "Cash Management"
+   ],
+   "level": "intermediate",
+   "situation": "A receipt was booked to the wrong bank account and you can't change it.",
+   "howItWorks": "1. Why: With sequencing at legal entity level, the receipt took the legal entity of its remittance bank and got a document number for that entity. A different bank could mean a different legal entity, which would invalidate the number [1].",
+   "settings": "",
+   "whatToDo": "• ⚠ Unverified — field knowledge: reverse the receipt and re-enter it with the right receipt method and bank.",
+   "whyItMatters": "Picking the right receipt method at entry matters more once sequencing is on.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Receivables Credit to Cash 26D › Why can't I change the remittance bank on the receipt?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faofc/why-can-t-i-change-the-remittance-bank-on-the-receipt.html#s20057078"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-remit-bank-seq"
+  },
+  {
+   "id": "ins-ar-allow-delete",
+   "title": "Allow transaction deletion: leave it off where gapless numbering is a legal requirement",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "basic",
+   "situation": "Users want to delete wrong draft invoices instead of crediting them.",
+   "howItWorks": "1. The option: The Allow transaction deletion system option lets users delete saved transactions. When it's off, nobody can delete [1].\n2. Control: When it's on, function security can still limit who deletes [1].",
+   "settings": "",
+   "whatToDo": "• If the law requires sequential numbering with no gaps, Oracle's best practice is to leave it off [1].",
+   "whyItMatters": "Check your country's invoice-numbering rules before enabling it; deleted drafts leave gaps in the series.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › What happens if I allow transaction deletion?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-allow-transaction-deletion.html#s20031603"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-allow-delete"
+  },
+  {
+   "id": "ins-ar-autocash-related",
+   "title": "AutoCash and related customers: only one rule can pay their invoices",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "A parent company pays its subsidiary's invoices, and AutoCash leaves the money unapplied.",
+   "howItWorks": "1. Rule: Only Apply to the Oldest Invoice First can pay a related customer account's transactions. It picks the oldest due date across all sites of the related account [1].",
+   "settings": "",
+   "whatToDo": "• Use that rule in the AutoCash rule set for customers with pay-for relationships [1].",
+   "whyItMatters": "The other AutoCash rules don't apply receipts to a related account's transactions.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › Why can't the AutoCash rule apply a receipt to a related customer account?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/why-can-t-the-autocash-rule-apply-a-receipt-to-a-related.html#s20079840"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-autocash-related"
+  },
+  {
+   "id": "ins-ar-lockbox-date",
+   "title": "Lockbox receipts: which date they post on is set by Accounting Date Source",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "intermediate",
+   "situation": "Lockbox receipts deposited on the 31st posted in the next month.",
+   "howItWorks": "1. Options: Constant Date: the date entered on the transmission (without it, lockbox doesn't validate). Deposit Date: the bank's deposit date (required, or lockbox errors). Import Date: the day you import [1].",
+   "settings": "",
+   "whatToDo": "• Use Deposit Date if month-end deposits must land in that month [1].",
+   "whyItMatters": "It's a cut-off decision hidden in the lockbox setup.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › How can I use the accounting date source?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/how-can-i-use-the-accounting-date-source.html#s20031213"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-lockbox-date"
+  },
+  {
+   "id": "ins-ar-seq-share",
+   "title": "Don't share one document sequence across ledgers or business units",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "advanced",
+   "situation": "Design wants one invoice number series for Vision India and Vision US.",
+   "howItWorks": "1. Why not: Sequencing uses the accounting date as the sequence date, and ledgers can have different periods open, so the same sequence could get conflicting dates [1].\n2. Transaction types: A document category is created for each transaction type, so keep a separate set of transaction types in each business unit [1].",
+   "settings": "",
+   "whatToDo": "• Give each ledger and business unit its own sequences and transaction types [1].",
+   "whyItMatters": "Vision India (April to March) and Vision US (January to December) never have the same periods open.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › Can I share document sequences across ledgers or business units?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/can-i-share-document-sequences-across-ledgers-or-business-units.html#s20046546"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-seq-share"
+  },
+  {
+   "id": "ins-ar-autoinvoice-clearing",
+   "title": "AutoInvoice rejecting lines where revenue isn't price × quantity? That's the clearing account",
+   "modules": [
+    "Receivables"
+   ],
+   "level": "advanced",
+   "situation": "Imported invoice lines with discounts are rejected by AutoInvoice.",
+   "howItWorks": "1. Rule: If Create clearing is on for the transaction source but you have no AutoInvoice clearing account, revenue must equal selling price × quantity, or the line is rejected [1].",
+   "settings": "",
+   "whatToDo": "• Define the AutoInvoice clearing account, which takes the difference, or send lines where revenue equals price × quantity [1].",
+   "whyItMatters": "It's a common go-live surprise with feeder systems that send net amounts.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing Receivables Credit to Cash 26D › What happens if I don't create a clearing account?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fairp/what-happens-if-i-don-t-create-a-clearing-account.html#s20031661"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ar-autoinvoice-clearing"
+  },
+  {
+   "id": "ins-ap-norate-cancel",
+   "title": "An invoice with a No rate hold can't even be cancelled until it has a rate",
+   "modules": [
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "A USD invoice entered by mistake has a No rate hold, and Cancel fails.",
+   "howItWorks": "1. Why: Cancel needs conversion rates, and this invoice has none [1].",
+   "settings": "",
+   "whatToDo": "• Load the daily rate.\n• Run Apply Missing Conversion Rates.\n• Check the rate is on the invoice.\n• Cancel again [1].",
+   "whyItMatters": "Even reversing a mistake needs the accounting to be complete.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Can I cancel an invoice that has a no rate hold?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/can-i-cancel-an-invoice-that-has-a-no-rate-hold.html#u30229631"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-norate-cancel"
+  },
+  {
+   "id": "ins-ap-reverse-dist",
+   "title": "Reverse distribution is greyed out: matched, tax and variance lines are the usual reasons",
+   "modules": [
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "You want to move an invoice line to another cost centre by reversing its distribution, and the action isn't allowed.",
+   "howItWorks": "1. The distribution: Already reversed, a variance distribution (invoice price or conversion rate variance), or withholding [1].\n2. The line: Matched to a PO or receipt, corrected or correcting, a tax line, an item line with tax calculated, or one with charge allocations [1].\n3. The invoice: Canceled [1].",
+   "settings": "",
+   "whatToDo": "• ⚠ Unverified — field knowledge: for matched lines, correct through the match (for example a credit memo matched to the PO); for taxed lines, adjust the tax.",
+   "whyItMatters": "Most real invoices are matched and taxed, so this rule bites often.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Why can't I reverse an invoice distribution?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-reverse-an-invoice-distribution.html#s20030712"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-reverse-dist"
+  },
+  {
+   "id": "ins-ap-delete",
+   "title": "Delete versus cancel: once validated, matched or taxed, an invoice can only be cancelled",
+   "modules": [
+    "Payables"
+   ],
+   "level": "basic",
+   "situation": "A duplicate invoice was keyed. Delete is refused.",
+   "howItWorks": "1. Delete is blocked when: The invoice is validated, matched to a PO or receipt, has tax calculated, or is in approval with a status other than Required or Not required [1].",
+   "settings": "",
+   "whatToDo": "• Cancel instead. That's the auditable route for anything already processed.",
+   "whyItMatters": "Delete leaves no trace, so Oracle allows it only before anything happens to the invoice.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Why can't I delete an invoice?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-delete-an-invoice.html#s20030722"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-delete"
+  },
+  {
+   "id": "ins-ap-force-approve",
+   "title": "Force approve: what it ends and what it records",
+   "modules": [
+    "Payables"
+   ],
+   "level": "basic",
+   "situation": "An approver is on leave and a critical supplier invoice is stuck.",
+   "howItWorks": "1. If approval is Initiated: Force approve ends the approval process, cancels pending notifications, sets the status to Manually approved, and records it in the approval history [1].\n2. Otherwise: It sets Manually approved and records it in the history [1].",
+   "settings": "",
+   "whatToDo": "• Give the force approve privilege to a small group, and review the history at audit.",
+   "whyItMatters": "It's traceable, but it bypasses the workflow completely.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › What happens if I force approve an invoice?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-force-approve-an-invoice.html#s20030724"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-force-approve"
+  },
+  {
+   "id": "ins-ap-terminate-ppr",
+   "title": "Terminating a payment file sends every invoice back for reselection",
+   "modules": [
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "A payment file was built with the wrong bank account.",
+   "howItWorks": "1. Result: The payment file becomes Terminated, each payment in it becomes Canceled, and Payables unlocks the documents payable so they can be selected again [1].",
+   "settings": "",
+   "whatToDo": "• Terminate, fix the setup, and run a new payment process request.",
+   "whyItMatters": "Nothing was paid, so there's no void to do: the invoices are simply free again.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › What happens if I terminate the payment process?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-terminate-the-payment-process.html#s20028401"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-terminate-ppr"
+  },
+  {
+   "id": "ins-ap-not-selected",
+   "title": "Invoice skipped by the payment run? The Not Selected tab tells you why",
+   "modules": [
+    "Payables"
+   ],
+   "level": "basic",
+   "situation": "An invoice met the payment run's criteria but wasn't paid.",
+   "howItWorks": "1. Where to look: Review Installments, Not Selected tab [1].\n2. Typical reasons: Rejected by an approver, withholding calculation failed, a credit took the payment below zero, needs revalidation or approval, never validated, or the payment date is in a closed period [1].",
+   "settings": "",
+   "whatToDo": "• Fix the reason shown, then include it in the next run.",
+   "whyItMatters": "A payment date in a closed period skips the installment without an error on the invoice, so check the calendar first [1].",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Why didn't an installment get selected for payment?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-didn-t-an-installment-get-selected-for-payment.html#s20033533"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-not-selected"
+  },
+  {
+   "id": "ins-ap-coding-validation",
+   "title": "Invoices skipped by validation: account coding still in progress",
+   "modules": [
+    "Payables"
+   ],
+   "level": "basic",
+   "situation": "The validation process ran, but some invoices are still Not validated.",
+   "howItWorks": "1. Why: Invoices whose account coding status is Initiated are skipped, because accounting details are still being entered [1].",
+   "settings": "",
+   "whatToDo": "• Finish the Invoice Account Coding workflow, then validate.",
+   "whyItMatters": "It looks like a validation error, but it's a workflow step.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Why didn't my invoices get picked up for validation?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-didn-t-my-invoices-get-picked-up-for-validation.html#s20064367"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-coding-validation"
+  },
+  {
+   "id": "ins-cm-exclude-reversals",
+   "title": "Keep reversed GL journals out of bank reconciliation",
+   "modules": [
+    "Cash Management",
+    "General Ledger"
+   ],
+   "level": "advanced",
+   "situation": "GL journals to the cash account and their reversals both show up as reconciliation candidates and clutter the Cash to GL report.",
+   "howItWorks": "1. The feature: Exclude Reversal Journal Entries from Bank Statement Reconciliation removes reversals and their original journals from reconciliation and from the Cash to General Ledger Reconciliation Report [1].\n2. How to turn it on: Set profile option CE_GL_RECON_ENABLED to Yes, then enable the feature in Opt In. This also allows reconciling statement lines directly to GL journal lines [1].",
+   "settings": "",
+   "whatToDo": "• Profile option, then Opt In [1].",
+   "whyItMatters": "A cleaner reconciliation workload with no configuration beyond a switch.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › How can I exclude reversal journal entries from the bank statement reconciliation?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/how-can-i-exclude-reversal-journal-entries-from-the-bank.html#s20081758"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-cm-exclude-reversals"
+  },
+  {
+   "id": "ins-ap-manual-dist",
+   "title": "Adjusting a paid invoice needs an option most teams forget",
+   "modules": [
+    "Payables",
+    "Tax"
+   ],
+   "level": "intermediate",
+   "situation": "You need to add a distribution to a paid invoice, and it's blocked.",
+   "howItWorks": "1. Blocked when: The invoice is canceled, paid without Allow adjustments to paid invoices, selected for payment, an interest invoice, a partly or fully applied prepayment, or in approval. Also when the line is canceled, a prepayment application, or a withholding line [1].",
+   "settings": "",
+   "whatToDo": "• Enable Allow adjustments to paid invoices in Manage Invoice Options if your policy allows it [1].",
+   "whyItMatters": "The same option also unlocks Edit Taxes on paid AP invoices (see the next insight).",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › Why can't I create a manual distribution?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/why-can-t-i-create-a-manual-distribution.html#s20030716"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-manual-dist"
+  },
+  {
+   "id": "ins-tx-edit-taxes",
+   "title": "Edit Taxes missing on an AP invoice: the same paid-invoice option",
+   "modules": [
+    "Tax",
+    "Payables"
+   ],
+   "level": "intermediate",
+   "situation": "Tax was calculated wrongly on a paid invoice, and Edit Taxes isn't available.",
+   "howItWorks": "1. Why: Edit Taxes depends on Allow adjustments to paid invoice in Manage Invoice Options for the business unit [1].",
+   "settings": "",
+   "whatToDo": "• Setup and Maintenance → Manage Invoice Options → select the business unit → enable the option [1].",
+   "whyItMatters": "One business-unit option controls two features that look unrelated.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Tax 26D › Why isn't Edit Taxes enabled for the AP invoice?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-isn-t-edit-taxes-enabled-for-the-ap-invoice.html#s20079968"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-tx-edit-taxes"
+  },
+  {
+   "id": "ins-ap-interest-rate",
+   "title": "Interest invoices switched on but never created? Check the rate on the day after due",
+   "modules": [
+    "Payables"
+   ],
+   "level": "basic",
+   "situation": "Create interest invoices is enabled, yet no interest invoices appear for late payments.",
+   "howItWorks": "1. Why: If no interest rate is defined for the day after the invoice due date, no interest is calculated and no interest invoice is created [1].",
+   "settings": "",
+   "whatToDo": "• Maintain interest rates with effective dates that cover every due date.",
+   "whyItMatters": "The failure is silent: no error, just no interest.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › What happens if I don't define an interest rate for an overdue invoice?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-don-t-define-an-interest-rate-for-an-overdue.html#s20032118"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-interest-rate"
+  },
+  {
+   "id": "ins-ap-recurring-closed",
+   "title": "Recurring invoices created ahead of time land on a closed period hold",
+   "modules": [
+    "Payables"
+   ],
+   "level": "basic",
+   "situation": "You generated the year's rent invoices in April and they're all on hold.",
+   "howItWorks": "1. Why: Invoices for a Never Opened period get a closed period hold automatically [1].",
+   "settings": "",
+   "whatToDo": "• When each period opens, run validation and the hold is released [1].",
+   "whyItMatters": "It's expected behaviour, not an error.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Payables Invoice to Pay 26D › What happens if I create recurring invoices for a Payables period with a status of Never Opened?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fappp/what-happens-if-i-create-recurring-invoices-for-a-payables.html#s20045593"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-ap-recurring-closed"
+  },
+  {
+   "id": "ins-tx-not-applied",
+   "title": "Tax not calculating: four checks, in order",
+   "modules": [
+    "Tax"
+   ],
+   "level": "intermediate",
+   "situation": "A new business unit's invoices come through with no tax.",
+   "howItWorks": "1. Check: • The business unit or legal entity is subscribed to the regime.\n• The party type is right: with Use Legal Entity Subscription on, subscribe as First Party Legal Entity, not Business Unit Owning Tax Content.\n• Regime, tax, status, jurisdiction and rate are active and not end-dated.\n• If the tax isn't applicable by default, applicability rules exist.\n [1]",
+   "settings": "",
+   "whatToDo": "• Work through the four checks before you open a service request.",
+   "whyItMatters": "The party type mismatch is easy to miss when a new business unit copies another's setup.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Tax 26D › Why isn't the tax applied to a transaction?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/why-isn-t-the-tax-applied-to-a-transaction.html#s20079960"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-tx-not-applied"
+  },
+  {
+   "id": "ins-tx-inclusive",
+   "title": "Inclusive tax: the rate-level setting wins",
+   "modules": [
+    "Tax"
+   ],
+   "level": "intermediate",
+   "situation": "Some supplier invoices quote tax-inclusive prices; others don't.",
+   "howItWorks": "1. Behaviour: Inclusive means the line amount contains the tax; the taxable amount is recalculated when you change the setting [1].\n2. Where to allow it: Allow override and entry of inclusive tax lines at tax or tax rate level. The rate-level setting takes precedence over every other level [1].",
+   "settings": "",
+   "whatToDo": "• Enable override where suppliers mix inclusive and exclusive pricing [1].",
+   "whyItMatters": "Without it, users key gross amounts and tax is added on top of tax.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Tax 26D › What happens if I make the transaction line inclusive of tax?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/fautx/what-happens-if-i-make-the-transaction-line-inclusive-of-tax.html#s20028071"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-tx-inclusive"
+  },
+  {
+   "id": "ins-gl-not-posted",
+   "title": "Journal won't post? The secondary ledger's or reporting currency's period may be the one that's closed",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "intermediate",
+   "situation": "A journal fails to post even though the primary ledger's period is open.",
+   "howItWorks": "1. Common reasons: Account disabled or invalid on the accounting date; the period isn't open for the ledger or for its secondary ledger or reporting currency; imported into a future-enterable period that AutoPost tries to post; unbalanced with suspense off; unbalanced by balancing segment with intercompany balancing off [1].\n2. Where to see it: The Requiring Attention tab in Journals and on the General Accounting Dashboard, and the Posting Execution report [1].",
+   "settings": "",
+   "whatToDo": "• Open the same period in every secondary ledger and reporting currency before posting [1].",
+   "whyItMatters": "This answers the question of whether both periods need to be open: for posting, they do.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › Why didn't my journal batch post?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/why-didn-t-my-journal-batch-post.html#s20026794"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-not-posted"
+  },
+  {
+   "id": "ins-gl-edit-approved",
+   "title": "Editing an approved journal sends it back for approval",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "A typo is found in an approved but unposted journal.",
+   "howItWorks": "1. Behaviour: You can edit it, but clicking Edit warns that the journal returns to unapproved; the status becomes Required [1].",
+   "settings": "",
+   "whatToDo": "• Edit, save and resubmit for approval [1].",
+   "whyItMatters": "Approval can't be bypassed by editing afterwards.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › Can I edit a journal that's approved and not yet posted?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/can-i-edit-a-journal-that-s-approved-and-not-yet-posted.html#s20073807"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-edit-approved"
+  },
+  {
+   "id": "ins-gl-change-currency",
+   "title": "Changing a journal's currency: only before posting, and the rate date must stay in the period",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "A journal was entered in INR but should have been USD.",
+   "howItWorks": "1. Rules: Currency can be changed only on an unposted journal. Amounts are recalculated; the conversion date defaults to the accounting date and can be overridden only within the journal's period [1].\n2. Rates: With User type you enter the rate; with Spot or Corporate it comes from daily rates [1].",
+   "settings": "",
+   "whatToDo": "• For a posted journal, reverse it and enter a new one.",
+   "whyItMatters": "It explains why you can't use a rate from outside the period.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › What happens if I change the currency on a journal entry?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-if-i-change-the-currency-on-a-journal-entry.html#s20027221"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-change-currency"
+  },
+  {
+   "id": "ins-gl-closing-journals",
+   "title": "Year-end closing journals: run them for the ledger set, then post them yourself",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "intermediate",
+   "situation": "Year-end closing journals were generated, but the income statement accounts still show balances.",
+   "howItWorks": "1. How it runs: Run Closing Journals for a ledger set (ledger plus its reporting currencies) to get one batch per ledger, reporting currency and entered currency. Or run it separately for each [1].\n2. The catch: Generated closing journals must be posted separately [1].",
+   "settings": "",
+   "whatToDo": "• Generate, review, then post.",
+   "whyItMatters": "Generating them isn't the same as closing: nothing changes until they're posted.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › When do I run the Closing Journals process for each ledger?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-do-i-run-the-closing-journals-process-for-each-ledger.html#s20045855"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-closing-journals"
+  },
+  {
+   "id": "ins-gl-historical-rates",
+   "title": "Define historical rates before translation, or translate again",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "advanced",
+   "situation": "Translated equity in the USD reporting view doesn't match the consolidation team's figures.",
+   "howItWorks": "1. Use them for: Equity and investment in subsidiary accounts, stabilising long-term accounts, remeasurement in highly inflationary currencies, weighted average rates, and showing amounts in the money of the time [1].\n2. Timing: Define them before running translation to avoid retranslating [1].",
+   "settings": "",
+   "whatToDo": "• Load historical rates for equity accounts first, then run translation [1].",
+   "whyItMatters": "Equity translated at period-end rates creates a false translation difference.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › When do I use historical rates?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/when-do-i-use-historical-rates.html#s20044249"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-historical-rates"
+  },
+  {
+   "id": "ins-gl-change-re",
+   "title": "Changing the retained earnings account is a three-step job: clear, change, reinstate",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "advanced",
+   "situation": "Two years after go-live, the client wants a different retained earnings account.",
+   "howItWorks": "1. Oracle's steps: • Post journals that bring each year's ending income statement balances to zero, offset to a temporary account such as suspense.\n• Change the retained earnings account.\n• Reverse those journals to reinstate each year's profit and loss, which then closes to the new account the following year.\n [1]\n2. Reversal method: Oracle recommends Change Sign [1].",
+   "settings": "",
+   "whatToDo": "• Avoid it if you can; Oracle calls it a very significant change [1].",
+   "whyItMatters": "Skipping the steps corrupts opening balances.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › What happens if I change the retained earnings account?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/what-happens-if-i-change-the-retained-earnings-account.html#s20032350"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-change-re"
+  },
+  {
+   "id": "ins-gl-future-segment",
+   "title": "Reserve a spare chart of accounts segment at implementation",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "advanced",
+   "situation": "Two years in, the business wants a new segment for a dimension nobody planned.",
+   "howItWorks": "1. Approach: Add extra segments in the original implementation. All segments must be enabled, so give the unused ones a single-value value set and make that value the default. It fills in automatically on every combination [1].",
+   "settings": "",
+   "whatToDo": "• Plan one or two future segments in the chart of accounts design [1].",
+   "whyItMatters": "⚠ Unverified — field knowledge: adding a segment to a chart of accounts in use is generally not possible without a new chart of accounts and ledger.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › How can I use future accounting segments?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/how-can-i-use-future-accounting-segments.html#s20032053"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-future-segment"
+  },
+  {
+   "id": "ins-gl-calendar-format",
+   "title": "Changing the period name format: possible only when adding a year",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "Period names are \"Jan-26\", and the business wants \"JAN-FY27\" from next year.",
+   "howItWorks": "1. Rule: You can change the format when adding a year, unless the calendar is enabled for budgetary control or the frequency is Other [1].",
+   "settings": "",
+   "whatToDo": "• Manage Accounting Calendars → Edit → Format, then check the First Period preview [1].",
+   "whyItMatters": "Plan format changes for the year-end calendar maintenance window.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › Can I change the period format of an existing calendar?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/can-i-change-the-period-format-of-an-existing-calendar.html#s20070974"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-calendar-format"
+  },
+  {
+   "id": "ins-gl-autopost",
+   "title": "AutoPost skipped journals: check the criteria set, then imports, then period status",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "Subledger journals sat unposted overnight despite AutoPost being scheduled.",
+   "howItWorks": "1. Check: The posting criteria set matches the journals you want posted; imports completed; batches are error free; the period is open [1].",
+   "settings": "",
+   "whatToDo": "• Review the criteria set's source, category and period settings first [1].",
+   "whyItMatters": "Most AutoPost \"failures\" are criteria that don't match.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Implementing General Ledger 26D › Why didn't the AutoPost process post journal batches as expected?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faigl/why-didn-t-the-autopost-process-post-journal-batches-as-expected.html#s20027237"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-autopost"
+  },
+  {
+   "id": "ins-gl-exclude-category",
+   "title": "Stop people keying manual journals into subledger categories",
+   "modules": [
+    "General Ledger"
+   ],
+   "level": "basic",
+   "situation": "Users post manual journals with category Payables, which confuses reconciliation.",
+   "howItWorks": "1. The option: An excluded category disappears from Create Journal and the journal spreadsheet. Imported journals from subledgers or third parties can still use it, and existing journals stay visible [1].",
+   "settings": "",
+   "whatToDo": "• Exclude subledger categories from manual entry [1].",
+   "whyItMatters": "It keeps subledger-to-GL reconciliation clean with one setting.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using General Ledger 26D › What happens when I set the option to exclude a category from manual journal entry?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faugl/what-happens-when-i-set-the-option-to-exclude-a-category-from.html#s20079611"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-gl-exclude-category"
+  },
+  {
+   "id": "ins-fa-delete",
+   "title": "Deleting an asset: only before accounting, and only in the period it was added",
+   "modules": [
+    "Fixed Assets"
+   ],
+   "level": "basic",
+   "situation": "An asset was added twice from mass additions.",
+   "howItWorks": "1. Rule: You can delete an asset before accounting entries are created and in the period it was added. Group assets can't be deleted, only disabled [1].",
+   "settings": "",
+   "whatToDo": "• Delete it before running Create Accounting for Assets; afterwards, retire it instead.",
+   "whyItMatters": "Review mass additions before the period's accounting run.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › How can I delete an asset?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-delete-an-asset.html#s20041552"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-delete"
+  },
+  {
+   "id": "ins-fa-impair-rollback",
+   "title": "Impairments: roll back only in the period posted, and no backdating that year",
+   "modules": [
+    "Fixed Assets"
+   ],
+   "level": "advanced",
+   "situation": "An impairment was posted on the wrong asset.",
+   "howItWorks": "1. Rollback: Only Posted impairments can be rolled back, and only in the period they were posted; the status becomes Deleted [1].\n2. Delete: Impairments in New, Previewed, Depreciation Failed or Posting Failed status can be deleted [1].\n3. Backdating: After an impairment in a fiscal year, you can't enter backdated transactions on that asset in the same year, only current-period ones [1].",
+   "settings": "",
+   "whatToDo": "• Catch mistakes before period close.\n• Post any backdated adjustments before the impairment.",
+   "whyItMatters": "This is part of the answer on adjusting cost and impairing in the same period: order matters.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › How can I roll back an impairment transaction?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-roll-back-an-impairment-transaction.html#s20034887"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-impair-rollback"
+  },
+  {
+   "id": "ins-fa-reverse-cap",
+   "title": "Capitalized a CIP asset too early? Reverse Capitalize exists",
+   "modules": [
+    "Fixed Assets"
+   ],
+   "level": "basic",
+   "situation": "A building was capitalized before construction finished.",
+   "howItWorks": "1. Actions: Capitalize CIP Assets has both Capitalize and Reverse Capitalize, and Reverse Capitalize works for several assets at once [1].",
+   "settings": "",
+   "whatToDo": "• Capitalize CIP Assets → search the capitalized asset → Reverse Capitalize [1].",
+   "whyItMatters": "There's no need to retire and re-add.",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › How can I capitalize a CIP asset?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-capitalize-a-cip-asset.html#s20031796"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-reverse-cap"
+  },
+  {
+   "id": "ins-fa-enable-reval",
+   "title": "Turning on revaluation later: book rules plus category accounts",
+   "modules": [
+    "Fixed Assets"
+   ],
+   "level": "intermediate",
+   "situation": "IFRS revaluation is now required for an existing book.",
+   "howItWorks": "1. Two places: Revaluation rules on the book, and revaluation accounts in the Accounting Rules section of each category [1].",
+   "settings": "",
+   "whatToDo": "• Update the book, then every category that will be revalued [1].",
+   "whyItMatters": "Revaluation needs both pieces: the rules on the book and the accounts on each category [1].",
+   "verified": true,
+   "sources": [
+    {
+     "label": "Using Assets 26D › How can I enable asset revaluation for an existing asset book?",
+     "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faalm/how-can-i-enable-asset-revaluation-for-an-existing-asset-book.html#s20046266"
+    }
+   ],
+   "link": "https://allamvamshidhar.github.io/Allamvamshidhar/#insight--ins-fa-enable-reval"
   }
  ]
 }
