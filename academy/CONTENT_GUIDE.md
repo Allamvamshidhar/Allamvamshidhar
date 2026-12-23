@@ -152,3 +152,7 @@ Add new accounts to this table when a module needs them, and keep amounts realis
 - Files: `site/content/flows/<module>.js`. A flow has `id`, `module`, `title`, `intro`, `topics`, `start` and `steps`; each step has `title`, `did`, `entries` ([account, debit, credit]), `note`, and either `choices` ([label, step]) or `end: true`. Built with `FFA.topic` so citations work.
 - check-content fails on a missing or unreachable step, a step whose debits and credits differ, or a missing source. The route `#flow--<id>--<step.step…>` keeps the chosen path in the address, so Back and links work.
 - A step whose event Oracle documents but whose journal it doesn't print gets `tag: 'derived'`; the page shows "⚠ Unverified — field knowledge" on it. A step may have `end: true` and still offer optional `choices`; a step with no entry uses `entries: []`.
+
+## Accounting impact added later
+- `site/content/accounting/*.js` adds "Accounting impact" to topics written before full coverage. `FFA.acc(id, SRC, fn)` appends any new source to the topic's own list and numbers citations after the existing ones; it throws if the topic already has an accounting block. `FFA.je(rows)` renders the Event | Entry table.
+- Topics with no posting of their own (setup, security, reports, roles, release notes, Collections, Budgetary Control funds checks) are deliberately left without one.
