@@ -11,12 +11,12 @@ Part A covers behaviour you test in the instance (37 rows). Part B covers screen
 
 | # | ID | Claim | How to test | Expected | Result |
 |---|---|---|---|---|---|
-| 1 | gl-1b-2 | New journal batch defaults to the latest open period | Journals › Create Journal; look at Accounting Period before changing it | Latest open period | |
-| 2 | gl-1b-2 | Journal currency defaults to the ledger currency | Same page; look at Currency | Ledger currency (e.g. INR for an India ledger) | |
-| 3 | gl-1b-2 | Copied journals use source AutoCopy, and approval rules that only name Manual don't catch them | Copy a journal that needs approval; check its source and whether it routes for approval | Source = AutoCopy; routes only if a rule covers AutoCopy | |
-| 4 | gl-1b-3 | "Require manually entered journals balance by currency" is Off by default on a primary ledger | Specify Ledger Options › Journal Processing on a new or untouched primary ledger | Off | |
-| 5 | gl-1b-3 | "Limit a journal to a single currency" is Off by default | Same page, Entry section | Off | |
-| 6 | gl-1b-11 | Unposted journals (Incomplete and similar) can be deleted with Delete in Batch Actions | Create a journal, save without completing, open Batch Actions | Delete is available and works | |
+| 1 | gl-1b-2 | New journal batch defaults to the latest open period | Journals › Create Journal; look at Accounting Period before changing it | Latest open period | Pass (23 Dec 2026) |
+| 2 | gl-1b-2 | Journal currency defaults to the ledger currency | Same page; look at Currency | Ledger currency (e.g. INR for an India ledger) | Pass (23 Dec 2026) |
+| 3 | gl-1b-2 | Copied journals use source AutoCopy, and approval rules that only name Manual don't catch them | Copy a journal that needs approval; check its source and whether it routes for approval | Source = AutoCopy; routes only if a rule covers AutoCopy | Part tested (23 Dec 2026): copy's source = AutoCopy. Approval routing not tested, journal approval is off in this ledger |
+| 4 | gl-1b-3 | "Require manually entered journals balance by currency" is Off by default on a primary ledger | Specify Ledger Options › Journal Processing on a new or untouched primary ledger | Off | Part tested (23 Dec 2026): Off, but on an already configured ledger, so the default isn't proven |
+| 5 | gl-1b-3 | "Limit a journal to a single currency" is Off by default | Same page, Entry section | Off | Part tested (23 Dec 2026): Off, but on an already configured ledger, so the default isn't proven |
+| 6 | gl-1b-11 | Unposted journals (Incomplete and similar) can be deleted with Delete in Batch Actions | Create a journal, save without completing, open Batch Actions | Delete is available and works | Pass (23 Dec 2026): Incomplete batches deleted with Batch Actions › Delete |
 | 7 | gl-1b-11 | Approved-but-unposted journals can be deleted | Approve a journal, don't post, try Delete | Delete is available | |
 | 8 | gl-1c-1 | A Closed GL period can be reopened | Close a test period, then reopen it | Reopen works | |
 | 9 | gl-1c-1 | A Permanently Closed period can't be reopened | In a throwaway ledger only: permanently close a period, try to reopen | Not possible | |
@@ -35,14 +35,14 @@ Part A covers behaviour you test in the instance (37 rows). Part B covers screen
 | 22 | fa-1e-1 | An asset transfer reclassifies cost and reserve to the new assignment's accounts; later depreciation goes to the new expense account | Transfer an asset to another cost centre, run depreciation, view journals | Reclass lines; next depreciation to the new expense account | |
 | 23 | fa-1h-1 | Capitalizing CIP moves the balance from the CIP cost account to the category's asset cost account | Capitalize a test CIP asset, Create Accounting, view journal | Dr asset cost, Cr CIP cost | |
 | 24 | gl-1f-7 | Typical encumbrance journal lines shown | Reserve a requisition or PO under encumbrance accounting; view the encumbrance journal | Lines as on the page (account names may differ) | |
-| 25 | gl-1b-17 | The predefined encumbrance types include Commitment and Obligation | Manage Encumbrance Types | Both listed | |
+| 25 | gl-1b-17 | The predefined encumbrance types include Commitment and Obligation | Manage Encumbrance Types | Both listed | Pass (23 Dec 2026): Commitment, Obligation and Invoice Oracle listed |
 | 26 | sla-1b-3 | A segment rule with a condition on one business unit replaces the cost centre only for that business unit; which business unit source is available depends on the event class | In a test accounting method, add the rule; account one transaction from each of two business units | Changed for one BU only | |
 | 27 | sla-1b-8 | The journal uses the Transaction Account Builder account only if the journal line rule's account rule takes the distribution account source | Compare two account rules on a test event | Matches the page | |
 | 28 | ap-1c-8 | Applying a prepayment adds prepayment application distributions; the prepaid asset moves against the liability | Pay a prepayment, apply it to an invoice, view distributions and journals | As on the page | |
 | 29 | trick-cm-mark-reviewed | How to undo Mark Reviewed when a correction is needed | Mark a statement reviewed, then look for an undo action | Note what exists | |
 | 30 | ins-gl-import-purge | After purge, an empty entry left on Import Errors needs Support | Fail a journal import, purge without fixing, check Import Errors | Note whether you can clear it | |
 | 31 | ins-gl-clearing-manual-auto | Automatic clearing reconciliation leaves lines without matching references for manual | Run auto reconciliation with one unreferenced line | That line stays unreconciled | |
-| 32 | ins-gl-period-naming | Period naming format is hard to change once periods exist | Try to change the format on a calendar with periods | Note whether it's allowed | |
+| 32 | ins-gl-period-naming | Period naming format is hard to change once periods exist | Try to change the format on a calendar with periods | Note whether it's allowed | Noted (23 Dec 2026): Format list is editable on a calendar with periods; names of open and future-enterable periods are locked, later ones editable. Saving a change not tested |
 | 33 | ins-fa-change-category | Category change after depreciation has run | Change category on a depreciated asset; view journals | Note the catch-up entries | |
 | 34 | ins-ap-reverse-dist | Matched lines must be corrected through the match; taxed lines through tax | Try reversing a distribution on a matched line and a tax line | Blocked or redirected | |
 | 35 | ins-ar-relationships | Without a customer relationship (or the option), cross-account receipt application is refused | Apply a receipt to an unrelated customer's invoice | Refused | |
