@@ -18113,4 +18113,82 @@ const SRC = { act: P('Payment Actions, Types, and Statuses'), status: P('How Pay
 })));
 })();
 
+;
+// content/flows/ex.js
+// Flow lab: Expenses. Cash advance and corporate card accounting from 26D fawde; amounts are a Vision India example (INR).
+(function () {
+const S = FFA.S, W = t => S('fawde', t);
+const SRC = { ca: W('How Accounting Entries for Cash Advances Are Distributed'), card: W('How Accounting Entries for Corporate Card Transactions Are Distributed') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, Object.keys(SRC), c => ({
+  id: 'ex-advance-and-card', module: 'ex', title: 'Expenses: cash advance, expense report, and corporate card payment options',
+  intro: `A Vision India employee travels to a client. Choose how the trip is funded and see what reaches Payables and the ledger. Expense reports and advances go to Payables as payment requests ${c('ca')}.`,
+  topics: ['ex-1a-3', 'ex-1b-1', 'ex-1b-2', 'ex-1c-2'],
+  start: 'pick',
+  steps: {
+    pick: { title: 'Plan the trip', did: 'Decide how the employee pays for the trip.', entries: [],
+      note: `Nothing is accounted until a cash advance or expense report reaches Payables ${c('ca')}.`,
+      choices: [['Take a ₹5,000 cash advance; spend ₹7,000 out of pocket', 'ca'], ['Use the corporate card (₹6,500) plus ₹5,000 cash: Individual Pay', 'ind'], ['Same trip, card on Both Pay', 'both']] },
+    ca: { title: 'Cash advance approved and paid', did: 'The advance is approved and audited, then sent to Payables as a payment request and paid.',
+      entries: [['Cash Advance Clearing', 5000, 0], ['Employee Liability', 0, 5000], ['Employee Liability', 5000, 0], ['Cash', 0, 5000]],
+      note: `The amount to reclaim sits in Cash Advance Clearing ${c('ca')}. That account is the natural account from <b>Cash Advance Clearing</b> on Manage Expenses System Options, overlaid on the employee's default expense account, set per business unit ${c('ca')}.`,
+      choices: [['Submit a ₹7,000 expense report and apply the advance', 'er']] },
+    er: { title: 'Expense report applies the advance', did: 'The approved report is processed in Payables with the advance applied.',
+      entries: [['Expense', 7000, 0], ['Employee Liability', 5000, 0], ['Cash Advance Clearing', 0, 5000], ['Employee Liability', 0, 7000]],
+      note: `Applying the advance reverses it out of the clearing account. The employee is owed only the difference ${c('ca')}.`,
+      choices: [['Pay the employee the ₹2,000 balance', 'erpay']] },
+    erpay: { title: 'Reimburse ₹2,000', did: 'Payables pays the employee.', entries: [['Employee Liability', 2000, 0], ['Cash', 0, 2000]],
+      note: `Liability and Cash Advance Clearing are both back to zero ${c('ca')}.`, end: true },
+    ind: { title: 'Expense report, Individual Pay', did: 'The employee submits ₹11,500: ₹5,000 cash spend and ₹6,500 card spend.',
+      entries: [['Cash and other expenses', 5000, 0], ['Corporate card business expenses', 6500, 0], ['Employee Liability', 0, 11500]],
+      note: `With Individual Pay, one payment request reimburses the employee for everything; the employee pays the card issuer ${c('card')}.`,
+      choices: [['Pay the employee ₹11,500', 'indpay']] },
+    indpay: { title: 'Reimburse ₹11,500', did: 'Payables pays the employee.', entries: [['Employee Liability', 11500, 0], ['Cash', 0, 11500]], note: `Single payment to the employee ${c('card')}.`, end: true },
+    both: { title: 'Expense report, Both Pay', did: 'The same report is processed; Both Pay creates two payment requests.', tag: 'derived',
+      entries: [['Cash and other expenses', 5000, 0], ['Due to employee', 0, 5000], ['Corporate card business expenses', 6500, 0], ['Expenses clearing', 0, 6500], ['Expenses clearing', 6500, 0], ['Due to card issuer', 0, 6500]],
+      note: `Both Pay creates one payment request for the employee's out-of-pocket spend and one for the card issuer. Card spend passes through the expenses clearing account ${c('card')}. Oracle's 26D table for this case is laid out ambiguously, so the clearing lines are shown as we read them.`,
+      choices: [['Pay both requests', 'bothpay']] },
+    bothpay: { title: 'Pay the employee and the card issuer', did: 'Payables pays ₹5,000 to the employee and ₹6,500 to the card issuer.',
+      entries: [['Due to employee', 5000, 0], ['Due to card issuer', 6500, 0], ['Cash', 0, 11500]], note: `Two payments, one per payment request ${c('card')}.`, end: true },
+  },
+})));
+})();
+
+;
+// content/flows/rm.js
+// Flow lab: Revenue Management. Event sequences from 26D fafrm "Basic Accounting Entries in Revenue Management";
+// amounts are a Vision India example (INR) with allocation equal to billing, so no discount line.
+(function () {
+const S = FFA.S, R = t => S('fafrm', t);
+const SRC = { basic: R('Basic Accounting Entries in Revenue Management') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, ['basic'], c => ({
+  id: 'rm-obligation', module: 'rm', title: 'Revenue Management: contract asset, liability and clearing, fulfilment-first or invoice-first',
+  intro: `Vision India has a ₹1,20,000 implementation obligation in a revenue contract, billed through Receivables. The order of events decides which contract accounts move first ${c('basic')}. The allocated amount equals the invoice amount here; when they differ, the difference goes to the Contract Discount account ${c('basic')}.`,
+  topics: ['rm-1b-1', 'rm-1a-3', 'rm-1d-1'],
+  start: 'pick',
+  steps: {
+    pick: { title: 'Which happens first?', did: 'The contract is identified and the price allocated. Nothing is accounted yet.', entries: [],
+      note: `Revenue Management accounts for the first performance event, then for satisfaction and billing as they happen ${c('basic')}.`,
+      choices: [['The work is delivered before the invoice', 'f1'], ['The invoice goes out before the work', 'i1']] },
+    f1: { title: 'Initial performance event (delivery)', did: 'Delivery creates the initial performance event; run Create Accounting.',
+      entries: [['Contract Asset', 120000, 0], ['Contract Liability', 0, 120000]], note: `The first event debits Contract Asset and credits Contract Liability ${c('basic')}.`,
+      choices: [['The obligation is satisfied: recognize revenue', 'f2']] },
+    f2: { title: 'Recognize revenue', did: 'The satisfaction event recognizes revenue.', entries: [['Contract Liability', 120000, 0], ['Contract Revenue', 0, 120000]],
+      note: `Fulfilment debits Contract Liability and credits Contract Revenue ${c('basic')}. Revenue is booked and nothing is billed yet, so the Contract Asset balance is the unbilled amount.`,
+      choices: [['Bill the customer in Receivables', 'f3']] },
+    f3: { title: 'Invoice and billing event', did: 'Receivables completes the invoice; the billing event is imported into Revenue Management.', tag: 'derived',
+      entries: [['Receivables', 120000, 0], ['Contract Clearing', 0, 120000], ['Contract Clearing', 120000, 0], ['Contract Asset', 0, 120000]],
+      note: `The billing event debits Contract Clearing and credits Contract Asset ${c('basic')}. The Receivables side credits the clearing account, so clearing nets to zero once both are accounted. The Receivables leg is our reading of Oracle's example table.`, end: true },
+    i1: { title: 'Invoice: initial performance event', did: 'Receivables completes the invoice first; the billing event is the initial performance event.',
+      entries: [['Contract Asset', 120000, 0], ['Contract Liability', 0, 120000]], note: `When invoicing comes first, it creates the initial entry: Contract Asset to Contract Liability ${c('basic')}.`,
+      choices: [['Account the billing', 'i2']] },
+    i2: { title: 'Billing event', did: 'The Receivables invoice and the billing event are accounted.', tag: 'derived',
+      entries: [['Receivables', 120000, 0], ['Contract Clearing', 0, 120000], ['Contract Clearing', 120000, 0], ['Contract Asset', 0, 120000]],
+      note: `Billing debits Contract Clearing and credits Contract Asset ${c('basic')}. The Contract Liability balance is now billed-but-unearned revenue (deferred revenue).`,
+      choices: [['The work is delivered: recognize revenue', 'i3']] },
+    i3: { title: 'Recognize revenue', did: 'The satisfaction event recognizes revenue.', entries: [['Contract Liability', 120000, 0], ['Contract Revenue', 0, 120000]],
+      note: `Fulfilment debits Contract Liability and credits Contract Revenue ${c('basic')}. Same end position as the other path: Receivables and Contract Revenue only.`, end: true },
+  },
+})));
+})();
+
 ;FFA.qaCount={"gl":209,"ap":191,"cm":169,"ar":185,"fa":181,"sla":151,"tx":153,"bc":152,"ex":156,"co":159,"rm":167,"la":165};
