@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 22
       - name: Check content and bundles are current
-        run: node academy/tests/check-content.cjs && node academy/tests/merge.test.cjs && node academy/tests/sw.test.cjs
+        run: node academy/tests/check-content.cjs && node academy/tests/merge.test.cjs && node academy/tests/sw.test.cjs && node academy/tests/ask.test.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -156,3 +156,8 @@ Add new accounts to this table when a module needs them, and keep amounts realis
 ## Accounting impact added later
 - `site/content/accounting/*.js` adds "Accounting impact" to topics written before full coverage. `FFA.acc(id, SRC, fn)` appends any new source to the topic's own list and numbers citations after the existing ones; it throws if the topic already has an accounting block. `FFA.je(rows)` renders the Event | Entry table.
 - Topics with no posting of their own (setup, security, reports, roles, release notes, Collections, Budgetary Control funds checks) are deliberately left without one.
+
+## Ask
+- `site/content/ask.js` splits topics, insights, errors, Q&A, glossary and flow steps into passages and ranks them with BM25 (`FFA.askIndex`, `FFA.askRank`). The `#ask` page lists the top 8 with their sources and works offline.
+- In the Claude copy only (`claude.use('sample')`), a button asks Claude to write the answer from those 8 passages, plus their neighbouring sentences, citing them as [P1]…[P8]. The prompt forbids adding field names, paths, profile options or process names.
+- `tests/ask.test.cjs` checks known questions rank the right page in the top 3; add a case when a new page should answer a common question.

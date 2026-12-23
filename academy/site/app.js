@@ -81,7 +81,7 @@ const tagChip = t => t === 'community' ? '<span class="chip tag">⚠ Community-s
 // ---------- sidebar ----------
 function renderSide(route) {
   const cur = route.join('/');
-  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#flows" class="${/^flows?$/.test(route[0]) ? 'on' : ''}">Flow lab</a><a href="#tricks" class="${route[0] === 'tricks' ? 'on' : ''}">Consultant tricks</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
+  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#ask" class="${cur === 'ask' ? 'on' : ''}">Ask a question</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#flows" class="${/^flows?$/.test(route[0]) ? 'on' : ''}">Flow lab</a><a href="#tricks" class="${route[0] === 'tricks' ? 'on' : ''}">Consultant tricks</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
   mods().forEach(m => {
     const st = modStats(m), open = route[1] === m.id ? ' open' : '';
     h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#m--${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
@@ -295,7 +295,7 @@ function searchPage(q) {
   });
   F.glossary.forEach(g => { const s = score(g.term, strip(g.def)); if (s) hits.push({ s: s * 1.5, kind: 'Glossary', title: g.term, href: `#glossary--${slug(g.term)}`, text: strip(g.def) }); });
   hits.sort((a, b) => b.s - a.s);
-  return `<h1>Search: ${esc(q)}</h1><p class="lede">${hits.length} result${hits.length === 1 ? '' : 's'}</p>` + hits.slice(0, 60).map(x => `<div class="hit"><small>${esc(x.kind)}</small><br><a href="${x.href}"><b>${esc(x.title)}</b></a><div>${snip(x.text)}</div></div>`).join('');
+  return `<h1>Search: ${esc(q)}</h1><p class="lede">${hits.length} result${hits.length === 1 ? '' : 's'} · <a href="#ask" onclick="askQ=searchQ">Ask it as a question</a></p>` + hits.slice(0, 60).map(x => `<div class="hit"><small>${esc(x.kind)}</small><br><a href="${x.href}"><b>${esc(x.title)}</b></a><div>${snip(x.text)}</div></div>`).join('');
 }
 
 function revisePage() {
@@ -667,12 +667,68 @@ function flowPage(id, pathStr) {
   return h;
 }
 
+// ---------- Ask: answers from the course's own passages; in the Claude copy, Claude writes them up ----------
+let askQ = '', askIdx = null, askAbort = null;
+// sample resolves null outside the Claude copy (the website, the offline file), so the Claude button never shows there.
+const sampleP = window.claude && window.claude.use ? window.claude.use('sample').catch(() => null) : Promise.resolve(null);
+const askPrompt = (q, hits) => `You are a tutor for Oracle Fusion Cloud Financials, release 26D. Answer the learner's question using ONLY the numbered course passages below.
+Rules:
+- Cite every claim with its passage number in square brackets, like [P2]. Use only numbers from the list.
+- Never add field names, navigation paths, profile options, process names or setup steps that the passages don't state.
+- If the passages don't answer the question, say "The course doesn't cover this yet." and name the passages closest to it.
+- Keep any "⚠ Unverified" or "⚠ Community-sourced" tag when you use that passage.
+- Plain text. Short paragraphs; lists as lines starting with "- ". At most 200 words.
+
+Passages:
+${hits.map((h, i) => `[P${i + 1}] (${h.kind}: ${h.title}) ${F.askContext(h, askIdx)}`).join('\n')}
+
+Question: ${q}`;
+const askAnswerHtml = (text, hits) => esc(text).split(/\n{2,}/).map(par => {
+  const lines = par.split('\n'), li = lines.every(l => /^\s*[-•*] /.test(l));
+  const cite = t => t.replace(/\[P(\d+)\]/g, (m, n) => hits[n - 1] ? `<a class="cite" href="${hits[n - 1].href}" title="${esc(hits[n - 1].title)}">[P${n}]</a>` : m);
+  return li ? `<ul>${lines.map(l => `<li>${cite(l.replace(/^\s*[-•*] /, ''))}</li>`).join('')}</ul>` : `<p>${cite(lines.join('<br>'))}</p>`;
+}).join('');
+function askPage() {
+  if (!askQ && searchQ) askQ = searchQ;
+  return { html: `<h1>Ask a question</h1><p class="lede">Type a question in your own words. The course's own passages that answer it are listed with their Oracle sources. Works offline.</p>
+    <form id="askForm" class="bar" style="align-items:stretch"><textarea id="askIn" class="filter" rows="2" style="flex:1;margin:0;font:inherit" placeholder="For example: which accounting date is used when I unapply a receipt?">${esc(askQ)}</textarea><button class="btn primary">Ask</button></form>
+    <div id="askOut"></div>`, after() {
+    const out = $('#askOut');
+    const run = () => {
+      const q = $('#askIn').value.trim(); askQ = q; if (askAbort) { askAbort.abort(); askAbort = null; }
+      if (!q) { out.innerHTML = ''; return; }
+      askIdx = askIdx || F.askIndex(F);
+      const hits = F.askRank(q, askIdx, 8);
+      if (!hits.length) { out.innerHTML = '<p>No passage in the course matches those words. Try the names Oracle uses (for example "unapply", "sweep", "void").</p>'; return; }
+      out.innerHTML = `<div id="askAI"></div><h2>Best matches in the course</h2>` + hits.map((h, i) => `<div class="hit"><small>P${i + 1} · ${esc(h.kind)}</small><br><a href="${h.href}"><b>${esc(h.title)}</b></a><div>${esc(h.text)}${h.cites.map(c => ` <a class="cite" href="${esc(c.url)}" target="_blank" rel="noopener" title="${esc(c.label)}">[source]</a>`).join('')}</div></div>`).join('');
+      sampleP.then(sample => {
+        const box = $('#askAI'); if (!sample || !box || askQ !== q) return;
+        box.innerHTML = '<button class="btn" id="askGo">Ask Claude to write the answer from these passages</button>';
+        $('#askGo').onclick = async () => {
+          const ac = new AbortController(); askAbort = ac;
+          box.innerHTML = `<section class="block b-concept"><h2>Answer</h2><div id="askTxt">${loading('Claude is reading the passages…')}</div><p class="tag-warn" style="font-size:13px">Written by Claude from passages P1–P${hits.length} only. Check the cited pages before you rely on it.</p></section>`;
+          try {
+            const r = await sample(askPrompt(q, hits), { signal: ac.signal, modelTier: 'default', onText: ({ text }) => { const el = $('#askTxt'); if (el && text) el.innerHTML = askAnswerHtml(text, hits); } });
+            const el = $('#askTxt'); if (el) el.innerHTML = askAnswerHtml(r.text, hits) + (r.truncated ? '<p><i>The answer was cut short.</i></p>' : '');
+          } catch (e) {
+            const el = $('#askTxt'); if (!el || ac.signal.aborted) return;
+            el.innerHTML = e && e.code === 'not_granted' ? '<p>Claude answers aren\'t allowed here. The passages below still answer from the course.</p>' : e && e.code === 'rate_limited' ? '<p>Too many questions just now. Try again in a minute.</p>' : '<p>Claude couldn\'t answer just now. The passages below still answer from the course.</p>';
+          }
+        };
+      });
+    };
+    $('#askForm').onsubmit = e => { e.preventDefault(); run(); };
+    $('#askIn').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); run(); } };
+    if (askQ) run(); else $('#askIn').focus();
+  } };
+}
+
 // ---------- router ----------
 // Hashes use only letters, digits and '--' separators (#t--gl--gl-1b-1) so claude.ai keeps them in the address bar.
 const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boolean);
 let searchQ = '';
 // Q&A banks are a third of the content, so they load only when a page needs them.
-const needQA = r => ['qa', 'cards', 'search', 'revise'].includes(r[0]);
+const needQA = r => ['qa', 'cards', 'search', 'revise', 'ask'].includes(r[0]);
 let qaReady = Object.keys(F.qa).length > 0, qaLoading = null; // the offline file has them inline
 const loading = text => `<div class="loading" role="status"><span class="spin"></span>${text}</div>`;
 function render() {
@@ -697,6 +753,7 @@ function render() {
     case 'glossary': out = glossaryPage(r[1]); break;
     case 'search': out = searchQ ? searchPage(searchQ) : '<h1>Search</h1><p>Type in the search box above.</p>'; break;
     case 'revise': out = revisePage(); break;
+    case 'ask': out = askPage(); break;
     case 'guides': out = guidesPage(); break;
     case 'insights': out = insightsPage(); break;
     case 'flows': out = flowsPage(); break;

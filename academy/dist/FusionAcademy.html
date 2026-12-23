@@ -19051,6 +19051,70 @@ const SRC = { rec: T('Example of Tax Recovery Distributions'), ar: O('Receivable
 })));
 })();
 
+;
+// content/ask.js
+// Ask: answer a free-text question from the course itself, offline.
+// FFA.askIndex(F) splits topics, insights, errors, Q&A, glossary and flows into passages ({text, cites, title, kind, href}).
+// FFA.askRank(q, idx, n) scores passages with BM25 over stemmed words; the page shows the top ones, and in the Claude copy
+// sends them to Claude as the only material it may answer from.
+(function () {
+const STOP = new Set('a an and are as at be by can do does for from has have how i if in into is it its me my of on or our so than that the their them then there these this to us was we what when where which who why will with without you your should would could not no any all also after before'.split(' '));
+const stem = w => w.replace(/'s$/, '').replace(/(ies)$/, 'y').replace(/(ing|ed|es|s)$/, '').replace(/(.)\1$/, '$1');
+const words = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w.length > 1 && !STOP.has(w)).map(stem);
+const strip = h => String(h ?? '').replace(/<[^>]+>/g, ' ').replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, a, b) => b || a).replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&[a-z#0-9]+;/g, ' ').replace(/\s+/g, ' ').trim();
+const CITE = /<a class="cite" href="([^"]+)"[^>]*title="([^"]*)"[^>]*>\[\d+\]<\/a>/g;
+// One HTML block → passages at paragraph, list-item and table-row boundaries; each keeps the sources it cites.
+const chunks = html => String(html ?? '').split(/<\/p>|<\/li>|<\/tr>|<br\s*\/?>/i).map(h => {
+  const cites = []; h.replace(CITE, (m, url, label) => { if (!cites.some(c => c.url === url)) cites.push({ url, label }); return ''; });
+  return { text: strip(h.replace(CITE, '')), cites };
+}).filter(c => c.text.length > 25);
+
+FFA.askIndex = F => {
+  const out = [], add = (title, kind, href, html, extraCites) => chunks(html).forEach(c => out.push({ title, kind, href, text: c.text, cites: c.cites.length ? c.cites : (extraCites || []) }));
+  const BLOCKS = ['concept', 'process', 'accounting', 'config', 'flow', 'example', 'usecases', 'gotchas', 'errors', 'reports', 'security', 'takeaways'];
+  F.modules.forEach(m => m.sections.forEach(s => s.topics.forEach(([id, title]) => {
+    const t = F.topics[id]; if (!t) return;
+    BLOCKS.forEach(k => { const v = t[k]; if (v) add(title, m.title + ' topic', `#t--${m.id}--${id}`, Array.isArray(v) ? v.flat().join('</p>') : v); });
+  })));
+  (F.insights || []).forEach(i => ['problem', 'config', 'resolution', 'why'].concat(['flow']).forEach(k => {
+    const v = i[k]; if (!v) return;
+    add(i.title, 'Insight', `#insight--${i.id}`, k === 'flow' && Array.isArray(v) ? v.map(([a, b]) => a + ': ' + b).join('</p>') : v);
+  }));
+  F.modules.forEach(m => {
+    (F.errors[m.id] || []).forEach(e => add(e.title, m.title + ' error', `#errors--${m.id}--${e.id}`, [e.title, e.cause, [].concat(e.fix || []).join('</p>'), e.prevention].filter(Boolean).join('</p>'), (e.sources || []).map(s => ({ url: s.url, label: s.label }))));
+    (F.qa[m.id] || []).forEach(x => add(strip(x.q), m.title + ' Q&A', `#qa--${m.id}`, strip(x.q) + ' ' + x.explain, x.source ? [{ url: x.source.url, label: x.source.label }] : []));
+  });
+  (F.glossary || []).forEach(g => add(g.term, 'Glossary', `#glossary--${g.term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`, g.term + ': ' + g.def));
+  (F.flows || []).forEach(f => Object.entries(f.steps).forEach(([sid, st]) => add(f.title + ' › ' + st.title, 'Flow lab', `#flow--${f.id}--${sid}`, [st.did, st.note].filter(Boolean).join('</p>'), (f.sources || []).map(s => ({ url: s.url, label: s.label })))));
+  // Term statistics for BM25.
+  const df = {}; let len = 0;
+  out.forEach(p => { p.w = words(p.title + ' ' + p.text); p.tw = new Set(words(p.title)); len += p.w.length; new Set(p.w).forEach(w => { df[w] = (df[w] || 0) + 1; }); });
+  return { passages: out, df, avg: len / (out.length || 1) };
+};
+
+FFA.askRank = (q, idx, n = 8) => {
+  const qw = [...new Set(words(q))]; if (!qw.length) return [];
+  const N = idx.passages.length, k1 = 1.2, b = 0.75;
+  const idf = Object.fromEntries(qw.map(w => [w, Math.log(1 + (N - (idx.df[w] || 0) + 0.5) / ((idx.df[w] || 0) + 0.5))]));
+  const scored = [];
+  idx.passages.forEach(p => {
+    let s = 0, hit = 0;
+    qw.forEach(w => { let tf = 0; for (const x of p.w) if (x === w) tf++; if (!tf) return; hit++; s += idf[w] * tf * (k1 + 1) / (tf + k1 * (1 - b + b * p.w.length / idx.avg)) + (p.tw.has(w) ? idf[w] * 0.5 : 0); });
+    if (hit) scored.push({ p, s: s * (0.5 + hit / qw.length) }); // reward passages that cover more of the question
+  });
+  scored.sort((a, b) => b.s - a.s);
+  const res = []; // at most two passages per page, so the answer spans pages
+  for (const x of scored) { if (res.filter(r => r.p.href === x.p.href).length >= 2) continue; res.push(x); if (res.length >= n) break; }
+  return res.map(x => Object.assign({ score: x.s }, x.p));
+};
+// The passage with its neighbours on the same page, so Claude sees the sentence before and after a match.
+FFA.askContext = (h, idx) => {
+  const P = idx.passages, i = P.indexOf(idx.passages.find(p => p.href === h.href && p.text === h.text));
+  return [P[i - 1], P[i], P[i + 1]].filter(p => p && p.href === h.href).map(p => p.text).join(' ');
+};
+FFA.askWords = words;
+})();
+
 ;FFA.qaCount={"gl":209,"ap":191,"cm":169,"ar":185,"fa":181,"sla":151,"tx":153,"bc":152,"ex":156,"co":159,"rm":167,"la":165};
 
 </script>
@@ -21300,7 +21364,7 @@ const tagChip = t => t === 'community' ? '<span class="chip tag">⚠ Community-s
 // ---------- sidebar ----------
 function renderSide(route) {
   const cur = route.join('/');
-  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#flows" class="${/^flows?$/.test(route[0]) ? 'on' : ''}">Flow lab</a><a href="#tricks" class="${route[0] === 'tricks' ? 'on' : ''}">Consultant tricks</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
+  let h = `<div class="tools"><a href="#" class="${cur === '' ? 'on' : ''}">Dashboard</a><a href="#ask" class="${cur === 'ask' ? 'on' : ''}">Ask a question</a><a href="#revise" class="${cur === 'revise' ? 'on' : ''}">Revise weak areas (${Object.keys(P.wrong).length})</a><a href="#insights" class="${/^insights?$/.test(route[0]) ? 'on' : ''}">Daily insights${insNew() ? ' <span class="dot" aria-label="new"></span>' : ''}</a><a href="#flows" class="${/^flows?$/.test(route[0]) ? 'on' : ''}">Flow lab</a><a href="#tricks" class="${route[0] === 'tricks' ? 'on' : ''}">Consultant tricks</a><a href="#glossary" class="${route[0] === 'glossary' ? 'on' : ''}">Glossary</a><a href="#guides" class="${route[0] === 'guides' ? 'on' : ''}">Oracle guides (offline)</a></div>`;
   mods().forEach(m => {
     const st = modStats(m), open = route[1] === m.id ? ' open' : '';
     h += `<details${open}><summary>${esc(m.title)} <small>${st.pct}%</small></summary><a href="#m--${m.id}" style="display:block;padding:3px 8px;font-size:13px">Overview and learning path</a>`;
@@ -21514,7 +21578,7 @@ function searchPage(q) {
   });
   F.glossary.forEach(g => { const s = score(g.term, strip(g.def)); if (s) hits.push({ s: s * 1.5, kind: 'Glossary', title: g.term, href: `#glossary--${slug(g.term)}`, text: strip(g.def) }); });
   hits.sort((a, b) => b.s - a.s);
-  return `<h1>Search: ${esc(q)}</h1><p class="lede">${hits.length} result${hits.length === 1 ? '' : 's'}</p>` + hits.slice(0, 60).map(x => `<div class="hit"><small>${esc(x.kind)}</small><br><a href="${x.href}"><b>${esc(x.title)}</b></a><div>${snip(x.text)}</div></div>`).join('');
+  return `<h1>Search: ${esc(q)}</h1><p class="lede">${hits.length} result${hits.length === 1 ? '' : 's'} · <a href="#ask" onclick="askQ=searchQ">Ask it as a question</a></p>` + hits.slice(0, 60).map(x => `<div class="hit"><small>${esc(x.kind)}</small><br><a href="${x.href}"><b>${esc(x.title)}</b></a><div>${snip(x.text)}</div></div>`).join('');
 }
 
 function revisePage() {
@@ -21886,12 +21950,68 @@ function flowPage(id, pathStr) {
   return h;
 }
 
+// ---------- Ask: answers from the course's own passages; in the Claude copy, Claude writes them up ----------
+let askQ = '', askIdx = null, askAbort = null;
+// sample resolves null outside the Claude copy (the website, the offline file), so the Claude button never shows there.
+const sampleP = window.claude && window.claude.use ? window.claude.use('sample').catch(() => null) : Promise.resolve(null);
+const askPrompt = (q, hits) => `You are a tutor for Oracle Fusion Cloud Financials, release 26D. Answer the learner's question using ONLY the numbered course passages below.
+Rules:
+- Cite every claim with its passage number in square brackets, like [P2]. Use only numbers from the list.
+- Never add field names, navigation paths, profile options, process names or setup steps that the passages don't state.
+- If the passages don't answer the question, say "The course doesn't cover this yet." and name the passages closest to it.
+- Keep any "⚠ Unverified" or "⚠ Community-sourced" tag when you use that passage.
+- Plain text. Short paragraphs; lists as lines starting with "- ". At most 200 words.
+
+Passages:
+${hits.map((h, i) => `[P${i + 1}] (${h.kind}: ${h.title}) ${F.askContext(h, askIdx)}`).join('\n')}
+
+Question: ${q}`;
+const askAnswerHtml = (text, hits) => esc(text).split(/\n{2,}/).map(par => {
+  const lines = par.split('\n'), li = lines.every(l => /^\s*[-•*] /.test(l));
+  const cite = t => t.replace(/\[P(\d+)\]/g, (m, n) => hits[n - 1] ? `<a class="cite" href="${hits[n - 1].href}" title="${esc(hits[n - 1].title)}">[P${n}]</a>` : m);
+  return li ? `<ul>${lines.map(l => `<li>${cite(l.replace(/^\s*[-•*] /, ''))}</li>`).join('')}</ul>` : `<p>${cite(lines.join('<br>'))}</p>`;
+}).join('');
+function askPage() {
+  if (!askQ && searchQ) askQ = searchQ;
+  return { html: `<h1>Ask a question</h1><p class="lede">Type a question in your own words. The course's own passages that answer it are listed with their Oracle sources. Works offline.</p>
+    <form id="askForm" class="bar" style="align-items:stretch"><textarea id="askIn" class="filter" rows="2" style="flex:1;margin:0;font:inherit" placeholder="For example: which accounting date is used when I unapply a receipt?">${esc(askQ)}</textarea><button class="btn primary">Ask</button></form>
+    <div id="askOut"></div>`, after() {
+    const out = $('#askOut');
+    const run = () => {
+      const q = $('#askIn').value.trim(); askQ = q; if (askAbort) { askAbort.abort(); askAbort = null; }
+      if (!q) { out.innerHTML = ''; return; }
+      askIdx = askIdx || F.askIndex(F);
+      const hits = F.askRank(q, askIdx, 8);
+      if (!hits.length) { out.innerHTML = '<p>No passage in the course matches those words. Try the names Oracle uses (for example "unapply", "sweep", "void").</p>'; return; }
+      out.innerHTML = `<div id="askAI"></div><h2>Best matches in the course</h2>` + hits.map((h, i) => `<div class="hit"><small>P${i + 1} · ${esc(h.kind)}</small><br><a href="${h.href}"><b>${esc(h.title)}</b></a><div>${esc(h.text)}${h.cites.map(c => ` <a class="cite" href="${esc(c.url)}" target="_blank" rel="noopener" title="${esc(c.label)}">[source]</a>`).join('')}</div></div>`).join('');
+      sampleP.then(sample => {
+        const box = $('#askAI'); if (!sample || !box || askQ !== q) return;
+        box.innerHTML = '<button class="btn" id="askGo">Ask Claude to write the answer from these passages</button>';
+        $('#askGo').onclick = async () => {
+          const ac = new AbortController(); askAbort = ac;
+          box.innerHTML = `<section class="block b-concept"><h2>Answer</h2><div id="askTxt">${loading('Claude is reading the passages…')}</div><p class="tag-warn" style="font-size:13px">Written by Claude from passages P1–P${hits.length} only. Check the cited pages before you rely on it.</p></section>`;
+          try {
+            const r = await sample(askPrompt(q, hits), { signal: ac.signal, modelTier: 'default', onText: ({ text }) => { const el = $('#askTxt'); if (el && text) el.innerHTML = askAnswerHtml(text, hits); } });
+            const el = $('#askTxt'); if (el) el.innerHTML = askAnswerHtml(r.text, hits) + (r.truncated ? '<p><i>The answer was cut short.</i></p>' : '');
+          } catch (e) {
+            const el = $('#askTxt'); if (!el || ac.signal.aborted) return;
+            el.innerHTML = e && e.code === 'not_granted' ? '<p>Claude answers aren\'t allowed here. The passages below still answer from the course.</p>' : e && e.code === 'rate_limited' ? '<p>Too many questions just now. Try again in a minute.</p>' : '<p>Claude couldn\'t answer just now. The passages below still answer from the course.</p>';
+          }
+        };
+      });
+    };
+    $('#askForm').onsubmit = e => { e.preventDefault(); run(); };
+    $('#askIn').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); run(); } };
+    if (askQ) run(); else $('#askIn').focus();
+  } };
+}
+
 // ---------- router ----------
 // Hashes use only letters, digits and '--' separators (#t--gl--gl-1b-1) so claude.ai keeps them in the address bar.
 const route = () => location.hash.replace(/^#\/?/, '').split(/--|\//).filter(Boolean);
 let searchQ = '';
 // Q&A banks are a third of the content, so they load only when a page needs them.
-const needQA = r => ['qa', 'cards', 'search', 'revise'].includes(r[0]);
+const needQA = r => ['qa', 'cards', 'search', 'revise', 'ask'].includes(r[0]);
 let qaReady = Object.keys(F.qa).length > 0, qaLoading = null; // the offline file has them inline
 const loading = text => `<div class="loading" role="status"><span class="spin"></span>${text}</div>`;
 function render() {
@@ -21916,6 +22036,7 @@ function render() {
     case 'glossary': out = glossaryPage(r[1]); break;
     case 'search': out = searchQ ? searchPage(searchQ) : '<h1>Search</h1><p>Type in the search box above.</p>'; break;
     case 'revise': out = revisePage(); break;
+    case 'ask': out = askPage(); break;
     case 'guides': out = guidesPage(); break;
     case 'insights': out = insightsPage(); break;
     case 'flows': out = flowsPage(); break;
