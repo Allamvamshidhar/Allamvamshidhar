@@ -2,6 +2,7 @@
 window.FFA_MANIFEST = [
   'content/doclinks.js','content/guides.js', 'content/glossary.js',
   'content/basics/module.js',
+  'content/basics/0-getting-around.js',
   'content/gl/module.js',
   'content/gl/1a-foundations.js',
   'content/gl/1b-journals.js', 'content/gl/1b-journals-2.js', 'content/gl/1b-journals-3.js', 'content/gl/1b-journals-4.js',
