@@ -14452,7 +14452,7 @@ FFA.topics['xs-1-3'] = T(['nocan', 'can', 'zero', 'cmr'], c => ({
   concept: `<p>A partially paid invoice can't be cancelled${c('nocan')}. Oracle's route: create a credit memo and reconcile it with the invoice so the invoice becomes fully paid${c('nocan')}.</p>`,
   process: `<ol><li>Create a credit memo for the unpaid amount (USD 7,000) for the same supplier and site (see ${L('ap--ap-1c-1', 'AP 1C.1')}).</li>
     <li>Validate it.</li>
-    <li>Reconcile the credit memo with the invoice so it becomes fully paid${c('nocan')}. ⚠ Unverified — field knowledge: in practice this is done by selecting both in a payment process request, which nets them to a 0 payment.</li>
+    <li>Reconcile the credit memo with the invoice so it becomes fully paid${c('nocan')}. Select both in one payment process request: it builds one 0 payment for the two. ⚠ Seen in a test instance (Dec 2026), not in Oracle's guide: the disbursement bank account must allow zero amount payments, or the 0 payment is rejected and neither document is paid.</li>
     <li>If the credit were larger than the remaining balance, enable <b>Apply credits up to zero amount payment</b>: the run applies credit up to the invoice amount, makes a 0 payment and leaves the rest of the credit open${c('zero')}.</li>
     <li>Run Create Accounting.</li></ol>`,
   accounting: `<p>Credit memo: Dr Liability / Cr Expense for 7,000. Invoice liability left: 10,000 − 3,000 − 7,000 = 0.</p>`,
@@ -14460,6 +14460,7 @@ FFA.topics['xs-1-3'] = T(['nocan', 'can', 'zero', 'cmr'], c => ({
   example: `<p>Vision US enters credit memo CM-7781 for USD 7,000. After netting, the invoice shows fully paid and the expense is reduced by 7,000.</p>`,
   gotchas: `<ul><li>Cancel, where allowed, zeroes the invoice and reverses distributions and PO matches${c('can')}. A credit memo keeps both documents for audit.</li>
     <li>An invoice already corrected by a credit or debit memo can't be cancelled either${c('nocan')}.</li>
+    <li>Request ends with Failed payment validation? Check the rejected payment for "The disbursement bank account doesn't allow payments of amount zero". The invoice and credit memo stay unpaid.</li>
     <li>Without that option, a credit larger than the invoice keeps both out of the payment run${c('zero')}.</li></ul>`,
   reports: `<p>Payables Credit Memo Matching Report: credit and debit memo lines and the invoices they were matched to${c('cmr')}.</p>`,
   security: `<p>Payables invoice privileges.</p>`,
