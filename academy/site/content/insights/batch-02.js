@@ -77,7 +77,7 @@ add({ tcr: R('Overview of Bank Statement Transaction Creation Rules') }, ['tcr']
 add({ auto: O('Automatic Reconciliation') }, ['auto'], { id: 'trick-cm-mark-reviewed', title: 'Mark Reviewed: protect a finished bank reconciliation from accidental reversal', modules: ['cm'], level: 'basic', topics: ['cm-1d-1', 'cm-1d-2'] }, c => ({
   problem: `After month-end, someone unreconciled lines on a statement that audit had already signed off.`,
   flow: [['The control', `The Mark Reviewed feature prevents accidental reversal of the reconciliation on a reconciled statement ${c('auto')}.`]],
-  resolution: `<ol><li>When a statement is fully reconciled and reviewed, use Mark Reviewed ${c('auto')}.</li></ol><p>⚠ Unverified — field knowledge: how to undo Mark Reviewed when a genuine correction is needed (for example voiding a cleared payment) isn't described in the 26D guides.</p>`,
+  resolution: `<ol><li>When a statement is fully reconciled and reviewed, use Mark Reviewed ${c('auto')}.</li></ol><p>To undo it for a genuine correction, use Actions › Unmark on the Complete tab. ✓ Checked in a test instance (Dec 2026); the 26D guides don't describe it.</p>`,
   why: `Closed months stay closed in Cash Management too.`,
 }));
 

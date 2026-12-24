@@ -5,6 +5,8 @@ Each row has an ID (the page in the app: topic, insight, error or scenario), the
 Fill in **Result** with Pass, Fail (with what you saw) or N/A (feature not enabled in your instance).
 When a row passes, its tag comes off. When it fails, the text is corrected to match what you saw.
 
+Content updated from Part A results on 24 Dec 2026: passing and noted rows now say "✓ Checked in a test instance (Dec 2026)". Rows 7, 9 and 21 are still to run.
+
 Part A covers behaviour you test in the instance (37 rows). Part B covers screen labels and setup pages (11). Part C covers security roles (4). Part D is advice and judgement calls (16). Part D can't pass or fail; it gets reworded as "Practice tip" unless you disagree.
 
 ## A. Behaviour to test in the instance

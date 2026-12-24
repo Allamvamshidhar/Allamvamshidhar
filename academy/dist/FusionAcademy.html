@@ -1045,10 +1045,10 @@ FFA.topics['gl-1b-2'] = topic(['capture', 'over', 'comp', 'copy', 'chcur', 'manp
     <p>Net effect: Rent goes down, Utilities goes up, total expense unchanged.</p>`,
   config: `
     <table><tr><th>Field (Create Journal)</th><th>What it does</th><th>Default</th><th>Allowed values</th><th>Downstream impact</th><th>Change after use?</th></tr>
-      <tr><td>Accounting Period (batch)</td><td>Period for every journal in the batch${c('comp')}</td><td>⚠ Unverified — field knowledge: the latest open period</td><td>Open or Future Enterable periods${c('comp')}</td><td>Posting only in an open period${c('over')}</td><td>Until posted${c('over')}</td></tr>
+      <tr><td>Accounting Period (batch)</td><td>Period for every journal in the batch${c('comp')}</td><td>The latest open period. ✓ Checked in a test instance (Dec 2026)</td><td>Open or Future Enterable periods${c('comp')}</td><td>Posting only in an open period${c('over')}</td><td>Until posted${c('over')}</td></tr>
       <tr><td>Accounting Date</td><td>Date of the entry; also the default conversion date${c('chcur')}</td><td>—</td><td>A date in the batch period</td><td>Drives the rate picked for foreign currency</td><td>Until posted</td></tr>
       <tr><td>Category</td><td>Kind of entry${c('comp')}</td><td>—</td><td>Categories not excluded from manual entry</td><td>Used by approval, reversal and sequencing rules</td><td>Until posted</td></tr>
-      <tr><td>Currency</td><td>Entered currency${c('comp')}</td><td>⚠ Unverified — field knowledge: ledger currency</td><td>Enabled currencies, or STAT</td><td>Recalculates entered and accounted amounts when changed${c('chcur')}</td><td>Only while unposted${c('chcur')}</td></tr>
+      <tr><td>Currency</td><td>Entered currency${c('comp')}</td><td>Ledger currency. ✓ Checked in a test instance (Dec 2026)</td><td>Enabled currencies, or STAT</td><td>Recalculates entered and accounted amounts when changed${c('chcur')}</td><td>Only while unposted${c('chcur')}</td></tr>
       <tr><td>Control Total</td><td>Check figure for your lines${c('comp')}</td><td>Blank</td><td>Any amount</td><td>None on balances</td><td>Until posted</td></tr></table>`,
   flow: [['Need an entry', 'One-off correction, reclass or unusual accrual'], ['Create Journal', 'Batch → journal → lines'], ['Save', 'Incomplete'], ['Complete or Post', 'Post = save + complete + post'], ['Repeat later?', 'Copy the batch (source AutoCopy)']],
   example: `
@@ -1421,7 +1421,7 @@ FFA.topics['gl-1b-11'] = topic(['over', 'edit', 'postov', 'copy', 'chcur', 'free
   concept: `<p><b>The rule.</b> Before posting, a journal is a draft and can be edited. After posting, it's history: you can't change or delete it, only copy or reverse it${c('over')}${c('postov')}.</p>`,
   process: `
     <table><tr><th>Journal state</th><th>Edit?</th><th>Delete?</th><th>Copy?</th></tr>
-      <tr><td>Incomplete or other unposted status${c('incomp')}</td><td>Yes${c('over')}</td><td>⚠ Unverified — field knowledge: yes, Delete in Batch Actions</td><td>Yes</td></tr>
+      <tr><td>Incomplete or other unposted status${c('incomp')}</td><td>Yes${c('over')}</td><td>Yes, Batch Actions › Delete. ✓ Checked in a test instance (Dec 2026)</td><td>Yes</td></tr>
       <tr><td>Approved, not posted</td><td>Yes, but approval status returns to Required and you resubmit${c('edit')}</td><td>⚠ Unverified — field knowledge</td><td>Yes</td></tr>
       <tr><td>Imported from a frozen source</td><td>No (Yes) or only in the import correction spreadsheet (Partial)${c('freeze')}</td><td>—</td><td>—</td></tr>
       <tr><td>Posted</td><td>No, not even descriptive information${c('postov')}</td><td>No${c('postov')}</td><td>Yes${c('postov')}</td></tr></table>
@@ -1593,7 +1593,7 @@ FFA.topics['gl-1b-17'] = T(['bcov', 'bcdiff', 'bcdec', 'encen', 'codes', 'wb', '
   accounting: `<p>Encumbrance journals hit encumbrance balances, not actual balances. When the invoice arrives, the encumbrance is relieved and actual expense is recorded by Subledger Accounting under the encumbrance method${c('bcdiff')}. Encumbrance journals need a Reserve for Encumbrance account to balance (import error EU03 otherwise)${c('codes')}.</p>`,
   config: `<table><tr><th>Setting</th><th>Values</th><th>Impact</th></tr>
     <tr><td>Enable encumbrance accounting + method${c('encen')}</td><td>No / Yes with Accrual with encumbrance accounting / Yes with Standard accrual</td><td>Whether requisition and PO journals are created; manual encumbrances allowed when Yes</td></tr>
-    <tr><td>Encumbrance types</td><td>Predefined and user-defined, e.g. Commitment, Obligation ⚠ Unverified — field knowledge for the predefined list</td><td>Required on every encumbrance line (EE01)${c('codes')}</td></tr></table>`,
+    <tr><td>Encumbrance types</td><td>Predefined and user-defined, predefined include Commitment, Obligation and Invoice. ✓ Checked in a test instance (Dec 2026)</td><td>Required on every encumbrance line (EE01)${c('codes')}</td></tr></table>`,
   flow: [['Requisition', 'Commitment encumbrance'], ['Purchase order', 'Obligation encumbrance'], ['Invoice', 'Encumbrance relieved, actual expense'], ['GL', 'Encumbrance + actual balances']],
   example: `<p>Vision India doesn't need encumbrances. A government grant unit using the same model would enable it so a ₹20 lakh PO shows as an obligation in GL before the invoice arrives.</p>`,
   usecases: `<ul><li>Public sector obligation reporting${c('bcdec')}.</li><li>Manual encumbrances for commitments outside Procurement.</li></ul>`,
@@ -1659,7 +1659,7 @@ FFA.topics['gl-1c-1'] = T(['comp', 'postov', 'transhow', 'arch', 'prevent'], c =
       <tr><td><b>Never Opened</b></td><td>No</td><td>No</td><td>Not usable for translation${c('transhow')}</td></tr>
       <tr><td><b>Future Enterable</b></td><td>Yes${c('comp')}</td><td>No${c('comp')}</td><td>Imports and allocations can create journals here; not usable for translation${c('transhow')}</td></tr>
       <tr><td><b>Open</b></td><td>Yes</td><td>Yes${c('postov')}</td><td>Prior open periods can be posted; later balances roll forward${c('postov')}</td></tr>
-      <tr><td><b>Closed</b></td><td>No</td><td>No</td><td>Closing prevents more entry or posting${c('postov')}. Can be reopened ⚠ Unverified — field knowledge</td></tr>
+      <tr><td><b>Closed</b></td><td>No</td><td>No</td><td>Closing prevents more entry or posting${c('postov')}. Can be reopened with Open Period. ✓ Checked in a test instance (Dec 2026)</td></tr>
       <tr><td><b>Permanently Closed</b></td><td>No</td><td>No</td><td>Required (with Never Opened) for archiving a year${c('arch')}. Can't be reopened ⚠ Unverified — field knowledge</td></tr></table><p class="small">⚠ Unverified — field knowledge: the No/No entries for Never Opened, Closed and Permanently Closed are standard behaviour but not stated as a table in the 26D docs.</p>`,
   process: `<p>Keep all but the current periods closed to prevent posting in the wrong period${c('postov')}. Translation can run for Open, Closed and Permanently Closed periods${c('transhow')}.</p>`,
   flow: [['Never Opened'], ['Future Enterable', 'Enter, not post'], ['Open', 'Enter and post'], ['Closed', 'Locked, reopenable'], ['Permanently Closed', 'Final']],
@@ -5115,7 +5115,7 @@ FFA.topics['ap-1c-8'] = T(['pre', 'prepo', 'perm'], c => ({
     <li>Validate, approve and pay it in full${c('pre')}.</li>
     <li>When the supplier's invoice arrives, apply the prepayment. Fusion adds a prepayment application line with distributions, updates the amount paid and reduces the prepayment's available amount${c('pre')}.</li>
     <li>If it was applied to the wrong invoice, unapply it; it becomes available again${c('pre')}.</li></ol>`,
-  accounting: `<p>Applying adds prepayment application distributions to the invoice${c('pre')}. Paying the prepayment first records it as an asset, and applying it moves that amount against the liability. ⚠ Unverified — field knowledge</p>`,
+  accounting: `<p>Applying adds prepayment application distributions to the invoice${c('pre')}. Paying the prepayment first records it as an asset, and applying it moves that amount against the liability: Dr Liability / Cr Prepaid; unapplying reverses it. ✓ Checked in a test instance (Dec 2026).</p>`,
   config: `<p>On <b>Manage Invoice Options</b> you set prepayment options, for example whether available prepayments are shown during invoice entry${c('pre')}.</p>`,
   flow: [['Prepayment invoice', 'Type Prepayment'], ['Pay in full', 'Required before applying'], ['Invoice arrives', 'Standard invoice'], ['Apply', 'Inclusive or exclusive'], ['Unapply', 'If applied by mistake']],
   example: `<p>Vision India pays Sunrise IT Services an INR 2,00,000 advance as a temporary prepayment. The supplier's INR 5,00,000 invoice already deducts the advance and its tax, so the specialist applies the prepayment with <b>Included on Invoice</b> (inclusive)${c('pre')}. If the invoice had shown the full INR 5,00,000, an exclusive application would reduce the unpaid amount by INR 2,00,000${c('pre')}.</p>`,
@@ -12043,7 +12043,7 @@ FFA.topics['fa-1e-1'] = T(['tr', 'mass', 'asg', 'imp', 'wb', 'units'], c => ({
     <p><b>Mass transfer</b>${c('mass')}</p><ol><li>Transfer Assets > Mass tab > Create.</li><li>Enter the book, batch name and transfer date.</li><li>Enter the selection criteria and the From and To location filters.</li><li>Save.</li></ol>
     <p><b>Unit adjustment</b>${c('units')}${c('asg')}</p><ol><li>Use Adjust Units on the asset.</li><li>Change New Units on the assignment, or Add Row for a new one.</li><li>Submit.</li></ol>
     <p><b>FBDI mass transfers</b>${c('imp')}</p><ol><li>Fill the FA_TRANSFERS_T and FA_TRANSFER_DISTS_T tabs and import.</li><li>From the Transfers infotile, Prepare the rows, set status Post, and click Save and Post Transactions. This runs Post Mass Transfers.</li></ol>`,
-  accounting: `<p>⚠ Unverified — field knowledge: a transfer reclassifies the asset's cost and reserve to the new assignment's accounts, and later depreciation is charged to the new expense account. The 26D pages for this topic don't describe the entries. Create Accounting for Assets creates the journals (see 1A.2).</p>`,
+  accounting: `<p>A transfer reclassifies the asset's cost and reserve to the new assignment's accounts, and later depreciation is charged to the new expense account. ✓ Checked in a test instance (Dec 2026): cost and reserve reclass lines, then depreciation to the new expense account. If the book's cost and reserve accounts don't carry the cost centre, both reclass sides hit the same accounts. The 26D pages for this topic don't describe the entries. Create Accounting for Assets creates the journals (see 1A.2).</p>`,
   config: `<table><tr><th>Field</th><th>Meaning</th></tr>
     <tr><td>New Units</td><td>Units after the change; 0 empties an assignment${c('tr')}${c('units')}</td></tr>
     <tr><td>Expense account, employee, location</td><td>The assignment's new values${c('tr')}</td></tr>
@@ -14597,7 +14597,7 @@ FFA.topics['xs-1-1'] = T(['act', 'status', 'void', 'nocan', 'can', 'man'], c => 
     <ol><li><b>Payables won't cancel a paid invoice</b>, fully or partly paid${c('nocan')}.</li>
     <li><b>The payment can't be voided while it's Cleared.</b> Void is allowed only for Negotiable, Issued or Stop initiated payments${c('act')}. A payment is Cleared when it's reconciled to a bank statement in Cash Management${c('status')}.</li>
     <li>So the reconciliation comes off first, then the payment, then the invoice.</li></ol>`,
-  process: `<ol><li><b>Cash Management:</b> reverse the reconciliation of the bank statement line and the payment, so the payment is no longer Cleared. ⚠ Unverified — field knowledge: the exact unreconcile action and the status the payment returns to aren't described in the 26D guides.</li>
+  process: `<ol><li><b>Cash Management:</b> reverse the reconciliation of the bank statement line and the payment, so the payment is no longer Cleared: Manual Reconciliation › Reconciled tab › Unreconcile. The payment returns from Cleared to Negotiable, Reconciled No. ✓ Checked in a test instance (Dec 2026); the 26D guides don't describe this action.</li>
     <li><b>Payables:</b> Manage Payments, void the payment. When voiding, choose <b>Cancel invoices</b> (or hold them, or leave them available for payment)${c('void')}.</li>
     <li><b>Payables:</b> if you didn't cancel during the void, cancel the invoice now. It is unpaid again, so the paid block no longer applies${c('nocan')}.</li>
     <li><b>Accounting:</b> run Create Accounting for Payables (see ${L('sla--sla-1c-1', 'SLA 1C.1')}) and check the reversals in GL.</li>
@@ -14746,8 +14746,8 @@ FFA.topics['xs-2-1'] = T(['revdiff', 'rev', 'revno', 'dmr', 'revrpt', 'man'], c 
   learn: `<ul><li>Why the reconciliation must come off before the receipt is reversed.</li><li>Standard reversal vs debit memo reversal.</li><li>Handling the bank's returned-item line.</li></ul>`,
   usecases: `<ul><li>Vision India deposited a customer cheque for INR 2,00,000, it was reconciled, and then the bank returned it unpaid.</li></ul>`,
   concept: `<p>Reverse a receipt when no money was actually received; reversal reopens the items it closed and reverses the GL entries${c('revdiff')}. A receipt that is <b>reconciled in Cash Management can't be reversed</b>${c('revno')}, so Cash Management acts first.</p>`,
-  process: `<ol><li><b>Cash Management:</b> remove the reconciliation between the original deposit line and the receipt. ⚠ Unverified — field knowledge: the manual unreconcile action isn't described in the 26D guides.</li>
-    <li><b>Receivables:</b> reverse the receipt, choosing a reversal category and a user-defined reason that records why (here, insufficient funds)${c('rev')}. Oracle names the Reverse Payment category for receipts with incorrect data entry${c('rev')}; ⚠ Unverified — field knowledge: the category for an insufficient-funds reversal depends on the categories your setup offers. Use a debit memo reversal instead if the receipt has a posted chargeback or other blocking activity${c('rev')}${c('dmr')}.</li>
+  process: `<ol><li><b>Cash Management:</b> remove the reconciliation between the original deposit line and the receipt: Manual Reconciliation › Reconciled tab › Unreconcile, which unmatches the whole group with no confirmation prompt. ✓ Checked in a test instance (Dec 2026) on a statement line and an external transaction, not yet on a receipt; the 26D guides don't describe this action.</li>
+    <li><b>Receivables:</b> reverse the receipt, choosing a reversal category and a user-defined reason that records why (here, insufficient funds)${c('rev')}. Oracle names the Reverse Payment category for receipts with incorrect data entry${c('rev')}; The categories offered depend on your setup; one test instance offered Credit card chargeback reversal, Nonsufficient funds, Reverse payment and Stop payment, and a standard reversal with Nonsufficient funds worked. ✓ Checked in a test instance (Dec 2026). Use a debit memo reversal instead if the receipt has a posted chargeback or other blocking activity${c('rev')}${c('dmr')}.</li>
     <li>The invoices it paid reopen and return to collections${c('rev')}.</li>
     <li><b>Cash Management:</b> reconcile the bank's returned-item line to the reversal (see ${L('cm--cm-1d-2', 'CM 1D.2')})${c('man')}.</li>
     <li>Run Create Accounting for Receivables.</li></ol>`,
@@ -14790,7 +14790,7 @@ FFA.topics['xs-2-3'] = T(['nsr', 'nsl', 'nrl'], c => ({
     <li>The netting manager creates the settlement and submits it, or creates it without review${c('nsr')}.</li>
     <li>Review the Netting Settlement Report that runs automatically, and send the letter${c('nsr')}${c('nsl')}.</li>
     <li>If a settlement must be undone, a Netting Reversal Letter details the reversed transactions${c('nrl')}.</li></ol>`,
-  accounting: `<p>The settlement records the netted amount for each Payables invoice and Receivables transaction${c('nsr')}${c('nsl')}. ⚠ Unverified — field knowledge: netting pays the netted Payables invoices and settles the Receivables transactions by those amounts; the clearing entries and netting bank account come from your netting setup.</p>`,
+  accounting: `<p>The settlement records the netted amount for each Payables invoice and Receivables transaction${c('nsr')}${c('nsl')}. The netted amount pays the Payables invoice (payment type Netting, Dr Liability / Cr Cash on the netting bank account) and the same amount is applied to the Receivables invoice by a receipt on the netting bank account. ✓ Checked in a test instance (Dec 2026); the Receivables journal wasn't viewed.</p>`,
   flow: [['Agreement', 'Party, options'], ['Settlement', 'Select AP + AR'], ['Submit', 'Netting manager'], ['Reports', 'Report + letter'], ['Reverse', 'If needed']],
   example: `<p>Vision Gulf owes the partner AED 40,000 and is owed AED 55,000. The settlement nets AED 40,000 on each side; the partner pays the AED 15,000 balance through Receivables. The letter lists every invoice and transaction with its netted amount.</p>`,
   gotchas: `<ul><li>The report shows the agreement and settlement options as they were at settlement time${c('nsr')}.</li>
@@ -18150,8 +18150,8 @@ acc('cm-1b-2', SRC, c => `<p>The bank account carries the accounts used in accou
 acc('cm-1d-1', SRC, c => clear(c) + `<p>Autoreconciliation uses the bank account's matching and tolerance rule set ${c('auto')}. One-to-one differences within tolerance split to bank charges and gain/loss ${c('ext')}.</p>`);
 acc('cm-1d-2', SRC, c => clear(c) + `<p>A difference you accept becomes a balancing external transaction ${c('ext')}.</p>`);
 acc('cm-1d-3', SRC, c => `<p>An exception has no matching transaction, so nothing is accounted ${c('exc')} until you create an external transaction for it, manually or with a transaction creation rule ${c('tcr')}.</p>`);
-acc('cm-1c-4', SRC, c => `<p>Each imported external transaction carries a cash account and an offset account ${c('imp')}. Create Accounting books it: for a bank charge, the offset account (bank charges) against cash. ⚠ Unverified — field knowledge: the debit/credit direction follows the transaction's amount sign; 26D doesn't print the journal.</p>`);
-acc('cm-1e-1', SRC, c => `<p>A transfer creates two external transactions, one per bank account; canceling the transfer voids both ${c('xfer')}. ⚠ Unverified — field knowledge: the journal is DR Cash (to account), CR Cash (from account), through any configured offset.</p>`);
+acc('cm-1c-4', SRC, c => `<p>Each imported external transaction carries a cash account and an offset account ${c('imp')}. Create Accounting books it: for a bank charge, Dr bank charges (the offset account), Cr cash. ✓ Checked in a test instance (Dec 2026): a reconciled external fee transaction; 26D doesn't print the journal.</p>`);
+acc('cm-1e-1', SRC, c => `<p>A transfer creates two external transactions, one per bank account; canceling the transfer voids both ${c('xfer')}. The accounting runs through the offset account in two entries: Dr offset / Cr cash (from account), and Dr cash (to account) / Cr offset. ✓ Checked in a test instance (Dec 2026); 26D doesn't print the journal.</p>`);
 acc('cm-1e-2', SRC, c => `<p>Ad hoc payments are accounted when Create Accounting runs from Cash Management. One external transaction is created for the From bank account, and Subledger Accounting handles any gain or loss from different currencies ${c('adhoc')}.</p>`);
 acc('cm-2d-1', SRC, c => `<p>Rules create and account transactions for first-notice items: charges, fees, interest. Run them after autoreconciliation and manual reconciliation to avoid duplicates ${c('tcr')}. Each created transaction books its offset account against cash ${c('ext')}.</p>`);
 acc('cm-2c-1', SRC, c => `<p>Tolerance rules decide which differences are accepted. Accepted one-to-one differences split to the bank charges and gain/loss accounts at business unit access; other match types use the reconciliation differences account ${c('ext')}.</p>`);
@@ -18338,7 +18338,7 @@ add({ tcr: R('Overview of Bank Statement Transaction Creation Rules') }, ['tcr']
 add({ auto: O('Automatic Reconciliation') }, ['auto'], { id: 'trick-cm-mark-reviewed', title: 'Mark Reviewed: protect a finished bank reconciliation from accidental reversal', modules: ['cm'], level: 'basic', topics: ['cm-1d-1', 'cm-1d-2'] }, c => ({
   problem: `After month-end, someone unreconciled lines on a statement that audit had already signed off.`,
   flow: [['The control', `The Mark Reviewed feature prevents accidental reversal of the reconciliation on a reconciled statement ${c('auto')}.`]],
-  resolution: `<ol><li>When a statement is fully reconciled and reviewed, use Mark Reviewed ${c('auto')}.</li></ol><p>⚠ Unverified — field knowledge: how to undo Mark Reviewed when a genuine correction is needed (for example voiding a cleared payment) isn't described in the 26D guides.</p>`,
+  resolution: `<ol><li>When a statement is fully reconciled and reviewed, use Mark Reviewed ${c('auto')}.</li></ol><p>To undo it for a genuine correction, use Actions › Unmark on the Complete tab. ✓ Checked in a test instance (Dec 2026); the 26D guides don't describe it.</p>`,
   why: `Closed months stay closed in Cash Management too.`,
 }));
 
@@ -18477,7 +18477,7 @@ add(O("Why can't I close an accounting period?"), { id: 'ins-ar-close-exceptions
 add(O("Why can't I change the remittance bank on the receipt?"), { id: 'ins-ar-remit-bank-seq', title: 'Remittance bank locked on a receipt? Document sequencing by legal entity is why', modules: ['ar', 'cm'], level: 'intermediate', topics: ['ar-1f-1', 'ar-2a-2'] }, c => ({
   problem: `A receipt was booked to the wrong bank account and you can't change it.`,
   flow: [['Why', `With sequencing at legal entity level, the receipt took the legal entity of its remittance bank and got a document number for that entity. A different bank could mean a different legal entity, which would invalidate the number ${c('a')}.`]],
-  resolution: `<ol><li>⚠ Unverified — field knowledge: reverse the receipt and re-enter it with the right receipt method and bank.</li></ol>`,
+  resolution: `<ol><li>The remittance bank, branch and account are read-only on a cleared receipt (✓ Checked in a test instance (Dec 2026)). Reverse the receipt and re-enter it with the right receipt method and bank.</li></ol>`,
   why: `Picking the right receipt method at entry matters more once sequencing is on.`,
 }));
 
@@ -18538,7 +18538,7 @@ add(P("Why can't I reverse an invoice distribution?"), { id: 'ins-ap-reverse-dis
   flow: [['The distribution', `Already reversed, a variance distribution (invoice price or conversion rate variance), or withholding ${c('a')}.`],
     ['The line', `Matched to a PO or receipt, corrected or correcting, a tax line, an item line with tax calculated, or one with charge allocations ${c('a')}.`],
     ['The invoice', `Canceled ${c('a')}.`]],
-  resolution: `<ol><li>⚠ Unverified — field knowledge: for matched lines, correct through the match (for example a credit memo matched to the PO); for taxed lines, adjust the tax.</li></ol>`,
+  resolution: `<ol><li>For a recoverable tax distribution, Reverse is refused ("This invoice action isn't applicable for the invoice distribution in its current state"); use Adjust Tax Recovery instead (✓ Checked in a test instance (Dec 2026)).</li><li>⚠ Unverified — field knowledge: for matched lines, correct through the match, for example a credit memo matched to the PO.</li></ol>`,
   why: `Most real invoices are matched and taxed, so this rule bites often.`,
 }));
 
@@ -18857,7 +18857,7 @@ add(R("What's the difference between an account relationship and a paying relati
   flow: [['Account relationship', `Flat, between two accounts: one-way (one pays for the other) or reciprocal (each pays for the other) ${c('a')}.`],
     ['Paying relationship', `Uses a party hierarchy: Pay Below (pay for accounts lower in the hierarchy) or Pay Any (any account pays for any other) ${c('a')}.`]],
   resolution: `<ol><li>Two accounts → account relationship. A group structure → paying relationship ${c('a')}.</li></ol>`,
-  why: `⚠ Unverified — field knowledge: without one, cross-account application is refused.`,
+  why: `Without one, the other customer's invoices aren't even found in Add Open Receivables. ✓ Checked in a test instance (Dec 2026).`,
 }));
 
 add(R("Why can't I create transactions or generate accounting?"), { id: 'ins-ar-open-period', title: 'New Receivables setup: nothing works until you open a period', modules: ['ar'], level: 'basic', topics: ['ar-1m-1'] }, c => ({
@@ -19955,7 +19955,7 @@ add(I("What's the difference between mapping with segment rules and mapping with
 add(I("What's the difference between calendar and fiscal period naming?"), { id: 'ins-gl-period-naming', title: 'April–March calendars: calendar vs fiscal period naming changes the year suffix', modules: ['gl'], level: 'basic', topics: ['gl-2d-1'] }, c => ({
   problem: `Vision India's April 2026 period: should it be named Apr-26 or Apr-27?`,
   flow: [['Rule', `The naming format decides which year is appended to each period's prefix ${c('a')}.`]],
-  resolution: `<ol><li>Pick the format before saving; it's hard to change after periods exist. ⚠ Unverified — field knowledge.</li></ol>`,
+  resolution: `<ol><li>The Format list stays editable on a calendar with periods, but names of open and future-enterable periods are locked (✓ Checked in a test instance (Dec 2026)). Pick the format before the first periods open.</li></ol>`,
   why: `Period names show up in every report.`,
 }));
 add(I('Why are some setup tasks listed twice in the General Ledger functional area?'), { id: 'ins-gl-task-twice', title: 'Why some GL setup tasks appear twice: one for primary, one for secondary', modules: ['gl'], level: 'basic', topics: ['gl-2e-4', 'gl-2j-1'] }, c => ({
@@ -20060,7 +20060,7 @@ add(A('How can I adjust the number of units in an asset?'), { id: 'ins-fa-units'
 add(A('How can I change the asset category?'), { id: 'ins-fa-change-category', title: 'Changing an asset\'s category is done from Adjust Assets', modules: ['fa'], level: 'basic', topics: ['fa-1c-1'] }, c => ({
   problem: `Furniture was added under Computers.`,
   flow: [['How', `Adjust Assets › query › Change Category › New Category › Submit ${c('a')}.`]],
-  resolution: `<ol><li>Change it before depreciation runs if you can. ⚠ Unverified — field knowledge.</li></ol>`,
+  resolution: `<ol><li>After depreciation, the change moves cost and accumulated depreciation to the new category's accounts with no catch-up depreciation, and later depreciation uses the new accounts (✓ Checked in a test instance (Dec 2026), draft accounting).</li></ol>`,
   why: `The category drives accounts and life.`,
 }));
 add(T('Can I see adjustments in the Sales Tax Report when no tax rate exists for the tax jurisdiction?'), { id: 'ins-tx-jurisdiction-rate', title: 'No jurisdiction rate, no adjustment on the Sales Tax Report', modules: ['tx'], level: 'advanced', topics: ['tx-1f-1', 'tx-1b-2'] }, c => ({

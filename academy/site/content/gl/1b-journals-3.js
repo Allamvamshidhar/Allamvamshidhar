@@ -172,7 +172,7 @@ FFA.topics['gl-1b-11'] = topic(['over', 'edit', 'postov', 'copy', 'chcur', 'free
   concept: `<p><b>The rule.</b> Before posting, a journal is a draft and can be edited. After posting, it's history: you can't change or delete it, only copy or reverse it${c('over')}${c('postov')}.</p>`,
   process: `
     <table><tr><th>Journal state</th><th>Edit?</th><th>Delete?</th><th>Copy?</th></tr>
-      <tr><td>Incomplete or other unposted status${c('incomp')}</td><td>Yes${c('over')}</td><td>⚠ Unverified — field knowledge: yes, Delete in Batch Actions</td><td>Yes</td></tr>
+      <tr><td>Incomplete or other unposted status${c('incomp')}</td><td>Yes${c('over')}</td><td>Yes, Batch Actions › Delete. ✓ Checked in a test instance (Dec 2026)</td><td>Yes</td></tr>
       <tr><td>Approved, not posted</td><td>Yes, but approval status returns to Required and you resubmit${c('edit')}</td><td>⚠ Unverified — field knowledge</td><td>Yes</td></tr>
       <tr><td>Imported from a frozen source</td><td>No (Yes) or only in the import correction spreadsheet (Partial)${c('freeze')}</td><td>—</td><td>—</td></tr>
       <tr><td>Posted</td><td>No, not even descriptive information${c('postov')}</td><td>No${c('postov')}</td><td>Yes${c('postov')}</td></tr></table>

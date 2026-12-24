@@ -53,7 +53,7 @@ FFA.topics['gl-1c-1'] = T(['comp', 'postov', 'transhow', 'arch', 'prevent'], c =
       <tr><td><b>Never Opened</b></td><td>No</td><td>No</td><td>Not usable for translation${c('transhow')}</td></tr>
       <tr><td><b>Future Enterable</b></td><td>Yes${c('comp')}</td><td>No${c('comp')}</td><td>Imports and allocations can create journals here; not usable for translation${c('transhow')}</td></tr>
       <tr><td><b>Open</b></td><td>Yes</td><td>Yes${c('postov')}</td><td>Prior open periods can be posted; later balances roll forward${c('postov')}</td></tr>
-      <tr><td><b>Closed</b></td><td>No</td><td>No</td><td>Closing prevents more entry or posting${c('postov')}. Can be reopened ⚠ Unverified — field knowledge</td></tr>
+      <tr><td><b>Closed</b></td><td>No</td><td>No</td><td>Closing prevents more entry or posting${c('postov')}. Can be reopened with Open Period. ✓ Checked in a test instance (Dec 2026)</td></tr>
       <tr><td><b>Permanently Closed</b></td><td>No</td><td>No</td><td>Required (with Never Opened) for archiving a year${c('arch')}. Can't be reopened ⚠ Unverified — field knowledge</td></tr></table><p class="small">⚠ Unverified — field knowledge: the No/No entries for Never Opened, Closed and Permanently Closed are standard behaviour but not stated as a table in the 26D docs.</p>`,
   process: `<p>Keep all but the current periods closed to prevent posting in the wrong period${c('postov')}. Translation can run for Open, Closed and Permanently Closed periods${c('transhow')}.</p>`,
   flow: [['Never Opened'], ['Future Enterable', 'Enter, not post'], ['Open', 'Enter and post'], ['Closed', 'Locked, reopenable'], ['Permanently Closed', 'Final']],

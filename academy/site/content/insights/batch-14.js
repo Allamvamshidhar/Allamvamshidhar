@@ -72,7 +72,7 @@ add(A('How can I adjust the number of units in an asset?'), { id: 'ins-fa-units'
 add(A('How can I change the asset category?'), { id: 'ins-fa-change-category', title: 'Changing an asset\'s category is done from Adjust Assets', modules: ['fa'], level: 'basic', topics: ['fa-1c-1'] }, c => ({
   problem: `Furniture was added under Computers.`,
   flow: [['How', `Adjust Assets › query › Change Category › New Category › Submit ${c('a')}.`]],
-  resolution: `<ol><li>Change it before depreciation runs if you can. ⚠ Unverified — field knowledge.</li></ol>`,
+  resolution: `<ol><li>After depreciation, the change moves cost and accumulated depreciation to the new category's accounts with no catch-up depreciation, and later depreciation uses the new accounts (✓ Checked in a test instance (Dec 2026), draft accounting).</li></ol>`,
   why: `The category drives accounts and life.`,
 }));
 add(T('Can I see adjustments in the Sales Tax Report when no tax rate exists for the tax jurisdiction?'), { id: 'ins-tx-jurisdiction-rate', title: 'No jurisdiction rate, no adjustment on the Sales Tax Report', modules: ['tx'], level: 'advanced', topics: ['tx-1f-1', 'tx-1b-2'] }, c => ({

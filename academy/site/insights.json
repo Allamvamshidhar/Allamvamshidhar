@@ -252,7 +252,7 @@
    "situation": "After month-end, someone unreconciled lines on a statement that audit had already signed off.",
    "howItWorks": "1. The control: The Mark Reviewed feature prevents accidental reversal of the reconciliation on a reconciled statement [1].",
    "settings": "",
-   "whatToDo": "• When a statement is fully reconciled and reviewed, use Mark Reviewed [1].\n⚠ Unverified — field knowledge: how to undo Mark Reviewed when a genuine correction is needed (for example voiding a cleared payment) isn't described in the 26D guides.",
+   "whatToDo": "• When a statement is fully reconciled and reviewed, use Mark Reviewed [1].\nTo undo it for a genuine correction, use Actions › Unmark on the Complete tab. ✓ Checked in a test instance (Dec 2026); the 26D guides don't describe it.",
    "whyItMatters": "Closed months stay closed in Cash Management too.",
    "verified": true,
    "sources": [
@@ -591,7 +591,7 @@
    "situation": "A receipt was booked to the wrong bank account and you can't change it.",
    "howItWorks": "1. Why: With sequencing at legal entity level, the receipt took the legal entity of its remittance bank and got a document number for that entity. A different bank could mean a different legal entity, which would invalidate the number [1].",
    "settings": "",
-   "whatToDo": "• ⚠ Unverified — field knowledge: reverse the receipt and re-enter it with the right receipt method and bank.",
+   "whatToDo": "• The remittance bank, branch and account are read-only on a cleared receipt (✓ Checked in a test instance (Dec 2026)). Reverse the receipt and re-enter it with the right receipt method and bank.",
    "whyItMatters": "Picking the right receipt method at entry matters more once sequencing is on.",
    "verified": true,
    "sources": [
@@ -738,7 +738,7 @@
    "situation": "You want to move an invoice line to another cost centre by reversing its distribution, and the action isn't allowed.",
    "howItWorks": "1. The distribution: Already reversed, a variance distribution (invoice price or conversion rate variance), or withholding [1].\n2. The line: Matched to a PO or receipt, corrected or correcting, a tax line, an item line with tax calculated, or one with charge allocations [1].\n3. The invoice: Canceled [1].",
    "settings": "",
-   "whatToDo": "• ⚠ Unverified — field knowledge: for matched lines, correct through the match (for example a credit memo matched to the PO); for taxed lines, adjust the tax.",
+   "whatToDo": "• For a recoverable tax distribution, Reverse is refused (\"This invoice action isn't applicable for the invoice distribution in its current state\"); use Adjust Tax Recovery instead (✓ Checked in a test instance (Dec 2026)).\n• ⚠ Unverified — field knowledge: for matched lines, correct through the match, for example a credit memo matched to the PO.",
    "whyItMatters": "Most real invoices are matched and taxed, so this rule bites often.",
    "verified": true,
    "sources": [
@@ -1563,7 +1563,7 @@
    "howItWorks": "1. Account relationship: Flat, between two accounts: one-way (one pays for the other) or reciprocal (each pays for the other) [1].\n2. Paying relationship: Uses a party hierarchy: Pay Below (pay for accounts lower in the hierarchy) or Pay Any (any account pays for any other) [1].",
    "settings": "",
    "whatToDo": "• Two accounts → account relationship. A group structure → paying relationship [1].",
-   "whyItMatters": "⚠ Unverified — field knowledge: without one, cross-account application is refused.",
+   "whyItMatters": "Without one, the other customer's invoices aren't even found in Add Open Receivables. ✓ Checked in a test instance (Dec 2026).",
    "verified": true,
    "sources": [
     {
@@ -4951,7 +4951,7 @@
    "situation": "Vision India's April 2026 period: should it be named Apr-26 or Apr-27?",
    "howItWorks": "1. Rule: The naming format decides which year is appended to each period's prefix [1].",
    "settings": "",
-   "whatToDo": "• Pick the format before saving; it's hard to change after periods exist. ⚠ Unverified — field knowledge.",
+   "whatToDo": "• The Format list stays editable on a calendar with periods, but names of open and future-enterable periods are locked (✓ Checked in a test instance (Dec 2026)). Pick the format before the first periods open.",
    "whyItMatters": "Period names show up in every report.",
    "verified": true,
    "sources": [
@@ -5287,7 +5287,7 @@
    "situation": "Furniture was added under Computers.",
    "howItWorks": "1. How: Adjust Assets › query › Change Category › New Category › Submit [1].",
    "settings": "",
-   "whatToDo": "• Change it before depreciation runs if you can. ⚠ Unverified — field knowledge.",
+   "whatToDo": "• After depreciation, the change moves cost and accumulated depreciation to the new category's accounts with no catch-up depreciation, and later depreciation uses the new accounts (✓ Checked in a test instance (Dec 2026), draft accounting).",
    "whyItMatters": "The category drives accounts and life.",
    "verified": true,
    "sources": [

@@ -26,7 +26,7 @@ FFA.topics['xs-1-1'] = T(['act', 'status', 'void', 'nocan', 'can', 'man'], c => 
     <ol><li><b>Payables won't cancel a paid invoice</b>, fully or partly paid${c('nocan')}.</li>
     <li><b>The payment can't be voided while it's Cleared.</b> Void is allowed only for Negotiable, Issued or Stop initiated payments${c('act')}. A payment is Cleared when it's reconciled to a bank statement in Cash Management${c('status')}.</li>
     <li>So the reconciliation comes off first, then the payment, then the invoice.</li></ol>`,
-  process: `<ol><li><b>Cash Management:</b> reverse the reconciliation of the bank statement line and the payment, so the payment is no longer Cleared. ⚠ Unverified — field knowledge: the exact unreconcile action and the status the payment returns to aren't described in the 26D guides.</li>
+  process: `<ol><li><b>Cash Management:</b> reverse the reconciliation of the bank statement line and the payment, so the payment is no longer Cleared: Manual Reconciliation › Reconciled tab › Unreconcile. The payment returns from Cleared to Negotiable, Reconciled No. ✓ Checked in a test instance (Dec 2026); the 26D guides don't describe this action.</li>
     <li><b>Payables:</b> Manage Payments, void the payment. When voiding, choose <b>Cancel invoices</b> (or hold them, or leave them available for payment)${c('void')}.</li>
     <li><b>Payables:</b> if you didn't cancel during the void, cancel the invoice now. It is unpaid again, so the paid block no longer applies${c('nocan')}.</li>
     <li><b>Accounting:</b> run Create Accounting for Payables (see ${L('sla--sla-1c-1', 'SLA 1C.1')}) and check the reversals in GL.</li>

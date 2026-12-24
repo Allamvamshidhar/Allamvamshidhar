@@ -69,7 +69,7 @@ add(O("Why can't I close an accounting period?"), { id: 'ins-ar-close-exceptions
 add(O("Why can't I change the remittance bank on the receipt?"), { id: 'ins-ar-remit-bank-seq', title: 'Remittance bank locked on a receipt? Document sequencing by legal entity is why', modules: ['ar', 'cm'], level: 'intermediate', topics: ['ar-1f-1', 'ar-2a-2'] }, c => ({
   problem: `A receipt was booked to the wrong bank account and you can't change it.`,
   flow: [['Why', `With sequencing at legal entity level, the receipt took the legal entity of its remittance bank and got a document number for that entity. A different bank could mean a different legal entity, which would invalidate the number ${c('a')}.`]],
-  resolution: `<ol><li>⚠ Unverified — field knowledge: reverse the receipt and re-enter it with the right receipt method and bank.</li></ol>`,
+  resolution: `<ol><li>The remittance bank, branch and account are read-only on a cleared receipt (✓ Checked in a test instance (Dec 2026)). Reverse the receipt and re-enter it with the right receipt method and bank.</li></ol>`,
   why: `Picking the right receipt method at entry matters more once sequencing is on.`,
 }));
 

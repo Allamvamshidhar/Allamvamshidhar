@@ -138,7 +138,7 @@ add(I("What's the difference between mapping with segment rules and mapping with
 add(I("What's the difference between calendar and fiscal period naming?"), { id: 'ins-gl-period-naming', title: 'April–March calendars: calendar vs fiscal period naming changes the year suffix', modules: ['gl'], level: 'basic', topics: ['gl-2d-1'] }, c => ({
   problem: `Vision India's April 2026 period: should it be named Apr-26 or Apr-27?`,
   flow: [['Rule', `The naming format decides which year is appended to each period's prefix ${c('a')}.`]],
-  resolution: `<ol><li>Pick the format before saving; it's hard to change after periods exist. ⚠ Unverified — field knowledge.</li></ol>`,
+  resolution: `<ol><li>The Format list stays editable on a calendar with periods, but names of open and future-enterable periods are locked (✓ Checked in a test instance (Dec 2026)). Pick the format before the first periods open.</li></ol>`,
   why: `Period names show up in every report.`,
 }));
 add(I('Why are some setup tasks listed twice in the General Ledger functional area?'), { id: 'ins-gl-task-twice', title: 'Why some GL setup tasks appear twice: one for primary, one for secondary', modules: ['gl'], level: 'basic', topics: ['gl-2e-4', 'gl-2j-1'] }, c => ({

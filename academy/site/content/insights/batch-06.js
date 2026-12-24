@@ -109,7 +109,7 @@ add(R("What's the difference between an account relationship and a paying relati
   flow: [['Account relationship', `Flat, between two accounts: one-way (one pays for the other) or reciprocal (each pays for the other) ${c('a')}.`],
     ['Paying relationship', `Uses a party hierarchy: Pay Below (pay for accounts lower in the hierarchy) or Pay Any (any account pays for any other) ${c('a')}.`]],
   resolution: `<ol><li>Two accounts → account relationship. A group structure → paying relationship ${c('a')}.</li></ol>`,
-  why: `⚠ Unverified — field knowledge: without one, cross-account application is refused.`,
+  why: `Without one, the other customer's invoices aren't even found in Add Open Receivables. ✓ Checked in a test instance (Dec 2026).`,
 }));
 
 add(R("Why can't I create transactions or generate accounting?"), { id: 'ins-ar-open-period', title: 'New Receivables setup: nothing works until you open a period', modules: ['ar'], level: 'basic', topics: ['ar-1m-1'] }, c => ({

@@ -15,7 +15,7 @@ add(P("Why can't I reverse an invoice distribution?"), { id: 'ins-ap-reverse-dis
   flow: [['The distribution', `Already reversed, a variance distribution (invoice price or conversion rate variance), or withholding ${c('a')}.`],
     ['The line', `Matched to a PO or receipt, corrected or correcting, a tax line, an item line with tax calculated, or one with charge allocations ${c('a')}.`],
     ['The invoice', `Canceled ${c('a')}.`]],
-  resolution: `<ol><li>⚠ Unverified — field knowledge: for matched lines, correct through the match (for example a credit memo matched to the PO); for taxed lines, adjust the tax.</li></ol>`,
+  resolution: `<ol><li>For a recoverable tax distribution, Reverse is refused ("This invoice action isn't applicable for the invoice distribution in its current state"); use Adjust Tax Recovery instead (✓ Checked in a test instance (Dec 2026)).</li><li>⚠ Unverified — field knowledge: for matched lines, correct through the match, for example a credit memo matched to the PO.</li></ol>`,
   why: `Most real invoices are matched and taxed, so this rule bites often.`,
 }));
 

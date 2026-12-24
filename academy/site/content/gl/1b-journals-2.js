@@ -62,10 +62,10 @@ FFA.topics['gl-1b-2'] = topic(['capture', 'over', 'comp', 'copy', 'chcur', 'manp
     <p>Net effect: Rent goes down, Utilities goes up, total expense unchanged.</p>`,
   config: `
     <table><tr><th>Field (Create Journal)</th><th>What it does</th><th>Default</th><th>Allowed values</th><th>Downstream impact</th><th>Change after use?</th></tr>
-      <tr><td>Accounting Period (batch)</td><td>Period for every journal in the batch${c('comp')}</td><td>⚠ Unverified — field knowledge: the latest open period</td><td>Open or Future Enterable periods${c('comp')}</td><td>Posting only in an open period${c('over')}</td><td>Until posted${c('over')}</td></tr>
+      <tr><td>Accounting Period (batch)</td><td>Period for every journal in the batch${c('comp')}</td><td>The latest open period. ✓ Checked in a test instance (Dec 2026)</td><td>Open or Future Enterable periods${c('comp')}</td><td>Posting only in an open period${c('over')}</td><td>Until posted${c('over')}</td></tr>
       <tr><td>Accounting Date</td><td>Date of the entry; also the default conversion date${c('chcur')}</td><td>—</td><td>A date in the batch period</td><td>Drives the rate picked for foreign currency</td><td>Until posted</td></tr>
       <tr><td>Category</td><td>Kind of entry${c('comp')}</td><td>—</td><td>Categories not excluded from manual entry</td><td>Used by approval, reversal and sequencing rules</td><td>Until posted</td></tr>
-      <tr><td>Currency</td><td>Entered currency${c('comp')}</td><td>⚠ Unverified — field knowledge: ledger currency</td><td>Enabled currencies, or STAT</td><td>Recalculates entered and accounted amounts when changed${c('chcur')}</td><td>Only while unposted${c('chcur')}</td></tr>
+      <tr><td>Currency</td><td>Entered currency${c('comp')}</td><td>Ledger currency. ✓ Checked in a test instance (Dec 2026)</td><td>Enabled currencies, or STAT</td><td>Recalculates entered and accounted amounts when changed${c('chcur')}</td><td>Only while unposted${c('chcur')}</td></tr>
       <tr><td>Control Total</td><td>Check figure for your lines${c('comp')}</td><td>Blank</td><td>Any amount</td><td>None on balances</td><td>Until posted</td></tr></table>`,
   flow: [['Need an entry', 'One-off correction, reclass or unusual accrual'], ['Create Journal', 'Batch → journal → lines'], ['Save', 'Incomplete'], ['Complete or Post', 'Post = save + complete + post'], ['Repeat later?', 'Copy the batch (source AutoCopy)']],
   example: `
