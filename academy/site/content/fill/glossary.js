@@ -1,0 +1,123 @@
+// More glossary terms across modules. Each definition is our paraphrase; the source is the 26D page it comes from.
+(function () {
+const S = FFA.S;
+const have = new Set(FFA.glossary.map(g => g.term.toLowerCase()));
+const G = (term, def, book, title) => {
+  if (have.has(term.toLowerCase())) throw new Error('glossary duplicate ' + term);
+  have.add(term.toLowerCase());
+  FFA.glossary.push({ term, def, source: S(book, title) });
+};
+// Fusion basics
+G('Offering', 'A product area you enable for implementation, such as Financials. Its functional areas and features follow.', 'oafsm', 'Overview of Configuring Offerings');
+G('Functional area', 'A group of setup tasks inside an offering, listed in the order you should set them up.', 'oafsm', 'How You Use Functional Areas to Manage Setup');
+G('Scope', 'The context a setup task needs, such as a business unit or ledger. Once picked, it is reused for tasks with the same scope.', 'oafsm', 'Set Up an Offering with Scope');
+G('Scheduled process', 'A background job for work too big for a page, such as imports or mass updates. It can recur and send notifications.', 'oacpr', 'What are scheduled processes?');
+G('Process set', 'One submission that runs several scheduled processes, or other process sets.', 'oacpr', 'Process Sets');
+G('Work area', 'A set of pages for one business goal, opening on a landing page with summaries and actions.', 'oacpr', 'Overview of Work Areas');
+G('Infotile', 'A tile on a landing page that summarizes a group of items and filters the list below when clicked.', 'fappp', 'Invoices Landing Page');
+G('Infolet', 'A small dashboard panel showing one measure, such as journals awaiting approval.', 'faugl', 'General Accounting Infolets');
+G('FBDI', 'File-based data import: a template builds a file, a load process puts it into interface tables, and an import process moves it into application tables.', 'fafcf', 'Load Interface File for Import Process');
+G('Interface table', 'A staging table where imported data waits while its format and structure are validated.', 'fafcf', 'Import Data into Application Tables');
+G('ADFdi', 'ADF Desktop Integration: the Excel add-in behind desktop-integrated workbooks. Nothing changes in the application until you upload.', 'oacpr', 'Guidelines for Using Desktop Integrated Excel Workbooks');
+G('OTBI', 'Oracle Transactional Business Intelligence: real-time analyses built on subject areas.', 'faugl', 'Financial Reporting Solutions');
+G('Oracle Analytics Publisher', 'Formerly BI Publisher. Produces fixed-format documents such as cheques, invoices and tax forms, usually as scheduled processes.', 'faugl', 'Financial Reporting Solutions');
+// General Ledger
+G('Journal entry', 'One journal within a batch: a header with a category, currency and accounting date, plus balanced lines.', 'faugl', 'Journal Entry Components');
+G('Posting', 'The process that updates ledger balances from a journal. Posted journals can be reversed or copied but not edited.', 'faugl', 'Overview of Journal Posting');
+G('Journal reversal', 'A journal that undoes another, either by switching debits and credits or by changing the sign.', 'faugl', 'Journal Reversals');
+G('Recurring journal', 'A journal formula that generates the same or calculated entries every period.', 'faugl', 'Overview of Recurring Journals');
+G('Allocation rule', 'A Calculation Manager rule that spreads an amount, such as rent, across cost centers or companies using a basis.', 'faugl', 'Overview of Allocations and Periodic Entries');
+G('Revaluation', 'A period-end process that adjusts foreign currency balances to the revaluation rate, booking unrealized gain or loss.', 'faugl', 'Revaluation Process');
+G('Translation', 'Converting ledger balances into another currency for reporting, using period-end and average rates.', 'faugl', 'How General Ledger Account Balances Are Translated');
+G('Suspense account', 'An account that absorbs the difference when a journal is out of balance, if the ledger allows suspense posting.', 'faigl', 'Specify Ledger Options');
+G('Retained earnings account', 'The equity account that income and expense balances roll into when a new fiscal year opens.', 'faigl', 'Specify Ledger Options');
+G('Close Monitor', 'A work area showing period close status across products and ledgers in a ledger set hierarchy.', 'faugl', 'Overview of Close Monitor');
+G('Account hierarchy', 'A tree that rolls segment values up into parents for reporting, allocations and security.', 'faigl', 'Overview of Trees');
+G('Tree version', 'A dated version of an account hierarchy. Only an active version is used.', 'faigl', 'Guidelines for Managing Trees and Tree Versions');
+G('Intercompany balancing rule', 'A rule that picks the intercompany receivable and payable accounts used to balance entries between legal entities.', 'faigl', 'Intercompany Balancing Rules');
+G('Intercompany transaction type', 'A setting that controls intercompany transactions, including whether they need invoicing through Receivables and Payables.', 'faigl', 'Intercompany Transaction Types');
+G('Transaction account definition', 'Rules that derive default accounts on a transaction before it is accounted, built from account rules and mapping sets.', 'faisl', 'Transaction Account Builder');
+G('Budget', 'Planned amounts loaded into GL for comparison with actuals in reports and inquiries.', 'faugl', 'Overview of Budget Uploads');
+G('Financial Reporting Web Studio', 'The web tool for building financial reports from grids, text boxes, images and charts.', 'faugl', 'Overview of Financial Reporting Web Studio');
+G('Point of view', 'The dimension values a report or grid uses for dimensions not placed on rows, columns or pages.', 'faugl', 'Set User and Grid Points of View for a Financial Reporting Report');
+G('Processing schedule', 'A schedule tied to an accounting calendar, used to run processes such as allocations on a nonstandard calendar.', 'faigl', 'Create and Use a Processing Schedule That\'s Based on an Accounting Calendar');
+G('Division', 'A business-oriented part of an enterprise, often a profit center group, that must be represented in the chart of accounts to be reported.', 'faesc', 'Divisions');
+G('Cost center', 'The smallest unit you collect and report costs for. It shows where a cost went; the natural account shows what it was.', 'faesc', 'Cost Centers and Departments');
+G('Department', 'An organization with objectives and assigned workers; its costs are tracked through one or more cost centers.', 'faesc', 'Cost Centers and Departments');
+G('Legal reporting unit', 'The lowest level of a legal entity for statutory and tax reporting; one is created with each legal entity.', 'faigl', 'Plan Legal Reporting Units');
+G('Business function', 'A kind of work a business unit performs, such as Payables invoicing or Customer payments.', 'faigl', 'Business Functions');
+G('Flexfield deployment', 'Generating the objects that show a flexfield on pages. Changes are invisible to users until deployed.', 'faigl', 'Overview of Flexfield Deployment');
+G('Thin general ledger', 'A ledger design with few segments and summary posting, leaving analysis to subledgers or other systems.', 'faigl', 'Thick Versus Thin General Ledger');
+// Subledger Accounting
+G('Accounting event', 'A transaction with possible financial effect. Create Accounting turns events into journals.', 'faiac', 'Accounting Event Model');
+G('Event type', 'A kind of accounting event with its own fiscal or operational effect, grouped into event classes.', 'faiac', 'Accounting Event Model');
+G('Accounting source', 'A named transaction attribute that accounting rules read, such as invoice amount or supplier type.', 'faiac', 'Accounting Sources');
+G('Journal entry rule set', 'The complete journal definition for one event class or type: header rules plus journal line rules.', 'faisl', 'Subledger Journal Entry Rule Set');
+G('Journal line rule', 'A rule for one journal line: debit or credit side, accounting class, conditions and merge options.', 'faisl', 'Journal Line Rules');
+G('Account rule', 'A rule that sets the account combination or one segment on a journal line, optionally under conditions.', 'faisl', 'Account Rules');
+G('Description rule', 'A rule that builds a journal header or line description from literal text and sources.', 'faisl', 'Description Rules');
+G('Supporting reference', 'An extra source value stored on subledger journal lines, optionally with balances, for reporting and reconciliation.', 'faisl', 'Supporting References');
+G('User-defined formula', 'A formula that derives a number, text or date from sources, for use in accounting rules.', 'faisl', 'Manage User-Defined Formulas');
+G('Create Accounting', 'The scheduled process that turns accounting events into subledger journals, in Draft or Final mode.', 'fausl', 'How You Submit Accounting Process');
+G('Draft accounting', 'Subledger journals you can review but not transfer to GL. Final journals can be transferred.', 'fausl', 'How You Submit Accounting Process');
+G('Manual subledger journal', 'A subledger journal entered by hand that keeps the link to its subledger application, unlike a GL manual journal.', 'fausl', 'How You Manage Subledger Journal Adjustments');
+G('Multiperiod accounting', 'Spreading one event\'s accounting over several periods, such as a deferred expense recognized monthly.', 'fausl', 'Multiperiod Accounting');
+G('Accrual reversal', 'An automatic reversal of an accrual journal on a date taken from an accounting attribute.', 'fausl', 'Examples of Accrual Reversal');
+G('Third-party control account', 'A natural account that keeps balances by supplier or customer and blocks GL manual journals.', 'fausl', 'How to Enable Third Party Control Account');
+G('Chart of accounts mapping', 'Rules that translate accounts from one chart of accounts to another, used for secondary ledgers and balance transfers.', 'faigl', 'Segment Rules and Account Rules for Chart of Accounts Mapping');
+// Payables
+G('Invoice validation', 'The check that calculates tax and withholding, creates distributions and places holds before an invoice can be paid.', 'fappp', 'How Invoices Are Validated');
+G('Invoice hold', 'A block that stops an invoice from being paid or accounted until it is released.', 'fappp', 'Invoice Holds and Releases');
+G('Invoice tolerance', 'A limit, as a percentage or amount, on differences between an invoice and its purchase order or receipt.', 'faipp', 'Invoice Tolerances');
+G('Distribution set', 'A template that creates invoice distributions automatically, by percentage or amount.', 'faipp', 'Distribution Sets');
+G('Matching', 'Linking an invoice line to a purchase order, receipt or consumption advice so quantities and prices are checked.', 'fappp', 'Matching Invoice Lines');
+G('Credit memo', 'A negative invoice from a supplier for a credit you are owed.', 'fappp', 'Invoice Types');
+G('Debit memo', 'A negative invoice you create when the supplier sends no credit memo, for example for returned goods.', 'fappp', 'Invoice Types');
+G('Withholding tax', 'Tax withheld from a supplier payment and paid to a tax authority, calculated at invoice or payment.', 'faipp', 'Define Payables Setup for Withholding Tax');
+G('Payment document', 'Check stock set up on a disbursement bank account; needed before you print check payments.', 'faipp', 'Check Payments');
+G('Void', 'Cancelling a payment and reversing its accounting. Allowed only for payments that are not yet Cleared.', 'fappp', 'Payment Actions, Types, and Statuses');
+G('Refund', 'A negative payment that closes an outstanding supplier credit balance.', 'fappp', 'Considerations for Payment Types');
+G('Payables trial balance', 'A report of unpaid and partly paid invoices transferred to GL, by supplier and liability account.', 'fappp', 'Overview of Payables Trial Balance Report');
+G('1099 reporting', 'US income tax reporting on supplier payments, supported by Payables itself.', 'fappp', 'Taxes on Invoices');
+G('Payables Agent', 'An AI-driven assistant for invoice capture, extraction, recognition and exception handling toward touchless payables.', 'fappp', 'Overview of Payables Agent');
+// Cash Management
+G('Bank account model', 'One place to define banks, branches and accounts, with access granted to business units, functions and users.', 'faofc', 'How Bank, Branch, and Account Components Work Together');
+G('Automatic reconciliation', 'Matching bank statement lines to system transactions with reconciliation rule sets.', 'faofc', 'Automatic Reconciliation');
+G('Manual reconciliation', 'Matching statement lines to system transactions by hand, for exceptions automatic reconciliation left.', 'faofc', 'How You Manually Reconcile a Bank Statement');
+G('Reconciliation rule set', 'An ordered group of matching rules that automatic reconciliation applies.', 'fairp', 'Overview of Reconciliation Rules Sets');
+G('Parse rule set', 'Rules that extract values such as invoice numbers from bank statement line text.', 'fairp', 'Overview of Parse Rule Sets');
+G('External cash transaction', 'A cash transaction recorded in Cash Management that doesn\'t come from a subledger, such as a bank fee.', 'faofc', 'Overview of External Cash Transactions');
+G('Bank account transfer', 'A transfer of funds between two internal bank accounts, recorded and accounted in Cash Management.', 'faofc', 'How You Transfer Funds Between Bank Accounts');
+G('Cash position', 'The projected closing balance of bank accounts, built from the prior day statement plus expected flows.', 'faofc', 'Cash Positioning');
+G('Prior day statement', 'The bank\'s statement of yesterday\'s activity and closing balance; cash positioning starts from it.', 'faofc', 'Considerations for Cash Forecasting');
+G('Cash to GL reconciliation', 'Comparing bank account activity in Cash Management with the GL cash account to find differences.', 'faofc', 'Cash to General Ledger Reconciliation Report');
+// Receivables and Collections
+G('AutoInvoice', 'The import process that creates Receivables transactions from interface data.', 'faofc', 'How AutoInvoice Processes Data During Import');
+G('Adjustment', 'A change to a transaction\'s balance, such as a write-off, recorded against a Receivables activity.', 'faofc', 'How You Manage Adjustments to Receivables Transactions');
+G('Lockbox', 'Bank-provided receipt data imported to create and apply receipts automatically.', 'faofc', 'Lockbox Standard Receipt Import Process');
+G('Unapplied receipt', 'Receipt money not yet applied to a transaction.', 'faofc', 'Guidelines for Applying Receipts and On-Account Credit Memos');
+G('On-account credit', 'A credit held on a customer account rather than applied to a specific transaction.', 'faofc', 'Guidelines for Applying Receipts and On-Account Credit Memos');
+G('Receipt reversal', 'Undoing a receipt when no money was received; it reopens the items it closed.', 'faofc', 'What\'s the difference between reversing a receipt, unapplying a receipt, and deleting a receipt?');
+G('Netting', 'Offsetting a party\'s Payables invoices against its Receivables transactions under a netting agreement.', 'ocuar', 'Netting Settlement Report');
+G('Aging bucket', 'A days-past-due range used to group open items in aging reports.', 'fairp', 'Aging Methods');
+G('Collector', 'The person responsible for following up a customer\'s overdue balances.', 'fairp', 'Guidelines for Setting Up a Collector');
+G('Collections strategy', 'A sequence of collection tasks assigned to a customer based on scoring.', 'fairp', 'Collections Strategies');
+G('Dunning', 'Reminders sent to customers about overdue items.', 'fairp', 'Customer Dunning Configuration Options');
+// Assets and Lease Accounting
+G('Corporate book', 'The asset book that holds the financial view of assets and creates journals for the ledger.', 'faias', 'Create a Corporate Book');
+G('Tax book', 'An asset book that keeps tax depreciation separate from the corporate book.', 'faias', 'Create a Tax Book');
+G('Depreciation method', 'The formula that calculates depreciation, such as straight line or declining balance.', 'faias', 'Depreciation Methods');
+G('Prorate convention', 'The rule that decides how much depreciation an asset takes in its first and last periods.', 'faias', 'Prorate and Retirement Conventions');
+G('Retirement', 'Removing an asset from service, fully or partly, with gain or loss calculated.', 'faalm', 'How Depreciation for Retirements Is Calculated');
+G('Reinstatement', 'Undoing a retirement and restoring the asset\'s cost and accumulated depreciation.', 'faalm', 'Review Journal Entries for Reinstatement Transactions');
+G('Lease liability', 'The present value of remaining lease payments, recognized when a lease is booked.', 'faula', 'Overview of Lease Accounting');
+G('Right-of-use asset', 'The asset representing the right to use a leased item over the lease term.', 'faula', 'Overview of Lease Accounting');
+// Tax, Expenses, Revenue Management
+G('Tax regime', 'The set of tax rules a tax authority administers, such as a country\'s VAT.', 'faitx', 'Tax Regimes');
+G('Tax rate', 'The percentage or amount applied to a taxable basis for a tax status.', 'faitx', 'Overview of Tax Rates');
+G('Party tax profile', 'Tax information for a party, such as a supplier or legal entity, used in tax determination.', 'faitx', 'Party Tax Profiles');
+G('Expense report', 'An employee\'s claim for business expenses, submitted for approval and paid through Payables.', 'fawde', 'Overview of the Expenses Work Area');
+G('Expense policy', 'Rules that limit what employees can claim, such as daily meal limits or mileage rates.', 'faiex', 'Options for Configuring Expense Policies');
+G('Performance obligation', 'A promise to transfer a distinct good or service; revenue is recognized as each is satisfied.', 'fafrm', 'Performance Obligations');
+G('Standalone selling price', 'The price an item would sell for on its own, used to allocate a contract\'s price.', 'fafrm', 'Overview of Standalone Selling Prices');
+})();
