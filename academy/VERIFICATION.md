@@ -1423,3 +1423,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - Only field names from those tables are shown, in the guide's order. Sample values from "Field | Value" tables (sample company names, account strings) are never shown. The control (check box, list, date) is inferred from the field name or description, and each caption says so and links the 26D section.
 - Rejected after review: tables whose field column held chart-of-accounts segment names (allocations, account aliases, Smart View), sentence fragments (Collections preferences, AutoCash rule set, scoring formulas), security and import-batch tables, and tables filed under the wrong guide page.
 - Topics with no field table in 26D (for example Receivables system options and the enterprise structure pages) get no drawn page; their field names are taught in the topic text with citations.
+
+## More screenshots from the user's training PDFs (27 Dec 2026)
+- 24 more screens from the same two user-supplied PDFs, added by content/screens-more.js to 6 GL, 3 CM and 15 AP topics (assets/more-setup). Redacted as before: header bar and user names cropped or hidden; company, bank, supplier, site, location and set names, account numbers and the Windows watermark hidden by OCR plus hand-placed boxes, each image checked by eye.
+- Captions describe only what the screen shows. The prepayment caption follows the 26D Payables text on Allow prepayment application. Open Target Period is not described in 26D, so its caption names the dialog only.
+- Fixed: assets/ap-setup/payment-terms.png and assets/ar-setup/payment-terms.png shared one image name, so the Receivables payment terms step showed the Payables image. The Payables one is now ap-payment-terms.
