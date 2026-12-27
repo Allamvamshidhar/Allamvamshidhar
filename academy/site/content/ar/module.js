@@ -79,6 +79,7 @@ FFA.modules.push({
       ['ar-1m-4', 'Reports and OTBI subject areas', 'intermediate'],
     ] },
     { id: '2A', title: 'System options and activities', path: 'config', topics: [
+      ['ar-2a-0', 'Setup roadmap: every Receivables setup step in order', 'basic'],
       ['ar-2a-1', 'Receivables system options', 'intermediate'],
       ['ar-2a-2', 'Receivables activities, GL account source, document sequencing', 'intermediate'],
     ] },

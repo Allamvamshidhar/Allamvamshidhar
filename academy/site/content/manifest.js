@@ -38,7 +38,7 @@ window.FFA_MANIFEST = [
   'content/cm/3-whatsnew.js',
   'content/cm/quiz-3.js',
   'content/cm/qa.js',
-  'content/ar/module.js',
+  'content/ar/module.js', 'content/ar/2-roadmap.js',
   'content/ar/1a-foundations.js',
   'content/ar/quiz-1A.js',
   'content/ar/1b-customers.js',
