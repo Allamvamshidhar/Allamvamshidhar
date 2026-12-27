@@ -1432,7 +1432,7 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 ## Gap fill: sections, quizzes, Q&A, SLA flow, glossary, accounting (27 Dec 2026)
 - 23 topic sections (concept, example or gotchas), 72 quiz questions for 34 topics, 35 Fusion Basics Q&A and 34 Cross-module Q&A. Each cites the topic's own 26D page. The Scenarios question "close Payables before Assets" was dropped because 26D doesn't state it.
 - SLA flow lab, `sla-invoice-to-gl`: every step cites a fausl/faisl 26D page.
-- 105 glossary terms, each linked to a 26D page. The build fails on any title not in doclinks. Two were dropped: Late charge (no matching 26D page) and Pay group (26D covers it only for Expenses). Payment document was reworded to match the Check Payments page.
+- 105 glossary terms, each linked to a 26D page. The build fails on any title not in doclinks. Late charge and Pay group, both in the user's PDFs, were first dropped by mistake after a search that was too narrow. They were restored with 26D citations: Late Charge Interest Calculation Methods, and Payment Process Request Template (pay groups as a selection criterion). Payment document was reworded to match the Check Payments page.
 - Accounting sections for tx-1e-3, bc-1d-3 and bc-1a-1:
   - Withholding amounts (100 / −20 / 80) are 26D's own example.
   - The debit/credit split, the claim that carry forward without encumbrance posts nothing, and the claim that Budgetary Control alone posts no journals are tagged ⚠ Unverified — field knowledge.
