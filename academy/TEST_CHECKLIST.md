@@ -98,3 +98,8 @@ These are working practices, not facts about the software. Unless you object, th
 | 66 | ins-ex-full-override | Prefer the narrower privilege |
 | 67 | gl-1b-2 | Check your approval rules include AutoCopy |
 | 68 | ins-ar-print-templates | Customize a copy, not the original |
+
+## Part E: added 27 Dec 2026
+| # | Line to test | Topic | How to test | Result |
+|---|---|---|---|---|
+| E1 | In a book with Divide Depreciation = Evenly and a daily prorate convention, the final period of life takes the remaining amount (e.g. 13,984.02 for March 2029 in the example) | fa-1d-4 | Add a 3-year straight-line asset in service on the first day of month 4 of the fiscal year; run depreciation through the last period (or use What-if analysis) and read the final period's amount | |

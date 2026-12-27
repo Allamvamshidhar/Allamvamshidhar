@@ -25,6 +25,7 @@ FFA.modules.push({
       ['fa-1d-1', 'How depreciation is calculated and reviewed; transactions after depreciation', 'intermediate'],
       ['fa-1d-2', 'Deferred depreciation, subcomponents and depreciation override', 'advanced'],
       ['fa-1d-3', 'What-if depreciation analysis', 'intermediate'],
+      ['fa-1d-4', 'Worked example: first-year depreciation by days, then every period to end of life', 'basic'],
     ] },
     { id: '1E', title: 'Transfers', path: 'process', topics: [
       ['fa-1e-1', 'Transfers, assignment changes and unit adjustments', 'basic'],
