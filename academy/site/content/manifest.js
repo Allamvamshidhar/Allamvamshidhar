@@ -225,5 +225,5 @@ window.FFA_MANIFEST = [
   'content/flows/bc.js',
   'content/flows/co.js',
   'content/ask.js',
-  'content/drawn.js', 'content/screens-more.js', 'content/fill/sections.js',
+  'content/drawn.js', 'content/screens-more.js', 'content/fill/sections.js', 'content/fill/quizzes.js',
 ];
