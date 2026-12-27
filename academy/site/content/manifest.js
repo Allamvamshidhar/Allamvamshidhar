@@ -223,7 +223,7 @@ window.FFA_MANIFEST = [
   'content/flows/tx.js',
   'content/flows/la.js',
   'content/flows/bc.js',
-  'content/flows/co.js',
+  'content/flows/co.js', 'content/flows/sla.js',
   'content/ask.js',
-  'content/drawn.js', 'content/screens-more.js', 'content/fill/sections.js', 'content/fill/quizzes.js',
+  'content/drawn.js', 'content/screens-more.js', 'content/fill/sections.js', 'content/fill/quizzes.js', 'content/basics/qa.js', 'content/xs/qa.js',
 ];

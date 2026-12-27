@@ -21515,6 +21515,43 @@ const SRC = { wa: U('Overview of Advanced Collections Work Area'), dun: U('Overv
 })();
 
 ;
+// content/flows/sla.js
+// Flow lab: one Payables invoice through Subledger Accounting. Entry shapes follow the cited 26D pages (draft vs final,
+// mapping set default output, multiperiod initial and periodic entries, manual subledger adjustments); amounts are our own
+// consistent Vision US example (USD 12,000 annual software subscription, January to December).
+(function () {
+const S = FFA.S, U = t => S('fausl', t), I = t => S('faisl', t);
+const SRC = { run: U('How You Submit Accounting Process'), map: I('Mapping Sets'), rule: I('Account Rules'), entry: U('Overview of Subledger Journal Entry'),
+  mp: U('Multiperiod Accounting'), mpex: U('Example of Multiperiod Accounting'), adj: U('How You Manage Subledger Journal Adjustments') };
+(FFA.flows = FFA.flows || []).push(FFA.topic(SRC, Object.keys(SRC), c => ({
+  id: 'sla-invoice-to-gl', module: 'sla', title: 'Subledger Accounting: one invoice from rules to GL, with a mapping miss, deferral and adjustment',
+  intro: `Vision US enters a USD 12,000 invoice for a one-year software subscription, January to December. Follow how Subledger Accounting turns it into a journal: draft, a mapping set with no matching row, final accounting, spreading the cost over 12 months, and correcting a cost center after transfer. Account names are illustrative.`,
+  topics: ['sla-1a-1', 'sla-1b-3', 'sla-1b-4', 'sla-1c-1', 'sla-1c-3', 'sla-1c-4'],
+  start: 'draft',
+  steps: {
+    draft: { title: 'Create Accounting in Draft', did: 'Validate the invoice, then run Create Accounting in Draft mode to see the journal before committing it.',
+      entries: [['Software Expense (cost center 200)', 12000, 0], ['Liability', 0, 12000]],
+      note: `A Draft journal can be reviewed but not transferred to GL ${c('run')}. Use it to check the accounts your rules produce before you account in Final.`,
+      choices: [['The accounts look right: account in Final', 'final'], ['The cost center is 000, not 200', 'map']] },
+    map: { title: 'Mapping set hit its default row', did: 'The cost center segment comes from a mapping set keyed on the invoice requester\'s department. That department has no row, so the default output 000 was used.',
+      entries: [['Software Expense (cost center 000)', 12000, 0], ['Liability', 0, 12000]],
+      note: `A mapping set returns its default output when no input value matches ${c('map')}. The segment rule using it overrides only that segment of the account ${c('rule')}. Add the missing row (or import it from the spreadsheet) and run Draft again: cost center 200 now appears ${c('map')}.`,
+      choices: [['Row added, Draft shows cost center 200: account in Final', 'final']] },
+    final: { title: 'Create Accounting in Final and transfer to GL', did: 'Run Create Accounting in Final mode with Transfer to General Ledger set to Yes.',
+      entries: [['Software Expense (cost center 200)', 12000, 0], ['Liability', 0, 12000]],
+      note: `Only Final journals can be transferred to GL ${c('run')}. When the journal is completed it gets its sequence number, and matching secondary ledger and reporting currency journals are created where they apply ${c('entry')}.`,
+      choices: [['Policy says spread the subscription over 12 months', 'mp'], ['After transfer, the cost center turns out to belong to 300', 'adj']] },
+    mp: { title: 'Defer and recognise monthly (multiperiod accounting)', did: 'With multiperiod rules, the invoice books the full cost to Prepaid Expense. Create Multiperiod Accounting then runs each month.',
+      entries: [['Prepaid Expense', 12000, 0], ['Liability', 0, 12000], ['Software Expense (January)', 1000, 0], ['Prepaid Expense', 0, 1000]],
+      note: `Multiperiod accounting spreads one event over several periods: the initial entry books the deferral, then each period recognises its share ${c('mp')}. Oracle's loan fee example works the same way: 300 booked as unearned, then 50 a month for six months ${c('mpex')}. Here, 12,000 ÷ 12 = 1,000 a month; schedule the process every period before close.`, end: true },
+    adj: { title: 'Manual subledger adjustment', did: 'Enter a manual subledger journal in the Payables application that moves the cost from cost center 200 to 300, then complete it.',
+      entries: [['Software Expense (cost center 300)', 12000, 0], ['Software Expense (cost center 200)', 0, 12000]],
+      note: `A manual subledger adjustment keeps the link to the transaction, which a GL manual journal would lose, so audit and reconciliation stay easier ${c('adj')}. Manual entries in the primary ledger don't flow to secondary ledgers; enter those separately if you need them ${c('entry')}.`, end: true },
+  },
+})));
+})();
+
+;
 // content/ask.js
 // Ask: answer a free-text question from the course itself, offline.
 // FFA.askIndex(F) splits topics, insights, errors, Q&A, glossary and flows into passages ({text, cites, title, kind, href}).
@@ -21856,7 +21893,7 @@ Q('fa-1b-5', 1, 'basic', 'Post Mass Additions failed for 3 of 40 lines. What do 
 Q('fa-1b-5', 1, 'basic', 'Where do you find which mass addition lines failed?', ['The Post Mass Additions report', 'The GL trial balance', 'The asset category', 'Smart View'], 0, 'The process reports, line by line, what succeeded and what failed.');
 })();
 
-;FFA.qaCount={"gl":209,"ap":191,"cm":169,"ar":185,"fa":181,"sla":151,"tx":153,"bc":152,"ex":156,"co":159,"rm":167,"la":165};
+;FFA.qaCount={"gl":209,"ap":191,"cm":169,"ar":185,"fa":181,"sla":151,"tx":153,"bc":152,"ex":156,"co":159,"rm":167,"la":165,"basics":35,"xs":34};
 
 </script>
 <script>
@@ -24017,6 +24054,103 @@ FFA.qa.la = [
   {"id": "qa-la-164", "type": "mcq", "level": "intermediate", "topic": "la-1e-2", "tags": ["interview"], "q": "Which parameters does the Lease Disclosures report need?", "options": ["Supplier", "Business Unit, Ledger, Financial Year", "Customer", "Property"], "answer": 1, "explain": "Single repository for disclosures.", "source": {"label": "Using Lease Accounting 26D › Generate Lease Disclosures Report", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-disclosures-report.html#u30231301"}},
   {"id": "qa-la-165", "type": "mcq", "level": "advanced", "topic": "la-1e-2", "tags": ["interview"], "q": "Which item is in the Lease Disclosures report?", "options": ["Tax returns", "Supplier aging", "Weighted average remaining term and discount rate", "Bank balances"], "answer": 2, "explain": "IFRS16 / ASC842 notes.", "source": {"label": "Using Lease Accounting 26D › Generate Lease Disclosures Report", "url": "https://docs.oracle.com/en/cloud/saas/financials/26d/faula/generate-lease-disclosures-report.html#u30231301"}},
 ];
+})();
+
+;
+// content/basics/qa.js
+// Fusion Basics Q&A bank: standalone questions, separate from quizzes. Source = the topic's own cited 26D page (1-based).
+(function () {
+let n = 0;
+const A = (topic, si, level, tags, q, options, answer, explain) => {
+  const source = FFA.topics[topic].sources[si - 1]; if (!source) throw new Error('no source ' + topic + ' ' + si);
+  FFA.qa.basics.push({ id: 'qa-fb-' + String(++n).padStart(3, '0'), type: 'mcq', level, topic, tags, q, options, answer, explain, source });
+};
+FFA.qa.basics = [];
+A('fb-0-1', 1, 'basic', ['interview'], 'What is enabled first: the offering or its functional areas?', ['Functional areas', 'The offering', 'Features', 'Both at once, by Oracle'], 1, 'You enable an offering; its core functional areas and features follow.');
+A('fb-0-1', 4, 'basic', ['easy-to-miss'], 'Where do you see changes Oracle plans in coming updates?', ['New Features', 'Feature Updates', 'Scheduled Processes', 'Close Monitor'], 1, 'Feature Updates warns of changes ahead.');
+A('fb-0-1', 3, 'intermediate', ['support'], 'A user says a feature from the latest update is missing. What is the first check?', ['Rerun the update', 'Whether it needs an opt-in in New Features', 'Clear the browser cache', 'Raise a service request'], 1, 'Many new features need an opt-in in the New Features work area.');
+A('fb-0-2', 1, 'basic', ['interview'], 'What do the home page tabs match?', ['Your roles', 'The groups in the Navigator', 'Your favourites', 'Recent pages'], 1, 'Home page tabs match the Navigator groups.');
+A('fb-0-2', 2, 'basic', ['support'], 'A user wants to hide work area icons they never use. Where?', ['Setup and Maintenance', 'Personalize Springboard on the home page', 'Security Console', 'Scheduled Processes'], 1, 'Icons on the home page can be shown or hidden by personalizing.');
+A('fb-0-2', 3, 'intermediate', ['easy-to-miss'], 'On Redwood pages, what can personalize choice lists?', ['Profile options', 'Items you use most and most recently', 'Your job role', 'Your business unit'], 1, 'Redwood pages can order choice lists from items you use most and most recently, where supported.');
+A('fb-0-3', 2, 'basic', ['interview'], 'Which work area flags late close tasks, unreconciled accounts and unallocated balances?', ['Journals', 'General Accounting Dashboard', 'Financial Reporting Center', 'Setup and Maintenance'], 1, 'The General Accounting Dashboard highlights these through its infolets.');
+A('fb-0-3', 3, 'intermediate', ['interview'], 'Close Monitor shows close status across what?', ['One ledger only', 'Products and ledgers in a ledger set hierarchy', 'Business units only', 'Users'], 1, 'Close Monitor covers products and ledgers in a ledger set hierarchy.');
+A('fb-0-3', 1, 'basic', ['interview'], 'What can you do on a work area landing page?', ['Only search', 'Drill down, filter, search, use infotiles and run actions', 'Only run reports', 'Only configure setup'], 1, 'Landing pages summarize data with drill-down, filters, search, infotiles and actions.');
+A('fb-0-4', 1, 'basic', ['interview'], 'In Setup and Maintenance, which tasks show by default in a functional area?', ['All tasks', 'Only required tasks', 'Only completed tasks', 'Only optional tasks'], 1, 'Only required tasks show by default; use Show › All Tasks for the rest.');
+A('fb-0-4', 1, 'basic', ['interview'], 'What does an asterisk next to a functional area mean?', ['Optional', 'Mandatory', 'Shared', 'Completed'], 1, 'Mandatory functional areas are marked with an asterisk.');
+A('fb-0-4', 2, 'intermediate', ['support'], 'A consultant set up tolerances for the wrong business unit without noticing. What went wrong?', ['The task was locked', 'The scope was left on the previous business unit', 'The offering wasn\'t enabled', 'The task needed approval'], 1, 'A scope is reused for all tasks with the same scope until changed: check the Scope column.');
+A('fb-0-4', 3, 'intermediate', ['support'], 'A functional area you need isn\'t listed under the offering. Why?', ['It is hidden by security', 'It isn\'t enabled: configure the offering', 'It was deleted', 'It needs a new release'], 1, 'Functional areas appear only when enabled in the offering configuration.');
+A('fb-0-4', 4, 'basic', ['easy-to-miss'], 'You know a task name but not its functional area. Can you still find it?', ['No', 'Yes, search for the task', 'Only through Oracle Support', 'Only in the old UI'], 1, 'You can search for a task without knowing its functional area.');
+A('fb-0-5', 3, 'basic', ['interview'], 'Where do you submit a scheduled process?', ['Setup and Maintenance', 'Navigator › Tools › Scheduled Processes', 'Financial Reporting Center', 'Home page'], 1, 'Scheduled Processes, Schedule New Process.');
+A('fb-0-5', 4, 'intermediate', ['easy-to-miss'], 'A process shows Succeeded. Does that mean every record went through?', ['Yes', 'No, read the output for record-level results', 'Only for imports', 'Only if notifications were sent'], 1, 'Succeeded is the process status; individual records can still fail.');
+A('fb-0-5', 5, 'intermediate', ['support'], 'You need the same output as PDF instead of Excel. Rerun?', ['Yes', 'No, republish the output', 'Change the profile option', 'Ask the administrator'], 1, 'Republish changes the output format without rerunning the process.');
+A('fb-0-5', 4, 'advanced', ['easy-to-miss'], 'Is Completed a final status?', ['Yes', 'No, postprocessing is still running', 'Only for process sets', 'Only for imports'], 1, 'Completed means the main job ended but postprocessing continues.');
+A('fb-0-5', 4, 'intermediate', ['support'], 'A process is in Error Manual Recovery. Who acts?', ['The submitter', 'An administrator, to move it to a final state', 'Nobody, it retries', 'Oracle Support'], 1, 'An administrator must move it to a final state.');
+A('fb-0-5', 1, 'basic', ['interview'], 'Which work suits a scheduled process instead of a page?', ['Editing one record', 'Imports and mass updates', 'Viewing a dashboard', 'Changing a preference'], 1, 'Scheduled processes handle work too big for a page, such as imports or mass updates.');
+A('fb-0-6', 1, 'basic', ['interview'], 'Where do you download the ADF Desktop Integration installer?', ['Oracle Support', 'Navigator › Tools › Download Desktop Integration', 'Setup and Maintenance', 'The Excel add-in store'], 1, 'Tools › Download Desktop Integration, with Excel closed.');
+A('fb-0-6', 2, 'basic', ['support'], 'After an upload, where do you see which rows failed?', ['The Changed column', 'Status Viewer', 'The GL trial balance', 'The browser console'], 1, 'Status Viewer shows sheet and row status after upload.');
+A('fb-0-6', 2, 'intermediate', ['easy-to-miss'], 'Which change breaks a desktop-integrated workbook?', ['Entering rows', 'Renaming a sheet or adding or deleting columns', 'Sorting your own data', 'Saving a copy'], 1, 'Don\'t rename sheets, add or delete columns, or hide required and status columns.');
+A('fb-0-6', 2, 'advanced', ['support'], 'The ADFdi add-in stopped loading after Excel was killed in Task Manager. Why?', ['A licence expired', 'Ending Excel from Task Manager can disable the add-in', 'The workbook is corrupt', 'The password changed'], 1, 'Ending Excel from Task Manager can disable the add-in.');
+A('fb-0-6', 2, 'intermediate', ['easy-to-miss'], 'A list in the workbook returns nothing. What is needed?', ['A new template', 'Sign in from the workbook', 'An administrator', 'A new Excel version'], 1, 'Searches inside the workbook need you to be signed in.');
+A('fb-0-7', 1, 'basic', ['interview'], 'In FBDI, what does the load process do?', ['Moves data into application tables', 'Puts the file data into interface tables', 'Creates the template', 'Posts journals'], 1, 'The load process fills interface tables; the import process then moves data to application tables.');
+A('fb-0-7', 2, 'basic', ['support'], 'Can you delete unused columns in an FBDI template?', ['Yes', 'No, hide them but never reorder or delete', 'Only optional columns', 'Only in the last sheet'], 1, 'Deleting or reordering columns breaks the load.');
+A('fb-0-7', 4, 'intermediate', ['support'], 'Load Interface File for Import ended in Error. What do you fix?', ['The application setup', 'The data file', 'The import process', 'The ledger'], 1, 'An error at load means the file\'s format or content is wrong.');
+A('fb-0-7', 3, 'intermediate', ['easy-to-miss'], 'When should large FBDI loads run?', ['During month-end peak', 'When the system isn\'t busy', 'Only on weekends', 'Any time'], 1, 'Run loads when the system isn\'t busy.');
+A('fb-0-7', 4, 'basic', ['interview'], 'Where are interface table rows validated?', ['In Excel', 'In the interface tables, for format and structure', 'In GL', 'In the content repository'], 1, 'Interface tables hold data while format and structure are validated.');
+A('fb-0-8', 1, 'basic', ['interview'], 'Which tool suits real-time transactional analysis?', ['Financial Reporting Studio', 'OTBI analyses on subject areas', 'Oracle Analytics Publisher', 'Smart View only'], 1, 'OTBI analyses on subject areas give real-time transactional analysis.');
+A('fb-0-8', 1, 'basic', ['interview'], 'Which tool fits pivoting balances in Excel with drill-down?', ['Smart View', 'BI Publisher', 'OTBI', 'Close Monitor'], 0, 'Smart View gives spreadsheet analysis with pivoting and drill-down.');
+A('fb-0-8', 3, 'intermediate', ['easy-to-miss'], 'Two users run the same GL OTBI analysis and see different totals. Why?', ['A bug', 'Each sees data for their own data access set', 'Cache', 'Different browsers'], 1, 'OTBI applies your data access; the GL subject area uses your current data access set.');
+A('fb-0-8', 2, 'basic', ['support'], 'Where should user-defined reports be saved?', ['My Folders only', 'Shared › Custom', 'The Oracle folder', 'Desktop'], 1, 'Keep user-defined content in Shared › Custom.');
+A('fb-0-8', 2, 'basic', ['interview'], 'Can the Financial Reporting Center be used on a phone?', ['No', 'Yes, it works on tablets and phones', 'Only with an app', 'Only for Smart View'], 1, 'The Financial Reporting Center works on tablets and phones.');
+})();
+
+;
+// content/xs/qa.js
+// Cross-module scenarios Q&A bank: standalone questions, separate from quizzes. Source = the topic's own cited 26D page (1-based).
+(function () {
+let n = 0;
+const A = (topic, si, level, tags, q, options, answer, explain) => {
+  const source = FFA.topics[topic].sources[si - 1]; if (!source) throw new Error('no source ' + topic + ' ' + si);
+  FFA.qa.xs.push({ id: 'qa-xs-' + String(++n).padStart(3, '0'), type: 'mcq', level, topic, tags, q, options, answer, explain, source });
+};
+FFA.qa.xs = [];
+// Paid invoices
+A('xs-1-1', 4, 'basic', ['support'], 'A user tries to cancel a fully paid invoice. What happens?', ['It cancels and creates a refund', 'Payables refuses: paid invoices can\'t be cancelled', 'It cancels and voids the payment', 'It goes to approval'], 1, 'Fully or partly paid invoices can\'t be cancelled.');
+A('xs-1-1', 1, 'basic', ['support'], 'Which payment statuses allow Void?', ['Cleared only', 'Negotiable, Issued or Stop initiated', 'Any status', 'Reconciled'], 1, 'Void is allowed only for Negotiable, Issued or Stop initiated payments.');
+A('xs-1-1', 2, 'intermediate', ['easy-to-miss'], 'When does a payment become Cleared?', ['When it is printed', 'When it is reconciled to a bank statement in Cash Management', 'When the invoice is accounted', 'When GL posts'], 1, 'Reconciliation in Cash Management clears the payment.');
+A('xs-1-1', 6, 'intermediate', ['interview'], 'An invoice is paid and its payment reconciled. In what order do you undo it?', ['Cancel invoice, void payment, unreconcile', 'Unreconcile in CM, void the payment, then cancel the invoice', 'Void payment, unreconcile, cancel invoice', 'Reverse the GL journal only'], 1, 'Reconciliation comes off first, then the payment, then the invoice.');
+A('xs-1-2', 3, 'basic', ['support'], 'What date does a payment void use for accounting?', ['The original payment date', 'Its own Void Accounting Date', 'The invoice date', 'The period end date'], 1, 'The void carries its own Void Accounting Date.');
+A('xs-1-2', 2, 'basic', ['interview'], 'What does voiding a payment do to its accounting?', ['Nothing', 'Reverses it', 'Deletes it', 'Moves it to suspense'], 1, 'A void reverses the payment\'s accounting.');
+A('xs-1-3', 1, 'basic', ['support'], 'A partly paid invoice must be closed out. What is Oracle\'s route?', ['Cancel the invoice', 'Create a credit memo for the rest and reconcile it with the invoice', 'Delete the unpaid installment', 'Void the partial payment'], 1, 'A partly paid invoice can\'t be cancelled; a credit memo makes it fully paid.');
+A('xs-1-4', 1, 'intermediate', ['interview'], 'A supplier returns money for an invoice you paid twice. How is it recorded?', ['A receipt in Receivables', 'A Refund payment for a negative amount against the credit memo', 'A GL manual journal', 'A void of the second payment'], 1, 'A refund is a negative payment that closes an outstanding credit balance.');
+A('xs-1-4', 3, 'basic', ['support'], 'Both duplicate invoices are paid. Can you cancel the second one?', ['Yes', 'No, enter a credit memo instead', 'Only with approval', 'Only in a closed period'], 1, 'Paid invoices can\'t be cancelled; a credit memo offsets the duplicate.');
+A('xs-1-5', 1, 'basic', ['easy-to-miss'], 'When can a prepayment be applied to an invoice?', ['As soon as it is validated', 'Only after it is paid in full', 'After approval', 'Any time'], 1, 'The prepayment must be fully paid before it can be applied.');
+A('xs-1-5', 2, 'intermediate', ['easy-to-miss'], 'A prepayment is matched to PO 4501. Which invoices can it be applied to?', ['Any invoice from the supplier', 'An invoice with at least one line matched to PO 4501', 'Only unmatched invoices', 'Only invoices in the same period'], 1, 'A PO-matched prepayment applies only to invoices with a line matched to the same PO.');
+// Receipts
+A('xs-2-1', 3, 'basic', ['support'], 'A customer check bounced but the receipt is already reconciled. Can you reverse it?', ['Yes, directly', 'No: unreconcile it in Cash Management first', 'Only with a debit memo', 'Only in GL'], 1, 'A receipt reconciled in Cash Management can\'t be reversed until it is unreconciled.');
+A('xs-2-1', 1, 'intermediate', ['interview'], 'Bounced check: reverse or unapply the receipt?', ['Unapply', 'Reverse: no money was received', 'Delete', 'Either'], 1, 'Reverse when no money was actually received; it reopens the items it closed and reverses GL entries.');
+A('xs-2-1', 4, 'advanced', ['easy-to-miss'], 'Activity on the receipt blocks a standard reversal. What else can you use?', ['A credit memo', 'A debit memo reversal', 'A GL journal', 'Netting'], 1, 'A debit memo reversal is used when a standard reversal is blocked.');
+A('xs-2-2', 2, 'basic', ['support'], 'A customer overpaid USD 200. What must you do before refunding it?', ['Reverse the receipt', 'Unapply the amount', 'Create a credit memo', 'Close the period'], 1, 'Unapply the amount first; you can\'t refund more than the unapplied amount.');
+A('xs-2-2', 2, 'intermediate', ['easy-to-miss'], 'Which receipts can be refunded?', ['Any receipt', 'Only remitted or cleared receipts', 'Only unapplied receipts in a closed period', 'Only card receipts'], 1, 'Only remitted or cleared receipts can be refunded.');
+A('xs-2-2', 3, 'intermediate', ['interview'], 'Where does a non-card customer refund get paid?', ['In Receivables', 'Through a payment request in Payables', 'In Cash Management only', 'In GL'], 1, 'A non-card refund becomes a payment request in Payables.');
+A('xs-2-3', 1, 'basic', ['interview'], 'What lets you offset a party\'s Payables invoices against its Receivables transactions?', ['A credit memo', 'A netting agreement and settlement', 'A refund', 'Intercompany'], 1, 'Netting offsets AP and AR for the same party under a netting agreement.');
+A('xs-2-4', 3, 'basic', ['interview'], 'Where is unrealized foreign currency gain or loss booked at period end?', ['In Receivables', 'By GL revaluation', 'In Cash Management', 'At payment'], 1, 'GL revaluation adjusts balances to the period-end rate, offsetting an unrealized gain or loss account.');
+A('xs-2-4', 1, 'intermediate', ['interview'], 'When does Receivables record a realized gain or loss?', ['At invoice creation', 'When a foreign currency receipt application posts and the rate changed', 'At period close', 'Never'], 1, 'Realized gain or loss is recorded at receipt application when rates differ.');
+A('xs-2-4', 2, 'advanced', ['easy-to-miss'], 'You void a foreign currency payment that recorded a realized loss. What happens to the loss?', ['It stays', 'The void reverses it', 'It moves to unrealized', 'GL revaluation removes it'], 1, 'A void reverses the payment\'s realized gain or loss.');
+// Assets
+A('xs-3-1', 1, 'basic', ['interview'], 'Which process sends Payables invoice lines to Assets?', ['Post Mass Additions', 'Create Mass Additions', 'Create Accounting', 'Transfer to GL'], 1, 'Create Mass Additions sends eligible invoice distributions to Assets.');
+A('xs-3-1', 1, 'intermediate', ['easy-to-miss'], 'An invoice line went to a normal expense account. When will it reach Assets?', ['Always', 'Only if the expense account has Track as Asset enabled', 'Never', 'After depreciation'], 1, 'Lines must use an asset clearing account or an expense account with Track as Asset.');
+A('xs-3-2', 2, 'basic', ['support'], 'An invoice line already in Assets has the wrong amount. Where do you correct it?', ['Edit the source line in Assets', 'In Payables; the correction flows to Assets as a positive or negative line', 'In GL', 'Delete the asset'], 1, 'Payables source lines can\'t be edited in Assets; correct in Payables.');
+A('xs-3-2', 2, 'intermediate', ['interview'], 'What does adding a mass addition to an existing asset create?', ['A new asset', 'A cost adjustment', 'A retirement', 'A transfer'], 1, 'Adding a mass addition to an existing asset is a cost adjustment.');
+A('xs-3-3', 2, 'intermediate', ['easy-to-miss'], 'You change an asset\'s category after depreciation. What doesn\'t change automatically?', ['Cost account', 'Accumulated depreciation account', 'Depreciation rules', 'Asset number'], 2, 'Balances move to the new category\'s accounts but depreciation rules don\'t change.');
+A('xs-3-3', 1, 'intermediate', ['interview'], 'Expense or Amortize for a cost change after depreciation: what is the difference?', ['None', 'Expense books the catch-up now; Amortize spreads it over the remaining life', 'Amortize books it now', 'Expense needs approval'], 1, 'Expense puts all catch-up in the current period; Amortize spreads it forward.');
+// Intercompany and GL
+A('xs-4-1', 4, 'basic', ['interview'], 'What decides whether an intercompany transaction needs invoices?', ['The legal entity', 'The transaction type', 'The amount', 'The ledger'], 1, 'The intercompany transaction type decides whether invoicing is required.');
+A('xs-4-1', 1, 'intermediate', ['interview'], 'Where do the intercompany receivable and payable accounts come from?', ['The user', 'Intercompany balancing rules', 'AutoAccounting', 'Distribution sets'], 1, 'The accounts come from intercompany balancing rules.');
+A('xs-4-1', 2, 'basic', ['support'], 'Vision India sends a charge to Vision US. Who approves it?', ['The provider', 'The receiver, as an inbound transaction', 'GL', 'Nobody'], 1, 'The receiver reviews and approves inbound transactions.');
+A('xs-4-2', 2, 'basic', ['interview'], 'Why prefer a manual subledger adjustment over a GL journal to fix a subledger account?', ['It posts faster', 'It keeps the transaction information, easing audit and reconciliation', 'It skips approval', 'GL journals are blocked'], 1, 'Manual subledger adjustments keep the link to the transaction.');
+A('xs-4-2', 4, 'intermediate', ['interview'], 'You correct the source transaction. What does Subledger Accounting create?', ['Nothing', 'An accounting reversal and a replacement entry', 'A GL journal', 'A new event class'], 1, 'Changing the source leads to an accounting reversal and a replacement.');
+A('xs-4-3', 8, 'basic', ['interview'], 'In month-end close, which closes last?', ['Payables', 'Receivables', 'General Ledger', 'Assets'], 2, 'Subledgers close and transfer first; GL closes last.');
+A('xs-4-3', 8, 'intermediate', ['easy-to-miss'], 'Which option stops GL closing while subledger periods are open?', ['Enable Journal Approval', 'Prevent General Ledger Period Closure When Open Subledger Periods Exist', 'Suspense Allowed', 'Enable Average Balances'], 1, 'That ledger option blocks GL close while subledger work is outstanding.');
 })();
 
 
