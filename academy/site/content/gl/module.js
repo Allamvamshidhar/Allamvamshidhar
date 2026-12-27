@@ -30,6 +30,7 @@ FFA.modules.push({
       ['gl-1b-15', 'Allocation rules and generating allocations', 'advanced'],
       ['gl-1b-16', 'Allocation rule sets and variables', 'advanced'],
       ['gl-1b-17', 'Encumbrance journals and encumbrance types', 'intermediate'],
+      ['gl-1b-18', 'Journal entry types at a glance: which tool makes which entry', 'basic'],
     ] },
     { id: '1C', title: 'Period close', path: 'process', topics: [
       ['gl-1c-1', 'Period statuses and what each allows', 'basic'],

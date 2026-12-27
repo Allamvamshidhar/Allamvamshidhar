@@ -1,0 +1,58 @@
+// Dr/Cr drill for gl-1b-18. Original scenarios. The Dr/Cr answers are standard double entry; the source is the 26D page for the Fusion side.
+(function () {
+const S = FFA.S, G = t => S('faugl', t);
+const REV = G('Journal Reversals'), RT = G('Types of Recurring Journals'), AL = G('Overview of Allocations and Periodic Entries'), COMP = G('Journal Entry Components');
+const SLE = S('fausl', 'Overview of Subledger Journal Entry'), ICB = S('faigl', 'Intercompany Balancing Rules'), FA = S('faalm', 'Run the Create Accounting for Assets Process');
+const N = 'Standard double entry, not from an Oracle page. ';
+const q = (id, level, scenario, ask, options, answer, explain, source) => ({ id: 'q-1b-t' + id, type: 'scenario', level, topic: 'gl-1b-18', scenario, q: ask, options, answer, explain, source });
+FFA.quizzes['gl/1B'].push(
+  q('01', 'basic', 'Vision India receives a supplier invoice for INR 40,000 of printer repairs and validates it in Payables.', 'Which entry reaches GL, and how?',
+    ['Dr Repairs / Cr Supplier liability, keyed in GL', 'Dr Repairs / Cr Supplier liability, from Create Accounting', 'Dr Supplier liability / Cr Repairs, from Create Accounting', 'Dr Cash / Cr Repairs, keyed in GL'], 1,
+    N + 'In Fusion the journal is a subledger journal created by Create Accounting from the accounting rules.', SLE),
+  q('02', 'basic', 'The March electricity bill (INR 18,000) will only arrive in April.', 'What does the March accrual look like?',
+    ['Dr Electricity expense / Cr Accrued liabilities', 'Dr Accrued liabilities / Cr Electricity expense', 'Dr Electricity expense / Cr Cash', 'No entry until the bill arrives'], 0,
+    N + 'Give it April as the reversal period so it reverses there and the real invoice isn\'t double counted.', REV),
+  q('03', 'intermediate', 'You reverse a posted journal with the default reversal method.', 'What does the reversal look like?',
+    ['Same columns, negative amounts', 'Amounts moved to the opposite column', 'A copy with zero amounts', 'The original is deleted'], 1,
+    'The default reversal method is Switch Debit or Credit, which moves amounts to the other column. Change Sign keeps the column and flips the sign.', REV),
+  q('04', 'basic', 'INR 20,000 of marketing spend was posted to cost centre 110 instead of 120.', 'What is the reclass entry?',
+    ['Dr Marketing CC 110 / Cr Marketing CC 120', 'Dr Marketing CC 120 / Cr Marketing CC 110', 'Reverse the original and leave it', 'Dr Marketing CC 120 / Cr Cash'], 1,
+    N + 'The original stays in place; the reclass moves only the amount, and profit doesn\'t change.', REV),
+  q('05', 'intermediate', 'Headcount per cost centre is recorded every month: same statistical accounts, new numbers each time.', 'Which recurring journal type fits?',
+    ['Standard', 'Formula', 'Skeleton', 'Allocation rule'], 2,
+    'Skeleton entries have the same accounts each period but no amounts; you enter the amounts before posting. Oracle uses headcount as its example.', RT),
+  q('06', 'basic', 'Office rent of INR 75,000 is the same every month.', 'Which recurring journal type fits?',
+    ['Skeleton', 'Standard', 'Formula', 'Reversal'], 1,
+    'Standard recurring entries carry set amounts.', RT),
+  q('07', 'intermediate', 'Shared IT costs must be spread across cost centres by each one\'s share of headcount balances.', 'Which tool fits best?',
+    ['A skeleton recurring journal', 'A Calculation Manager allocation rule', 'A manual journal each month', 'A reversal criteria set'], 1,
+    'Allocations are built in Calculation Manager and generated from balances in the GL balances cube.', AL),
+  q('08', 'basic', 'An asset costing INR 1,20,000 is depreciated straight line over 5 years with no salvage value.', 'What is the monthly entry?',
+    ['Dr Depreciation expense 2,000 / Cr Accumulated depreciation 2,000', 'Dr Accumulated depreciation 2,000 / Cr Asset cost 2,000', 'Dr Depreciation expense 24,000 / Cr Accumulated depreciation 24,000', 'Dr Asset cost 2,000 / Cr Depreciation expense 2,000'], 0,
+    N + '1,20,000 / 60 months = 2,000. In Fusion it comes from Assets through Create Accounting for Assets, not a GL journal.', FA),
+  q('09', 'intermediate', 'Vision India (balancing segment 101) pays INR 10,000 for a cost that belongs to Vision Gulf (301), in one GL journal.', 'What lines does intercompany balancing add?',
+    ['None; the journal already balances', 'An intercompany receivable for 101 and an intercompany payable for 301', 'An intercompany payable for 101 and a receivable for 301', 'A suspense line'], 1,
+    'The journal is out of balance by balancing segment, so balancing rules generate a receivable for the side that paid and a payable for the side that owes.', ICB),
+  q('10', 'basic', 'A customer pays INR 2,36,000 against an open invoice.', 'What is the receipt application entry?',
+    ['Dr Cash / Cr Revenue', 'Dr Cash / Cr Receivables', 'Dr Receivables / Cr Cash', 'Dr Revenue / Cr Receivables'], 1,
+    N + 'Revenue was recognised when the invoice was raised; the receipt clears the receivable.', SLE),
+  q('11', 'basic', 'Insurance of INR 12,000 was prepaid for 12 months. It\'s month-end.', 'What is the monthly adjustment?',
+    ['Dr Prepaid insurance 1,000 / Cr Insurance expense 1,000', 'Dr Insurance expense 1,000 / Cr Prepaid insurance 1,000', 'Dr Insurance expense 12,000 / Cr Cash 12,000', 'Dr Cash 1,000 / Cr Prepaid insurance 1,000'], 1,
+    N + 'A standard recurring journal can generate it each month.', RT),
+  q('12', 'intermediate', 'A Payables journal in GL shows the wrong expense account.', 'Where should you fix it?',
+    ['Edit the journal in GL', 'Correct it in Payables and account it again', 'Delete the GL batch', 'Reverse it in GL and key a new one'], 1,
+    'Subledger journals come from Create Accounting and accounting rules; correcting at source keeps the subledger and GL in agreement.', SLE),
+  q('13', 'basic', 'Bank interest of INR 3,200 appears on the statement with no subledger transaction.', 'Which entry?',
+    ['Dr Interest income / Cr Bank', 'Dr Bank / Cr Interest income', 'Dr Bank / Cr Receivables', 'No entry needed'], 1,
+    N + 'Keyed as a manual journal if it doesn\'t come through Cash Management.', COMP),
+  q('14', 'intermediate', 'A batch holds an accrual, a reclass and a correction. You post the accrual journal.', 'What happens to the others?',
+    ['They stay unposted', 'They post too: posting is done at batch level', 'They move to a new batch', 'They are reversed'], 1,
+    'Posting is done for the whole batch, so plan which journals share a batch.', COMP),
+  q('15', 'intermediate', 'Goods worth INR 80,000 were received in March; the supplier invoice is due in April.', 'Which is the usual Fusion route for the accrual?',
+    ['A manual GL accrual with auto reversal', 'Receipt accounting creates Dr Inventory or expense / Cr Receipt accrual', 'Nothing until the invoice arrives', 'A Calculation Manager rule'], 1,
+    N + '⚠ Unverified — field knowledge: the receipt accrual comes from receipt accounting, and the matched invoice clears it.', SLE),
+  q('16', 'advanced', 'A journal reverses a closing adjustment made in the year-end adjusting period.', 'Why use an adjusting period at all?',
+    ['It is required for every journal', 'It keeps closing and audit adjustments out of monthly activity', 'It allows editing posted journals', 'It skips approval'], 1,
+    'Adjusting periods segregate closing, auditing or other adjustments so they are tracked apart from monthly activity.', S('faigl', 'How Charts of Accounts, Ledgers, Legal Entities, and Business Units Are Created Using Spreadsheets')),
+);
+})();
