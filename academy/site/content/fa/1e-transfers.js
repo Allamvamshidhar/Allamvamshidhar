@@ -70,7 +70,14 @@ FFA.topics['fa-1e-2'] = T(['how', 'sla', 'acct', 'acc', 'pre', 'gd', 'prj', 'sam
     <tr><td>Posting Status</td><td>Post by default; set New to post later${c('same')}</td></tr>
     <tr><td>Destination Category</td><td>Keep the source category or choose another${c('same')}</td></tr>
     <tr><td>Destination Tag Number</td><td>Must be unique across all books${c('same')}</td></tr>
-    <tr><td>Reporting Currency Rate Basis</td><td>Use historical rate, or Use rate as of transfer date. The second is required if reporting currencies differ${c('diff')}</td></tr></table>`,
+    <tr><td>Reporting Currency Rate Basis</td><td>Use historical rate, or Use rate as of transfer date. The second is required if reporting currencies differ${c('diff')}</td></tr></table><h3>The page, drawn</h3>${FFA.screen('Transfer Asset to Another Book', [
+      ['', [['Destination Book', 'Vision Gulf corporate book'], ['Transfer Date', 'Last day of the open period', `The default${c('same')}.`],
+        ['Transfer Type', 'Net book value method', `Defaults to this across ledgers and must stay${c('diff')}. Same ledger: Gross method is also allowed${c('same')}.`],
+        ['Cost Basis', 'Transfer amount', `Cost and reserve of the source asset, Net book value of the source asset, or Transfer amount (across ledgers only)${c('diff')}.`],
+        ['Posting Status', 'Post', `Set New to post later${c('same')}.`], ['Destination Category', 'Source category or another'],
+        ['Destination Asset Number', 'Blank to generate'], ['Destination Tag Number', 'Must differ from the source tag'],
+        ['Conversion Rate Type', 'A GL rate type', `Across ledgers${c('diff')}.`], ['Conversion Rate', 'Only if the type is User', `Across ledgers${c('diff')}.`]]],
+      ['Destination Assignment Details', [['Units, expense account, location, employee', 'Units must equal the source units', `${c('same')}`]]]], 'Values are a Vision India to Vision Gulf example.')}`,
   flow: [['Prerequisites', 'Opt in; Allow transfer to another book'], ['Transfer Asset to Another Book', 'Type, basis, destination'], ['Post Online Assets Transactions', 'Source to zero; new asset'], ['Create accounting', 'Book Transfer event class; intercompany lines']],
   example: `<p>Vision India transfers a server to Vision Gulf's book in another ledger. The Transfer Type defaults to Net book value method. Vision India enters a conversion rate type for INR to AED and adds Vision Gulf's assignment with the same units. After posting, Vision India's asset shows zero cost. Vision Gulf has a new asset at the converted NBV with zero reserve, and intercompany entries are raised in both books${c('diff')}${c('how')}.</p>`,
   gotchas: `<ul><li>You can't transfer an asset that is:${c('gd')}<ul><li>backdated to its addition period;</li><li>carrying bonus depreciation;</li><li>revalued or impaired;</li><li>leased;</li><li>a group asset or a group member. Remove a member from its group first.</li></ul></li>
