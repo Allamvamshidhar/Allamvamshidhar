@@ -1428,3 +1428,12 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - 24 more screens from the same two user-supplied PDFs, added by content/screens-more.js to 6 GL, 3 CM and 15 AP topics (assets/more-setup). Redacted as before: header bar and user names cropped or hidden; company, bank, supplier, site, location and set names, account numbers and the Windows watermark hidden by OCR plus hand-placed boxes, each image checked by eye.
 - Captions describe only what the screen shows. The prepayment caption follows the 26D Payables text on Allow prepayment application. Open Target Period is not described in 26D, so its caption names the dialog only.
 - Fixed: assets/ap-setup/payment-terms.png and assets/ar-setup/payment-terms.png shared one image name, so the Receivables payment terms step showed the Payables image. The Payables one is now ap-payment-terms.
+
+## Gap fill: sections, quizzes, Q&A, SLA flow, glossary, accounting (27 Dec 2026)
+- 23 topic sections (concept, example or gotchas), 72 quiz questions for 34 topics, 35 Fusion Basics Q&A and 34 Cross-module Q&A. Each cites the topic's own 26D page. The Scenarios question "close Payables before Assets" was dropped because 26D doesn't state it.
+- SLA flow lab, `sla-invoice-to-gl`: every step cites a fausl/faisl 26D page.
+- 105 glossary terms, each linked to a 26D page. The build fails on any title not in doclinks. Two were dropped: Late charge (no matching 26D page) and Pay group (26D covers it only for Expenses). Payment document was reworded to match the Check Payments page.
+- Accounting sections for tx-1e-3, bc-1d-3 and bc-1a-1:
+  - Withholding amounts (100 / −20 / 80) are 26D's own example.
+  - The debit/credit split, the claim that carry forward without encumbrance posts nothing, and the claim that Budgetary Control alone posts no journals are tagged ⚠ Unverified — field knowledge.
+- Other Collections, Budgetary Control and Tax topics are setup, inquiry or reporting pages that create no journal, so they got no accounting section.
