@@ -1437,3 +1437,8 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
   - Withholding amounts (100 / −20 / 80) are 26D's own example.
   - The debit/credit split, the claim that carry forward without encumbrance posts nothing, and the claim that Budgetary Control alone posts no journals are tagged ⚠ Unverified — field knowledge.
 - Other Collections, Budgetary Control and Tax topics are setup, inquiry or reporting pages that create no journal, so they got no accounting section.
+
+## Quiz coverage (27 Dec 2026)
+- The user found section-quiz questions their completed topic didn't teach. Those questions were in the section's second topic.
+- The quiz page now lists the topics it covers and marks completed ones. Each explanation links to the course topic as well as the Oracle page. Each topic has a topic-only quiz.
+- tools/quiz-coverage.cjs flagged 21 of 1,406 quiz questions; each was reviewed by hand. Five points weren't taught and were added to the topics' gotchas in fill/coverage.js, cited to 26D: GL 1B.1 (editing an approved journal), GL 1C.9 (why closing journals aren't replicated), AP 2G.2 (overlapping usage rules), FA 2E.1 (threshold validation runs once) and GL 1B.18 (prepaid and bank interest entries, marked as standard double entry). The other 16 flags were wording differences only.
