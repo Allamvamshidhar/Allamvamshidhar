@@ -103,3 +103,14 @@ These are working practices, not facts about the software. Unless you object, th
 | # | Line to test | Topic | How to test | Result |
 |---|---|---|---|---|
 | E1 | In a book with Divide Depreciation = Evenly and a daily prorate convention, the final period of life takes the remaining amount (e.g. 13,984.02 for March 2029 in the example) | fa-1d-4 | Add a 3-year straight-line asset in service on the first day of month 4 of the fiscal year; run depreciation through the last period (or use What-if analysis) and read the final period's amount | |
+
+## Part F: Screenshots from the test instance (added 28 Dec 2026)
+Same workflow as Part A: open each page in the test instance, check it, record the result, commit.
+
+One difference: screenshots go to the **private** repository **Allamvamshidhar/fusion-academy-screenshots**, not here. This repository is public, and raw shots can show test-instance data.
+- Instructions: `CLAUDE.md` in that repository.
+- Batch 1: `requirements/batch-01-dashboards.md` (15 dashboards and work areas).
+- Batch 2: `requirements/batch-02-priority1.md` (57 Basic topics).
+- Record each page as ✓, or ✗ with the reason, in the batch file's Done column, and push to that repository's `main`.
+
+The course session redacts and captions the shots, and the user approves them before they reach the course.
