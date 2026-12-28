@@ -2,9 +2,9 @@
 // names quoted in the cited 26D page; the layout is illustrative, not Oracle's.
 (function () {
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-FFA.shot = (name, alt, caption) => {
+FFA.shot = (name, alt, caption, note = 'Screenshot from a training instance; names are sample data, account numbers hidden.') => {
   if (!(FFA.img || {})[name]) throw new Error('no image ' + name);
-  return `<figure style="margin:14px 0"><img src="${FFA.img[name]}" alt="${esc(alt)}" loading="lazy" style="max-width:100%;border:1px solid #c9ced6;border-radius:6px;background:#fff"><figcaption style="font-size:.9em;opacity:.8">${caption} Screenshot from a training instance; names are sample data, account numbers hidden.</figcaption></figure>`;
+  return `<figure style="margin:14px 0"><img src="${FFA.img[name]}" alt="${esc(alt)}" loading="lazy" style="max-width:100%;border:1px solid #c9ced6;border-radius:6px;background:#fff"><figcaption style="font-size:.9em;opacity:.8">${caption} ${note}</figcaption></figure>`;
 };
 // sections: [[heading, [[field, value or choices, note?], ...]], ...]
 FFA.screen = (title, sections, caption) => `<figure style="margin:14px 0" role="group" aria-label="${esc(title)} page, drawn">

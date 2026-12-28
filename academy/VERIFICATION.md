@@ -1442,3 +1442,10 @@ Sources: Using Assets (faalm) and Implementing Assets (faias), 26D. Both were ad
 - The user found section-quiz questions their completed topic didn't teach. Those questions were in the section's second topic.
 - The quiz page now lists the topics it covers and marks completed ones. Each explanation links to the course topic as well as the Oracle page. Each topic has a topic-only quiz.
 - tools/quiz-coverage.cjs flagged 21 of 1,406 quiz questions; each was reviewed by hand. Five points weren't taught and were added to the topics' gotchas in fill/coverage.js, cited to 26D: GL 1B.1 (editing an approved journal), GL 1C.9 (why closing journals aren't replicated), AP 2G.2 (overlapping usage rules), FA 2E.1 (threshold validation runs once) and GL 1B.18 (prepaid and bank interest entries, marked as standard double entry). The other 16 flags were wording differences only.
+
+## Test-instance screenshots, batches 1 and 2 (28 Dec 2026)
+- 55 screenshots from the user's 26D test instance, captured in a separate private hand-off repository by the Chrome-connected session, then reviewed here image by image.
+- Redacted before use (solid grey boxes): user initials on every image, plus the client's ledger, legal entity, business unit, asset book, calendar and chart of accounts names, the ledger ID, a person's name used as an account group, bank account names with full account numbers, a bank-named saved search, supplier, site and customer names, and the sign-in name.
+- Approved by the user on 28 Dec 2026 before deployment. One shot (Close Monitor, blank because the instance has no ledger set) was left out.
+- Captions describe only what is visible on each page. Task names cut off on screen are given only where the course already cites the full 26D name; otherwise the caption describes the task without naming it.
+- Placed by content/screens-test.js into 54 topics. Images are files in site/img/ti, loaded when a topic opens; the offline file inlines them.
