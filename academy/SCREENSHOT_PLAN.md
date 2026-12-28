@@ -15,6 +15,28 @@ The page for each topic is taken from the topic text while in the instance; wher
 - Every shot goes to the user for approval before it is deployed.
 - Captions describe only what 26D supports.
 
+## Priority 0: dashboards and work areas (added 28 Dec 2026 at the user's request)
+
+Landing pages, dashboards and infolets, so learners know what each screen looks like before they use it.
+
+| Topic | Page | Done |
+|---|---|---|
+| Basics 0.3 | Home page and Navigator; General Accounting Dashboard, Journals, Period Close, Financial Reporting Center work areas | |
+| GL 1C.13 | General Accounting Dashboard with its infolets and account groups | |
+| GL 1C.3 | Close Monitor | |
+| GL 1H.4 | Financial Reporting Center | |
+| AP 1C.2 | Invoices landing page with its infotiles | |
+| AP (payments topic) | Payments landing page | |
+| AR (billing topic) | Billing work area | |
+| AR (receipts topic) | Receivables / Receipts work area | |
+| CM 1F.3 | Cash Management dashboard and Cash Balances | |
+| FA 1A.1 | Assets landing page and watchlist | |
+| BC 1D.2 | Budget monitor | |
+| CO 1A.1 | Collections work area and dashboard | |
+| LA 1E.2 | Lease Accounting dashboard | |
+| EX | Expenses work area | |
+| RM | Revenue Management landing page | |
+
 ## Priority 1
 
 ### Fusion Basics (8)
